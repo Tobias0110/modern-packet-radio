@@ -6,7 +6,7 @@ FSP-B10, FSU-B16, FSU-B25, FS-K5, FSU-U2. From R&S / distributor documentation: 
 FSU-B25 electronic attenuator and low-noise preamplifier, FS-K5 GSM/EDGE application firmware. The meaning of FSU-U2 is not confirmed.
 No FSU-B4 OCXO option is listed. The rear panel shows a "REF OUT 640 MHz" connector, and the project owner confirms a 1-20 MHz external reference input connector (the manual's `SENS:ROSC:EXT:FREQ` range is 1-20 MHz). FSU-U2 is not mentioned in the manual or in the R&S option lists that were found; nobody knows what it is, it is not blocking.
 Manual: FSU Operating Manual 1313.9646.12-02 (2014, firmware 4.71SP5 or higher); it matches this instrument (its ASCII export reports version 4.71). It is kept locally in `docs/manuals/` and not committed. Verified SCPI commands: `bench/fsu-scpi-notes.md`.
-Remote control: LAN (SCPI via VISA/PyVISA); a working script is in a reference script (not published). Datasheet figures (from the R&S datasheet): reference frequency aging 1e-7 per year (without FSU-B4),
+Remote control: LAN (SCPI via VISA/PyVISA); a working script exists (not published). Datasheet figures (from the R&S datasheet): reference frequency aging 1e-7 per year (without FSU-B4),
 1 dB compression point +13 dBm at 0 dB RF attenuation. Use attenuators; the Lime's 10 dBm maximum is within range but PA output must never be connected directly.
 The analyzer has no I/Q capture option listed, so it is used for spectrum and power measurements, not as a recording receiver.
 

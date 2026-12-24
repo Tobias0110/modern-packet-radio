@@ -1,6 +1,6 @@
 # FSU SCPI notes (checked against the FSU Operating Manual 1313.9646.12-02, chapter 6, firmware 4.71SP5 or higher)
 
-Remote access over LAN uses VXI-11 (and RSIB); the PyVISA resource `TCPIP::<ip>::INSTR` in a reference script (not published) works on the project owner's instrument.
+Remote access over LAN uses VXI-11 (and RSIB); the PyVISA resource `TCPIP::<ip>::INSTR` works on the project owner's instrument.
 
 ## Frequency counter (marker 1 only)
 `INIT:CONT OFF` (single sweep), `CALC:MARK ON`, `CALC:MARK:COUN ON`, `INIT;*WAI`, then `CALC:MARK:COUN:FREQ?`.

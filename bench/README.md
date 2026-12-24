@@ -39,7 +39,7 @@ calibration (at every stream start) fails below gain 32 and gives erratic result
 (closed loop on the FSU, about 50 dBc) at gain 40 (valid up to 52, where only PAD adds gain) and at 56 / 60 / 64. `sounder.lime` applies these
 values in its default calibration mode `stored`; re-run `dcnull` when the board, frequency or software changes. Results: `docs/test-plan.md`.
 
-## SCPI commands used (all checked against the FSU manual 1313.9646.12-02, chapter 6, or in a reference script (not published))
+## SCPI commands used (all checked against the FSU manual 1313.9646.12-02, chapter 6, or tried on the instrument)
 
 | Command | Use |
 |---|---|

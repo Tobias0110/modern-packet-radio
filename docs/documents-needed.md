@@ -1,7 +1,7 @@
 # Documents and information still needed
 
 ## Received 2026-10-12
-- R&S analyzer: FSU26 with LAN option, photos in `docs/hardware/`, working SCPI script in a reference script (not published)
+- R&S analyzer: FSU26 with LAN option, photos in `docs/hardware/`, working SCPI script (not published)
 - RTL-SDR: generic, probably 20 ppm; HackRF clone with TCXO available
 - Austrian regulation overview and 2 m band plan (`docs/regulation/`); callsign OE3TEC; test frequency 144.925 MHz; identification rule (callsign in clear in the data)
 - LimeSDR software setup: SoapySDR finds the `lime` driver on Ubuntu 24.04

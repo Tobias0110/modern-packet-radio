@@ -1,6 +1,6 @@
 # Task 0003 Bench characterisation with the R&S FSU26
 
-Status: ready. Analyzer FSU26 (firmware 4.71), working reference script in a reference script (not published), manual-checked command notes in `bench/fsu-scpi-notes.md` (the manual itself is kept locally in `docs/manuals/`, not committed).
+Status: ready. Analyzer FSU26 (firmware 4.71), working reference script (not published), manual-checked command notes in `bench/fsu-scpi-notes.md` (the manual itself is kept locally in `docs/manuals/`, not committed).
 Prefer commands from the reference script and the notes; check any other SCPI command in the manual (chapter 6) before use.
 
 ## Goal

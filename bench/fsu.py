@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026 Tobias Ecker and Matthias Preymann
-"""R&S FSU26 over LAN (PyVISA, VXI-11). Commands from a reference script (not published) and bench/fsu-scpi-notes.md (checked in the manual)."""
+"""R&S FSU26 over LAN (PyVISA, VXI-11). Commands from bench/fsu-scpi-notes.md (checked in the manual)."""
 import time
 
 import numpy as np
