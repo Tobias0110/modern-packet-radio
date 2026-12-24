@@ -1,0 +1,227 @@
+#info cpu_pin 2 (wanted 2)
+#info sched pid 1500's current scheduling policy: SCHED_FIFO pid 1500's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=37.9'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)
+#info host modem
+#info date_start 2026-11-27T12:00:32+01:00
+#info step integrity format S32_LE rate 192000
+#info governor performance
+#info temp_start_mC 38946
+#info load_start 0.00 0.04 0.01
+#info cards  0 [Headphones     ]: bcm2835_headpho - bcm2835 Headphones                       bcm2835 Headphones  1 [i2sloop        ]: simple-card - i2sloop                       i2sloop  2 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0                       vc4-hdmi-0  3 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1                       vc4-hdmi-1 
+#info slot_width_live 32
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","play_device":"hw:i2sloop,1","cap_device":"hw:i2sloop,0","linked":true,"rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":2,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"checker_core":1,"correct_phase":"none","provoke_xruns":0,"pattern":"hash","ring_slots":1024,"temp_c":39.4,"cpu_mhz":1500,"seconds":60}
+{"bench":"i2s","variant":"progress","t_s":20.0,"frames":3839360,"periods":29995,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":-1,"delay_us":-1.00,"locked":0,"acquisitions":0,"acq_failures":466,"resyncs":0,"verified_frames":0,"checked_frames":0,"skipped_frames":3839232,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.000,"clock_ppm_hwstamp":0.000,"clock_span_s":0.0,"late_max_us":83,"late_p9999_us":64,"late_p999_us":10,"late_over_1500us":0,"late_over_5000us":0,"interval_min_us":584.8,"interval_max_us":749.6,"io_cpu_s":0.626,"io_cpu_per_s":0.0313,"io_cpu_max_1s":0.0317,"checker_cpu_per_s":0.0213,"gen_cpu_per_s":0.0055,"short_reads":0,"cap_avail_max_frames":8,"temp_c":38.9,"cpu_mhz":1500}
+{"bench":"i2s","variant":"progress","t_s":40.0,"frames":7679360,"periods":59995,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":-1,"delay_us":-1.00,"locked":0,"acquisitions":0,"acq_failures":933,"resyncs":0,"verified_frames":0,"checked_frames":0,"skipped_frames":7679232,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.000,"clock_ppm_hwstamp":0.000,"clock_span_s":0.0,"late_max_us":312,"late_p9999_us":57,"late_p999_us":8,"late_over_1500us":0,"late_over_5000us":0,"interval_min_us":362.4,"interval_max_us":978.6,"io_cpu_s":1.245,"io_cpu_per_s":0.0311,"io_cpu_max_1s":0.0318,"checker_cpu_per_s":0.0213,"gen_cpu_per_s":0.0055,"short_reads":0,"cap_avail_max_frames":56,"temp_c":37.5,"cpu_mhz":1500}
+{"bench":"i2s","variant":"progress","t_s":60.0,"frames":11519360,"periods":89995,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":-1,"delay_us":-1.00,"locked":0,"acquisitions":0,"acq_failures":1400,"resyncs":0,"verified_frames":0,"checked_frames":0,"skipped_frames":11519232,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.000,"clock_ppm_hwstamp":0.000,"clock_span_s":0.0,"late_max_us":312,"late_p9999_us":44,"late_p999_us":8,"late_over_1500us":0,"late_over_5000us":0,"interval_min_us":362.4,"interval_max_us":978.6,"io_cpu_s":1.866,"io_cpu_per_s":0.0311,"io_cpu_max_1s":0.0318,"checker_cpu_per_s":0.0212,"gen_cpu_per_s":0.0055,"short_reads":0,"cap_avail_max_frames":56,"temp_c":38.9,"cpu_mhz":1500}
+{"bench":"i2s","variant":"final","t_s":60.0,"frames":11519360,"periods":89995,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":-1,"delay_us":-1.00,"locked":0,"acquisitions":0,"acq_failures":1400,"resyncs":0,"verified_frames":0,"checked_frames":0,"skipped_frames":11519360,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":1.619,"clock_ppm_hwstamp":-1.732,"clock_span_s":60.0,"late_max_us":312,"late_p9999_us":44,"late_p999_us":8,"late_over_1500us":0,"late_over_5000us":0,"interval_min_us":362.4,"interval_max_us":978.6,"io_cpu_s":1.867,"io_cpu_per_s":0.0311,"io_cpu_max_1s":0.0318,"checker_cpu_per_s":0.0212,"gen_cpu_per_s":0.0055,"short_reads":0,"cap_avail_max_frames":56,"temp_c":38.9,"cpu_mhz":1500}
+{"bench":"i2s","variant":"end","t_s":60.0,"temp_c":38.9,"cpu_mhz":1500,"pass":0,"note":"clock_ppm = 192 kHz frame count against CLOCK_MONOTONIC_RAW (board 24 MHz crystal): the difference of two oscillators; clock_ppm_hwstamp uses the driver's hw pointer time stamps; pass counts provoked xruns as expected"}
+{"bench":"i2s","variant":"start_config","device":"hw:loopback,0","play_device":"hw:i2sloop,1","cap_device":"hw:i2sloop,0","rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer_ms":20.00,"mode":"linked","order":"linked","prefill":"full","start_threshold":-1,"starts":3,"start_seconds":1.00,"core":2,"fifo":80}
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":3,"phase0":3,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":47,"steady0":3,"steady1":0,"steady_unknown":0,"fatal":0}
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=38.4'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 38459
+#info load_end 0.03 0.04 0.01
+#info date_end 2026-11-27T12:01:35+01:00
+#exit 1
+#info cpu_pin 2 (wanted 2)
+#info sched pid 1599's current scheduling policy: SCHED_FIFO pid 1599's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=38.4'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)
+#info host modem
+#info date_start 2026-11-27T12:01:35+01:00
+#info step ratechange format S32_LE rate 192000
+#info governor performance
+#info temp_start_mC 38946
+#info load_start 0.11 0.06 0.02
+#info cards  0 [Headphones     ]: bcm2835_headpho - bcm2835 Headphones                       bcm2835 Headphones  1 [i2sloop        ]: simple-card - i2sloop                       i2sloop  2 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0                       vc4-hdmi-0  3 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1                       vc4-hdmi-1 
+#info slot_width_live 32
+#round 1 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":100,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 1 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":128,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 1 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":102,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 2 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":91,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 2 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":124,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 2 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":93,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 3 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":100,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 3 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":128,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 3 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":103,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 4 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":96,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 4 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":126,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 4 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":94,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 5 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":95,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 5 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":129,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 5 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":102,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 6 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":98,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 6 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":127,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 6 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":118,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 7 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":92,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 7 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":125,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 7 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":93,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 8 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":95,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 8 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":128,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 8 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":102,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 9 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":100,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 9 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":129,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 9 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":100,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 10 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":91,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 10 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":124,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 10 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":95,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 11 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":99,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 11 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":129,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 11 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":102,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 12 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":99,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 12 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":130,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 12 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":94,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 13 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":94,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 13 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":126,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 13 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":98,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 14 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":95,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 14 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":127,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 14 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":101,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 15 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":97,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 15 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":44,"lag_max":125,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 15 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":94,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 16 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":90,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 16 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":128,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 16 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":97,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 17 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":102,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 17 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":44,"lag_max":127,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 17 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":101,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 18 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":92,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 18 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":126,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 18 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":95,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 19 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":102,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 19 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":127,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 19 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":102,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 20 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":46,"lag_max":96,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 20 rate 96000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":45,"lag_max":128,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#round 20 rate 192000
+{"bench":"i2s","variant":"start_summary","linked":true,"mode":"linked","order":"linked","prefill":"full","starts":5,"phase0":5,"phase1":0,"phase_other":0,"phase_unknown":0,"mismatch_frames":0,"bit_errors":0,"xruns_capture":0,"xruns_playback":0,"skipped_min":0,"skipped_max":0,"lag_min":47,"lag_max":99,"steady0":5,"steady1":0,"steady_unknown":0,"fatal":0}
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=38.9'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 38459
+#info load_end 0.10 0.06 0.02
+#info date_end 2026-11-27T12:02:35+01:00
+#exit 0
+#info cpu_pin 2 (wanted 2)
+#info sched pid 1499's current scheduling policy: SCHED_FIFO pid 1499's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=38.9'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)
+#info host modem
+#info date_start 2026-11-27T12:02:36+01:00
+#info step irq format S32_LE rate 192000
+#info governor performance
+#info temp_start_mC 39433
+#info load_start 0.10 0.06 0.02
+#info cards  0 [Headphones     ]: bcm2835_headpho - bcm2835 Headphones                       bcm2835 Headphones  1 [i2sloop        ]: simple-card - i2sloop                       i2sloop  2 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0                       vc4-hdmi-0  3 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1                       vc4-hdmi-1 
+#info slot_width_live 32
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 469504 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 469503 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 499505 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 499504 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#irq_affinity 15 0-1 effective 0
+#irq_affinity 16 0-1 effective 0
+#irq_affinity 17 0-1 effective 0
+#irq_affinity 21 0-1 effective 0
+#irq_affinity 22 0-1 effective 0
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=38.4'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 38459
+#info load_end 0.07 0.06 0.01
+#info date_end 2026-11-27T12:02:56+01:00
+#exit 1

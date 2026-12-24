@@ -1,0 +1,51 @@
+services:
+  sim:
+    build:
+      context: .
+      args:
+        SIM_UID: ${SIM_UID:-1000}      # set to the UID of the host user that owns WORK_DIR (id -u)
+        SIM_GID: ${SIM_GID:-1000}
+    image: packet-radio-sim:latest
+    container_name: packet-radio-sim
+    hostname: sim-box
+    init: true                         # tini as PID 1 reaps zombies of the worker processes
+    restart: unless-stopped
+
+    ports:                             # LAN address only, never 0.0.0.0
+      - "${BIND_IP:?set BIND_IP in .env to the server LAN address}:${SSH_PORT:-2222}:22"
+
+    volumes:
+      - ${WORK_DIR:-./work}:/work                  # the only host directory the container sees
+      - ./authorized_keys:/authorized_keys.in:ro
+      - hostkeys:/etc/ssh/hostkeys
+
+    # Resources: take (almost) everything, but lose against other containers under contention.
+    cpus: ${CPUS:-50}
+    cpu_shares: 512                    # default is 1024: other containers win when the CPU is saturated
+    mem_limit: ${MEM_LIMIT:?set MEM_LIMIT in .env (for example 48g)}
+    memswap_limit: ${MEM_LIMIT:?set MEM_LIMIT in .env}   # equal to mem_limit: no swap use
+    pids_limit: 8192
+    shm_size: 4g
+    tmpfs:
+      - /tmp:size=8g
+
+    # Isolation. Root in the container keeps only what sshd needs; the sim user (the SSH session) has no capabilities.
+    cap_drop: [ALL]
+    cap_add: [CHOWN, DAC_OVERRIDE, FOWNER, SETUID, SETGID, SYS_CHROOT, KILL]
+    security_opt:
+      - no-new-privileges:true
+    privileged: false
+
+    networks: [simnet]
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+
+networks:
+  simnet:
+    ipam:
+      config:
+        - subnet: 172.28.50.0/24       # fixed so optional firewall rules can name it
+
+volumes:
+  hostkeys:

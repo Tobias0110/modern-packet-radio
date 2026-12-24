@@ -1,0 +1,95 @@
+{
+ "global": {
+  "core:datatype": "ci16_le",
+  "core:sample_rate": 250000.0,
+  "core:version": "1.0.0",
+  "core:description": "test excerpt (hdrfail): header CRC; own transmission and noise only",
+  "core:dataset": "hdrfail_rtlsdr_261025_1402_00857.cs16",
+  "core:recorder": "tools/make_excerpts.py",
+  "excerpt:format_version": 1,
+  "excerpt:category": "hdrfail",
+  "excerpt:tag": "header CRC",
+  "excerpt:scale": 0.0078125,
+  "excerpt:offset": -0.003125011920928955,
+  "excerpt:samples": 112215,
+  "excerpt:signal_offset_hz": -75000.0,
+  "excerpt:centre_frequency_hz": 144955030.0,
+  "excerpt:source_recording": "rec_rtlsdr_20261025T140231Z.cf32",
+  "excerpt:source_start_sample": 33891250,
+  "excerpt:source_datetime_utc": "2026-10-25T14:02:32.583Z",
+  "excerpt:site": "Site A to Site G",
+  "excerpt:site_state": "moving",
+  "excerpt:engine": null,
+  "excerpt:receiver": {
+   "device": "rtlsdr",
+   "gain": {
+    "TUNER": 49.6
+   },
+   "ppm_setting": 30.0,
+   "sample_rate": 250000.0,
+   "hardware": "rtlsdr (R820T)"
+  },
+  "excerpt:clock_offset_ppm": {
+   "value": 17.6,
+   "field_range_ppm": [
+    16,
+    19
+   ],
+   "source": "analysis/results/sclock_field_20261031 (median of the burst estimates with 1000+ symbols, grid step 15 ppm); RTL-SDR field value +16 .. +19 ppm (docs/field-results-20261101.md)"
+  },
+  "excerpt:noise_power_run": 6.741603072165868e-06,
+  "excerpt:tolerance_db": 0.05,
+  "excerpt:impulses_per_s": 6.68,
+  "excerpt:target": null,
+  "excerpt:expected": [
+   {
+    "start": 2676,
+    "t_s": 0.01182,
+    "hdr_ok": false,
+    "status": "header"
+   },
+   {
+    "start": 43365,
+    "t_s": 0.191542,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 7204,
+    "length": 254,
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "pay_ok": false,
+    "cw_bitmap": 0,
+    "is_test": false,
+    "bit_errors": 1052,
+    "payload_sha256": null,
+    "sinr_pay_db": null,
+    "sinr_pay_pilot_db": -4.1701,
+    "sinr_hdr_db": 3.7842,
+    "cfo_hz": -214.4955,
+    "snr_db": -2.6002
+   }
+  ],
+  "excerpt:bursts": 2
+ },
+ "captures": [
+  {
+   "core:sample_start": 0,
+   "core:frequency": 144955030.0,
+   "core:datetime": "2026-10-25T14:02:32.583Z"
+  }
+ ],
+ "annotations": [
+  {
+   "core:sample_start": 2955,
+   "core:sample_count": 0,
+   "core:label": "-  seq -"
+  },
+  {
+   "core:sample_start": 47885,
+   "core:sample_count": 0,
+   "core:label": "16-QAM 2/3 7.08k seq 7204"
+  }
+ ]
+}

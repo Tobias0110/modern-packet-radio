@@ -1,0 +1,123 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 226400.0,
+    "core:version": "1.0.0",
+    "core:description": "sounder.loopback sounder_16qam",
+    "core:recorder": "sounder.tx",
+    "core:hw": "LimeSDR Mini v2 0x1dbb79bb097f95",
+    "core:host": "OE3TEC",
+    "core:dataset": "loopback_sounder_16qam_20261013T214415Z.cf32",
+    "sounder:software": {
+      "python": "3.12.3",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "soapysdr_api": "0.8.0",
+      "soapysdr_lib": "0.8.1-4build1",
+      "git": "f6fc4eb"
+    },
+    "sounder:rx_only": false,
+    "sounder:conducted": true,
+    "sounder:rx": {
+      "frequency": 144974999.4277954,
+      "sample_rate": 226399.99787012738,
+      "antenna": "LNAW",
+      "gain": 50.0,
+      "gain_elements": {
+        "TIA": 12.0,
+        "LNA": 30.0,
+        "PGA": 8.0
+      }
+    },
+    "sounder:rx_offset_hz": 50000.0,
+    "sounder:cfo_hz": 0.0,
+    "sounder:nominal_offset_hz": -50000.0,
+    "sounder:signal_offset_hz": -50000.0,
+    "sounder:rx_level": {
+      "rms_dbfs": -47.63338565826416,
+      "peak_dbfs": -39.56115484237671
+    },
+    "sounder:rx_summary": {
+      "channel_offset_hz": -50000.0,
+      "channel_power_dbfs_median": -47.78342235710366,
+      "channel_power_dbfs_max": -47.61177607628308,
+      "channel_power_dbfs_p99": -47.659385877910495,
+      "noise_density_dbfs_hz": -116.68676376342773,
+      "noise_in_34k_dbfs": -71.37197564731434,
+      "dc_dbfs": -69.21993166043717
+    },
+    "sounder:rx_overflows": 0,
+    "sounder:stopped_near_full_scale": false,
+    "sounder:tx": {
+      "mode": "sounder",
+      "frame": {
+        "modulation": "16qam",
+        "pilot_spacing": 16,
+        "payload_symbols": 400,
+        "symbol_rate": 28300.0,
+        "crc32": false,
+        "callsign": "OE3TEC",
+        "mode_id": 5
+      },
+      "rms_dbfs": -12.0,
+      "radio": {
+        "driver": "FT601",
+        "hardware": "LimeSDR-Mini_v2",
+        "hardware_info": {
+          "boardSerialNumber": "0x1dbb79bb097f95",
+          "firmwareVersion": "10",
+          "gatewareVersion": "2.6",
+          "hardwareVersion": "7",
+          "protocolVersion": "1"
+        },
+        "sample_rate": 226399.99787012738,
+        "frequency": 144924999.47547913,
+        "frequency_components": {
+          "RF": 144924999.47547913,
+          "BB": 0.0
+        },
+        "antenna": "BAND2",
+        "bandwidth": -1.0,
+        "gain": 64.04119982655925,
+        "gain_elements": {
+          "PAD": 52.0,
+          "IAMP": 12.041199826559248
+        },
+        "clock_source": "internal",
+        "lo_locked": "true",
+        "calibration_mode": "stored",
+        "calibration": "stored DC offset -0.1341+0.1258j",
+        "calibration_log": [],
+        "dc_offset": "(-0.13385826771653545+0.12598425196850394j)",
+        "iq_balance": "(1.1636416793823279-0.01428772586280434j)"
+      },
+      "stats": {
+        "samples": 2969640,
+        "blocks": 657,
+        "underflows": 0,
+        "write_errors": 0,
+        "interrupted": false,
+        "start": 1791927856.58476,
+        "stop": 1791927869.7516162
+      },
+      "frequency_hz": 144925000.0
+    },
+    "sounder:frame": {
+      "modulation": "16qam",
+      "pilot_spacing": 16,
+      "payload_symbols": 400,
+      "symbol_rate": 28300.0,
+      "crc32": false,
+      "callsign": "OE3TEC",
+      "mode_id": 5
+    }
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 144975000.0,
+      "core:datetime": "2026-10-13T21:44:17.581Z"
+    }
+  ],
+  "annotations": []
+}

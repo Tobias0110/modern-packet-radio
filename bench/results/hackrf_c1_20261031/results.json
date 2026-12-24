@@ -1,0 +1,77 @@
+{
+ "start": "2026-10-30T22:33:10.091Z",
+ "args": {
+  "steps": "reference",
+  "states": "open,rx,tx_idle",
+  "att": "10.0",
+  "att_pad": "10.0",
+  "out": "bench/results/hackrf_c1_20261031",
+  "ip": "192.168.10.10"
+ },
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "dbcc6d1"
+ },
+ "cabling": "HackRF -> 10 dB attenuator -> FSU (C1, owner 2026-10-30); readings at the HackRF port",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "radio": {
+  "driver": "HackRF",
+  "hardware": "HackRF One",
+  "hardware_info": {
+   "clock source": "external",
+   "part id": "a000cb3c00664757",
+   "serial": "0000000000000000088869dc3357ac1b",
+   "version": "git-6738085"
+  },
+  "device_rate": 2943200.0,
+  "block_rate": 226400.0,
+  "frequency": 144925000.0,
+  "bandwidth": 1750000.0,
+  "gain_elements": {
+   "VGA": 0.0,
+   "AMP": 0.0
+  },
+  "antenna": "TX/RX"
+ },
+ "reference": {
+  "rows": [
+   {
+    "vga": 0,
+    "amp": false,
+    "cw_dbm": -54.85340049171392,
+    "item1_dbm": -54.47306276489414,
+    "diff_db": -0.38033772681978206,
+    "lo_dbc": -29.619264449078976,
+    "image_dbc": -30.84937163555778,
+    "overload": 0
+   },
+   {
+    "vga": 10,
+    "amp": false,
+    "cw_dbm": -45.431922290339955,
+    "item1_dbm": -45.2416931255457,
+    "diff_db": -0.19022916479425334,
+    "lo_dbc": -38.43327049936673,
+    "image_dbc": -36.61432063835346,
+    "overload": 0
+   },
+   {
+    "vga": 20,
+    "amp": false,
+    "cw_dbm": -34.44865985764717,
+    "item1_dbm": -34.320420631103076,
+    "diff_db": -0.12823922654409614,
+    "lo_dbc": -33.72253119848263,
+    "image_dbc": -39.78850810959585,
+    "overload": 0
+   }
+  ],
+  "mean_diff_db": -0.23293537271937717,
+  "note": "diff = reading via the C1 pad (offset --att-pad) - reading via the 38 dB pad (offset 38); positive: the 38 dB pad (+ cable) loses more than 38 - (att_pad nominal) relative to the C1 pad"
+ },
+ "stop": "2026-10-30T22:33:17.654Z"
+}

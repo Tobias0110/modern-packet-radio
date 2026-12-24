@@ -1,0 +1,25 @@
+#before: temp=37.4'C throttled=0x0 performance 1500000
+#threads
+    TID CLS RTPRIO PSR %CPU COMMAND
+ 149333  TS      -   0  0.6 worker_soak
+ 149335  TS      -   2  0.0 worker_soak
+ 149336  FF     70   3 10.4 worker_soak
+ 149337  FF     70   2  2.5 worker_soak
+ 149338  FF     80   2  3.5 worker_soak
+#cores
+#cmdline: isolcpus=2-3 irqaffinity=0-1 
+worker_soak: ALSA, 600 s, device rate 150000 S/s, block 1024, real time, placement product, y_cap 2418507, result slots 52
+  t=60 s counter=9004032 blocks=8792 bursts=0 (decoded 0, header only 0, other 0) zero-counters=0 rss=155648 kB
+  t=120 s counter=18008064 blocks=17586 bursts=0 (decoded 0, header only 0, other 0) zero-counters=0 rss=155648 kB
+  t=180 s counter=27001344 blocks=26368 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+  t=240 s counter=36005504 blocks=35161 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+  t=300 s counter=45009408 blocks=43954 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+  t=360 s counter=54013440 blocks=52747 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+  t=420 s counter=63001728 blocks=61525 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+  t=480 s counter=72004992 blocks=70317 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+  t=540 s counter=81008384 blocks=79109 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+  t=600 s counter=90012288 blocks=87902 bursts=2 (decoded 0, header only 0, other 2) zero-counters=0 rss=155648 kB
+MEMORY {"when": "running", "vm_size_kb": 156132, "vm_data_kb": 151172, "vm_stk_kb": 180, "vm_exe_kb": 740, "vm_lib_kb": 3492, "vm_rss_kb": 155648, "vm_hwm_kb": 155872, "vm_lck_kb": 156108, "threads": 5}
+SOAK {"seconds": 600.1, "stream_samples": 90012416, "expected_samples": 90012290, "blocks": 87902, "bursts": 2, "decoded": 0, "header_only": 0, "other_status": 2, "error_events": 0, "zero_counters_sum": 0, "rx_overflows": 0, "worker_decoded": 0, "decode_queue_dropped": 0, "tx_passes": 2818568, "io_periods": 703222, "rss_after_minute_kb": 155648, "rss_max_kb": 155648, "undelivered_events_at_stop": 0, "undelivered_results_at_stop": 0, "live_zero_sum": 0, "xruns_capture": 0, "xruns_playback": 0, "suspends": 0, "clock_losses": 0, "gap_frames": 0, "slot_phase": "NOT_CHECKED", "pass": true}
+exit 0
+#after: temp=37.4'C throttled=0x0

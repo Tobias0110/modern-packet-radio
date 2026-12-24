@@ -1,0 +1,236 @@
+[
+ [
+  "base/error_or.h",
+  116,
+  116,
+  "the brace after the noreturn fatal(): gcov attributes the unwinding block to it, no statement of its own"
+ ],
+ [
+  "base/string.cpp",
+  18,
+  18,
+  "fatal after a failed allocation of the string buffer: needs malloc to fail, there is no allocator fault injection"
+ ],
+ [
+  "base/string.cpp",
+  53,
+  54,
+  "vsnprintf returns a negative value only for an encoding error or a bad format; every format of the library is a literal"
+ ],
+ [
+  "dsp/fft.cpp",
+  84,
+  84,
+  "pffft_new_setup returns null outside 16 .. 131072 or when malloc fails; Fft::create accepts only powers of two in 2 .. 4096 and calls it from 16 up"
+ ],
+ [
+  "dsp/fft_bank.cpp",
+  99,
+  99,
+  "same: FftBank sizes are 8192 .. 131072, inside the PFFFT range; null only when malloc fails"
+ ],
+ [
+  "dsp/fft_kernel_pffft.cpp",
+  20,
+  20,
+  "the callers (Fft::create from 16 up to 4096, FftBank 8192 .. 131072) stay inside the range of the guard"
+ ],
+ [
+  "dsp/fft_kernel_pffft.cpp",
+  28,
+  29,
+  "kernel variant: the name 'pffft-scalar' is returned by a PFFFT built without SIMD (--simd scalar); this build is SSE"
+ ],
+ [
+  "fec/codeword_encoder.cpp",
+  56,
+  56,
+  "conv_encode fails only for buffers of the wrong size; the buffers are carved from k and the mode just above (fatal checks before)"
+ ],
+ [
+  "fec/interleaver.cpp",
+  31,
+  31,
+  "state = SEED + n is 0 only for n = 2^32 - 0x6D6F646D, above the INT32_MAX limit of n"
+ ],
+ [
+  "fec/puncture.cpp",
+  40,
+  40,
+  "every one of the 11 mode constants has one of the rates 1/2, 2/3, 3/4, 5/6; the line is a guard for a future table"
+ ],
+ [
+  "fec/quantise.cpp",
+  68,
+  68,
+  "quantise_with_scale returns ERASED only for a non-finite scale or LLR, and adaptive_scale has already returned ERASED for both"
+ ],
+ [
+  "frame/header_block.cpp",
+  65,
+  65,
+  "the error return of the interleaver call: sizes are the constants of the header block"
+ ],
+ [
+  "frame/header_block.cpp",
+  68,
+  68,
+  "the error return of the Viterbi call: the codeword size is the constant HEADER_INFO_BITS"
+ ],
+ [
+  "frame/header_block.cpp",
+  77,
+  77,
+  "the error return of the Viterbi call (header info bits): the same"
+ ],
+ [
+  "frame/tx_frame.cpp",
+  80,
+  80,
+  "frame_payload fails for more than MAX_USER_BYTES, which the line above already refused"
+ ],
+ [
+  "frame/tx_frame.cpp",
+  90,
+  90,
+  "encode_codeword fails only for sizes that the layout of the same call gives"
+ ],
+ [
+  "rx/blanker.cpp",
+  225,
+  225,
+  "a hit more than BLANKER_GAP blocks after the last one cannot meet an open group: the non-hit block in between closed it (the branch below)"
+ ],
+ [
+  "rx/blanker.cpp",
+  256,
+  256,
+  "an event spans 3 limiter windows only above 2 x 22640 samples; events are at most BLANKER_MAX_EVENT = 4096 samples"
+ ],
+ [
+  "rx/blanker.cpp",
+  276,
+  276,
+  "emit_event with stop <= start: finalize_group gives stop = block end + guard above start"
+ ],
+ [
+  "rx/blanker.cpp",
+  285,
+  285,
+  "the event span is carved with blanker_event_capacity(n) by the caller and advance() checks it first (the abort test covers that text)"
+ ],
+ [
+  "rx/blanker.cpp",
+  305,
+  305,
+  "the output span is carved with blanker_output_capacity(n) and advance() checks it first (the abort test covers that text)"
+ ],
+ [
+  "rx/burst_queue.cpp",
+  34,
+  34,
+  "waiting >= slots - 1 with no WAITING slot contradicts the counter of waiting slots"
+ ],
+ [
+  "rx/burst_queue.cpp",
+  47,
+  47,
+  "fewer than slots - 1 waiting, none filling and one in decode leaves a FREE slot"
+ ],
+ [
+  "rx/clock_grid.cpp",
+  100,
+  100,
+  "allocation failure of the grid scratch"
+ ],
+ [
+  "rx/clock_grid.cpp",
+  130,
+  130,
+  "frank() fails only for a sequence length that is a constant of the build"
+ ],
+ [
+  "rx/clock_grid.cpp",
+  133,
+  133,
+  "pilot_values() fails only for a bits-per-symbol value that the burst description never has"
+ ],
+ [
+  "rx/power_edges.cpp",
+  44,
+  44,
+  "allocation failure of the scratch buffers"
+ ],
+ [
+  "rx/refine.cpp",
+  88,
+  88,
+  "the header pilot count is a constant (14) of the frame"
+ ],
+ [
+  "rx/refine.cpp",
+  93,
+  93,
+  "the header pilot count is a constant (14) of the frame"
+ ],
+ [
+  "rx/search.cpp",
+  199,
+  199,
+  "scratch carved from constants in create()"
+ ],
+ [
+  "rx/search.cpp",
+  208,
+  208,
+  "scratch carved from constants in create()"
+ ],
+ [
+  "tx/burst.cpp",
+  126,
+  126,
+  "burst_length for MAX_USER_BYTES fails only if MAX_USER_BYTES exceeds the payload limit, which it defines"
+ ],
+ [
+  "tx/burst_stages.cpp",
+  43,
+  43,
+  "the callee (qam_map, frank, insert_pilots) fails only for span sizes or lengths that this function carves from the layout and the constants (sizes are checked by fatal above)"
+ ],
+ [
+  "tx/burst_stages.cpp",
+  46,
+  46,
+  "the callee (qam_map, frank, insert_pilots) fails only for span sizes or lengths that this function carves from the layout and the constants (sizes are checked by fatal above)"
+ ],
+ [
+  "tx/burst_stages.cpp",
+  49,
+  49,
+  "the callee (qam_map, frank, insert_pilots) fails only for span sizes or lengths that this function carves from the layout and the constants (sizes are checked by fatal above)"
+ ],
+ [
+  "tx/burst_stages.cpp",
+  89,
+  89,
+  "the callee (qam_map, frank, insert_pilots) fails only for span sizes or lengths that this function carves from the layout and the constants (sizes are checked by fatal above)"
+ ],
+ [
+  "tx/burst_stages.cpp",
+  95,
+  95,
+  "the callee (qam_map, frank, insert_pilots) fails only for span sizes or lengths that this function carves from the layout and the constants (sizes are checked by fatal above)"
+ ],
+ [
+  "tx/burst_stages.cpp",
+  98,
+  98,
+  "the callee (qam_map, frank, insert_pilots) fails only for span sizes or lengths that this function carves from the layout and the constants (sizes are checked by fatal above)"
+ ],
+ [
+  "fec/quantise.cpp",
+  28,
+  28,
+  "the mean of the non-zero magnitudes is positive for finite floats summed in double (the comment of the code says the same: the Python guard kept)"
+ ]
+]

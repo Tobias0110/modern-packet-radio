@@ -1,0 +1,85 @@
+{
+ "note": "analysis.rx_v1 on the HackRF recordings (device rate, decimated after recording); /tmp/latency_raw/ladder_g*_hackrf.cf32, not committed",
+ "steps": {
+  "0": {
+   "bursts_found": 127,
+   "header_ok": 127,
+   "payload_ok": 115,
+   "per": 0.09448818897637801,
+   "median_sinr_hdr_db": 21.124903605522753,
+   "median_sinr_pay_pilot_db": 17.820691350337025,
+   "seq_missing_in_range": 0,
+   "bit_errors": 2476
+  },
+  "10": {
+   "bursts_found": 127,
+   "header_ok": 127,
+   "payload_ok": 127,
+   "per": 0.0,
+   "median_sinr_hdr_db": 28.664501313012337,
+   "median_sinr_pay_pilot_db": 26.337608456418295,
+   "seq_missing_in_range": 0,
+   "bit_errors": 0
+  },
+  "20": {
+   "bursts_found": 127,
+   "header_ok": 127,
+   "payload_ok": 127,
+   "per": 0.0,
+   "median_sinr_hdr_db": 34.066454589812885,
+   "median_sinr_pay_pilot_db": 33.037526201818295,
+   "seq_missing_in_range": 0,
+   "bit_errors": 0
+  },
+  "30": {
+   "bursts_found": 127,
+   "header_ok": 127,
+   "payload_ok": 127,
+   "per": 0.0,
+   "median_sinr_hdr_db": 35.21698478230677,
+   "median_sinr_pay_pilot_db": 35.411779777016584,
+   "seq_missing_in_range": 0,
+   "bit_errors": 0
+  },
+  "40": {
+   "bursts_found": 127,
+   "header_ok": 127,
+   "payload_ok": 127,
+   "per": 0.0,
+   "median_sinr_hdr_db": 35.76520860569582,
+   "median_sinr_pay_pilot_db": 36.803213029887104,
+   "seq_missing_in_range": 0,
+   "bit_errors": 0
+  },
+  "50": {
+   "bursts_found": 127,
+   "header_ok": 127,
+   "payload_ok": 127,
+   "per": 0.0,
+   "median_sinr_hdr_db": 35.29414028429382,
+   "median_sinr_pay_pilot_db": 35.950984562298885,
+   "seq_missing_in_range": 0,
+   "bit_errors": 0
+  }
+ },
+ "first_run_in_loop_decimation_g50": {
+  "bursts_found": 106,
+  "header_ok": 69,
+  "payload_ok": 26,
+  "per": 0.6231884057971014,
+  "median_sinr_hdr_db": 35.38502149986894,
+  "median_sinr_pay_pilot_db": 1.6961828449454364,
+  "seq_missing_in_range": 65,
+  "bit_errors": 42569
+ },
+ "first_run_lime_rx_g50": {
+  "bursts_found": 110,
+  "header_ok": 110,
+  "payload_ok": 110,
+  "per": 0.0,
+  "median_sinr_hdr_db": 27.264261831139237,
+  "median_sinr_pay_pilot_db": 25.127507439979393,
+  "seq_missing_in_range": 0,
+  "bit_errors": 0
+ }
+}

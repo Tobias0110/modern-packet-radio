@@ -1,0 +1,186 @@
+# Task 0064 E4 (first start after reboot vs later start) and E5 (register dumps by the owner, i2s0-regs.sh), board after apply (DMA IRQ on core 3)
+#before uptime_s 224.81 temp 34018 freq 1296000
+#irq  30:          0          0          0          0    GICv2  82 Level     1c02000.dma-controller
+#/proc/asound/card0/pcm0c/sub0/status closed
+#/proc/asound/card0/pcm0p/sub0/status closed
+#dmesg [   12.945220] test-component loopback-codec: name   : loopback-codec.0
+#dmesg [   12.945267] test-component loopback-codec: format : i2s
+#dmesg [   12.945278] test-component loopback-codec: clock  : gated
+#dmesg [   12.945292] test-component loopback-codec: clock  : codec is clk consumer, frame consumer
+#dmesg [   12.945310] test-component loopback-codec: signal : normal bit, normal frame
+#start 1 (600 s): the owner runs: sudo i2s0-regs.sh boot1
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":3,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"temp_c":34.0,"cpu_mhz":1296,"seconds":600}
+{"bench":"i2s","variant":"acquired","t_s":0.047,"segment":1,"delay_frames":21.0,"slot_shift":0,"delay_us":109.38}
+{"bench":"i2s","variant":"final","t_s":600.0,"frames":115199104,"periods":899993,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"delay_frames":21.0,"slot_shift":0,"delay_us":109.38,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":115190880,"mismatch_frames":0,"bit_errors":0,"clock_ppm":-3.017,"clock_ppm_hwstamp":-3.220,"clock_span_s":600.0,"late_max_us":2216,"late_p9999_us":84,"late_p999_us":56,"interval_min_us":118.5,"interval_max_us":2882.9,"cap_avail_max_frames":416,"temp_c":31.2,"cpu_mhz":1296}
+#rc 0
+#after1 uptime_s 824.92 temp 31233 freq 1296000
+#irq  30:          0          0          0    1800002    GICv2  82 Level     1c02000.dma-controller
+#/proc/asound/card0/pcm0c/sub0/status closed
+#/proc/asound/card0/pcm0p/sub0/status closed
+#dmesg [  224.943867] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+#dmesg [  224.944452] test-component loopback-codec: test_component_open() : test_codec
+#dmesg [  224.944475] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+#dmesg [  824.954428] test-component loopback-codec: test_dai_shutdown() : loopback-codec.0
+#dmesg [  824.954537] test-component loopback-codec: test_dai_shutdown() : loopback-codec.0
+#start 2 (600 s): the owner runs: sudo i2s0-regs.sh later2
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":3,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"temp_c":33.0,"cpu_mhz":1296,"seconds":600}
+{"bench":"i2s","variant":"acquired","t_s":0.046,"segment":1,"delay_frames":23.5,"slot_shift":1,"delay_us":122.40}
+{"bench":"i2s","variant":"final","t_s":600.0,"frames":115199104,"periods":899993,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"delay_frames":23.5,"slot_shift":1,"delay_us":122.40,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":115190880,"mismatch_frames":0,"bit_errors":0,"clock_ppm":-3.030,"clock_ppm_hwstamp":-3.204,"clock_span_s":600.0,"late_max_us":2148,"late_p9999_us":80,"late_p999_us":51,"interval_min_us":118.5,"interval_max_us":2814.8,"cap_avail_max_frames":400,"temp_c":32.1,"cpu_mhz":1296}
+#rc 0
+#after2 uptime_s 1430.02 temp 32081 freq 1296000
+#irq  30:          0          0          0    3600004    GICv2  82 Level     1c02000.dma-controller
+#/proc/asound/card0/pcm0c/sub0/status closed
+#/proc/asound/card0/pcm0p/sub0/status closed
+#dmesg [  830.062801] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+#dmesg [  830.063359] test-component loopback-codec: test_component_open() : test_codec
+#dmesg [  830.063384] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+#dmesg [ 1430.071683] test-component loopback-codec: test_dai_shutdown() : loopback-codec.0
+#dmesg [ 1430.071794] test-component loopback-codec: test_dai_shutdown() : loopback-codec.0
+# ===== /tmp/i2s0-regs-boot1.txt
+# i2s0-regs boot1  2026-11-12T12:29:22.786852059Z  uptime_s 270.73  boot_id 86a76782-46b8-4553-9130-ccdeb9a64d9a
+CTL       0x00 = 0x00060117
+FMT0      0x04 = 0x00001f77
+FMT1      0x08 = 0x00000000
+ISTA      0x0C = 0x00000040
+FCTL      0x14 = 0x000400f5
+FSTA      0x18 = 0x003c0109
+INT       0x1C = 0x00000088
+CLKD      0x24 = 0x00000121
+TXCNT     0x28 = 0x00872ae0
+RXCNT     0x2C = 0x00872ad9
+CHCFG     0x30 = 0x00000011
+TX0CHSEL  0x34 = 0x00001031
+TX1CHSEL  0x38 = 0x00000000
+TX2CHSEL  0x3C = 0x00000000
+TX3CHSEL  0x40 = 0x00000000
+TX0CHMAP  0x44 = 0x76543210
+TX1CHMAP  0x48 = 0x00000000
+TX2CHMAP  0x4C = 0x00000000
+TX3CHMAP  0x50 = 0x00000000
+RXCHSEL   0x54 = 0x00001001
+RXCHMAP   0x58 = 0x76543210
+cnt0 TXCNT 8858378 RXCNT 8858369 TX-RX 9 (TX-RX) mod 2 = 1
+cnt1 TXCNT 8858380 RXCNT 8858370 TX-RX 10 (TX-RX) mod 2 = 0
+cnt2 TXCNT 8858381 RXCNT 8858371 TX-RX 10 (TX-RX) mod 2 = 0
+cnt3 TXCNT 8858381 RXCNT 8858372 TX-RX 9 (TX-RX) mod 2 = 1
+cnt4 TXCNT 8858382 RXCNT 8858372 TX-RX 10 (TX-RX) mod 2 = 0
+cnt5 TXCNT 8858383 RXCNT 8858373 TX-RX 10 (TX-RX) mod 2 = 0
+cnt6 TXCNT 8858384 RXCNT 8858374 TX-RX 10 (TX-RX) mod 2 = 0
+cnt7 TXCNT 8858384 RXCNT 8858375 TX-RX 9 (TX-RX) mod 2 = 1
+# ALSA status
+## /proc/asound/card0/pcm0c/sub0/status
+state: RUNNING
+owner_pid   : 2034
+trigger_time: 224.928299982
+tstamp      : 271.101168545
+delay       : 96
+avail       : 96
+avail_max   : 112
+-----
+hw_ptr      : 8865152
+appl_ptr    : 8865152
+## /proc/asound/card0/pcm0p/sub0/status
+state: RUNNING
+owner_pid   : 2034
+trigger_time: 224.924863638
+tstamp      : 0.000000000
+delay       : 3776
+avail       : 64
+avail_max   : 208
+-----
+hw_ptr      : 8866240
+appl_ptr    : 8870016
+# interrupts
+           CPU0       CPU1       CPU2       CPU3       
+ 30:          0          0          0     138556    GICv2  82 Level     1c02000.dma-controller
+# dmesg (last I2S / DMA / ASoC lines)
+[    0.098348] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.146340] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.466778] dwmac-sun8i 1c30000.ethernet: No HW DMA feature register supported
+[   12.912622] test-component loopback-codec: test_driver_probe()
+[   12.945220] test-component loopback-codec: name   : loopback-codec.0
+[   12.945267] test-component loopback-codec: format : i2s
+[   12.945278] test-component loopback-codec: clock  : gated
+[   12.945292] test-component loopback-codec: clock  : codec is clk consumer, frame consumer
+[   12.945310] test-component loopback-codec: signal : normal bit, normal frame
+[  224.943808] test-component loopback-codec: test_component_open() : test_codec
+[  224.943867] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+[  224.944452] test-component loopback-codec: test_component_open() : test_codec
+[  224.944475] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+# ===== /tmp/i2s0-regs-later2.txt
+# i2s0-regs later2  2026-11-12T12:40:14.557550295Z  uptime_s 922.50  boot_id 86a76782-46b8-4553-9130-ccdeb9a64d9a
+CTL       0x00 = 0x00060117
+FMT0      0x04 = 0x00001f77
+FMT1      0x08 = 0x00000000
+ISTA      0x0C = 0x00000040
+FCTL      0x14 = 0x000400f5
+FSTA      0x18 = 0x003e0108
+INT       0x1C = 0x00000088
+CLKD      0x24 = 0x00000121
+TXCNT     0x28 = 0x010f45ea
+RXCNT     0x2C = 0x010f45e4
+CHCFG     0x30 = 0x00000011
+TX0CHSEL  0x34 = 0x00001031
+TX1CHSEL  0x38 = 0x00000000
+TX2CHSEL  0x3C = 0x00000000
+TX3CHSEL  0x40 = 0x00000000
+TX0CHMAP  0x44 = 0x76543210
+TX1CHMAP  0x48 = 0x00000000
+TX2CHMAP  0x4C = 0x00000000
+TX3CHMAP  0x50 = 0x00000000
+RXCHSEL   0x54 = 0x00001001
+RXCHMAP   0x58 = 0x76543210
+cnt0 TXCNT 17778197 RXCNT 17778188 TX-RX 9 (TX-RX) mod 2 = 1
+cnt1 TXCNT 17778198 RXCNT 17778190 TX-RX 8 (TX-RX) mod 2 = 0
+cnt2 TXCNT 17778199 RXCNT 17778190 TX-RX 9 (TX-RX) mod 2 = 1
+cnt3 TXCNT 17778200 RXCNT 17778191 TX-RX 9 (TX-RX) mod 2 = 1
+cnt4 TXCNT 17778201 RXCNT 17778192 TX-RX 9 (TX-RX) mod 2 = 1
+cnt5 TXCNT 17778202 RXCNT 17778193 TX-RX 9 (TX-RX) mod 2 = 1
+cnt6 TXCNT 17778202 RXCNT 17778194 TX-RX 8 (TX-RX) mod 2 = 0
+cnt7 TXCNT 17778203 RXCNT 17778194 TX-RX 9 (TX-RX) mod 2 = 1
+# ALSA status
+## /proc/asound/card0/pcm0c/sub0/status
+state: RUNNING
+owner_pid   : 6466
+trigger_time: 830.045542687
+tstamp      : 922.675194689
+delay       : 80
+avail       : 80
+avail_max   : 112
+-----
+hw_ptr      : 17784832
+appl_ptr    : 17784736
+## /proc/asound/card0/pcm0p/sub0/status
+state: RUNNING
+owner_pid   : 6466
+trigger_time: 830.026326555
+tstamp      : 0.000000000
+delay       : 3792
+avail       : 48
+avail_max   : 3712
+-----
+hw_ptr      : 17785904
+appl_ptr    : 17789696
+# interrupts
+           CPU0       CPU1       CPU2       CPU3       
+ 30:          0          0          0    2077928    GICv2  82 Level     1c02000.dma-controller
+# dmesg (last I2S / DMA / ASoC lines)
+[    0.098348] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.146340] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.466778] dwmac-sun8i 1c30000.ethernet: No HW DMA feature register supported
+[   12.912622] test-component loopback-codec: test_driver_probe()
+[   12.945220] test-component loopback-codec: name   : loopback-codec.0
+[   12.945267] test-component loopback-codec: format : i2s
+[   12.945278] test-component loopback-codec: clock  : gated
+[   12.945292] test-component loopback-codec: clock  : codec is clk consumer, frame consumer
+[   12.945310] test-component loopback-codec: signal : normal bit, normal frame
+[  224.943808] test-component loopback-codec: test_component_open() : test_codec
+[  224.943867] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+[  224.944452] test-component loopback-codec: test_component_open() : test_codec
+[  224.944475] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+[  824.954428] test-component loopback-codec: test_dai_shutdown() : loopback-codec.0
+[  824.954537] test-component loopback-codec: test_dai_shutdown() : loopback-codec.0
+[  830.062745] test-component loopback-codec: test_component_open() : test_codec
+[  830.062801] test-component loopback-codec: test_dai_startup() : loopback-codec.0
+[  830.063359] test-component loopback-codec: test_component_open() : test_codec
+[  830.063384] test-component loopback-codec: test_dai_startup() : loopback-codec.0

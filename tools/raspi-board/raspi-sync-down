@@ -1,0 +1,11 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Tobias Ecker and Matthias Preymann
+# Fetch a file or folder from below RASPI_WORK on the board to the same relative local path.
+# Usage: raspi-sync-down PATH    (never overwrites a newer local file)
+set -euo pipefail
+. "$(dirname "$(readlink -f "$0")")/raspi-common.sh"
+P=${1:?usage: raspi-sync-down PATH}; check_rel "$P"
+D=$(dirname "$P"); mkdir -p "$D"
+run rsync -az --update --partial -e "ssh ${SSH_OPTS[*]}" "$RASPI_HOST:$RASPI_WORK/$P" "$D/"
+echo "down: $RASPI_HOST:$RASPI_WORK/$P -> $P"

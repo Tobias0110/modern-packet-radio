@@ -1,0 +1,23 @@
+# Procedure: test board access (NanoPi NEO Core, `nano`) for Claude Code
+
+Status: **proposal of the planning assistant (update 45), applies only after the owner has set up the board and confirmed it in task 0054.** Model: `docs/sim-box-procedure.md`.
+Existing: `docs/cpp-port/nanopi-preparation.md` (ssh key route), `cpp-spike/run_board.sh` (runs the benchmarks over ssh), `docs/sim-box-procedure.md`.
+New: the rules for repeated, unattended use of a running board during the port.
+
+## Why
+The C++ port needs many short measurements on the real CPU (NEON against scalar, sanitizer-free performance runs, per-commit performance checks, the cross-compiled Python
+extension test). With ssh access Claude Code builds in Docker on the other PC, copies the result to the board and reads the numbers itself; the owner does not have to copy files.
+
+## Rules
+1. **A separate SD card**, never the card or eMMC of the station installation. The owner alone inserts the card, powers the board and switches between the cards.
+2. **Network:** LAN only, no port forwarding; key-based ssh from the PC that runs Claude Code (`ssh nano 'echo ok'` in `~/.ssh/config`, host name `nano`). No password and no passphrase on the board or in the repo.
+0. **OS configuration lives in `image/nanopi/`** (task 0062): every change to the board's OS is written there first and applied by the owner with `apply.sh`; `verify.sh` (read-only, as `klaus`) checks the board against it. The governor is permanent through `/etc/default/cpufrequtils` (read at boot by `armbian-hardware-optimize`).
+   Frozen board; if it is used again: sync the tree first and compare the owner's copy with the PC before applying (the Pi tree has the tree-id mechanism, task 0095: `tools/raspi-board/raspi-image-id`).
+3. **A dedicated user** (`klaus`; the procedure first named it `bench`, owner 2026-11-08), no sudo, except one `sudoers` line for setting the CPU governor (`/usr/bin/cpupower frequency-set *` from `linux-cpupower`, or the sysfs write); nothing else.
+4. **Work only below `/home/klaus/work`** on the board (like `/work` on the sim box). Delete nothing outside it. No package installs by Claude Code (it has no sudo): it tells the owner which package is missing (list and status in `nanopi-preparation.md`; `linux-cpupower` is installed instead of `cpufrequtils`).
+5. **Never touch the radio, the audio device or the PTT line (PA6)**; the board in this role is not connected to any radio. The spike SD card is a fresh install without the packet station (owner, 2026-11-08); the eMMC with the station is never touched. If a radio is attached or a station process runs, stop and tell the owner.
+6. **Valid timing runs:** the board is otherwise idle, governor `performance`, temperature and frequency logged before and after (`run_board.sh` does this); a run that throttled is discarded and repeated after cooling.
+6b. **Product configuration (owner, 2026-11-21):** timing and load runs use the configuration of the final product, not whatever the scheduler picks: kernel arguments `isolcpus=2-3 irqaffinity=0-1` (`image/nanopi/kernel-args.txt`; read `/proc/cmdline` and `/sys/devices/system/cpu/isolated` into the log header and refuse to run without them unless the report says `not product configuration`), the task pinned (`taskset -c N`) to the core of `docs/cpp-port/threading-model.md` section 2 (RX core thread: core 3 alone; TX build and I/O: core 2; link layer, host interfaces, service: cores 0-1), the product's scheduling class and priority, and the product's other threads running at the same time where the test concerns the whole receiver (idle chain and decode on core 3 together, the TX build on core 2). The real-time cores may be used for tests; two tests never share a core. Every board report has a "Placement:" line; numbers without it are not used for decisions. Until 2026-11-21 the scripts of tasks 0072-0075 did not pin (`isolcpus=2-3` then left them on cores 0-1): task 0076 reruns them.
+7. **Commands (`tools/nano-board/`, task 0060, same style as `sim-start`; `NANO_DRYRUN=1` prints instead of running):** `nano-run NAME cmd...` (sync the build output, run detached, log to `/home/klaus/work/NAME.log`), `nano-sync-up PATH`, `nano-sync-down PATH` (paths relative to the work folder), `nano-run --status NAME` to poll. Each call returns quickly; long runs are polled.
+8. **If the board does not answer:** say so and carry on with the by-hand route of `nanopi-preparation.md` (script plus results file copied by the owner). Do not retry in a loop.
+9. **Results** are committed as small summaries (`board-spike-*.md`, `cpp-spike/results/`), not as raw logs.

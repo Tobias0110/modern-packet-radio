@@ -1,0 +1,622 @@
+{
+ "step": "standby",
+ "start": "2026-12-13T12:07:14.926657+00:00",
+ "cabling": "j2-pads-fsu, J1 50 ohm",
+ "pads_db": 20.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "d4ae4d6",
+ "freq_mhz": 430.0,
+ "limits": {
+  "j2_limit_play_dbm": 22.0,
+  "j2_limit_burst_dbm": 10.0,
+  "fsu_mixer_limit_dbm": -10.0,
+  "jump_margin_db": 2.0,
+  "shortfall_db": 3.0,
+  "lo_target_n_db": 35.0
+ },
+ "board_id": "hat-4206e123",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "plan": {
+  "task": "0092 H.3",
+  "cabling": "Lime TX -> 40 dB -> J1 (Lime idle, muted); J2 -> pads 20 dB (>= 1 W) -> FSU RF input (input attenuation 20 dB, level offset = pads); 430.000 MHz; fan on",
+  "board_id": "hat-4206e123",
+  "order": [
+   "A",
+   "Bt",
+   "B",
+   "Ct",
+   "C"
+  ],
+  "states": [
+   {
+    "state": "A",
+    "what": "chip TX bits 0, VBAT3 off",
+    "mode_bits": null,
+    "gain": null,
+    "idle_file": null,
+    "pred_j2_dbm": null,
+    "fsu_mixer_dbm": null,
+    "board": "txcal.sh setup only (TX bits 0, GPIO22 low)"
+   },
+   {
+    "state": "Bt",
+    "what": "(3,4) tx_enable, driver off, uncorrected",
+    "mode_bits": "tx-only",
+    "gain": [
+     3,
+     4
+    ],
+    "idle_file": "idle_zeros.i2sf",
+    "pred_j2_dbm": -3.1,
+    "fsu_mixer_dbm": -43.1,
+    "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+   },
+   {
+    "state": "B",
+    "what": "(3,4) enabled-idle, uncorrected",
+    "mode_bits": "tx-driver",
+    "gain": [
+     3,
+     4
+    ],
+    "idle_file": "idle_zeros.i2sf",
+    "pred_j2_dbm": -3.1,
+    "fsu_mixer_dbm": -43.1,
+    "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+   },
+   {
+    "state": "Ct",
+    "what": "(3,4) tx_enable, driver off, corrected",
+    "mode_bits": "tx-only",
+    "gain": [
+     3,
+     4
+    ],
+    "idle_file": "idle_c_d3m4.i2sf",
+    "pred_j2_dbm": 2.93,
+    "fsu_mixer_dbm": -37.1,
+    "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+   },
+   {
+    "state": "C",
+    "what": "(3,4) enabled-idle, corrected (the product's idle)",
+    "mode_bits": "tx-driver",
+    "gain": [
+     3,
+     4
+    ],
+    "idle_file": "idle_c_d3m4.i2sf",
+    "pred_j2_dbm": 2.93,
+    "fsu_mixer_dbm": -37.1,
+    "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+   }
+  ],
+  "limits": {
+   "j2_limit_play_dbm": 22.0,
+   "state_a_limit_dbm": -30.0,
+   "standby_limit_dbm": -57.0,
+   "standby_note": "at J2, not the antenna port; the PA stage later adds gain",
+   "fsu_mixer_at_limit_dbm": -18.0,
+   "pads_db": 20.0,
+   "pads_watt": 1.0,
+   "fsu_att_db": 20.0,
+   "min_pads_db": 20.0,
+   "min_pads_watt": 1.0,
+   "min_fsu_att_db": 20.0,
+   "temp_stop_mc": 75000
+  },
+  "readings": [
+   {
+    "name": "lo",
+    "setup": "430.000 MHz, span 50 kHz, RBW 300 Hz, POS, 1001 points, 5 sweeps (linear-power mean of the line window +-1.5 kHz)"
+   },
+   {
+    "name": "channel",
+    "setup": "same span / RBW, RMS, 5 sweeps linear mean: power in 34 kHz without +-1 kHz around the line, density dBm/Hz"
+   },
+   {
+    "name": "standby",
+    "setup": "span 2 MHz, RBW 100 kHz, RMS, 401 points, 3 sweeps: max and value at 430 MHz against -57 dBm (at J2, not the antenna port; the PA stage later adds gain)"
+   }
+  ],
+  "differences": "B-Bt and C-Ct (driver on minus driver off), in dB, from the states' own readings",
+  "estimate_s": 210
+ },
+ "cabling_text": "Lime TX -> 40 dB -> J1 (Lime idle, muted); J2 -> pads 20 dB (>= 1 W) -> FSU RF input (input attenuation 20 dB, level offset = pads); 430.000 MHz; fan on",
+ "setups": [
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "0"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741867 delta 0",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 430.000000 MHz (word 11741867): offset 0 words = 0.0 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 0, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 430.000000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (10 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  }
+ ],
+ "hat_uuid": null,
+ "states": {
+  "A": {
+   "what": "chip TX bits 0, VBAT3 off",
+   "mode_bits": null,
+   "t0": "2026-12-13T12:07:23.421074+00:00",
+   "lo": {
+    "lo_dbm": -83.32922005300482,
+    "sweeps_dbm": [
+     -82.72,
+     -83.31,
+     -84.5,
+     -83.89,
+     -82.54
+    ],
+    "n_sweeps": 5,
+    "floor_dbm": -89.532427979,
+    "sweep_std_db": 0.8146503340737067,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "POS"
+   },
+   "channel": {
+    "channel_dbm": -68.50866968115614,
+    "density_dbm_hz": -113.56016946435518,
+    "bins": 640,
+    "excluded_hz": 1000.0,
+    "bandwidth_hz": 34000.0,
+    "sweeps": 5,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "RMS",
+    "n_sweeps": 5
+   },
+   "standby": {
+    "max_dbm": -53.62496185,
+    "at_center_dbm": -64.18688720950593,
+    "limit_dbm": -57.0,
+    "margin_db": -3.3750381500000017,
+    "below_limit": false,
+    "sweeps": 3,
+    "rbw_hz": 100000.0,
+    "span_hz": 2000000.0,
+    "detector": "RMS",
+    "note": "at J2, not the antenna port; the PA stage later adds gain"
+   }
+  },
+  "Bt": {
+   "what": "(3,4) tx_enable, driver off, uncorrected",
+   "mode_bits": "tx-only",
+   "t0": "2026-12-13T12:07:32.260872+00:00",
+   "pred_j2_dbm": -3.1,
+   "gain": [
+    3,
+    4
+   ],
+   "file": "idle_zeros.i2sf",
+   "bursts": [
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 38459,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_zeros.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-only",
+      "--pred-dbm",
+      "-3.10",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    },
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 36998,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_zeros.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-only",
+      "--pred-dbm",
+      "-3.10",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    }
+   ],
+   "lo": {
+    "lo_dbm": -71.54332772094912,
+    "sweeps_dbm": [
+     -70.72,
+     -73.41,
+     -70.03,
+     -70.72,
+     -74.44
+    ],
+    "n_sweeps": 5,
+    "floor_dbm": -82.52367401,
+    "sweep_std_db": 1.9371954794585617,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "POS"
+   },
+   "channel": {
+    "channel_dbm": -62.27883384605973,
+    "density_dbm_hz": -107.33033362925879,
+    "bins": 640,
+    "excluded_hz": 1000.0,
+    "bandwidth_hz": 34000.0,
+    "sweeps": 5,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "RMS",
+    "n_sweeps": 5
+   },
+   "standby": {
+    "max_dbm": -51.39095306,
+    "at_center_dbm": -59.50987396983534,
+    "limit_dbm": -57.0,
+    "margin_db": -5.609046939999999,
+    "below_limit": false,
+    "sweeps": 3,
+    "rbw_hz": 100000.0,
+    "span_hz": 2000000.0,
+    "detector": "RMS",
+    "note": "at J2, not the antenna port; the PA stage later adds gain"
+   }
+  },
+  "B": {
+   "what": "(3,4) enabled-idle, uncorrected",
+   "mode_bits": "tx-driver",
+   "t0": "2026-12-13T12:08:11.598792+00:00",
+   "pred_j2_dbm": -3.1,
+   "gain": [
+    3,
+    4
+   ],
+   "file": "idle_zeros.i2sf",
+   "bursts": [
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 36998,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_zeros.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-driver",
+      "--pred-dbm",
+      "-3.10",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    },
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 37972,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_zeros.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-driver",
+      "--pred-dbm",
+      "-3.10",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    }
+   ],
+   "lo": {
+    "lo_dbm": -3.0756838847760104,
+    "sweeps_dbm": [
+     -3.02,
+     -3.15,
+     -2.99,
+     -3.1,
+     -3.13
+    ],
+    "n_sweeps": 5,
+    "floor_dbm": -66.26618805000001,
+    "sweep_std_db": 0.06715585670695104,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "POS"
+   },
+   "channel": {
+    "channel_dbm": -42.39566822873784,
+    "density_dbm_hz": -87.4471680119369,
+    "bins": 640,
+    "excluded_hz": 1000.0,
+    "bandwidth_hz": 34000.0,
+    "sweeps": 5,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "RMS",
+    "n_sweeps": 5
+   },
+   "standby": {
+    "max_dbm": -3.116373062,
+    "at_center_dbm": -3.2088758464327323,
+    "limit_dbm": -57.0,
+    "margin_db": -53.883626938,
+    "below_limit": false,
+    "sweeps": 3,
+    "rbw_hz": 100000.0,
+    "span_hz": 2000000.0,
+    "detector": "RMS",
+    "note": "at J2, not the antenna port; the PA stage later adds gain"
+   }
+  },
+  "Ct": {
+   "what": "(3,4) tx_enable, driver off, corrected",
+   "mode_bits": "tx-only",
+   "t0": "2026-12-13T12:08:50.942721+00:00",
+   "pred_j2_dbm": 2.93,
+   "gain": [
+    3,
+    4
+   ],
+   "file": "idle_c_d3m4.i2sf",
+   "bursts": [
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 38459,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_c_d3m4.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-only",
+      "--pred-dbm",
+      "2.93",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    },
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 38946,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_c_d3m4.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-only",
+      "--pred-dbm",
+      "2.93",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    }
+   ],
+   "lo": {
+    "lo_dbm": -74.04460898172428,
+    "sweeps_dbm": [
+     -75.76,
+     -75.08,
+     -74.44,
+     -72.38,
+     -73.41
+    ],
+    "n_sweeps": 5,
+    "floor_dbm": -83.207115174,
+    "sweep_std_db": 1.3413022389721607,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "POS"
+   },
+   "channel": {
+    "channel_dbm": -62.00584937557853,
+    "density_dbm_hz": -107.05734915877758,
+    "bins": 640,
+    "excluded_hz": 1000.0,
+    "bandwidth_hz": 34000.0,
+    "sweeps": 5,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "RMS",
+    "n_sweeps": 5
+   },
+   "standby": {
+    "max_dbm": -51.62835693,
+    "at_center_dbm": -60.72058012976701,
+    "limit_dbm": -57.0,
+    "margin_db": -5.3716430699999975,
+    "below_limit": false,
+    "sweeps": 3,
+    "rbw_hz": 100000.0,
+    "span_hz": 2000000.0,
+    "detector": "RMS",
+    "note": "at J2, not the antenna port; the PA stage later adds gain"
+   }
+  },
+  "C": {
+   "what": "(3,4) enabled-idle, corrected (the product's idle)",
+   "mode_bits": "tx-driver",
+   "t0": "2026-12-13T12:09:30.354511+00:00",
+   "pred_j2_dbm": 2.93,
+   "gain": [
+    3,
+    4
+   ],
+   "file": "idle_c_d3m4.i2sf",
+   "bursts": [
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 37972,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_c_d3m4.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-driver",
+      "--pred-dbm",
+      "2.93",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    },
+    {
+     "overran_burst": false,
+     "rc": 0,
+     "temp_end_mc": 38459,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0091_files/idle_c_d3m4.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--mode-bits",
+      "tx-driver",
+      "--pred-dbm",
+      "2.93",
+      "--fsu-cabling",
+      "--j2-limit-dbm",
+      "22"
+     ]
+    }
+   ],
+   "lo": {
+    "lo_dbm": -39.17971451473229,
+    "sweeps_dbm": [
+     -43.72,
+     -39.95,
+     -41.37,
+     -38.91,
+     -35.87
+    ],
+    "n_sweeps": 5,
+    "floor_dbm": -65.74880829,
+    "sweep_std_db": 2.912762845687099,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "POS"
+   },
+   "channel": {
+    "channel_dbm": -42.4924245541644,
+    "density_dbm_hz": -87.54392433736345,
+    "bins": 640,
+    "excluded_hz": 1000.0,
+    "bandwidth_hz": 34000.0,
+    "sweeps": 5,
+    "span_hz": 50000.0,
+    "rbw_hz": 300.0,
+    "detector": "RMS",
+    "n_sweeps": 5
+   },
+   "standby": {
+    "max_dbm": -29.65813828,
+    "at_center_dbm": -34.87903536969675,
+    "limit_dbm": -57.0,
+    "margin_db": -27.34186172,
+    "below_limit": false,
+    "sweeps": 3,
+    "rbw_hz": 100000.0,
+    "span_hz": 2000000.0,
+    "detector": "RMS",
+    "note": "at J2, not the antenna port; the PA stage later adds gain"
+   }
+  }
+ },
+ "differences": {
+  "B_minus_Bt": {
+   "lo_db": 68.47,
+   "channel_db": 19.88,
+   "density_db": 19.88,
+   "standby_max_db": 48.27,
+   "standby_at_center_db": 56.3
+  },
+  "C_minus_Ct": {
+   "lo_db": 34.86,
+   "channel_db": 19.51,
+   "density_db": 19.51,
+   "standby_max_db": 21.97,
+   "standby_at_center_db": 25.84
+  }
+ },
+ "standby_limit": {
+  "value_dbm": -57.0,
+  "source": "docs/regulation/etsi-en-301-783.md Table 7",
+  "note": "at J2, not the antenna port; the PA stage later adds gain"
+ },
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

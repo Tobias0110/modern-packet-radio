@@ -1,0 +1,104 @@
+{
+ "dc_on": {
+  "brief": {
+   "label": "dc_on",
+   "log": "analysis/results/update80_0092/pi_checks/pi92_dc_on.log",
+   "options": "--span 8 --tx-core 2 --tx-fifo 70 --io-fifo 80 --load-cores 0,1 --load-duty 0.5 --worker-core 2 --worker-policy other --monitor-core 1 --block 1024",
+   "results": 36,
+   "passes": 2,
+   "rt_second_max": 0.25315,
+   "rt_second_max_case": "10:1:0",
+   "a1_limit": 0.95,
+   "all_pass": true,
+   "core_load_max": {
+    "0": 0.50013,
+    "1": 0.50041,
+    "2": 0.13253,
+    "3": 0.22922
+   },
+   "core_load_mean": {
+    "0": 0.49860138888888894,
+    "1": 0.49966861111111105,
+    "2": 0.09288194444444445,
+    "3": 0.1131786111111111
+   },
+   "decode_frac_max": 0.14456,
+   "decode_frac_mean": 0.12081264705882354,
+   "idle_frac_max": 0.13884,
+   "occupancy": "100 % (exchanges back to back: burst + 14.2 ms turn-around + 39.05 ms ACK slot)",
+   "burst_frac_range": [
+    0.2801167975377816,
+    0.9787731900407395
+   ],
+   "data_ok": 1098,
+   "data_sent": 1098,
+   "hand_over_ms_mean": 15.726470588235292,
+   "hand_over_ms_range": [
+    6.199999999999999,
+    59.4
+   ],
+   "hand_over_cases": 34,
+   "io_late_max_ms": 0.071,
+   "lag_max_s": 0.0239
+  },
+  "hand_over": {
+   "mean_ms": 7.404166666666664,
+   "median_ms": 7.049999999999997,
+   "min_ms": 6.199999999999999,
+   "max_ms": 10.199999999999989,
+   "n": 24,
+   "min_air_ms": 100.0
+  }
+ },
+ "dc_off": {
+  "brief": {
+   "label": "dc_off",
+   "log": "analysis/results/update80_0092/pi_checks/pi92_dc_off.log",
+   "options": "--span 8 --tx-core 2 --tx-fifo 70 --io-fifo 80 --load-cores 0,1 --load-duty 0.5 --worker-core 2 --worker-policy other --monitor-core 1 --block 1024",
+   "results": 36,
+   "passes": 2,
+   "rt_second_max": 0.25159,
+   "rt_second_max_case": "10:1:0",
+   "a1_limit": 0.95,
+   "all_pass": true,
+   "core_load_max": {
+    "0": 0.50023,
+    "1": 0.50038,
+    "2": 0.13007,
+    "3": 0.22796
+   },
+   "core_load_mean": {
+    "0": 0.49853722222222224,
+    "1": 0.4998191666666667,
+    "2": 0.09085666666666666,
+    "3": 0.11242861111111112
+   },
+   "decode_frac_max": 0.14299,
+   "decode_frac_mean": 0.11841529411764708,
+   "idle_frac_max": 0.13868,
+   "occupancy": "100 % (exchanges back to back: burst + 14.2 ms turn-around + 39.05 ms ACK slot)",
+   "burst_frac_range": [
+    0.2801167975377816,
+    0.9787731900407395
+   ],
+   "data_ok": 1098,
+   "data_sent": 1098,
+   "hand_over_ms_mean": 15.717647058823529,
+   "hand_over_ms_range": [
+    6.199999999999999,
+    59.3
+   ],
+   "hand_over_cases": 34,
+   "io_late_max_ms": 0.07,
+   "lag_max_s": 0.0238
+  },
+  "hand_over": {
+   "mean_ms": 7.408333333333332,
+   "median_ms": 7.0,
+   "min_ms": 6.199999999999999,
+   "max_ms": 10.300000000000011,
+   "n": 24,
+   "min_air_ms": 100.0
+  }
+ }
+}

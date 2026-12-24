@@ -1,0 +1,19 @@
+#before: temp=37.4'C throttled=0x0 gov=performance f=1500000
+write 0x00 MODE <- 0x07
+0x00 MODE       = 0x07  driver_enable=0 tx_enable=1 rx_enable=1 ref_enable=1
+Placement: measuring thread (the TX thread's role) cores {2}, class SCHED_FIFO priority 70; neighbours: the layer in worker mode on a recorded stream (I/O core 2 FIFO 80, decode core 2 OTHER, RX core 3 FIFO 70, memory locked); kernel arguments (read from /proc/cmdline): coherent_pool=1M 8250.nr_uarts=0 snd_bcm2835.enable_headphones=0 cgroup_disable=memory numa_policy=interleave nvme.max_host_mem_size_mb=32 snd_bcm2835.enable_headphones=1 snd_bcm2835.enable_hdmi=1 snd_bcm2835.enable_hdmi=0  numa=fake=2 system_heap.max_order=0 iommu_dma_numa_policy=interleave smsc95xx.macaddr=DC:A6:32:2C:E7:33 vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000  console=ttyS0,115200 console=tty1 root=PARTUUID=dd4af09b-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=AT ds=nocloud;i=rpi-imager-1795690442076 isolcpus=2-3 irqaffinity=0-1; --placement product
+spi_timing: 100000 writes (driver on / off alternately) every 10.000 ms on /dev/spidev0.0, SPI 1000000 Hz, device rate 150000 S/s, RX chain loaded
+  10000 writes done, 100 s
+  20000 writes done, 200 s
+  30000 writes done, 300 s
+  40000 writes done, 400 s
+  50000 writes done, 500 s
+  60000 writes done, 600 s
+  70000 writes done, 700 s
+  80000 writes done, 800 s
+  90000 writes done, 900 s
+  100000 writes done, 1000 s
+SPI_TIMING {"writes": 100000, "failed": 0, "early": 0, "period_ms": 10.000, "wall_s": 1000.2, "spi_speed_hz": 1000000, "placement": "product", "rx_load": true, "block_ns": {"min": 22685, "p50": 24407, "p99": 42704, "p99.9": 48019, "p99.99": 85981, "max": 102426, "hist_edges_us": [10, 20, 50, 100, 200, 500, 1000, 2000, 3000, 5000, 7100], "hist": [0, 0, 99945, 53, 2, 0, 0, 0, 0, 0, 0, 0]}, "lateness_ns": {"min": 4823, "p50": 5338, "p99": 9671, "p99.9": 18499, "p99.99": 27719, "max": 47514, "hist_edges_us": [10, 20, 50, 100, 200, 500, 1000, 2000, 3000, 5000, 7100], "hist": [99153, 809, 38, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "completion_ns": {"min": 27373, "p50": 29284, "p99": 49890, "p99.9": 57212, "p99.99": 96605, "max": 124495, "hist_edges_us": [10, 20, 50, 100, 200, 500, 1000, 2000, 3000, 5000, 7100], "hist": [0, 0, 99024, 970, 6, 0, 0, 0, 0, 0, 0, 0]}, "load": {"blocks": 146513, "rx_errors": 0, "rx_overflows": 0, "io_periods": 146513, "events_critical_lost_sum": 0}, "criterion": {"driver_lead_ns": 3000000, "settling_ns": 200000, "mapping_error_ns": 853333, "turnaround_ns": 7100000, "max_completion_ns": 124495, "p99.99_completion_ns": 96605, "C1_worst_plus_mapping_below_half_budget": true, "C2_p9999_below_quarter_budget": true, "C3_inside_turnaround": true, "C4_count_no_failures": true, "load_ok": true, "pass": true}}
+exit 0
+#after: temp=37.0'C throttled=0x0 f=1500000
+#final 0x00 MODE       = 0x03  driver_enable=0 tx_enable=0 rx_enable=1 ref_enable=1

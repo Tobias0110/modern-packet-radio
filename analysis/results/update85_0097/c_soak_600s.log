@@ -1,0 +1,7 @@
+worker_soak: /home/tobias/.cache/burst_soak.cf32, 600 s, device rate 150000 S/s, block 1024, real time, placement none, y_cap 2418507, result slots 52
+  t=120 s counter=18008064 blocks=17586 bursts=74 (decoded 67, header only 0, other 7) zero-counters=0 rss=117988 kB
+  t=240 s counter=36008960 blocks=35165 bursts=148 (decoded 134, header only 0, other 14) zero-counters=0 rss=117988 kB
+  t=360 s counter=54008832 blocks=52743 bursts=222 (decoded 201, header only 0, other 21) zero-counters=0 rss=117988 kB
+  t=480 s counter=72007680 blocks=70319 bursts=296 (decoded 268, header only 0, other 28) zero-counters=0 rss=117988 kB
+  t=600 s counter=90009600 blocks=87900 bursts=370 (decoded 335, header only 0, other 35) zero-counters=0 rss=117988 kB
+SOAK {"seconds": 600.1, "stream_samples": 90010624, "expected_samples": 90010164, "blocks": 87901, "bursts": 370, "decoded": 335, "header_only": 0, "other_status": 35, "error_events": 0, "zero_counters_sum": 0, "rx_overflows": 0, "worker_decoded": 330, "decode_queue_dropped": 0, "tx_passes": 1968866, "io_periods": 87901, "rss_after_minute_kb": 117984, "rss_max_kb": 117988, "undelivered_events_at_stop": 0, "undelivered_results_at_stop": 0, "live_zero_sum": 0, "pass": true}

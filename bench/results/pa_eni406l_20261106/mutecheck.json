@@ -1,0 +1,136 @@
+{
+ "start": "2026-11-06T16:32:10.256Z",
+ "chain_db": 28.0,
+ "sweep_s": 40.0,
+ "points": 30001,
+ "rbw_hz": 100000.0,
+ "detector": "POS",
+ "power_dbm": 24.5,
+ "phases": [
+  [
+   "closed",
+   0.0
+  ],
+  [
+   "open_lowest_gain",
+   3.0
+  ],
+  [
+   "configure_lowest",
+   3.604
+  ],
+  [
+   "mute",
+   4.249
+  ],
+  [
+   "close",
+   7.252
+  ],
+  [
+   "tx_normal_start",
+   9.273
+  ],
+  [
+   "tx_normal_end",
+   15.063
+  ],
+  [
+   "tx_sigint_start",
+   18.063
+  ],
+  [
+   "tx_sigint_streaming",
+   20.069
+  ],
+  [
+   "sigint",
+   22.069
+  ],
+  [
+   "tx_sigint_end",
+   22.616
+  ]
+ ],
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "cf24d30-dirty"
+ },
+ "sigint_tail": [
+  "sent 376992 samples, underflows 1; metadata /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/mutecheck_tx.sigmf-meta"
+ ],
+ "overload": 0,
+ "windows": {
+  "closed": {
+   "from_s": 0.0,
+   "to_s": 3.0,
+   "max_dbm": -34.78894806,
+   "median_dbm": -38.87539673
+  },
+  "open_lowest_gain": {
+   "from_s": 3.0,
+   "to_s": 3.604,
+   "max_dbm": -35.48418808,
+   "median_dbm": -38.87539673
+  },
+  "configure_lowest": {
+   "from_s": 3.604,
+   "to_s": 4.249,
+   "max_dbm": -31.34848785,
+   "median_dbm": -38.85920715
+  },
+  "mute": {
+   "from_s": 4.249,
+   "to_s": 7.252,
+   "max_dbm": -35.89975357,
+   "median_dbm": -38.8430481
+  },
+  "close": {
+   "from_s": 7.252,
+   "to_s": 9.273,
+   "max_dbm": -34.7485466,
+   "median_dbm": -38.8430481
+  },
+  "tx_normal_start": {
+   "from_s": 9.273,
+   "to_s": 15.063,
+   "max_dbm": 28.9271183,
+   "median_dbm": -18.51978302
+  },
+  "tx_normal_end": {
+   "from_s": 15.063,
+   "to_s": 18.063,
+   "max_dbm": -34.81937027,
+   "median_dbm": -38.82691956
+  },
+  "tx_sigint_start": {
+   "from_s": 18.063,
+   "to_s": 20.069,
+   "max_dbm": -31.26037598,
+   "median_dbm": -38.85920715
+  },
+  "tx_sigint_streaming": {
+   "from_s": 20.069,
+   "to_s": 22.069,
+   "max_dbm": 28.92013931,
+   "median_dbm": -16.483213425
+  },
+  "sigint": {
+   "from_s": 22.069,
+   "to_s": 22.616,
+   "max_dbm": -14.63144684,
+   "median_dbm": -38.85920715
+  },
+  "tx_sigint_end": {
+   "from_s": 22.616,
+   "to_s": 40.0,
+   "max_dbm": -34.5100174,
+   "median_dbm": -38.82691956
+  }
+ },
+ "stop": "2026-11-06T16:32:52.575Z"
+}

@@ -1,0 +1,618 @@
+{
+ "base": {
+  "frontend": "base",
+  "gate": null,
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "coarse_calls": 61.5,
+   "candidates": 0.05,
+   "fft_points": 4305894.4,
+   "mf_macs": 18432706.8,
+   "rot_samples": 97810.2,
+   "searches": 61.4
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 219.77538920000006,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 147.11513600000004,
+    "matched filter in the search (129 taps)": 36.865413600000004
+   },
+   "total": 327.16221360000003,
+   "neon_pct": 32.716221360000006,
+   "scalar_pct": 130.86488544000002
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 147.11513600000004,
+    "matched filter in the search (129 taps)": 27.649060200000005
+   },
+   "total": 285.34426020000006,
+   "neon_pct": 28.534426020000005,
+   "scalar_pct": 114.13770408000002
+  }
+ },
+ "comp": {
+  "frontend": "comp",
+  "gate": null,
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "coarse_calls": 61.5,
+   "candidates": 0.05,
+   "fft_points": 4305894.4,
+   "mf_macs": 18432706.8,
+   "rot_samples": 97810.2,
+   "searches": 61.4
+  },
+  "py_ms_frontend_per_s": 18.957760000000025,
+  "py_ms_search_per_s": 215.68825529999998,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "composite 205 taps, 4:1": 46.412,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 147.11513600000004,
+    "matched filter in the search (129 taps)": 36.865413600000004
+   },
+   "total": 242.03581360000004,
+   "neon_pct": 24.203581360000005,
+   "scalar_pct": 96.81432544000002
+  },
+  "mflop_sym": {
+   "stages": {
+    "composite 205 taps, 4:1": 34.8656,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 147.11513600000004,
+    "matched filter in the search (129 taps)": 27.649060200000005
+   },
+   "total": 221.27306020000003,
+   "neon_pct": 22.127306020000002,
+   "scalar_pct": 88.50922408000001
+  }
+ },
+ "fused": {
+  "frontend": "fused",
+  "gate": null,
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "coarse_calls": 61.4,
+   "candidates": 0.05,
+   "fft_points": 4299737.6,
+   "mf_macs": 18413795.4,
+   "rot_samples": 97650.9,
+   "searches": 61.3
+  },
+  "py_ms_frontend_per_s": 12.85074719999999,
+  "py_ms_search_per_s": 212.62704105000003,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "decimating channel filter 125 taps, 4:1": 28.3,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 146.899648,
+    "matched filter in the search (129 taps)": 36.827590799999996
+   },
+   "total": 223.6705028,
+   "neon_pct": 22.36705028,
+   "scalar_pct": 89.46820112
+  },
+  "mflop_sym": {
+   "stages": {
+    "decimating channel filter 125 taps, 4:1": 21.2816,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 146.899648,
+    "matched filter in the search (129 taps)": 27.620693099999997
+   },
+   "total": 207.4452051,
+   "neon_pct": 20.74452051,
+   "scalar_pct": 82.97808204
+  }
+ },
+ "gateA": {
+  "frontend": "base",
+  "gate": "A",
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "gate_mf_macs": 5813720.4,
+   "gate_fft_points": 1894067.2,
+   "gate_fft_flop": 66292352.0,
+   "gate_calls": 25.0,
+   "gate_pass": 0.75,
+   "coarse_calls": 1.95,
+   "candidates": 0.05,
+   "fft_points": 223878.4,
+   "mf_macs": 6282467.7,
+   "rot_samples": 100757.25,
+   "searches": 1.85
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 104.04008699999991,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 4.244576,
+    "matched filter in the search (129 taps)": 0.9374945999999996,
+    "gate: matched filter": 11.6274408,
+    "gate: preamble FFTs": 66.292352
+   },
+   "total": 226.28352739999997,
+   "neon_pct": 22.628352739999997,
+   "scalar_pct": 90.51341095999999
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 4.244576,
+    "matched filter in the search (129 taps)": 0.7031209499999997,
+    "gate: matched filter": 8.720580600000002,
+    "gate: preamble FFTs": 66.292352
+   },
+   "total": 190.54069355000001,
+   "neon_pct": 19.054069355,
+   "scalar_pct": 76.21627742
+  }
+ },
+ "gateB": {
+  "frontend": "base",
+  "gate": "B",
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "gate_mf_macs": 5813720.4,
+   "gate_fft_points": 947033.6,
+   "gate_fft_flop": 28411008.0,
+   "gate_calls": 25.0,
+   "gate_pass": 0.35,
+   "coarse_calls": 0.95,
+   "candidates": 0.05,
+   "fft_points": 158624.0,
+   "mf_macs": 6033910.5,
+   "rot_samples": 99164.25,
+   "searches": 0.85
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 80.19694664999992,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 1.960672,
+    "matched filter in the search (129 taps)": 0.4403801999999993,
+    "gate: matched filter": 11.6274408,
+    "gate: preamble FFTs": 28.411008
+   },
+   "total": 185.62116499999996,
+   "neon_pct": 18.562116499999995,
+   "scalar_pct": 74.24846599999998
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 1.960672,
+    "matched filter in the search (129 taps)": 0.3302851499999994,
+    "gate: matched filter": 8.720580600000002,
+    "gate: preamble FFTs": 28.411008
+   },
+   "total": 150.00260975,
+   "neon_pct": 15.000260975000002,
+   "scalar_pct": 60.001043900000006
+  }
+ },
+ "gateC": {
+  "frontend": "base",
+  "gate": "C",
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "gate_mf_macs": 2367150.0,
+   "gate_fft_points": 385600.0,
+   "gate_fft_flop": 11568000.0,
+   "gate_calls": 25.0,
+   "gate_pass": 0.1,
+   "coarse_calls": 0.3,
+   "candidates": 0.0,
+   "fft_points": 116300.8,
+   "mf_macs": 2427264.0,
+   "rot_samples": 40143.6,
+   "searches": 0.2
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 54.65742760000012,
+  "candidates": 0,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 0.47936,
+    "matched filter in the search (129 taps)": 0.120228,
+    "gate: matched filter": 4.7343,
+    "gate: preamble FFTs": 11.568
+   },
+   "total": 160.083552,
+   "neon_pct": 16.0083552,
+   "scalar_pct": 64.0334208
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 0.47936,
+    "matched filter in the search (129 taps)": 0.090171,
+    "gate: matched filter": 3.550725,
+    "gate: preamble FFTs": 11.568
+   },
+   "total": 126.26832,
+   "neon_pct": 12.626832,
+   "scalar_pct": 50.507328
+  }
+ },
+ "gateD": {
+  "frontend": "base",
+  "gate": "D",
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "gate_mf_macs": 5813720.4,
+   "gate_fft_points": 947033.6,
+   "gate_fft_flop": 28411008.0,
+   "gate_calls": 25.0,
+   "gate_pass": 2.5,
+   "coarse_calls": 6.15,
+   "candidates": 0.05,
+   "fft_points": 507347.2,
+   "mf_macs": 7477988.1,
+   "rot_samples": 107447.85,
+   "searches": 6.05
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 94.18536045000003,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 14.165984,
+    "matched filter in the search (129 taps)": 3.3285353999999985,
+    "gate: matched filter": 11.6274408,
+    "gate: preamble FFTs": 28.411008
+   },
+   "total": 200.71463219999998,
+   "neon_pct": 20.07146322,
+   "scalar_pct": 80.28585288
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 14.165984,
+    "matched filter in the search (129 taps)": 2.496401549999999,
+    "gate: matched filter": 8.720580600000002,
+    "gate: preamble FFTs": 28.411008
+   },
+   "total": 164.37403815000002,
+   "neon_pct": 16.437403815000003,
+   "scalar_pct": 65.74961526000001
+  }
+ },
+ "gateE": {
+  "frontend": "base",
+  "gate": "E",
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "gate_mf_macs": 5813720.4,
+   "gate_fft_points": 1894067.2,
+   "gate_fft_flop": 66292352.0,
+   "gate_calls": 25.0,
+   "gate_pass": 4.8,
+   "coarse_calls": 12.15,
+   "candidates": 0.05,
+   "fft_points": 907168.0,
+   "mf_macs": 9103078.5,
+   "rot_samples": 117005.85,
+   "searches": 12.05
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 129.77497190000022,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 28.159712,
+    "matched filter in the search (129 taps)": 6.5787162,
+    "gate: matched filter": 11.6274408,
+    "gate: preamble FFTs": 66.292352
+   },
+   "total": 255.83988499999995,
+   "neon_pct": 25.583988499999997,
+   "scalar_pct": 102.33595399999999
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 28.159712,
+    "matched filter in the search (129 taps)": 4.934037149999999,
+    "gate: matched filter": 8.720580600000002,
+    "gate: preamble FFTs": 66.292352
+   },
+   "total": 218.68674575,
+   "neon_pct": 21.868674575,
+   "scalar_pct": 87.4746983
+  }
+ },
+ "edge1.20": {
+  "frontend": "base",
+  "gate": null,
+  "edge_ratio": 1.2,
+  "per_s": {
+   "edges": 9.5,
+   "rank_fft_points": 38912.0,
+   "coarse_calls": 22.95,
+   "candidates": 0.05,
+   "fft_points": 1601030.4,
+   "mf_macs": 6825299.7,
+   "rot_samples": 36400.05,
+   "searches": 22.85
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 101.47509485000015,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 2.14016,
+    "coarse + fine search FFTs (128-point class)": 54.674144,
+    "matched filter in the search (129 taps)": 13.6505994
+   },
+   "total": 208.00330340000002,
+   "neon_pct": 20.800330340000002,
+   "scalar_pct": 83.20132136000001
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 2.14016,
+    "coarse + fine search FFTs (128-point class)": 54.674144,
+    "matched filter in the search (129 taps)": 10.237949550000002
+   },
+   "total": 171.98905355,
+   "neon_pct": 17.198905354999997,
+   "scalar_pct": 68.79562141999999
+  }
+ },
+ "edge1.25": {
+  "frontend": "base",
+  "gate": null,
+  "edge_ratio": 1.25,
+  "per_s": {
+   "edges": 2.85,
+   "rank_fft_points": 11673.6,
+   "coarse_calls": 7.1,
+   "candidates": 0.0,
+   "fft_points": 496729.6,
+   "mf_macs": 2115471.0,
+   "rot_samples": 11310.3,
+   "searches": 7.1
+  },
+  "py_ms_frontend_per_s": 19.484057950000004,
+  "py_ms_search_per_s": 49.77704485000025,
+  "candidates": 0,
+  "mflop_plain": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 113.2,
+    "decimator 81 taps, 4:1": 18.3384,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 0.642048,
+    "coarse + fine search FFTs (128-point class)": 16.97696,
+    "matched filter in the search (129 taps)": 4.230942
+   },
+   "total": 159.38834999999997,
+   "neon_pct": 15.938834999999997,
+   "scalar_pct": 63.75533999999999
+  },
+  "mflop_sym": {
+   "stages": {
+    "channel filter 125 taps, 226.4 kS/s": 85.1264,
+    "decimator 81 taps, 4:1": 13.8104,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 0.642048,
+    "coarse + fine search FFTs (128-point class)": 16.97696,
+    "matched filter in the search (129 taps)": 3.1732065
+   },
+   "total": 125.72901450000002,
+   "neon_pct": 12.572901450000002,
+   "scalar_pct": 50.291605800000006
+  }
+ },
+ "fused+gateB": {
+  "frontend": "fused",
+  "gate": "B",
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "gate_mf_macs": 5804251.8,
+   "gate_fft_points": 945491.2,
+   "gate_fft_flop": 28364736.0,
+   "gate_calls": 25.0,
+   "gate_pass": 0.4,
+   "coarse_calls": 1.05,
+   "candidates": 0.05,
+   "fft_points": 165241.6,
+   "mf_macs": 6050783.7,
+   "rot_samples": 99164.25,
+   "searches": 0.95
+  },
+  "py_ms_frontend_per_s": 12.85074719999999,
+  "py_ms_search_per_s": 79.86253959999985,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "decimating channel filter 125 taps, 4:1": 28.3,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 2.192288,
+    "matched filter in the search (129 taps)": 0.4930638000000007,
+    "gate: matched filter": 11.608503599999999,
+    "gate: preamble FFTs": 28.364736
+   },
+   "total": 82.6018554,
+   "neon_pct": 8.26018554,
+   "scalar_pct": 33.04074216
+  },
+  "mflop_sym": {
+   "stages": {
+    "decimating channel filter 125 taps, 4:1": 21.2816,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 2.192288,
+    "matched filter in the search (129 taps)": 0.36979785000000054,
+    "gate: matched filter": 8.706377699999999,
+    "gate: preamble FFTs": 28.364736
+   },
+   "total": 72.55806354999999,
+   "neon_pct": 7.255806354999999,
+   "scalar_pct": 29.023225419999996
+  }
+ },
+ "fused+gateD": {
+  "frontend": "fused",
+  "gate": "D",
+  "edge_ratio": 1.15,
+  "per_s": {
+   "edges": 25.05,
+   "rank_fft_points": 102604.8,
+   "gate_mf_macs": 5804251.8,
+   "gate_fft_points": 945491.2,
+   "gate_fft_flop": 28364736.0,
+   "gate_calls": 25.0,
+   "gate_pass": 2.55,
+   "coarse_calls": 6.25,
+   "candidates": 0.05,
+   "fft_points": 513964.8,
+   "mf_macs": 7494861.3,
+   "rot_samples": 107447.85,
+   "searches": 6.15
+  },
+  "py_ms_frontend_per_s": 12.85074719999999,
+  "py_ms_search_per_s": 94.57081820000006,
+  "candidates": 1,
+  "mflop_plain": {
+   "stages": {
+    "decimating channel filter 125 taps, 4:1": 28.3,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 14.3976,
+    "matched filter in the search (129 taps)": 3.381219,
+    "gate: matched filter": 11.608503599999999,
+    "gate: preamble FFTs": 28.364736
+   },
+   "total": 97.6953226,
+   "neon_pct": 9.76953226,
+   "scalar_pct": 39.07812904
+  },
+  "mflop_sym": {
+   "stages": {
+    "decimating channel filter 125 taps, 4:1": 21.2816,
+    "blanker detector and band power (unchanged, budget estimate)": 5.0,
+    "power edges, window sums (budget estimate)": 1.0,
+    "ranking periodograms (2 x 2048-point FFT per edge)": 5.643264,
+    "coarse + fine search FFTs (128-point class)": 14.3976,
+    "matched filter in the search (129 taps)": 2.53591425,
+    "gate: matched filter": 8.706377699999999,
+    "gate: preamble FFTs": 28.364736
+   },
+   "total": 86.92949195,
+   "neon_pct": 8.692949194999999,
+   "scalar_pct": 34.771796779999995
+  }
+ },
+ "python_ms_front_ends_per_s": {
+  "base": 19.484057950000004,
+  "sym": 259.05231365,
+  "comp": 18.957760000000025,
+  "comp_sym": 110.5376813,
+  "fused": 12.85074719999999,
+  "fused_sym": 57.22342220000005
+ },
+ "seconds": 20.0
+}

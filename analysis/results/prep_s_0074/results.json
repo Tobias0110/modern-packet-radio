@@ -1,0 +1,203 @@
+{
+ "clean": [
+  {
+   "kind": "clean",
+   "variant": "prep10",
+   "mode": 10,
+   "n": 7936,
+   "kbps_prot": 93.93273763786559,
+   "kbps_cons": 89.08883381489805,
+   "delay_ms": 10.0
+  },
+  {
+   "kind": "clean",
+   "variant": "prep45",
+   "mode": 10,
+   "n": 7936,
+   "kbps_prot": 89.30803400190487,
+   "kbps_cons": 84.91821471895211,
+   "delay_ms": 45.0
+  },
+  {
+   "kind": "clean",
+   "variant": "batch",
+   "mode": 10,
+   "n": 7936,
+   "kbps_prot": 89.82092794352062,
+   "kbps_cons": 85.3817957343262,
+   "delay_ms": 40.9407
+  },
+  {
+   "kind": "clean",
+   "variant": "prep10",
+   "mode": 10,
+   "n": 2048,
+   "kbps_prot": 64.04468393376156,
+   "kbps_cons": 56.00017666754934,
+   "delay_ms": 10.0
+  },
+  {
+   "kind": "clean",
+   "variant": "prep45",
+   "mode": 10,
+   "n": 2048,
+   "kbps_prot": 56.33698421597218,
+   "kbps_cons": 50.016713107804975,
+   "delay_ms": 45.0
+  },
+  {
+   "kind": "clean",
+   "variant": "batch",
+   "mode": 10,
+   "n": 2048,
+   "kbps_prot": 62.0886814043868,
+   "kbps_cons": 54.49893267426479,
+   "delay_ms": 18.059235154826958
+  },
+  {
+   "kind": "clean",
+   "variant": "prep10",
+   "mode": 0,
+   "n": 7936,
+   "kbps_prot": 22.327154683863412,
+   "kbps_cons": 22.04228563551322,
+   "delay_ms": 10.0
+  },
+  {
+   "kind": "clean",
+   "variant": "prep45",
+   "mode": 0,
+   "n": 7936,
+   "kbps_prot": 22.055679447070027,
+   "kbps_cons": 21.777652581183435,
+   "delay_ms": 45.0
+  },
+  {
+   "kind": "clean",
+   "variant": "batch",
+   "mode": 0,
+   "n": 7936,
+   "kbps_prot": 21.364736128803372,
+   "kbps_cons": 21.10375296866628,
+   "delay_ms": 138.0928
+  },
+  {
+   "kind": "clean",
+   "variant": "prep10",
+   "mode": 0,
+   "n": 2048,
+   "kbps_prot": 20.066812282568087,
+   "kbps_cons": 19.202514394397614,
+   "delay_ms": 10.0
+  },
+  {
+   "kind": "clean",
+   "variant": "prep45",
+   "mode": 0,
+   "n": 2048,
+   "kbps_prot": 19.241960691967478,
+   "kbps_cons": 18.445847357708555,
+   "delay_ms": 45.0
+  },
+  {
+   "kind": "clean",
+   "variant": "batch",
+   "mode": 0,
+   "n": 2048,
+   "kbps_prot": 19.2833280094646,
+   "kbps_cons": 18.483859058894264,
+   "delay_ms": 43.17338934319587
+  }
+ ],
+ "alpine": [
+  {
+   "cap": 7936,
+   "variant": "prep10",
+   "kbps_prot": 55.56715143028948,
+   "kbps_cons": 52.535669377440954,
+   "exchanges": 2109,
+   "mean_start_delay_ms": 9.99999999999987
+  },
+  {
+   "cap": 7936,
+   "variant": "prep45",
+   "kbps_prot": 53.71618795848008,
+   "kbps_cons": 50.8828753163884,
+   "exchanges": 2039,
+   "mean_start_delay_ms": 45.00000000000047
+  },
+  {
+   "cap": 7936,
+   "variant": "batch",
+   "kbps_prot": 53.34877849359985,
+   "kbps_cons": 50.554255093704775,
+   "exchanges": 2025,
+   "mean_start_delay_ms": 54.781810995073855
+  },
+  {
+   "cap": 2048,
+   "variant": "prep10",
+   "kbps_prot": 42.11602442611588,
+   "kbps_cons": 37.23497871011763,
+   "exchanges": 6180,
+   "mean_start_delay_ms": 9.999999999999815
+  },
+  {
+   "cap": 2048,
+   "variant": "prep45",
+   "kbps_prot": 38.60000751132087,
+   "kbps_cons": 34.45989776306794,
+   "exchanges": 5664,
+   "mean_start_delay_ms": 45.00000000000126
+  },
+  {
+   "cap": 2048,
+   "variant": "batch",
+   "kbps_prot": 40.605710559147035,
+   "kbps_cons": 36.05951590178118,
+   "exchanges": 5958,
+   "mean_start_delay_ms": 21.50704910008575
+  }
+ ],
+ "real": [
+  {
+   "prep_s": 0.01,
+   "kbps": 94.49437320592553,
+   "delivered": 237000
+  },
+  {
+   "prep_s": 0.045,
+   "kbps": 89.79531738083779,
+   "delivered": 237000
+  },
+  {
+   "prep_s": 0.01,
+   "kbps": 65.61468373037246,
+   "delivered": 61440
+  },
+  {
+   "prep_s": 0.045,
+   "kbps": 57.54825494814456,
+   "delivered": 61440
+  }
+ ],
+ "seconds": 600.0,
+ "seeds": 4,
+ "n_ex": 4000,
+ "labels": {
+  "10": "64-QAM 5/6, 2048 B",
+  "0": "QPSK 1/2, 2048 B"
+ },
+ "prep_s": {
+  "protocol": 0.01,
+  "sdr-dev": 0.01,
+  "hackrf": 0.01,
+  "sdr-dev-stamped": 0.01,
+  "sdr-dev-burststart": 0.01,
+  "sdr-dev-stream": 0.01,
+  "h3_batch_neon": 0.045,
+  "h3_batch_scalar": 0.045,
+  "h3_streaming": 0.045,
+  "h3_unknown_peer": 0.045
+ }
+}

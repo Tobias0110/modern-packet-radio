@@ -1,0 +1,12 @@
+Superseded (task 0088): the exchange time counted the header twice (36.75 ms per exchange); corrected figures: analysis/results/accounting_fix_0088/report_A.md
+pmft measurement: virtual
+result            done (transfer complete and verified)
+file              1000000 bytes
+time              579.7 s (wall clock 0.9 s)
+goodput           13.80 kbit/s
+link rate (PHY)   119.86 kbit/s  -> goodput = 11.5 % of it
+single-frame ceiling 14.06 kbit/s (256 B per 146 ms burst incl. 90 ms exchange overhead)  -> goodput = 98.2 % of it
+frames sent       3907 (repeated blocks 0, 0.0 %), rounds 75
+channel busy      99.9 % of the time (data and report frames; the rest is round gaps and timeouts)
+mode / rate       index 9 / symbol-rate index 0
+block size        256 bytes

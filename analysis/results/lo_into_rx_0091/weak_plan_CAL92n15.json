@@ -1,0 +1,60 @@
+{
+ "task": "0091 L.2",
+ "cabling": "Lime TX (minimum gain unless --lime-gain) -> 40 dB pads -> J1; J2 -> 20 dB / 1 W pads -> FSU (50 ohm input; task 0092 H.1 + H.3 cabling, owner 2026-12-13); HAT RX (1, 15), RX LO = TX LO = 430.000 MHz, Lime LO 430.000 MHz never moved",
+ "freq_mhz": 430.0,
+ "rx_gain": [
+  1,
+  15
+ ],
+ "rx_lo_offset_hz": 0,
+ "lime_lo_mhz": 430.0,
+ "lime_gain": 15.0,
+ "lime_min_gain_assumed": 0.0,
+ "pads_db": 40.0,
+ "bursts_per_level": 20,
+ "rounds": 1,
+ "reps": 4,
+ "states": [
+  {
+   "state": "A",
+   "kind": "floor",
+   "what": "chip TX bits 0, VBAT3 off",
+   "pred_j2_dbm": null,
+   "file": null
+  }
+ ],
+ "modes": {
+  "qam64": {
+   "cycle_s": 0.709,
+   "bursts_per_cycle": 8,
+   "levels_dbfs": [
+    -20.0,
+    -26.0
+   ],
+   "levels_rel_db": [
+    0.0,
+    -6.0
+   ],
+   "peak_fs": 0.18,
+   "pred_j1_peak_dbm": -91.68,
+   "windows_per_state": 1,
+   "sent_per_level_per_window": 55.85,
+   "expected_snr_db": [
+    33.7,
+    27.7
+   ],
+   "time_min": 0.5
+  }
+ },
+ "limits": {
+  "j1_limit_dbm": -30.0,
+  "tool_cap_j1_dbm": -60.0,
+  "peak_allow_db": 3.0,
+  "j2_target_dbm": 9.5,
+  "clip_fs": 0.98,
+  "temp_stop_mc": 75000,
+  "ref_j1_dbm_at_minus12_dbfs": -101.68,
+  "lime_gain_db_per_unit": 1.0
+ },
+ "time_estimate_min": 1.0
+}

@@ -1,0 +1,1976 @@
+{
+ "step": "board",
+ "start": "2026-12-06T17:49:13.281094+00:00",
+ "cabling": "lime-pads-j1",
+ "cal": "/home/tobias/modern-packet-radio/analysis/results/hat_bringup_0084/group3/cal.json",
+ "commit": "a77037c",
+ "offset_hz": 10000.0,
+ "rms_dbfs": -12.0,
+ "steps": [
+  {
+   "setup": 0,
+   "log": "#info cpu_pin 2 (wanted 2)\n#info sched pid 11751's current scheduling policy: SCHED_FIFO pid 11751's current scheduling priority: 80  (wanted SCHED_FIFO 80)\n#info cmdline_isolcpus 2-3\n#info cmdline_irqaffinity 0-1\n#info cpu_isolated 2-3\n#info rt_runtime_us 950000 per 1000000\n#info board Raspberry Pi 4 Model B Rev 1.1\n#info vcgencmd_throttled_start 0x0\n#info vcgencmd_temp_start temp=37.4'C\n#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1\nerror=1 error_msg=\"Command not registered\"\n#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)\n#info date_start 2026-12-06T18:49:13+01:00 step setup freq  label  mode plain n 500\n#info governor performance  temp_start_mC 36511  load 0.09 0.12 0.05\n#info vcgencmd_throttled_start 0x0\n#info vcgencmd_temp_start temp=36.5'C\n#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1\nerror=1 error_msg=\"Command not registered\"\nPlacement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.\n#ctl reset -> rc 0: {\"cmd\": \"reset\", \"dry_run\": false, \"ok\": true}\n#ctl init-rx-b2 -> rc 0: {\"cmd\": \"init-rx-b2\", \"dry_run\": false, \"ok\": true, \"writes\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 1}, {\"addr\": 8, \"name\": \"TXFE1\", \"value\": 0}, {\"addr\": 18, \"name\": \"IISM\", \"value\": 34}, {\"addr\": 19, \"name\": \"DIG_BRIDGE\", \"value\": 44}, {\"addr\": 12, \"name\": \"RXFE1\", \"value\": 62}, {\"addr\": 0, \"name\": \"MODE\", \"value\": 3}]}\nPASS  init: init-rx-b2 (TX off)\n#ctl read RXFE1 -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 12, \"name\": \"RXFE1\", \"value\": 62, \"fields\": {\"rx_lna_gain\": 1, \"rx_pga_gain\": 15, \"rx_zin_200\": 0}}]}\nINFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 15, 'rx_zin_200': 0}\n#ctl read RXFE2 -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 13, \"name\": \"RXFE2\", \"value\": 253, \"fields\": {\"rx_adc_bw\": 7, \"rx_adc_trim\": 7, \"rx_pga_bw\": 1}}]}\nINFO  rx_filters: RXFE2: {'rx_adc_bw': 7, 'rx_adc_trim': 7, 'rx_pga_bw': 1}\n#ctl read MODE -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 3, \"fields\": {\"driver_enable\": 0, \"tx_enable\": 0, \"rx_enable\": 1, \"ref_enable\": 1}}]}\nPASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0\nSUMMARY group3_setup: OK (2 pass, 0 fail) -> /home/klaus/work/hat0084_group3_setup_summary.json\n"
+  }
+ ],
+ "tones": [
+  {
+   "freq_mhz": 430.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9260.55908203125,
+    "tone_dbfs": -64.26781105942544,
+    "image_dbfs": -113.68466322011773,
+    "image_db": 49.41685216069229,
+    "level_plus_dbfs": -64.26781105942544,
+    "level_minus_dbfs": -107.24227913192263,
+    "floor_dbfs_hz": -135.51125304802872,
+    "spurs": [
+     [
+      -739,
+      -77.0
+     ],
+     [
+      -10739,
+      -107.2
+     ],
+     [
+      -229,
+      -109.0
+     ],
+     [
+      15408,
+      -109.1
+     ],
+     [
+      15543,
+      -110.0
+     ]
+    ],
+    "dc_dbfs": -54.517877151088214,
+    "peak_abs_fs": 0.0025930404663085938,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 437.7,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9258.270263671875,
+    "tone_dbfs": -83.51711750193702,
+    "image_dbfs": -113.26190114131363,
+    "image_db": 29.744783639376607,
+    "level_plus_dbfs": -83.51711750193702,
+    "level_minus_dbfs": -110.56720071519413,
+    "floor_dbfs_hz": -135.60005027094766,
+    "spurs": [
+     [
+      -744,
+      -96.3
+     ],
+     [
+      -2151,
+      -109.5
+     ],
+     [
+      -19865,
+      -109.8
+     ],
+     [
+      -20663,
+      -109.7
+     ],
+     [
+      5699,
+      -109.9
+     ]
+    ],
+    "dc_dbfs": -54.45959202757321,
+    "peak_abs_fs": 0.001926422119140625,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 424.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9262.847900390625,
+    "tone_dbfs": -88.25260007142325,
+    "image_dbfs": -114.19906590730328,
+    "image_db": 25.946465835880034,
+    "level_plus_dbfs": -88.25260007142325,
+    "level_minus_dbfs": -110.8239521297864,
+    "floor_dbfs_hz": -136.49687751024638,
+    "spurs": [
+     [
+      -737,
+      -100.2
+     ],
+     [
+      -17642,
+      -109.2
+     ],
+     [
+      17574,
+      -109.2
+     ],
+     [
+      -17125,
+      -109.0
+     ],
+     [
+      10453,
+      -109.9
+     ]
+    ],
+    "dc_dbfs": -54.73368708974193,
+    "peak_abs_fs": 0.0019245147705078125,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 424.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9276.580810546875,
+    "tone_dbfs": -83.8656971863412,
+    "image_dbfs": -111.72910113072757,
+    "image_db": 27.863403944386377,
+    "level_plus_dbfs": -83.8656971863412,
+    "level_minus_dbfs": -110.01060498621047,
+    "floor_dbfs_hz": -136.44987585994738,
+    "spurs": [
+     [
+      -723,
+      -97.0
+     ],
+     [
+      -17306,
+      -109.2
+     ],
+     [
+      204,
+      -108.8
+     ],
+     [
+      10020,
+      -110.7
+     ],
+     [
+      330,
+      -109.1
+     ]
+    ],
+    "dc_dbfs": -54.687132402231896,
+    "peak_abs_fs": 0.0019502639770507812,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 425.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9290.313720703125,
+    "tone_dbfs": -79.19492708414454,
+    "image_dbfs": -113.10379089886878,
+    "image_db": 33.90886381472424,
+    "level_plus_dbfs": -79.19492708414454,
+    "level_minus_dbfs": -103.32420349074704,
+    "floor_dbfs_hz": -136.3479219823097,
+    "spurs": [
+     [
+      -710,
+      -92.2
+     ],
+     [
+      -8725,
+      -103.3
+     ],
+     [
+      43810,
+      -110.2
+     ],
+     [
+      17672,
+      -110.4
+     ],
+     [
+      17210,
+      -109.7
+     ]
+    ],
+    "dc_dbfs": -54.61366231467662,
+    "peak_abs_fs": 0.0020074844360351562,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 425.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9265.13671875,
+    "tone_dbfs": -73.62102749228833,
+    "image_dbfs": -115.09931580025142,
+    "image_db": 41.47828830796308,
+    "level_plus_dbfs": -73.62102749228833,
+    "level_minus_dbfs": -111.46359666177345,
+    "floor_dbfs_hz": -136.1794907096084,
+    "spurs": [
+     [
+      -735,
+      -86.7
+     ],
+     [
+      17496,
+      -110.6
+     ],
+     [
+      -3948,
+      -109.6
+     ],
+     [
+      12177,
+      -110.1
+     ],
+     [
+      -206,
+      -112.2
+     ]
+    ],
+    "dc_dbfs": -54.62213215454297,
+    "peak_abs_fs": 0.0021381378173828125,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 426.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9278.86962890625,
+    "tone_dbfs": -67.89930094379892,
+    "image_dbfs": -115.01745463675414,
+    "image_db": 47.11815369295522,
+    "level_plus_dbfs": -67.89930094379892,
+    "level_minus_dbfs": -110.30283381483682,
+    "floor_dbfs_hz": -135.77825667416357,
+    "spurs": [
+     [
+      -721,
+      -80.7
+     ],
+     [
+      -1836,
+      -108.3
+     ],
+     [
+      18842,
+      -109.8
+     ],
+     [
+      -10721,
+      -110.3
+     ],
+     [
+      6935,
+      -109.8
+     ]
+    ],
+    "dc_dbfs": -54.58981731232045,
+    "peak_abs_fs": 0.0023641586303710938,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 426.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9288.02490234375,
+    "tone_dbfs": -64.40708677094034,
+    "image_dbfs": -118.33495428929618,
+    "image_db": 53.92786751835584,
+    "level_plus_dbfs": -64.40708677094034,
+    "level_minus_dbfs": -106.4886380324414,
+    "floor_dbfs_hz": -135.31576424606885,
+    "spurs": [
+     [
+      -712,
+      -77.4
+     ],
+     [
+      -10712,
+      -106.5
+     ],
+     [
+      -13108,
+      -108.0
+     ],
+     [
+      -10014,
+      -108.5
+     ],
+     [
+      5040,
+      -108.5
+     ]
+    ],
+    "dc_dbfs": -54.59539811680357,
+    "peak_abs_fs": 0.0026254653930664062,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 427.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9265.13671875,
+    "tone_dbfs": -64.31622042124363,
+    "image_dbfs": -112.15505956650236,
+    "image_db": 47.83883914525873,
+    "level_plus_dbfs": -64.31622042124363,
+    "level_minus_dbfs": -103.76840798300029,
+    "floor_dbfs_hz": -135.50762835064066,
+    "spurs": [
+     [
+      -735,
+      -77.2
+     ],
+     [
+      -10735,
+      -103.8
+     ],
+     [
+      -4468,
+      -109.3
+     ],
+     [
+      -4404,
+      -108.5
+     ],
+     [
+      -25710,
+      -109.6
+     ]
+    ],
+    "dc_dbfs": -54.62251039528972,
+    "peak_abs_fs": 0.0026988983154296875,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 427.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9278.86962890625,
+    "tone_dbfs": -64.6010842532648,
+    "image_dbfs": -119.08527104636295,
+    "image_db": 54.48418679309815,
+    "level_plus_dbfs": -64.6010842532648,
+    "level_minus_dbfs": -108.36118096223635,
+    "floor_dbfs_hz": -135.53183211168118,
+    "spurs": [
+     [
+      -721,
+      -77.4
+     ],
+     [
+      -10721,
+      -108.4
+     ],
+     [
+      -3367,
+      -109.4
+     ],
+     [
+      -4900,
+      -109.2
+     ],
+     [
+      -13827,
+      -110.3
+     ]
+    ],
+    "dc_dbfs": -54.62862329610321,
+    "peak_abs_fs": 0.0025806427001953125,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 428.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9288.02490234375,
+    "tone_dbfs": -64.77565716831748,
+    "image_dbfs": -114.87946984255265,
+    "image_db": 50.10381267423517,
+    "level_plus_dbfs": -64.77565716831748,
+    "level_minus_dbfs": -104.2249777517726,
+    "floor_dbfs_hz": -135.65578786648052,
+    "spurs": [
+     [
+      -712,
+      -77.8
+     ],
+     [
+      -10712,
+      -104.2
+     ],
+     [
+      1293,
+      -108.7
+     ],
+     [
+      15852,
+      -109.1
+     ],
+     [
+      7368,
+      -108.6
+     ]
+    ],
+    "dc_dbfs": -54.546674504120446,
+    "peak_abs_fs": 0.00258636474609375,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 428.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9265.13671875,
+    "tone_dbfs": -64.87298764574265,
+    "image_dbfs": -116.91040072481444,
+    "image_db": 52.03741307907178,
+    "level_plus_dbfs": -64.87298764574265,
+    "level_minus_dbfs": -104.84250130168327,
+    "floor_dbfs_hz": -135.62362458100327,
+    "spurs": [
+     [
+      -735,
+      -77.8
+     ],
+     [
+      -10735,
+      -104.8
+     ],
+     [
+      3040,
+      -109.6
+     ],
+     [
+      7640,
+      -110.2
+     ],
+     [
+      -8583,
+      -109.6
+     ]
+    ],
+    "dc_dbfs": -54.55784644577044,
+    "peak_abs_fs": 0.0025568008422851562,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 429.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9276.580810546875,
+    "tone_dbfs": -64.79625039147166,
+    "image_dbfs": -113.03451365895184,
+    "image_db": 48.23826326748018,
+    "level_plus_dbfs": -64.79625039147166,
+    "level_minus_dbfs": -107.54112750400255,
+    "floor_dbfs_hz": -135.67707627499573,
+    "spurs": [
+     [
+      -726,
+      -77.7
+     ],
+     [
+      -10723,
+      -107.5
+     ],
+     [
+      6184,
+      -108.0
+     ],
+     [
+      -20146,
+      -109.4
+     ],
+     [
+      -506,
+      -108.8
+     ]
+    ],
+    "dc_dbfs": -54.52177335413367,
+    "peak_abs_fs": 0.0025806427001953125,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 429.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9290.313720703125,
+    "tone_dbfs": -64.57860971044809,
+    "image_dbfs": -110.92420971609279,
+    "image_db": 46.3456000056447,
+    "level_plus_dbfs": -64.57860971044809,
+    "level_minus_dbfs": -105.07622815003906,
+    "floor_dbfs_hz": -135.62163324341407,
+    "spurs": [
+     [
+      -710,
+      -77.5
+     ],
+     [
+      -10709,
+      -105.1
+     ],
+     [
+      -8929,
+      -109.0
+     ],
+     [
+      -20501,
+      -110.0
+     ],
+     [
+      -4154,
+      -109.4
+     ]
+    ],
+    "dc_dbfs": -54.52711568355706,
+    "peak_abs_fs": 0.0026121139526367188,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 430.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9274.2919921875,
+    "tone_dbfs": -64.05058267373596,
+    "image_dbfs": -119.99050433612697,
+    "image_db": 55.939921662391015,
+    "level_plus_dbfs": -64.05058267373596,
+    "level_minus_dbfs": -104.40300576216407,
+    "floor_dbfs_hz": -135.5320517361178,
+    "spurs": [
+     [
+      -726,
+      -77.0
+     ],
+     [
+      -10725,
+      -104.4
+     ],
+     [
+      27404,
+      -104.4
+     ],
+     [
+      -3600,
+      -107.0
+     ],
+     [
+      9988,
+      -107.9
+     ]
+    ],
+    "dc_dbfs": -54.467953956126195,
+    "peak_abs_fs": 0.002666473388671875,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 431.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9288.02490234375,
+    "tone_dbfs": -63.85613649506765,
+    "image_dbfs": -116.65514519999081,
+    "image_db": 52.79900870492316,
+    "level_plus_dbfs": -63.85613649506765,
+    "level_minus_dbfs": -105.47104178820545,
+    "floor_dbfs_hz": -135.31094336684134,
+    "spurs": [
+     [
+      -712,
+      -76.8
+     ],
+     [
+      -10712,
+      -105.5
+     ],
+     [
+      238,
+      -108.7
+     ],
+     [
+      -1028,
+      -109.3
+     ],
+     [
+      39265,
+      -110.5
+     ]
+    ],
+    "dc_dbfs": -54.48337415157036,
+    "peak_abs_fs": 0.0026845932006835938,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 431.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9260.55908203125,
+    "tone_dbfs": -64.0605535906401,
+    "image_dbfs": -113.56437300660008,
+    "image_db": 49.50381941595998,
+    "level_plus_dbfs": -64.0605535906401,
+    "level_minus_dbfs": -100.01750771657555,
+    "floor_dbfs_hz": -135.1347432315118,
+    "spurs": [
+     [
+      -739,
+      -76.9
+     ],
+     [
+      -12893,
+      -100.0
+     ],
+     [
+      -10739,
+      -105.1
+     ],
+     [
+      8908,
+      -107.3
+     ],
+     [
+      1637,
+      -107.2
+     ]
+    ],
+    "dc_dbfs": -54.44908186717144,
+    "peak_abs_fs": 0.002689361572265625,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 432.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9274.2919921875,
+    "tone_dbfs": -64.4941395563735,
+    "image_dbfs": -112.96947395118434,
+    "image_db": 48.475334394810844,
+    "level_plus_dbfs": -64.4941395563735,
+    "level_minus_dbfs": -104.73575867627738,
+    "floor_dbfs_hz": -135.6105278985201,
+    "spurs": [
+     [
+      -726,
+      -77.4
+     ],
+     [
+      -1035,
+      -84.0
+     ],
+     [
+      -675,
+      -94.3
+     ],
+     [
+      -616,
+      -96.0
+     ],
+     [
+      -735,
+      -86.0
+     ]
+    ],
+    "dc_dbfs": -54.51060755392392,
+    "peak_abs_fs": 0.0027980804443359375,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 432.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9290.313720703125,
+    "tone_dbfs": -65.15483148786419,
+    "image_dbfs": -111.51250320418627,
+    "image_db": 46.35767171632209,
+    "level_plus_dbfs": -65.15483148786419,
+    "level_minus_dbfs": -106.07621524965168,
+    "floor_dbfs_hz": -135.62556612588713,
+    "spurs": [
+     [
+      -710,
+      -77.9
+     ],
+     [
+      10824,
+      -104.3
+     ],
+     [
+      -10709,
+      -106.1
+     ],
+     [
+      7704,
+      -106.6
+     ],
+     [
+      11423,
+      -107.9
+     ]
+    ],
+    "dc_dbfs": -54.53431051588518,
+    "peak_abs_fs": 0.0025119781494140625,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 433.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9262.847900390625,
+    "tone_dbfs": -65.62134822877947,
+    "image_dbfs": -112.58979443825035,
+    "image_db": 46.96844620947088,
+    "level_plus_dbfs": -65.62134822877947,
+    "level_minus_dbfs": -105.81975093848669,
+    "floor_dbfs_hz": -135.88565374472822,
+    "spurs": [
+     [
+      -737,
+      -78.3
+     ],
+     [
+      -10737,
+      -105.8
+     ],
+     [
+      -17944,
+      -109.8
+     ],
+     [
+      -842,
+      -109.5
+     ],
+     [
+      -41334,
+      -111.2
+     ]
+    ],
+    "dc_dbfs": -54.47225855186602,
+    "peak_abs_fs": 0.002529144287109375,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 433.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9276.580810546875,
+    "tone_dbfs": -65.91826281119604,
+    "image_dbfs": -113.47336173603617,
+    "image_db": 47.555098924840124,
+    "level_plus_dbfs": -65.91826281119604,
+    "level_minus_dbfs": -106.19947945908169,
+    "floor_dbfs_hz": -135.878241207703,
+    "spurs": [
+     [
+      -723,
+      -78.9
+     ],
+     [
+      -10723,
+      -106.2
+     ],
+     [
+      -29475,
+      -108.2
+     ],
+     [
+      694,
+      -109.4
+     ],
+     [
+      -984,
+      -110.1
+     ]
+    ],
+    "dc_dbfs": -54.47005662680736,
+    "peak_abs_fs": 0.002460479736328125,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 434.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9283.447265625,
+    "tone_dbfs": -66.60962335262367,
+    "image_dbfs": -114.4829255653009,
+    "image_db": 47.87330221267723,
+    "level_plus_dbfs": -66.60962335262367,
+    "level_minus_dbfs": -107.24361714567392,
+    "floor_dbfs_hz": -135.8754339214798,
+    "spurs": [
+     [
+      -716,
+      -79.5
+     ],
+     [
+      -10716,
+      -107.2
+     ],
+     [
+      -17615,
+      -109.7
+     ],
+     [
+      -520,
+      -109.0
+     ],
+     [
+      -20423,
+      -109.3
+     ]
+    ],
+    "dc_dbfs": -54.43005114183496,
+    "peak_abs_fs": 0.0024662017822265625,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 434.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9260.55908203125,
+    "tone_dbfs": -67.74560749709936,
+    "image_dbfs": -116.85263031398121,
+    "image_db": 49.10702281688185,
+    "level_plus_dbfs": -67.74560749709936,
+    "level_minus_dbfs": -107.59044398613992,
+    "floor_dbfs_hz": -135.94756242060237,
+    "spurs": [
+     [
+      -739,
+      -80.6
+     ],
+     [
+      -10739,
+      -107.6
+     ],
+     [
+      -5793,
+      -108.7
+     ],
+     [
+      -10091,
+      -107.7
+     ],
+     [
+      17908,
+      -109.9
+     ]
+    ],
+    "dc_dbfs": -54.43331404669814,
+    "peak_abs_fs": 0.0023670196533203125,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 435.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9274.2919921875,
+    "tone_dbfs": -69.54721858452042,
+    "image_dbfs": -116.1536710571758,
+    "image_db": 46.60645247265538,
+    "level_plus_dbfs": -69.54721858452042,
+    "level_minus_dbfs": -108.72139256599652,
+    "floor_dbfs_hz": -135.9483120707152,
+    "spurs": [
+     [
+      -726,
+      -82.5
+     ],
+     [
+      -10725,
+      -108.7
+     ],
+     [
+      12783,
+      -109.9
+     ],
+     [
+      -19217,
+      -110.7
+     ],
+     [
+      -9856,
+      -110.4
+     ]
+    ],
+    "dc_dbfs": -54.40548330058829,
+    "peak_abs_fs": 0.002269744873046875,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 435.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9283.447265625,
+    "tone_dbfs": -71.8824671210611,
+    "image_dbfs": -113.82877891694031,
+    "image_db": 41.94631179587921,
+    "level_plus_dbfs": -71.8824671210611,
+    "level_minus_dbfs": -109.37885581506755,
+    "floor_dbfs_hz": -135.61545348069674,
+    "spurs": [
+     [
+      -716,
+      -84.6
+     ],
+     [
+      10268,
+      -109.2
+     ],
+     [
+      -10716,
+      -109.4
+     ],
+     [
+      9018,
+      -110.8
+     ],
+     [
+      -410,
+      -108.4
+     ]
+    ],
+    "dc_dbfs": -54.32708066149573,
+    "peak_abs_fs": 0.0022430419921875,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 436.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9260.55908203125,
+    "tone_dbfs": -75.4605026542607,
+    "image_dbfs": -115.29820406255803,
+    "image_db": 39.837701408297335,
+    "level_plus_dbfs": -75.4605026542607,
+    "level_minus_dbfs": -109.76604614183842,
+    "floor_dbfs_hz": -135.32067106954332,
+    "spurs": [
+     [
+      -739,
+      -88.2
+     ],
+     [
+      -19775,
+      -108.6
+     ],
+     [
+      604,
+      -110.2
+     ],
+     [
+      -7006,
+      -109.8
+     ],
+     [
+      1920,
+      -109.4
+     ]
+    ],
+    "dc_dbfs": -54.136020458290375,
+    "peak_abs_fs": 0.0021734237670898438,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 436.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9269.71435546875,
+    "tone_dbfs": -81.4103374898736,
+    "image_dbfs": -115.87565863023534,
+    "image_db": 34.46532114036174,
+    "level_plus_dbfs": -81.4103374898736,
+    "level_minus_dbfs": -111.79086014878612,
+    "floor_dbfs_hz": -135.2191687081917,
+    "spurs": [
+     [
+      -730,
+      -94.4
+     ],
+     [
+      -2703,
+      -108.4
+     ],
+     [
+      -14012,
+      -108.7
+     ],
+     [
+      -19894,
+      -109.2
+     ],
+     [
+      1760,
+      -108.6
+     ]
+    ],
+    "dc_dbfs": -54.24307547042146,
+    "peak_abs_fs": 0.0020360946655273438,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 437.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9283.447265625,
+    "tone_dbfs": -78.45481268262495,
+    "image_dbfs": -118.62162370302909,
+    "image_db": 40.16681102040414,
+    "level_plus_dbfs": -78.45481268262495,
+    "level_minus_dbfs": -108.1433981957195,
+    "floor_dbfs_hz": -135.56141708655983,
+    "spurs": [
+     [
+      -716,
+      -91.6
+     ],
+     [
+      -10279,
+      -108.1
+     ],
+     [
+      7965,
+      -109.7
+     ],
+     [
+      15532,
+      -109.9
+     ],
+     [
+      20199,
+      -111.3
+     ]
+    ],
+    "dc_dbfs": -54.31220720088498,
+    "peak_abs_fs": 0.0020418167114257812,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 437.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9260.55908203125,
+    "tone_dbfs": -82.72336245684255,
+    "image_dbfs": -114.1514940483291,
+    "image_db": 31.428131591486547,
+    "level_plus_dbfs": -82.72336245684255,
+    "level_minus_dbfs": -110.52842998059909,
+    "floor_dbfs_hz": -135.7087314822923,
+    "spurs": [
+     [
+      -739,
+      -95.1
+     ],
+     [
+      -19670,
+      -108.9
+     ],
+     [
+      -5493,
+      -110.9
+     ],
+     [
+      -19238,
+      -111.1
+     ],
+     [
+      -959,
+      -110.9
+     ]
+    ],
+    "dc_dbfs": -54.3601830567314,
+    "peak_abs_fs": 0.0020208358764648438,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 438.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9269.71435546875,
+    "tone_dbfs": -85.18062326607617,
+    "image_dbfs": -117.77007174469558,
+    "image_db": 32.58944847861942,
+    "level_plus_dbfs": -85.18062326607617,
+    "level_minus_dbfs": -109.92044843595406,
+    "floor_dbfs_hz": -135.775010774233,
+    "spurs": [
+     [
+      -730,
+      -97.6
+     ],
+     [
+      20016,
+      -109.3
+     ],
+     [
+      -350,
+      -109.0
+     ],
+     [
+      1730,
+      -109.7
+     ],
+     [
+      19899,
+      -108.7
+     ]
+    ],
+    "dc_dbfs": -54.35156068014073,
+    "peak_abs_fs": 0.0019941329956054688,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 438.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9283.447265625,
+    "tone_dbfs": -89.37780032799648,
+    "image_dbfs": -118.18627764071914,
+    "image_db": 28.80847731272266,
+    "level_plus_dbfs": -89.37780032799648,
+    "level_minus_dbfs": -109.71586784412827,
+    "floor_dbfs_hz": -135.93917154377215,
+    "spurs": [
+     [
+      -716,
+      -103.5
+     ],
+     [
+      12570,
+      -108.5
+     ],
+     [
+      -7507,
+      -109.7
+     ],
+     [
+      -7617,
+      -110.0
+     ],
+     [
+      19302,
+      -107.8
+     ]
+    ],
+    "dc_dbfs": -54.436830488502615,
+    "peak_abs_fs": 0.0019474029541015625,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 439.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9255.9814453125,
+    "tone_dbfs": -92.99893412863796,
+    "image_dbfs": -111.98325800981472,
+    "image_db": 18.984323881176763,
+    "level_plus_dbfs": -92.99893412863796,
+    "level_minus_dbfs": -110.93122686678362,
+    "floor_dbfs_hz": -136.09246198932797,
+    "spurs": [
+     [
+      -744,
+      -105.6
+     ],
+     [
+      19292,
+      -107.5
+     ],
+     [
+      -1545,
+      -108.9
+     ],
+     [
+      -19409,
+      -108.6
+     ],
+     [
+      -1888,
+      -110.2
+     ]
+    ],
+    "dc_dbfs": -54.40304671420126,
+    "peak_abs_fs": 0.0019388198852539062,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 439.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9269.71435546875,
+    "tone_dbfs": -95.5644207964756,
+    "image_dbfs": -116.50610951696272,
+    "image_db": 20.94168872048712,
+    "level_plus_dbfs": -95.5644207964756,
+    "level_minus_dbfs": -112.40910057653119,
+    "floor_dbfs_hz": -136.17475926269572,
+    "spurs": [
+     [
+      -730,
+      -105.5
+     ],
+     [
+      -19258,
+      -107.9
+     ],
+     [
+      19258,
+      -109.1
+     ],
+     [
+      -14211,
+      -109.5
+     ],
+     [
+      7496,
+      -109.4
+     ]
+    ],
+    "dc_dbfs": -54.4493041547572,
+    "peak_abs_fs": 0.0019283294677734375,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 440.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9283.447265625,
+    "tone_dbfs": -99.12400505010872,
+    "image_dbfs": -117.98897605883064,
+    "image_db": 18.864971008721923,
+    "level_plus_dbfs": -99.12400505010872,
+    "level_minus_dbfs": -110.73602480557898,
+    "floor_dbfs_hz": -136.3372202133528,
+    "spurs": [
+     [
+      -716,
+      -94.6
+     ],
+     [
+      -5216,
+      -109.3
+     ],
+     [
+      -19212,
+      -108.9
+     ],
+     [
+      -5118,
+      -110.0
+     ],
+     [
+      -19613,
+      -110.5
+     ]
+    ],
+    "dc_dbfs": -54.46089978355048,
+    "peak_abs_fs": 0.0019159317016601562,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 440.5,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9255.9814453125,
+    "tone_dbfs": -101.46912521238147,
+    "image_dbfs": -114.26166843477657,
+    "image_db": 12.792543222395096,
+    "level_plus_dbfs": -101.46912521238147,
+    "level_minus_dbfs": -110.10993138282751,
+    "floor_dbfs_hz": -136.3125929305788,
+    "spurs": [
+     [
+      -600,
+      -109.6
+     ],
+     [
+      -9483,
+      -110.1
+     ],
+     [
+      -19656,
+      -109.6
+     ],
+     [
+      19581,
+      -109.4
+     ],
+     [
+      2513,
+      -110.4
+     ]
+    ],
+    "dc_dbfs": -54.439288733597415,
+    "peak_abs_fs": 0.001926422119140625,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  },
+  {
+   "freq_mhz": 441.0,
+   "rc": 0,
+   "metrics": {
+    "phase": 1,
+    "tone_hz": 9269.71435546875,
+    "tone_dbfs": -101.08742632908259,
+    "image_dbfs": -117.62866462632115,
+    "image_db": 16.541238297238564,
+    "level_plus_dbfs": -101.08742632908259,
+    "level_minus_dbfs": -112.70301425292712,
+    "floor_dbfs_hz": -136.38371375907244,
+    "spurs": [
+     [
+      -18782,
+      -110.8
+     ],
+     [
+      4360,
+      -109.0
+     ],
+     [
+      1080,
+      -111.0
+     ],
+     [
+      -1298,
+      -111.2
+     ],
+     [
+      19125,
+      -111.2
+     ]
+    ],
+    "dc_dbfs": -54.454921763219694,
+    "peak_abs_fs": 0.0019235610961914062,
+    "frames": 150000,
+    "frames_analysed": 148976,
+    "rate": 150000,
+    "flags": 1
+   },
+   "placement": "Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.",
+   "fails": []
+  }
+ ],
+ "x1_response": [
+  {
+   "freq_hz": 430000000,
+   "chip_dbfs": -64.26781105942544,
+   "fsu_dbm": -101.678543,
+   "gain_db": 37.410731940574564,
+   "floor_dbfs_hz": -135.51125304802872,
+   "rel_db": 0.0
+  },
+  {
+   "freq_hz": 437700000,
+   "chip_dbfs": -83.51711750193702,
+   "fsu_dbm": -101.5022735,
+   "gain_db": 17.98515599806298,
+   "floor_dbfs_hz": -135.60005027094766,
+   "rel_db": -19.425575942511585
+  },
+  {
+   "freq_hz": 424000000,
+   "chip_dbfs": -88.25260007142325,
+   "fsu_dbm": -101.6081695,
+   "gain_db": 13.355569428576757,
+   "floor_dbfs_hz": -136.49687751024638,
+   "rel_db": -24.055162511997807
+  },
+  {
+   "freq_hz": 424500000,
+   "chip_dbfs": -83.8656971863412,
+   "fsu_dbm": -101.4491195,
+   "gain_db": 17.5834223136588,
+   "floor_dbfs_hz": -136.44987585994738,
+   "rel_db": -19.827309626915763
+  },
+  {
+   "freq_hz": 425000000,
+   "chip_dbfs": -79.19492708414454,
+   "fsu_dbm": -101.3417434,
+   "gain_db": 22.14681631585546,
+   "floor_dbfs_hz": -136.3479219823097,
+   "rel_db": -15.263915624719104
+  },
+  {
+   "freq_hz": 425500000,
+   "chip_dbfs": -73.62102749228833,
+   "fsu_dbm": -101.7295761,
+   "gain_db": 28.10854860771167,
+   "floor_dbfs_hz": -136.1794907096084,
+   "rel_db": -9.302183332862896
+  },
+  {
+   "freq_hz": 426000000,
+   "chip_dbfs": -67.89930094379892,
+   "fsu_dbm": -101.5829696,
+   "gain_db": 33.68366865620108,
+   "floor_dbfs_hz": -135.77825667416357,
+   "rel_db": -3.727063284373486
+  },
+  {
+   "freq_hz": 426500000,
+   "chip_dbfs": -64.40708677094034,
+   "fsu_dbm": -101.870018,
+   "gain_db": 37.46293122905966,
+   "floor_dbfs_hz": -135.31576424606885,
+   "rel_db": 0.052199288485098805
+  },
+  {
+   "freq_hz": 427000000,
+   "chip_dbfs": -64.31622042124363,
+   "fsu_dbm": -101.6074676,
+   "gain_db": 37.29124717875638,
+   "floor_dbfs_hz": -135.50762835064066,
+   "rel_db": -0.11948476181818535
+  },
+  {
+   "freq_hz": 427500000,
+   "chip_dbfs": -64.6010842532648,
+   "fsu_dbm": -101.5008926,
+   "gain_db": 36.8998083467352,
+   "floor_dbfs_hz": -135.53183211168118,
+   "rel_db": -0.5109235938393653
+  },
+  {
+   "freq_hz": 428000000,
+   "chip_dbfs": -64.77565716831748,
+   "fsu_dbm": -101.3696517,
+   "gain_db": 36.593994531682526,
+   "floor_dbfs_hz": -135.65578786648052,
+   "rel_db": -0.8167374088920383
+  },
+  {
+   "freq_hz": 428500000,
+   "chip_dbfs": -64.87298764574265,
+   "fsu_dbm": -101.4326248,
+   "gain_db": 36.559637154257345,
+   "floor_dbfs_hz": -135.62362458100327,
+   "rel_db": -0.8510947863172191
+  },
+  {
+   "freq_hz": 429000000,
+   "chip_dbfs": -64.79625039147166,
+   "fsu_dbm": -101.6735992,
+   "gain_db": 36.87734880852834,
+   "floor_dbfs_hz": -135.67707627499573,
+   "rel_db": -0.5333831320462252
+  },
+  {
+   "freq_hz": 429500000,
+   "chip_dbfs": -64.57860971044809,
+   "fsu_dbm": -101.7174987,
+   "gain_db": 37.1388889895519,
+   "floor_dbfs_hz": -135.62163324341407,
+   "rel_db": -0.27184295102266276
+  },
+  {
+   "freq_hz": 430500000,
+   "chip_dbfs": -64.05058267373596,
+   "fsu_dbm": -101.479454,
+   "gain_db": 37.428871326264044,
+   "floor_dbfs_hz": -135.5320517361178,
+   "rel_db": 0.018139385689480036
+  },
+  {
+   "freq_hz": 431000000,
+   "chip_dbfs": -63.85613649506765,
+   "fsu_dbm": -101.2983474,
+   "gain_db": 37.442210904932345,
+   "floor_dbfs_hz": -135.31094336684134,
+   "rel_db": 0.03147896435778108
+  },
+  {
+   "freq_hz": 431500000,
+   "chip_dbfs": -64.0605535906401,
+   "fsu_dbm": -101.7182083,
+   "gain_db": 37.6576547093599,
+   "floor_dbfs_hz": -135.1347432315118,
+   "rel_db": 0.24692276878533903
+  },
+  {
+   "freq_hz": 432000000,
+   "chip_dbfs": -64.4941395563735,
+   "fsu_dbm": -101.576683,
+   "gain_db": 37.082543443626506,
+   "floor_dbfs_hz": -135.6105278985201,
+   "rel_db": -0.32818849694805863
+  },
+  {
+   "freq_hz": 432500000,
+   "chip_dbfs": -65.15483148786419,
+   "fsu_dbm": -101.6404724,
+   "gain_db": 36.48564091213581,
+   "floor_dbfs_hz": -135.62556612588713,
+   "rel_db": -0.9250910284387572
+  },
+  {
+   "freq_hz": 433000000,
+   "chip_dbfs": -65.62134822877947,
+   "fsu_dbm": -101.7780456,
+   "gain_db": 36.15669737122053,
+   "floor_dbfs_hz": -135.88565374472822,
+   "rel_db": -1.2540345693540331
+  },
+  {
+   "freq_hz": 433500000,
+   "chip_dbfs": -65.91826281119604,
+   "fsu_dbm": -101.4649658,
+   "gain_db": 35.54670298880396,
+   "floor_dbfs_hz": -135.878241207703,
+   "rel_db": -1.8640289517706066
+  },
+  {
+   "freq_hz": 434000000,
+   "chip_dbfs": -66.60962335262367,
+   "fsu_dbm": -101.8231887,
+   "gain_db": 35.21356534737633,
+   "floor_dbfs_hz": -135.8754339214798,
+   "rel_db": -2.197166593198233
+  },
+  {
+   "freq_hz": 434500000,
+   "chip_dbfs": -67.74560749709936,
+   "fsu_dbm": -101.678543,
+   "gain_db": 33.93293550290065,
+   "floor_dbfs_hz": -135.94756242060237,
+   "rel_db": -3.4777964376739163
+  },
+  {
+   "freq_hz": 435000000,
+   "chip_dbfs": -69.54721858452042,
+   "fsu_dbm": -101.5251541,
+   "gain_db": 31.977935515479572,
+   "floor_dbfs_hz": -135.9483120707152,
+   "rel_db": -5.432796425094992
+  },
+  {
+   "freq_hz": 435500000,
+   "chip_dbfs": -71.8824671210611,
+   "fsu_dbm": -101.9294586,
+   "gain_db": 30.046991478938907,
+   "floor_dbfs_hz": -135.61545348069674,
+   "rel_db": -7.363740461635658
+  },
+  {
+   "freq_hz": 436000000,
+   "chip_dbfs": -75.4605026542607,
+   "fsu_dbm": -101.6229019,
+   "gain_db": 26.16239924573931,
+   "floor_dbfs_hz": -135.32067106954332,
+   "rel_db": -11.248332694835256
+  },
+  {
+   "freq_hz": 436500000,
+   "chip_dbfs": -81.4103374898736,
+   "fsu_dbm": -101.6587829,
+   "gain_db": 20.248445410126408,
+   "floor_dbfs_hz": -135.2191687081917,
+   "rel_db": -17.162286530448156
+  },
+  {
+   "freq_hz": 437000000,
+   "chip_dbfs": -78.45481268262495,
+   "fsu_dbm": -102.0164413,
+   "gain_db": 23.56162861737505,
+   "floor_dbfs_hz": -135.56141708655983,
+   "rel_db": -13.849103323199515
+  },
+  {
+   "freq_hz": 437500000,
+   "chip_dbfs": -82.72336245684255,
+   "fsu_dbm": -101.786621,
+   "gain_db": 19.063258543157446,
+   "floor_dbfs_hz": -135.7087314822923,
+   "rel_db": -18.34747339741712
+  },
+  {
+   "freq_hz": 438000000,
+   "chip_dbfs": -85.18062326607617,
+   "fsu_dbm": -101.7594757,
+   "gain_db": 16.578852433923828,
+   "floor_dbfs_hz": -135.775010774233,
+   "rel_db": -20.831879506650736
+  },
+  {
+   "freq_hz": 438500000,
+   "chip_dbfs": -89.37780032799648,
+   "fsu_dbm": -101.7502136,
+   "gain_db": 12.372413272003513,
+   "floor_dbfs_hz": -135.93917154377215,
+   "rel_db": -25.03831866857105
+  },
+  {
+   "freq_hz": 439000000,
+   "chip_dbfs": -92.99893412863796,
+   "fsu_dbm": -101.666542,
+   "gain_db": 8.667607871362051,
+   "floor_dbfs_hz": -136.09246198932797,
+   "rel_db": -28.743124069212513
+  },
+  {
+   "freq_hz": 439500000,
+   "chip_dbfs": -95.5644207964756,
+   "fsu_dbm": -101.8303756,
+   "gain_db": 6.265954803524394,
+   "floor_dbfs_hz": -136.17475926269572,
+   "rel_db": -31.14477713705017
+  },
+  {
+   "freq_hz": 440000000,
+   "chip_dbfs": -99.12400505010872,
+   "fsu_dbm": -101.7238922,
+   "gain_db": 2.5998871498912735,
+   "floor_dbfs_hz": -136.3372202133528,
+   "rel_db": -34.81084479068329
+  },
+  {
+   "freq_hz": 440500000,
+   "chip_dbfs": -101.46912521238147,
+   "fsu_dbm": -101.3458175,
+   "gain_db": -0.1233077123814752,
+   "floor_dbfs_hz": -136.3125929305788,
+   "rel_db": -37.53403965295604
+  },
+  {
+   "freq_hz": 441000000,
+   "chip_dbfs": -101.08742632908259,
+   "fsu_dbm": -102.0680236,
+   "gain_db": 0.9805972709174142,
+   "floor_dbfs_hz": -136.38371375907244,
+   "rel_db": -36.43013466965715
+  }
+ ],
+ "lin": {
+  "phase": 1,
+  "tone_hz": 9276.580810546875,
+  "tone_dbfs": -74.30823599281125,
+  "image_dbfs": -113.52887078101793,
+  "image_db": 39.22063478820668,
+  "level_plus_dbfs": -74.30823599281125,
+  "level_minus_dbfs": -110.31308038654447,
+  "floor_dbfs_hz": -135.64071905201425,
+  "spurs": [
+   [
+    -723,
+    -77.1
+   ],
+   [
+    15546,
+    -105.5
+   ],
+   [
+    -229,
+    -107.9
+   ],
+   [
+    19661,
+    -109.4
+   ],
+   [
+    12051,
+    -109.4
+   ]
+  ],
+  "dc_dbfs": -54.52116712462525,
+  "peak_abs_fs": 0.0022420883178710938,
+  "frames": 150000,
+  "frames_analysed": 148976,
+  "rate": 150000,
+  "flags": 1
+ },
+ "img": {
+  "phase": -1,
+  "tone_hz": -10718.536376953125,
+  "tone_dbfs": -64.42048711321728,
+  "image_dbfs": -113.06767362220481,
+  "image_db": 48.64718650898753,
+  "level_plus_dbfs": -111.76614673624377,
+  "level_minus_dbfs": -64.42048711321728,
+  "floor_dbfs_hz": -135.52081676835473,
+  "spurs": [
+   [
+    -20721,
+    -78.9
+   ],
+   [
+    -4449,
+    -106.8
+   ],
+   [
+    -30721,
+    -107.6
+   ],
+   [
+    -6438,
+    -107.3
+   ],
+   [
+    -332,
+    -109.9
+   ]
+  ],
+  "dc_dbfs": -54.472073206183886,
+  "peak_abs_fs": 0.002597808837890625,
+  "frames": 150000,
+  "frames_analysed": 148976,
+  "rate": 150000,
+  "flags": 1
+ },
+ "img_shift_hz": 20000.0,
+ "tone_sign_ok": true,
+ "image_db_430": 48.64718650898753,
+ "image_db_430_same_lo": 49.41685216069229,
+ "image_ok": true,
+ "lin_step_db": 10.040424933385808,
+ "lin_step_fsu_db": 10.0562058,
+ "x1_rel_db_at_437p7": -19.425575942511585,
+ "stop": "2026-12-06T17:51:08.133724+00:00"
+}

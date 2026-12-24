@@ -1,0 +1,168 @@
+#info cpu_pin 3 (wanted 3)
+#info sched pid 2119's current scheduling policy: SCHED_FIFO pid 2119's current scheduling priority: 70  (wanted SCHED_FIFO 70)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=38.4'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 3, SCHED_FIFO 70, isolcpus 2-3)
+#info host modem
+#info date_start 2026-11-27T10:57:38+01:00
+#info governor performance
+#info freq_start_kHz 1500000
+#info temp_start_mC 38459
+#info load_start 0.02 0.04 0.01
+#info perf perf version 6.18.60 paranoid 2
+#info bin_sha1 14098e8fa3c51fde2c86931fbcdddc98becdd65f
+#info perf_tool_placement core 2, SCHED_OTHER (taskset -c 2 chrt -o 0); demod_bench core 3, SCHED_FIFO 70 (perf's child re-pinned)
+#stat b7936_r0_m0 reps 41 events instructions:u,cycles:u,r70:u,r71:u,r73:u,r74:u
+#stat_line b7936_r0_m0 41 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 41 repetitions, median of demodulate
+#stat_line b7936_r0_m0 41 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m0 41 0          68407    253.926    253.630   2455.37   0.1034    yes
+#stat_line b7936_r0_m0 41 RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 68407, "median_ms": 253.9255, "min_ms": 253.6299, "air_ms": 2455.371, "ratio": 0.10342, "decoded": 1, "reps": 41}
+#stat_line b7936_r0_m0 41 20682061652,,instructions:u,10875258996,100.00,1.28,insn per cycle
+#stat_line b7936_r0_m0 41 16160713271,,cycles:u,10875258996,100.00,,
+#stat_line b7936_r0_m0 41 2735478511,,r70:u,10875258996,100.00,,
+#stat_line b7936_r0_m0 41 1105814074,,r71:u,10875258996,100.00,,
+#stat_line b7936_r0_m0 41 5297755629,,r73:u,10875258996,100.00,,
+#stat_line b7936_r0_m0 41 1819919557,,r74:u,10875258996,100.00,,
+#stat b7936_r0_m0 reps 41 events instructions:u,cycles:u,r75:u,r78:u,r7a:u
+#stat_line b7936_r0_m0 41 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 41 repetitions, median of demodulate
+#stat_line b7936_r0_m0 41 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m0 41 0          68407    251.706    251.578   2455.37   0.1025    yes
+#stat_line b7936_r0_m0 41 RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 68407, "median_ms": 251.7064, "min_ms": 251.5778, "air_ms": 2455.371, "ratio": 0.10251, "decoded": 1, "reps": 41}
+#stat_line b7936_r0_m0 41 20682061616,,instructions:u,10783803829,100.00,1.29,insn per cycle
+#stat_line b7936_r0_m0 41 16022897692,,cycles:u,10783803829,100.00,,
+#stat_line b7936_r0_m0 41 8211270080,,r75:u,10783803829,100.00,,
+#stat_line b7936_r0_m0 41 2123539685,,r78:u,10783803829,100.00,,
+#stat_line b7936_r0_m0 41 125547561,,r7a:u,10783803829,100.00,,
+#stat b7936_r0_m0 reps 1 events instructions:u,cycles:u,r70:u,r71:u,r73:u,r74:u
+#stat_line b7936_r0_m0 1 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 1 repetitions, median of demodulate
+#stat_line b7936_r0_m0 1 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m0 1 0          68407    252.731    252.731   2455.37   0.1029    yes
+#stat_line b7936_r0_m0 1 RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 68407, "median_ms": 252.7309, "min_ms": 252.7309, "air_ms": 2455.371, "ratio": 0.10293, "decoded": 1, "reps": 1}
+#stat_line b7936_r0_m0 1 1271370711,,instructions:u,716408868,100.00,1.31,insn per cycle
+#stat_line b7936_r0_m0 1 967063281,,cycles:u,716408868,100.00,,
+#stat_line b7936_r0_m0 1 169813490,,r70:u,716408868,100.00,,
+#stat_line b7936_r0_m0 1 60792185,,r71:u,716408868,100.00,,
+#stat_line b7936_r0_m0 1 384805975,,r73:u,716408868,100.00,,
+#stat_line b7936_r0_m0 1 90041789,,r74:u,716408868,100.00,,
+#stat b7936_r0_m0 reps 1 events instructions:u,cycles:u,r75:u,r78:u,r7a:u
+#stat_line b7936_r0_m0 1 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 1 repetitions, median of demodulate
+#stat_line b7936_r0_m0 1 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m0 1 0          68407    252.566    252.566   2455.37   0.1029    yes
+#stat_line b7936_r0_m0 1 RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 68407, "median_ms": 252.5656, "min_ms": 252.5656, "air_ms": 2455.371, "ratio": 0.10286, "decoded": 1, "reps": 1}
+#stat_line b7936_r0_m0 1 1271369748,,instructions:u,716411331,100.00,1.31,insn per cycle
+#stat_line b7936_r0_m0 1 967197049,,cycles:u,716411331,100.00,,
+#stat_line b7936_r0_m0 1 479665263,,r75:u,716411331,100.00,,
+#stat_line b7936_r0_m0 1 122127939,,r78:u,716411331,100.00,,
+#stat_line b7936_r0_m0 1 6814082,,r7a:u,716411331,100.00,,
+#samples b7936_r0_m0 cycles:u 830535 ips 2364
+#samples b7936_r0_m0 instructions:u 689148 ips 1805
+#info temp_after_b7936_r0_m0_mC 41868
+#info freq_after_b7936_r0_m0_kHz 1500000
+#stat b7936_r0_m10 reps 41 events instructions:u,cycles:u,r70:u,r71:u,r73:u,r74:u
+#stat_line b7936_r0_m10 41 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 41 repetitions, median of demodulate
+#stat_line b7936_r0_m10 41 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m10 41 10         13725     56.770     56.716    523.14   0.1085    yes
+#stat_line b7936_r0_m10 41 RESULT {"mode": 10, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 13725, "median_ms": 56.7702, "min_ms": 56.7157, "air_ms": 523.145, "ratio": 0.10852, "decoded": 1, "reps": 41}
+#stat_line b7936_r0_m10 41 5210265052,,instructions:u,2502616824,100.00,1.43,insn per cycle
+#stat_line b7936_r0_m10 41 3637966797,,cycles:u,2502616824,100.00,,
+#stat_line b7936_r0_m10 41 742609038,,r70:u,2502616824,100.00,,
+#stat_line b7936_r0_m10 41 256823919,,r71:u,2502616824,100.00,,
+#stat_line b7936_r0_m10 41 1369274611,,r73:u,2502616824,100.00,,
+#stat_line b7936_r0_m10 41 635359293,,r74:u,2502616824,100.00,,
+#stat b7936_r0_m10 reps 41 events instructions:u,cycles:u,r75:u,r78:u,r7a:u
+#stat_line b7936_r0_m10 41 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 41 repetitions, median of demodulate
+#stat_line b7936_r0_m10 41 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m10 41 10         13725     56.803     56.753    523.14   0.1086    yes
+#stat_line b7936_r0_m10 41 RESULT {"mode": 10, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 13725, "median_ms": 56.8026, "min_ms": 56.7533, "air_ms": 523.145, "ratio": 0.10858, "decoded": 1, "reps": 41}
+#stat_line b7936_r0_m10 41 5210269015,,instructions:u,2504347416,100.00,1.43,insn per cycle
+#stat_line b7936_r0_m10 41 3639290932,,cycles:u,2504347416,100.00,,
+#stat_line b7936_r0_m10 41 1774559247,,r75:u,2504347416,100.00,,
+#stat_line b7936_r0_m10 41 567496431,,r78:u,2504347416,100.00,,
+#stat_line b7936_r0_m10 41 26281381,,r7a:u,2504347416,100.00,,
+#stat b7936_r0_m10 reps 1 events instructions:u,cycles:u,r70:u,r71:u,r73:u,r74:u
+#stat_line b7936_r0_m10 1 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 1 repetitions, median of demodulate
+#stat_line b7936_r0_m10 1 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m10 1 10         13725     56.742     56.742    523.14   0.1085    yes
+#stat_line b7936_r0_m10 1 RESULT {"mode": 10, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 13725, "median_ms": 56.7420, "min_ms": 56.7420, "air_ms": 523.145, "ratio": 0.10846, "decoded": 1, "reps": 1}
+#stat_line b7936_r0_m10 1 332846396,,instructions:u,232611092,100.00,1.38,insn per cycle
+#stat_line b7936_r0_m10 1 241290142,,cycles:u,232611092,100.00,,
+#stat_line b7936_r0_m10 1 46478282,,r70:u,232611092,100.00,,
+#stat_line b7936_r0_m10 1 16370674,,r71:u,232611092,100.00,,
+#stat_line b7936_r0_m10 1 105046884,,r73:u,232611092,100.00,,
+#stat_line b7936_r0_m10 1 31590341,,r74:u,232611092,100.00,,
+#stat b7936_r0_m10 reps 1 events instructions:u,cycles:u,r75:u,r78:u,r7a:u
+#stat_line b7936_r0_m10 1 demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 1 repetitions, median of demodulate
+#stat_line b7936_r0_m10 1 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b7936_r0_m10 1 10         13725     56.836     56.836    523.14   0.1086    yes
+#stat_line b7936_r0_m10 1 RESULT {"mode": 10, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 13725, "median_ms": 56.8360, "min_ms": 56.8360, "air_ms": 523.145, "ratio": 0.10864, "decoded": 1, "reps": 1}
+#stat_line b7936_r0_m10 1 332846417,,instructions:u,232043573,100.00,1.38,insn per cycle
+#stat_line b7936_r0_m10 1 241722862,,cycles:u,232043573,100.00,,
+#stat_line b7936_r0_m10 1 108855947,,r75:u,232043573,100.00,,
+#stat_line b7936_r0_m10 1 34425127,,r78:u,232043573,100.00,,
+#stat_line b7936_r0_m10 1 1668932,,r7a:u,232043573,100.00,,
+#samples b7936_r0_m10 cycles:u 186313 ips 2081
+#samples b7936_r0_m10 instructions:u 173611 ips 1612
+#info temp_after_b7936_r0_m10_mC 42355
+#info freq_after_b7936_r0_m10_kHz 1500000
+#stat b512_r0_m0 reps 41 events instructions:u,cycles:u,r70:u,r71:u,r73:u,r74:u
+#stat_line b512_r0_m0 41 demod_bench: 512 user bytes, payload rate 0 (8 samples per symbol), 41 repetitions, median of demodulate
+#stat_line b512_r0_m0 41 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b512_r0_m0 41 0           4488     19.212     19.191    196.75   0.0976    yes
+#stat_line b512_r0_m0 41 RESULT {"mode": 0, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 4488, "median_ms": 19.2115, "min_ms": 19.1915, "air_ms": 196.749, "ratio": 0.09764, "decoded": 1, "reps": 41}
+#stat_line b512_r0_m0 41 1815416626,,instructions:u,852405422,100.00,1.46,insn per cycle
+#stat_line b512_r0_m0 41 1241774948,,cycles:u,852405422,100.00,,
+#stat_line b512_r0_m0 41 296701129,,r70:u,852405422,100.00,,
+#stat_line b512_r0_m0 41 86273013,,r71:u,852405422,100.00,,
+#stat_line b512_r0_m0 41 457996638,,r73:u,852405422,100.00,,
+#stat_line b512_r0_m0 41 168854285,,r74:u,852405422,100.00,,
+#stat b512_r0_m0 reps 41 events instructions:u,cycles:u,r75:u,r78:u,r7a:u
+#stat_line b512_r0_m0 41 demod_bench: 512 user bytes, payload rate 0 (8 samples per symbol), 41 repetitions, median of demodulate
+#stat_line b512_r0_m0 41 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b512_r0_m0 41 0           4488     19.169     19.146    196.75   0.0974    yes
+#stat_line b512_r0_m0 41 RESULT {"mode": 0, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 4488, "median_ms": 19.1688, "min_ms": 19.1458, "air_ms": 196.749, "ratio": 0.09743, "decoded": 1, "reps": 41}
+#stat_line b512_r0_m0 41 1815394331,,instructions:u,850518533,100.00,1.47,insn per cycle
+#stat_line b512_r0_m0 41 1239075857,,cycles:u,850518533,100.00,,
+#stat_line b512_r0_m0 41 639890729,,r75:u,850518533,100.00,,
+#stat_line b512_r0_m0 41 214098851,,r78:u,850518533,100.00,,
+#stat_line b512_r0_m0 41 9222745,,r7a:u,850518533,100.00,,
+#stat b512_r0_m0 reps 1 events instructions:u,cycles:u,r70:u,r71:u,r73:u,r74:u
+#stat_line b512_r0_m0 1 demod_bench: 512 user bytes, payload rate 0 (8 samples per symbol), 1 repetitions, median of demodulate
+#stat_line b512_r0_m0 1 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b512_r0_m0 1 0           4488     19.159     19.159    196.75   0.0974    yes
+#stat_line b512_r0_m0 1 RESULT {"mode": 0, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 4488, "median_ms": 19.1590, "min_ms": 19.1590, "air_ms": 196.749, "ratio": 0.09738, "decoded": 1, "reps": 1}
+#stat_line b512_r0_m0 1 128944480,,instructions:u,83599871,100.00,1.40,insn per cycle
+#stat_line b512_r0_m0 1 91969454,,cycles:u,83599871,100.00,,
+#stat_line b512_r0_m0 1 19713732,,r70:u,83599871,100.00,,
+#stat_line b512_r0_m0 1 6247812,,r71:u,83599871,100.00,,
+#stat_line b512_r0_m0 1 40077528,,r73:u,83599871,100.00,,
+#stat_line b512_r0_m0 1 8970544,,r74:u,83599871,100.00,,
+#stat b512_r0_m0 reps 1 events instructions:u,cycles:u,r75:u,r78:u,r7a:u
+#stat_line b512_r0_m0 1 demod_bench: 512 user bytes, payload rate 0 (8 samples per symbol), 1 repetitions, median of demodulate
+#stat_line b512_r0_m0 1 mode     symbols  median ms minimum ms    air ms    ratio     ok
+#stat_line b512_r0_m0 1 0           4488     19.193     19.193    196.75   0.0975    yes
+#stat_line b512_r0_m0 1 RESULT {"mode": 0, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 4488, "median_ms": 19.1928, "min_ms": 19.1928, "air_ms": 196.749, "ratio": 0.09755, "decoded": 1, "reps": 1}
+#stat_line b512_r0_m0 1 128945504,,instructions:u,83783222,100.00,1.40,insn per cycle
+#stat_line b512_r0_m0 1 92104665,,cycles:u,83783222,100.00,,
+#stat_line b512_r0_m0 1 43973275,,r75:u,83783222,100.00,,
+#stat_line b512_r0_m0 1 13518264,,r78:u,83783222,100.00,,
+#stat_line b512_r0_m0 1 781592,,r7a:u,83783222,100.00,,
+#samples b512_r0_m0 cycles:u 63119 ips 1700
+#samples b512_r0_m0 instructions:u 60490 ips 1329
+#info temp_after_b512_r0_m0_mC 42355
+#info freq_after_b512_r0_m0_kHz 1500000
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=42.3'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 42355
+#info freq_end_kHz 1500000
+#info load_end 1.06 0.38 0.13
+#info date_end 2026-11-27T10:59:06+01:00
+#exit 0

@@ -1,0 +1,381 @@
+{
+ "cabling": "J2 -> pads 20 dB (>= 1 W) -> FSU (input attenuation 20 dB, level offset = pads); J1 terminated 50 ohm; 430.000 MHz",
+ "board_id": "hat-4206e123",
+ "c0_lowest_gain": [
+  0.535127609564273,
+  0.4838453348143106
+ ],
+ "limits": [
+  {
+   "name": "J2 limit, play steps",
+   "value_dbm": 22.0,
+   "reason": "3 dB below the +25 dBm planning bound of U4 + FL1 (hat-datasheet-notes sections 2, 5), above the lower P1dB reading at J2 (+19.2 dBm) so that compression is visible; 0.16 W into the pads (rating >= 1 W), FSU mixer at most -18.0 dBm"
+  },
+  {
+   "name": "J2 limit, burst steps (LO readings, reference tone)",
+   "value_dbm": 10.0,
+   "reason": "txcal.sh `burst` keeps the group 4b limit; the LO steps need at most +2 dBm"
+  },
+  {
+   "name": "FSU mixer level",
+   "value_dbm": -10.0,
+   "reason": "FSU 1 dB compression about 0 dBm; the cabling gives -18.0 dBm at the J2 limit"
+  },
+  {
+   "name": "FSU input attenuation",
+   "value_db": 20.0,
+   "reason": "at least 20 dB (CLAUDE.md)"
+  },
+  {
+   "name": "jump rule",
+   "value_db": 2.0,
+   "reason": "a reading that rises more than expected + 2 dB stops the run (group 4b)"
+  },
+  {
+   "name": "compression rule",
+   "value_db": 3.0,
+   "reason": "a step that falls short of the expected rise by more than 3 dB marks the compression point and ends the sweep"
+  },
+  {
+   "name": "Pi temperature",
+   "value_mc": 75000,
+   "reason": "stop at 75 degC (groups 2-5)"
+  },
+  {
+   "name": "burst length",
+   "value_s": 10.0,
+   "reason": "at most 10 s per burst (txcal.sh)"
+  }
+ ],
+ "model": {
+  "fs_tone_dbm_lowest": -0.34,
+  "dac_step_db": 3.0,
+  "mixer_steps_measured_db": [
+   1.2,
+   2.4,
+   1.9,
+   1.9
+  ],
+  "mixer_beyond_db": 2.5,
+  "leak_dbm": -3.1,
+  "gain_scale_working_point_db": 16.3,
+  "gain_limit_working_point_db": 16.4
+ },
+ "lo": {
+  "gains": [
+   {
+    "gain": [
+     3,
+     4
+    ],
+    "c": [
+     0.0819,
+     0.0741
+    ],
+    "readings": 5,
+    "fs_tone_j2_dbm": 15.96,
+    "peak_limit_dbfs": -0.93,
+    "pred_zeros_j2_dbm": 2.9,
+    "pred_ref_tone_j2_dbm": 6.2,
+    "expected_ref_tone_j2_dbm": -4.0,
+    "fsu_mixer_max_dbm": -33.8,
+    "mean64_dbm_expected": 7.7
+   },
+   {
+    "gain": [
+     3,
+     0
+    ],
+    "c": [
+     0.1925,
+     0.1741
+    ],
+    "readings": 3,
+    "fs_tone_j2_dbm": 8.54,
+    "peak_limit_dbfs": -2.08,
+    "pred_zeros_j2_dbm": 2.9,
+    "pred_ref_tone_j2_dbm": 4.5,
+    "expected_ref_tone_j2_dbm": -11.5,
+    "fsu_mixer_max_dbm": -35.5,
+    "mean64_dbm_expected": -0.8
+   },
+   {
+    "gain": [
+     3,
+     2
+    ],
+    "c": [
+     0.1273,
+     0.1151
+    ],
+    "readings": 3,
+    "fs_tone_j2_dbm": 12.13,
+    "peak_limit_dbfs": -1.38,
+    "pred_zeros_j2_dbm": 2.9,
+    "pred_ref_tone_j2_dbm": 5.2,
+    "expected_ref_tone_j2_dbm": -7.9,
+    "fsu_mixer_max_dbm": -34.8,
+    "mean64_dbm_expected": 3.4
+   },
+   {
+    "gain": [
+     0,
+     0
+    ],
+    "c": [
+     0.5351,
+     0.4838
+    ],
+    "readings": 3,
+    "fs_tone_j2_dbm": -0.34,
+    "peak_limit_dbfs": -7.04,
+    "pred_zeros_j2_dbm": 2.9,
+    "pred_ref_tone_j2_dbm": 3.5,
+    "expected_ref_tone_j2_dbm": -20.3,
+    "fsu_mixer_max_dbm": -36.5,
+    "mean64_dbm_expected": -14.7
+   }
+  ],
+  "bursts": 22,
+  "sweeps_per_reading": 8,
+  "burst_s": 9,
+  "estimate_s": 343,
+  "target_n_db": 35.0,
+  "compare_0089": {
+   "loop_suppression_db": 33.9,
+   "loop_margin_db": 9.7,
+   "source": "analysis/results/hat_txcal_0089/report.md (loop-baseband view, constant c(g))"
+  }
+ },
+ "product": {
+  "gain": [
+   3,
+   4
+  ],
+  "refused_by_tool": null,
+  "note": "accepted",
+  "estimate_s": 240
+ },
+ "power": {
+  "working_point": [
+   3,
+   4
+  ],
+  "max_level_dbfs": -1.067,
+  "max_pred_j2_dbm": 16.9,
+  "peak_limit_dbfs": -0.934,
+  "file_peak_limit_dbfs": -1.066,
+  "limit_reason": "file peak limit (clip rule 0.98 - |c| per component, and amplitude + |c| <= 0.995 for the board's envelope check)",
+  "main": [
+   {
+    "dbfs": -30.0,
+    "pred_j2_dbm": 4.1,
+    "expected_j2_dbm": -14.0,
+    "fsu_mixer_dbm": -35.9
+   },
+   {
+    "dbfs": -27.0,
+    "pred_j2_dbm": 4.5,
+    "expected_j2_dbm": -11.0,
+    "fsu_mixer_dbm": -35.5
+   },
+   {
+    "dbfs": -24.0,
+    "pred_j2_dbm": 5.1,
+    "expected_j2_dbm": -8.0,
+    "fsu_mixer_dbm": -34.9
+   },
+   {
+    "dbfs": -21.0,
+    "pred_j2_dbm": 5.9,
+    "expected_j2_dbm": -5.0,
+    "fsu_mixer_dbm": -34.1
+   },
+   {
+    "dbfs": -18.0,
+    "pred_j2_dbm": 6.9,
+    "expected_j2_dbm": -2.0,
+    "fsu_mixer_dbm": -33.1
+   },
+   {
+    "dbfs": -15.0,
+    "pred_j2_dbm": 8.1,
+    "expected_j2_dbm": 1.0,
+    "fsu_mixer_dbm": -31.9
+   },
+   {
+    "dbfs": -12.0,
+    "pred_j2_dbm": 9.5,
+    "expected_j2_dbm": 4.0,
+    "fsu_mixer_dbm": -30.5
+   },
+   {
+    "dbfs": -9.0,
+    "pred_j2_dbm": 11.3,
+    "expected_j2_dbm": 7.0,
+    "fsu_mixer_dbm": -28.7
+   },
+   {
+    "dbfs": -6.0,
+    "pred_j2_dbm": 13.2,
+    "expected_j2_dbm": 10.0,
+    "fsu_mixer_dbm": -26.8
+   },
+   {
+    "dbfs": -3.0,
+    "pred_j2_dbm": 15.4,
+    "expected_j2_dbm": 13.0,
+    "fsu_mixer_dbm": -24.6
+   },
+   {
+    "dbfs": -1.066630283989339,
+    "pred_j2_dbm": 16.9,
+    "expected_j2_dbm": 14.9,
+    "fsu_mixer_dbm": -23.1
+   }
+  ],
+  "mixer": [
+   {
+    "gain": [
+     3,
+     5
+    ],
+    "dbfs": -9.0,
+    "pred_j2_dbm": 13.4,
+    "expected_j2_dbm": 9.0,
+    "fsu_mixer_dbm": -26.6,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     5
+    ],
+    "dbfs": -6.0,
+    "pred_j2_dbm": 15.5,
+    "expected_j2_dbm": 12.0,
+    "fsu_mixer_dbm": -24.5,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     5
+    ],
+    "dbfs": -3.0,
+    "pred_j2_dbm": 17.7,
+    "expected_j2_dbm": 15.0,
+    "fsu_mixer_dbm": -22.3,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     6
+    ],
+    "dbfs": -9.0,
+    "pred_j2_dbm": 15.6,
+    "expected_j2_dbm": 11.0,
+    "fsu_mixer_dbm": -24.4,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     6
+    ],
+    "dbfs": -6.0,
+    "pred_j2_dbm": 17.7,
+    "expected_j2_dbm": 14.0,
+    "fsu_mixer_dbm": -22.3,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     6
+    ],
+    "dbfs": -3.0,
+    "pred_j2_dbm": 20.0,
+    "expected_j2_dbm": 17.0,
+    "fsu_mixer_dbm": -20.0,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     7
+    ],
+    "dbfs": -9.0,
+    "pred_j2_dbm": 17.9,
+    "expected_j2_dbm": 13.0,
+    "fsu_mixer_dbm": -22.1,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     7
+    ],
+    "dbfs": -6.0,
+    "pred_j2_dbm": 20.0,
+    "expected_j2_dbm": 16.0,
+    "fsu_mixer_dbm": -20.0,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     7
+    ],
+    "dbfs": -3.0,
+    "pred_j2_dbm": 22.4,
+    "expected_j2_dbm": 19.0,
+    "fsu_mixer_dbm": -17.6,
+    "within_limit": false
+   }
+  ],
+  "bursts": 19,
+  "estimate_s": 353,
+  "max_pred_j2_all_dbm": 20.0,
+  "max_fsu_mixer_all_dbm": -20.0
+ },
+ "spectrum": {
+  "points": [
+   {
+    "gain": [
+     3,
+     4
+    ],
+    "dbfs": -7.07,
+    "pred_j2_dbm": 12.5,
+    "fsu_mixer_dbm": -27.5,
+    "within_limit": true
+   },
+   {
+    "gain": [
+     3,
+     4
+    ],
+    "dbfs": -1.07,
+    "pred_j2_dbm": 16.9,
+    "fsu_mixer_dbm": -23.1,
+    "within_limit": true
+   }
+  ],
+  "points_note": "default = (3,4) 6 dB below the peak limit and at it; with --power-json also the near-compression point of the power run",
+  "bursts": 6,
+  "estimate_s": 136,
+  "bursts_per_point": "ACP/OBW (RMS, 10 averaged sweeps, span 300 kHz RBW 3 kHz), spurs + harmonics (wide 20 MHz RBW 10 kHz, 860 and 1290 MHz), CW image",
+  "stream": "random 64-QAM, 28.3 ksym/s, RRC 0.2, sim/cmp.py rrc at 8 sps resampled to 150 kS/s (scipy resample_poly 1875/2830), 8 s continuous",
+  "evm": "not from the FSU (*OPT? = B10, B16, B25 in bench/fsu-scpi-notes.md): EVM comes from H1"
+ },
+ "total_estimate_s": 1072,
+ "order": [
+  "options",
+  "lo",
+  "product (needs the tool change)",
+  "power",
+  "spectrum --power-json analysis/results/hat_txcal_0090/power.json"
+ ]
+}

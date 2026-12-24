@@ -1,0 +1,1884 @@
+{
+ "label": "before",
+ "total": {
+  "lines_hit": 5278,
+  "lines_total": 5563,
+  "branches_hit": 3070,
+  "branches_total": 3775
+ },
+ "files": [
+  {
+   "file": "base/buffer.h",
+   "lines_hit": 40,
+   "lines_total": 41,
+   "branches_hit": 29,
+   "branches_total": 40,
+   "uncovered": {
+    "propagation": [
+     34
+    ]
+   },
+   "partial_branch_lines": [
+    33,
+    53,
+    57,
+    66,
+    70
+   ]
+  },
+  {
+   "file": "base/check.cpp",
+   "lines_hit": 8,
+   "lines_total": 8,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "base/error.cpp",
+   "lines_hit": 8,
+   "lines_total": 8,
+   "branches_hit": 4,
+   "branches_total": 4,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "base/error_or.h",
+   "lines_hit": 92,
+   "lines_total": 94,
+   "branches_hit": 42,
+   "branches_total": 57,
+   "uncovered": {
+    "unreachable": [
+     116
+    ],
+    "error": [
+     180
+    ]
+   },
+   "partial_branch_lines": [
+    54,
+    56,
+    59,
+    61,
+    62,
+    146,
+    148,
+    179
+   ]
+  },
+  {
+   "file": "base/matrix.h",
+   "lines_hit": 57,
+   "lines_total": 58,
+   "branches_hit": 64,
+   "branches_total": 87,
+   "uncovered": {
+    "propagation": [
+     85
+    ]
+   },
+   "partial_branch_lines": [
+    25,
+    37,
+    41,
+    45,
+    50,
+    54,
+    64,
+    81,
+    84,
+    101,
+    109
+   ]
+  },
+  {
+   "file": "base/span.h",
+   "lines_hit": 12,
+   "lines_total": 12,
+   "branches_hit": 10,
+   "branches_total": 13,
+   "uncovered": {},
+   "partial_branch_lines": [
+    17,
+    32
+   ]
+  },
+  {
+   "file": "base/stage_timing.h",
+   "lines_hit": 56,
+   "lines_total": 56,
+   "branches_hit": 19,
+   "branches_total": 20,
+   "uncovered": {},
+   "partial_branch_lines": [
+    77
+   ]
+  },
+  {
+   "file": "base/string.cpp",
+   "lines_hit": 58,
+   "lines_total": 61,
+   "branches_hit": 26,
+   "branches_total": 34,
+   "uncovered": {
+    "unreachable": [
+     18,
+     53,
+     54
+    ]
+   },
+   "partial_branch_lines": [
+    17,
+    34,
+    52,
+    83,
+    95
+   ]
+  },
+  {
+   "file": "base/string.h",
+   "lines_hit": 7,
+   "lines_total": 7,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "dsp/fft.cpp",
+   "lines_hit": 81,
+   "lines_total": 93,
+   "branches_hit": 50,
+   "branches_total": 68,
+   "uncovered": {
+    "propagation": [
+     44,
+     47,
+     75,
+     78
+    ],
+    "unreachable": [
+     84
+    ],
+    "other": [
+     89,
+     90,
+     91
+    ],
+    "error": [
+     96,
+     102,
+     112,
+     114
+    ]
+   },
+   "partial_branch_lines": [
+    43,
+    46,
+    74,
+    77,
+    83,
+    95,
+    101,
+    111,
+    113
+   ]
+  },
+  {
+   "file": "dsp/fft.h",
+   "lines_hit": 2,
+   "lines_total": 2,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "dsp/fft_bank.cpp",
+   "lines_hit": 92,
+   "lines_total": 96,
+   "branches_hit": 60,
+   "branches_total": 68,
+   "uncovered": {
+    "propagation": [
+     78,
+     81,
+     84
+    ],
+    "unreachable": [
+     99
+    ]
+   },
+   "partial_branch_lines": [
+    54,
+    77,
+    80,
+    83,
+    98,
+    126,
+    131,
+    134
+   ]
+  },
+  {
+   "file": "dsp/fft_bank.h",
+   "lines_hit": 2,
+   "lines_total": 2,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "dsp/fft_kernel_pffft.cpp",
+   "lines_hit": 21,
+   "lines_total": 24,
+   "branches_hit": 17,
+   "branches_total": 24,
+   "uncovered": {
+    "unreachable": [
+     20
+    ],
+    "kernel": [
+     28,
+     29
+    ]
+   },
+   "partial_branch_lines": [
+    19,
+    27,
+    31,
+    39,
+    40,
+    45
+   ]
+  },
+  {
+   "file": "dsp/fft_kernel_scalar.cpp",
+   "lines_hit": 29,
+   "lines_total": 29,
+   "branches_hit": 21,
+   "branches_total": 22,
+   "uncovered": {},
+   "partial_branch_lines": [
+    15
+   ]
+  },
+  {
+   "file": "dsp/fft_select_vext.cpp",
+   "lines_hit": 6,
+   "lines_total": 6,
+   "branches_hit": 2,
+   "branches_total": 2,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "dsp/rate_adapter.cpp",
+   "lines_hit": 89,
+   "lines_total": 91,
+   "branches_hit": 26,
+   "branches_total": 32,
+   "uncovered": {
+    "propagation": [
+     79,
+     82
+    ]
+   },
+   "partial_branch_lines": [
+    32,
+    78,
+    81,
+    95,
+    127,
+    129
+   ]
+  },
+  {
+   "file": "dsp/rate_adapter.h",
+   "lines_hit": 6,
+   "lines_total": 6,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "dsp/rate_adapter_kernel_scalar.cpp",
+   "lines_hit": 13,
+   "lines_total": 13,
+   "branches_hit": 4,
+   "branches_total": 4,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "dsp/rate_adapter_select_vext.cpp",
+   "lines_hit": 4,
+   "lines_total": 4,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "dsp/small_linalg.cpp",
+   "lines_hit": 41,
+   "lines_total": 41,
+   "branches_hit": 42,
+   "branches_total": 56,
+   "uncovered": {},
+   "partial_branch_lines": [
+    14,
+    19,
+    36,
+    54
+   ]
+  },
+  {
+   "file": "fec/bit_packing.cpp",
+   "lines_hit": 16,
+   "lines_total": 16,
+   "branches_hit": 12,
+   "branches_total": 12,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "fec/codeword_encoder.cpp",
+   "lines_hit": 35,
+   "lines_total": 39,
+   "branches_hit": 16,
+   "branches_total": 20,
+   "uncovered": {
+    "propagation": [
+     20,
+     23,
+     26
+    ],
+    "unreachable": [
+     56
+    ]
+   },
+   "partial_branch_lines": [
+    19,
+    22,
+    25,
+    55
+   ]
+  },
+  {
+   "file": "fec/conv_encoder.cpp",
+   "lines_hit": 24,
+   "lines_total": 24,
+   "branches_hit": 10,
+   "branches_total": 10,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "fec/interleaver.cpp",
+   "lines_hit": 58,
+   "lines_total": 62,
+   "branches_hit": 29,
+   "branches_total": 34,
+   "uncovered": {
+    "unreachable": [
+     31
+    ],
+    "propagation": [
+     51,
+     70,
+     89
+    ]
+   },
+   "partial_branch_lines": [
+    27,
+    30,
+    50,
+    69,
+    88
+   ]
+  },
+  {
+   "file": "fec/puncture.cpp",
+   "lines_hit": 55,
+   "lines_total": 56,
+   "branches_hit": 39,
+   "branches_total": 46,
+   "uncovered": {
+    "unreachable": [
+     40
+    ]
+   },
+   "partial_branch_lines": [
+    31,
+    33,
+    35,
+    37,
+    77,
+    84
+   ]
+  },
+  {
+   "file": "fec/quantise.cpp",
+   "lines_hit": 43,
+   "lines_total": 45,
+   "branches_hit": 30,
+   "branches_total": 32,
+   "uncovered": {
+    "unreachable": [
+     28,
+     68
+    ]
+   },
+   "partial_branch_lines": [
+    27,
+    67
+   ]
+  },
+  {
+   "file": "fec/soft_status.cpp",
+   "lines_hit": 12,
+   "lines_total": 14,
+   "branches_hit": 4,
+   "branches_total": 6,
+   "uncovered": {
+    "error": [
+     16,
+     26
+    ]
+   },
+   "partial_branch_lines": [
+    10,
+    20
+   ]
+  },
+  {
+   "file": "fec/soft_status.h",
+   "lines_hit": 1,
+   "lines_total": 1,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "fec/viterbi.cpp",
+   "lines_hit": 46,
+   "lines_total": 50,
+   "branches_hit": 26,
+   "branches_total": 32,
+   "uncovered": {
+    "propagation": [
+     20,
+     23,
+     26
+    ],
+    "error": [
+     51
+    ]
+   },
+   "partial_branch_lines": [
+    19,
+    22,
+    25,
+    50
+   ]
+  },
+  {
+   "file": "fec/viterbi.h",
+   "lines_hit": 1,
+   "lines_total": 1,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "fec/viterbi_kernel_scalar.cpp",
+   "lines_hit": 54,
+   "lines_total": 54,
+   "branches_hit": 36,
+   "branches_total": 40,
+   "uncovered": {},
+   "partial_branch_lines": [
+    46,
+    47,
+    48,
+    78
+   ]
+  },
+  {
+   "file": "fec/viterbi_kernel_vext.cpp",
+   "lines_hit": 55,
+   "lines_total": 55,
+   "branches_hit": 23,
+   "branches_total": 26,
+   "uncovered": {},
+   "partial_branch_lines": [
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "file": "fec/viterbi_select_vext.cpp",
+   "lines_hit": 4,
+   "lines_total": 4,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "frame/crc.cpp",
+   "lines_hit": 27,
+   "lines_total": 27,
+   "branches_hit": 12,
+   "branches_total": 12,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "frame/header.cpp",
+   "lines_hit": 120,
+   "lines_total": 120,
+   "branches_hit": 87,
+   "branches_total": 90,
+   "uncovered": {},
+   "partial_branch_lines": [
+    15,
+    51
+   ]
+  },
+  {
+   "file": "frame/header_block.cpp",
+   "lines_hit": 44,
+   "lines_total": 52,
+   "branches_hit": 15,
+   "branches_total": 24,
+   "uncovered": {
+    "propagation": [
+     27,
+     34,
+     37,
+     40,
+     43
+    ],
+    "unreachable": [
+     65,
+     68,
+     77
+    ]
+   },
+   "partial_branch_lines": [
+    26,
+    31,
+    33,
+    36,
+    39,
+    42,
+    64,
+    67,
+    76
+   ]
+  },
+  {
+   "file": "frame/header_block.h",
+   "lines_hit": 1,
+   "lines_total": 1,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "frame/payload.cpp",
+   "lines_hit": 105,
+   "lines_total": 111,
+   "branches_hit": 62,
+   "branches_total": 72,
+   "uncovered": {
+    "error": [
+     46,
+     57,
+     88,
+     117
+    ],
+    "propagation": [
+     77,
+     91
+    ]
+   },
+   "partial_branch_lines": [
+    13,
+    20,
+    45,
+    56,
+    76,
+    81,
+    87,
+    90,
+    116
+   ]
+  },
+  {
+   "file": "frame/scrambler.cpp",
+   "lines_hit": 61,
+   "lines_total": 62,
+   "branches_hit": 28,
+   "branches_total": 30,
+   "uncovered": {
+    "propagation": [
+     14
+    ]
+   },
+   "partial_branch_lines": [
+    13,
+    55
+   ]
+  },
+  {
+   "file": "frame/tx_frame.cpp",
+   "lines_hit": 97,
+   "lines_total": 107,
+   "branches_hit": 49,
+   "branches_total": 62,
+   "uncovered": {
+    "propagation": [
+     41,
+     44,
+     47,
+     50,
+     68,
+     71,
+     133,
+     137
+    ],
+    "unreachable": [
+     80,
+     90
+    ]
+   },
+   "partial_branch_lines": [
+    40,
+    43,
+    46,
+    49,
+    67,
+    70,
+    79,
+    89,
+    93,
+    110,
+    132,
+    136,
+    138
+   ]
+  },
+  {
+   "file": "rx/blanker.cpp",
+   "lines_hit": 264,
+   "lines_total": 273,
+   "branches_hit": 141,
+   "branches_total": 170,
+   "uncovered": {
+    "unreachable": [
+     225,
+     256,
+     276,
+     285,
+     305
+    ],
+    "other": [
+     231,
+     232,
+     371
+    ],
+    "error": [
+     327
+    ]
+   },
+   "partial_branch_lines": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    161,
+    214,
+    216,
+    221,
+    224,
+    230,
+    255,
+    275,
+    281,
+    284,
+    304,
+    326,
+    370
+   ]
+  },
+  {
+   "file": "rx/blanker.h",
+   "lines_hit": 2,
+   "lines_total": 2,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/blanker_kernel_scalar.cpp",
+   "lines_hit": 24,
+   "lines_total": 24,
+   "branches_hit": 13,
+   "branches_total": 18,
+   "uncovered": {},
+   "partial_branch_lines": [
+    12,
+    13,
+    34
+   ]
+  },
+  {
+   "file": "rx/blanker_select_vext.cpp",
+   "lines_hit": 8,
+   "lines_total": 8,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/burst_queue.cpp",
+   "lines_hit": 52,
+   "lines_total": 58,
+   "branches_hit": 40,
+   "branches_total": 50,
+   "uncovered": {
+    "error": [
+     27,
+     52,
+     63,
+     77
+    ],
+    "unreachable": [
+     34,
+     47
+    ]
+   },
+   "partial_branch_lines": [
+    26,
+    33,
+    42,
+    51,
+    62,
+    76
+   ]
+  },
+  {
+   "file": "rx/burst_queue.h",
+   "lines_hit": 6,
+   "lines_total": 6,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/clock_grid.cpp",
+   "lines_hit": 176,
+   "lines_total": 188,
+   "branches_hit": 145,
+   "branches_total": 179,
+   "uncovered": {
+    "error": [
+     33,
+     44
+    ],
+    "unreachable": [
+     100,
+     130,
+     133
+    ],
+    "propagation": [
+     102,
+     175,
+     200,
+     205,
+     218
+    ],
+    "other": [
+     199,
+     220
+    ]
+   },
+   "partial_branch_lines": [
+    25,
+    37,
+    48,
+    62,
+    99,
+    101,
+    118,
+    129,
+    132,
+    134,
+    174,
+    179,
+    182,
+    183,
+    185,
+    198,
+    204,
+    217,
+    219
+   ]
+  },
+  {
+   "file": "rx/clock_grid.h",
+   "lines_hit": 9,
+   "lines_total": 9,
+   "branches_hit": 1,
+   "branches_total": 2,
+   "uncovered": {},
+   "partial_branch_lines": [
+    108
+   ]
+  },
+  {
+   "file": "rx/decimator.cpp",
+   "lines_hit": 95,
+   "lines_total": 99,
+   "branches_hit": 45,
+   "branches_total": 50,
+   "uncovered": {
+    "propagation": [
+     63,
+     66
+    ],
+    "error": [
+     81,
+     123
+    ]
+   },
+   "partial_branch_lines": [
+    22,
+    62,
+    65,
+    80,
+    122
+   ]
+  },
+  {
+   "file": "rx/decimator.h",
+   "lines_hit": 2,
+   "lines_total": 2,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/demap.cpp",
+   "lines_hit": 39,
+   "lines_total": 39,
+   "branches_hit": 46,
+   "branches_total": 46,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/demodulator.cpp",
+   "lines_hit": 645,
+   "lines_total": 691,
+   "branches_hit": 372,
+   "branches_total": 524,
+   "uncovered": {
+    "propagation": [
+     92,
+     98,
+     112,
+     116,
+     238,
+     240,
+     242,
+     244,
+     246,
+     248,
+     253,
+     255,
+     257,
+     262,
+     439,
+     473,
+     492,
+     565,
+     610,
+     629,
+     645,
+     662,
+     704,
+     778,
+     867,
+     875
+    ],
+    "error": [
+     143,
+     160,
+     230,
+     276,
+     283,
+     426,
+     539,
+     544
+    ],
+    "other": [
+     382,
+     385,
+     393,
+     421,
+     423,
+     475,
+     476,
+     477,
+     612,
+     613,
+     647,
+     648
+    ]
+   },
+   "partial_branch_lines": [
+    44,
+    48,
+    91,
+    97,
+    104,
+    111,
+    115,
+    123,
+    147,
+    223,
+    229,
+    237,
+    239,
+    241,
+    243,
+    245,
+    247,
+    252,
+    254,
+    256,
+    261,
+    267,
+    268,
+    275,
+    282,
+    345,
+    351,
+    354,
+    364,
+    380,
+    381,
+    384,
+    391,
+    392,
+    420,
+    422,
+    425,
+    427,
+    433,
+    434,
+    436,
+    438,
+    441,
+    449,
+    452,
+    457,
+    458,
+    459,
+    460,
+    472,
+    474,
+    483,
+    485,
+    489,
+    491,
+    498,
+    502,
+    521,
+    538,
+    540,
+    543,
+    546,
+    550,
+    552,
+    557,
+    561,
+    563,
+    564,
+    580,
+    587,
+    599,
+    600,
+    601,
+    608,
+    609,
+    611,
+    618,
+    620,
+    625,
+    627,
+    628,
+    632,
+    643,
+    644,
+    646,
+    653,
+    654,
+    658,
+    660,
+    661,
+    669,
+    672,
+    680,
+    691,
+    693,
+    695,
+    703,
+    713,
+    714,
+    719,
+    766,
+    768,
+    777,
+    784,
+    785,
+    786,
+    810,
+    823,
+    824,
+    825,
+    854,
+    866,
+    870,
+    873,
+    874,
+    884,
+    885,
+    886
+   ]
+  },
+  {
+   "file": "rx/demodulator.h",
+   "lines_hit": 12,
+   "lines_total": 12,
+   "branches_hit": 9,
+   "branches_total": 9,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/equalizer.cpp",
+   "lines_hit": 203,
+   "lines_total": 208,
+   "branches_hit": 147,
+   "branches_total": 170,
+   "uncovered": {
+    "other": [
+     77
+    ],
+    "error": [
+     147,
+     157,
+     179,
+     242
+    ]
+   },
+   "partial_branch_lines": [
+    49,
+    76,
+    117,
+    131,
+    132,
+    141,
+    151,
+    164,
+    178,
+    225,
+    226,
+    241,
+    272
+   ]
+  },
+  {
+   "file": "rx/equalizer.h",
+   "lines_hit": 3,
+   "lines_total": 3,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/floor_tracker.cpp",
+   "lines_hit": 59,
+   "lines_total": 62,
+   "branches_hit": 22,
+   "branches_total": 26,
+   "uncovered": {
+    "propagation": [
+     26,
+     29
+    ],
+    "other": [
+     64
+    ]
+   },
+   "partial_branch_lines": [
+    25,
+    28,
+    63,
+    80
+   ]
+  },
+  {
+   "file": "rx/floor_tracker.h",
+   "lines_hit": 2,
+   "lines_total": 2,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/fused_filter.cpp",
+   "lines_hit": 64,
+   "lines_total": 67,
+   "branches_hit": 36,
+   "branches_total": 40,
+   "uncovered": {
+    "propagation": [
+     35,
+     39,
+     105
+    ]
+   },
+   "partial_branch_lines": [
+    34,
+    38,
+    104,
+    107
+   ]
+  },
+  {
+   "file": "rx/fused_filter.h",
+   "lines_hit": 3,
+   "lines_total": 3,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/header_decode.cpp",
+   "lines_hit": 51,
+   "lines_total": 61,
+   "branches_hit": 44,
+   "branches_total": 58,
+   "uncovered": {
+    "propagation": [
+     23,
+     26,
+     29,
+     32,
+     35,
+     70,
+     91
+    ],
+    "other": [
+     79,
+     80,
+     81
+    ]
+   },
+   "partial_branch_lines": [
+    22,
+    25,
+    28,
+    31,
+    34,
+    55,
+    67,
+    69,
+    78,
+    90
+   ]
+  },
+  {
+   "file": "rx/header_decode.h",
+   "lines_hit": 1,
+   "lines_total": 1,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/idle_gate.cpp",
+   "lines_hit": 52,
+   "lines_total": 54,
+   "branches_hit": 28,
+   "branches_total": 40,
+   "uncovered": {
+    "propagation": [
+     62,
+     65
+    ]
+   },
+   "partial_branch_lines": [
+    26,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    61,
+    64,
+    90
+   ]
+  },
+  {
+   "file": "rx/idle_kernel_scalar.cpp",
+   "lines_hit": 37,
+   "lines_total": 38,
+   "branches_hit": 15,
+   "branches_total": 16,
+   "uncovered": {
+    "other": [
+     54
+    ]
+   },
+   "partial_branch_lines": [
+    53
+   ]
+  },
+  {
+   "file": "rx/idle_search.cpp",
+   "lines_hit": 77,
+   "lines_total": 82,
+   "branches_hit": 36,
+   "branches_total": 43,
+   "uncovered": {
+    "propagation": [
+     23,
+     26,
+     29,
+     89,
+     100
+    ]
+   },
+   "partial_branch_lines": [
+    22,
+    25,
+    28,
+    88,
+    99,
+    101,
+    108
+   ]
+  },
+  {
+   "file": "rx/idle_search.h",
+   "lines_hit": 4,
+   "lines_total": 4,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/idle_select_vext.cpp",
+   "lines_hit": 7,
+   "lines_total": 8,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {
+    "other": [
+     20
+    ]
+   },
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/matched_filter.cpp",
+   "lines_hit": 38,
+   "lines_total": 38,
+   "branches_hit": 19,
+   "branches_total": 26,
+   "uncovered": {},
+   "partial_branch_lines": [
+    21,
+    28,
+    29,
+    30,
+    41
+   ]
+  },
+  {
+   "file": "rx/matched_filter.h",
+   "lines_hit": 4,
+   "lines_total": 4,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/payload_decode.cpp",
+   "lines_hit": 129,
+   "lines_total": 145,
+   "branches_hit": 91,
+   "branches_total": 114,
+   "uncovered": {
+    "propagation": [
+     35,
+     38,
+     41,
+     44,
+     47,
+     50,
+     53,
+     56,
+     59,
+     89,
+     103,
+     127,
+     130,
+     175,
+     183,
+     195
+    ]
+   },
+   "partial_branch_lines": [
+    27,
+    29,
+    34,
+    37,
+    40,
+    43,
+    46,
+    49,
+    52,
+    55,
+    58,
+    85,
+    88,
+    98,
+    102,
+    126,
+    129,
+    174,
+    179,
+    182,
+    194
+   ]
+  },
+  {
+   "file": "rx/payload_decode.h",
+   "lines_hit": 2,
+   "lines_total": 2,
+   "branches_hit": 2,
+   "branches_total": 2,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/power_edges.cpp",
+   "lines_hit": 89,
+   "lines_total": 93,
+   "branches_hit": 77,
+   "branches_total": 88,
+   "uncovered": {
+    "error": [
+     36,
+     54
+    ],
+    "unreachable": [
+     44
+    ],
+    "other": [
+     79
+    ]
+   },
+   "partial_branch_lines": [
+    35,
+    43,
+    53,
+    78
+   ]
+  },
+  {
+   "file": "rx/refine.cpp",
+   "lines_hit": 146,
+   "lines_total": 153,
+   "branches_hit": 68,
+   "branches_total": 88,
+   "uncovered": {
+    "propagation": [
+     70,
+     73,
+     76,
+     80,
+     96
+    ],
+    "unreachable": [
+     88,
+     93
+    ]
+   },
+   "partial_branch_lines": [
+    31,
+    34,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    69,
+    72,
+    75,
+    79,
+    87,
+    92,
+    95,
+    150,
+    152,
+    215
+   ]
+  },
+  {
+   "file": "rx/running_median.cpp",
+   "lines_hit": 78,
+   "lines_total": 80,
+   "branches_hit": 29,
+   "branches_total": 34,
+   "uncovered": {
+    "propagation": [
+     29,
+     32
+    ]
+   },
+   "partial_branch_lines": [
+    28,
+    31,
+    69,
+    115
+   ]
+  },
+  {
+   "file": "rx/running_median.h",
+   "lines_hit": 2,
+   "lines_total": 2,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "rx/search.cpp",
+   "lines_hit": 291,
+   "lines_total": 303,
+   "branches_hit": 187,
+   "branches_total": 229,
+   "uncovered": {
+    "propagation": [
+     74,
+     79,
+     402,
+     410
+    ],
+    "unreachable": [
+     199,
+     208
+    ],
+    "other": [
+     283,
+     284,
+     298,
+     413,
+     414
+    ],
+    "error": [
+     345
+    ]
+   },
+   "partial_branch_lines": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    73,
+    78,
+    82,
+    144,
+    198,
+    207,
+    227,
+    252,
+    279,
+    282,
+    297,
+    310,
+    311,
+    344,
+    376,
+    401,
+    409,
+    411,
+    412,
+    418
+   ]
+  },
+  {
+   "file": "rx/search.h",
+   "lines_hit": 4,
+   "lines_total": 4,
+   "branches_hit": 3,
+   "branches_total": 4,
+   "uncovered": {},
+   "partial_branch_lines": [
+    64
+   ]
+  },
+  {
+   "file": "rx/tracking.cpp",
+   "lines_hit": 483,
+   "lines_total": 519,
+   "branches_hit": 251,
+   "branches_total": 302,
+   "uncovered": {
+    "other": [
+     48,
+     56,
+     65,
+     327,
+     328,
+     329,
+     330,
+     358,
+     359,
+     360,
+     391,
+     392,
+     668
+    ],
+    "propagation": [
+     153,
+     156,
+     159,
+     162,
+     165,
+     168,
+     171,
+     174,
+     178,
+     181,
+     184,
+     187,
+     190,
+     193,
+     196,
+     478,
+     518,
+     595,
+     625
+    ],
+    "error": [
+     425,
+     438,
+     472,
+     475
+    ]
+   },
+   "partial_branch_lines": [
+    44,
+    55,
+    64,
+    87,
+    123,
+    147,
+    152,
+    155,
+    158,
+    161,
+    164,
+    167,
+    170,
+    173,
+    177,
+    180,
+    183,
+    186,
+    189,
+    192,
+    195,
+    353,
+    390,
+    424,
+    437,
+    471,
+    474,
+    477,
+    517,
+    574,
+    579,
+    594,
+    612,
+    624,
+    633,
+    667
+   ]
+  },
+  {
+   "file": "rx/tracking.h",
+   "lines_hit": 13,
+   "lines_total": 13,
+   "branches_hit": 0,
+   "branches_total": 0,
+   "uncovered": {},
+   "partial_branch_lines": []
+  },
+  {
+   "file": "tx/burst.cpp",
+   "lines_hit": 167,
+   "lines_total": 187,
+   "branches_hit": 76,
+   "branches_total": 104,
+   "uncovered": {
+    "propagation": [
+     34,
+     38,
+     55,
+     58,
+     61,
+     64,
+     67,
+     70,
+     73,
+     76,
+     81,
+     85,
+     153,
+     175,
+     182,
+     192,
+     212,
+     220
+    ],
+    "unreachable": [
+     126
+    ],
+    "error": [
+     172
+    ]
+   },
+   "partial_branch_lines": [
+    33,
+    37,
+    41,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    80,
+    82,
+    84,
+    108,
+    125,
+    152,
+    155,
+    171,
+    174,
+    181,
+    184,
+    191,
+    211,
+    219,
+    226
+   ]
+  },
+  {
+   "file": "tx/burst_stages.cpp",
+   "lines_hit": 163,
+   "lines_total": 174,
+   "branches_hit": 100,
+   "branches_total": 118,
+   "uncovered": {
+    "unreachable": [
+     43,
+     46,
+     49,
+     89,
+     95,
+     98
+    ],
+    "error": [
+     123,
+     125
+    ],
+    "propagation": [
+     172,
+     181,
+     236
+    ]
+   },
+   "partial_branch_lines": [
+    39,
+    42,
+    45,
+    48,
+    88,
+    92,
+    94,
+    97,
+    122,
+    124,
+    128,
+    171,
+    173,
+    180,
+    182,
+    235,
+    237
+   ]
+  },
+  {
+   "file": "tx/mapper.cpp",
+   "lines_hit": 33,
+   "lines_total": 33,
+   "branches_hit": 23,
+   "branches_total": 24,
+   "uncovered": {},
+   "partial_branch_lines": [
+    24
+   ]
+  },
+  {
+   "file": "tx/pilots.cpp",
+   "lines_hit": 56,
+   "lines_total": 56,
+   "branches_hit": 42,
+   "branches_total": 48,
+   "uncovered": {},
+   "partial_branch_lines": [
+    57,
+    63,
+    108,
+    116
+   ]
+  },
+  {
+   "file": "tx/pulse.cpp",
+   "lines_hit": 87,
+   "lines_total": 87,
+   "branches_hit": 61,
+   "branches_total": 66,
+   "uncovered": {},
+   "partial_branch_lines": [
+    21,
+    52,
+    54,
+    94,
+    123
+   ]
+  },
+  {
+   "file": "tx/sequences.cpp",
+   "lines_hit": 13,
+   "lines_total": 13,
+   "branches_hit": 7,
+   "branches_total": 8,
+   "uncovered": {},
+   "partial_branch_lines": [
+    33
+   ]
+  }
+ ],
+ "not_compiled": [
+  "base/check.h",
+  "base/func_pointer.h",
+  "dsp/fft_kernel.h",
+  "dsp/fft_select_neon.cpp",
+  "dsp/fft_select_scalar.cpp",
+  "dsp/rate_adapter_kernel.h",
+  "dsp/rate_adapter_kernel_neon.cpp",
+  "dsp/rate_adapter_select_neon.cpp",
+  "dsp/rate_adapter_select_scalar.cpp",
+  "dsp/small_linalg.h",
+  "fec/bit_packing.h",
+  "fec/codeword_encoder.h",
+  "fec/conv_encoder.h",
+  "fec/interleaver.h",
+  "fec/puncture.h",
+  "fec/quantise.h",
+  "fec/viterbi_kernel.h",
+  "fec/viterbi_kernel_neon.cpp",
+  "fec/viterbi_select_neon.cpp",
+  "fec/viterbi_select_scalar.cpp",
+  "frame/crc.h",
+  "frame/header.h",
+  "frame/payload.h",
+  "frame/scrambler.h",
+  "frame/tx_frame.h",
+  "rx/blanker_kernel.h",
+  "rx/blanker_kernel_neon.cpp",
+  "rx/blanker_select_neon.cpp",
+  "rx/blanker_select_scalar.cpp",
+  "rx/demap.h",
+  "rx/idle_gate.h",
+  "rx/idle_kernel.h",
+  "rx/idle_kernel_neon.cpp",
+  "rx/idle_select_neon.cpp",
+  "rx/idle_select_scalar.cpp",
+  "rx/power_edges.h",
+  "rx/refine.h",
+  "tx/burst.h",
+  "tx/burst_stages.h",
+  "tx/mapper.h",
+  "tx/pilots.h",
+  "tx/pulse.h",
+  "tx/sequences.h"
+ ]
+}

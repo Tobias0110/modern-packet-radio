@@ -1,0 +1,44 @@
+[Unit]
+Description=Modem service (BurstTransceiver in worker mode, product configuration; image/raspi, task 0097 F.1)
+# NOT enabled to start at boot (owner's decision pending): apply.sh installs this file and runs daemon-reload, nothing more. Start by hand:
+#   sudo systemctl start modem.service       (stop: sudo systemctl stop modem.service; log: journalctl -u modem.service)
+# The program /usr/local/bin/modem-service (task 0098 E.3, a Python entry point: the layer in worker mode, RX only unless MODEM_ALLOW_TX=1, the link layer not attached yet)
+# is in this tree; a start is skipped by the condition below when it is missing.
+After=sysinit.target raspi-governor.service
+Wants=raspi-governor.service
+ConditionPathExists=/usr/local/bin/modem-service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+# Product profile: /etc/default/modem (MODEM_HW_PROFILE=pi4_hat150, tnc.hwprofile.PRODUCT_PRESET), delivered to the process as environment.
+EnvironmentFile=/etc/default/modem
+ExecStart=/usr/local/bin/modem-service
+# User: the image's one account (klaus; the same that owns the board tests). No root, no added capabilities: the process creates its own threads and sets
+# their placement from its configuration (docs/cpp-port/threading-model.md section 2: RX core thread alone on core 3, TX build and I/O thread on core 2,
+# link layer / host interfaces / service on cores 0-1; isolcpus=2-3 irqaffinity=0-1 keep everything else off cores 2-3). The unit only permits.
+User=klaus
+Group=klaus
+# groups of the device nodes (all root:<group> 0660 on Raspberry Pi OS): spi = /dev/spidev0.0, gpio = /dev/gpiochip*, audio = /dev/snd/* (the ALSA card),
+# video = /dev/vcio_gencmd (vcgencmd). Given to the service here, so klaus's login groups do not matter (apply.sh adds klaus to audio only for the loopback overlay).
+SupplementaryGroups=spi gpio audio video
+NoNewPrivileges=yes
+# placement: all four cores allowed, the process pins its threads itself
+CPUAffinity=0-3
+# SCHED_FIFO 80 for the I/O thread without CAP_SYS_NICE (RLIMIT_RTPRIO is enough for a non-root process); nice -10 for the decode worker (RLIMIT_NICE 30 = nice -10);
+# same values as the klaus login limits (99-klaus-rtprio.conf)
+LimitRTPRIO=80
+LimitNICE=30
+# locked memory: a systemd service ignores limits.d. PLACEHOLDER = the present image limit (98-klaus-memlock.conf, now 524288 kB = 512 MiB, from the whole-process measurement of task 0097 F.2: Python process with the module VmSize 283 MiB on the PC; change both files together)
+LimitMEMLOCK=512M
+# a real-time process that dies is restarted (the stream restarts with it); a clean stop (exit 0) stays stopped
+Restart=on-failure
+RestartSec=2
+# a crash loop stops after StartLimitBurst starts in StartLimitIntervalSec (above) instead of hammering the HAT's SPI
+KillSignal=SIGTERM
+TimeoutStopSec=10
+
+[Install]
+# apply.sh never enables this unit (see the top); only the owner's `systemctl enable modem.service` uses this line
+WantedBy=multi-user.target

@@ -1,0 +1,241 @@
+{
+ "what": "session items (kind 2) of the ARDOP-style profile, task 0049; see docs/native-protocol.md section 9",
+ "types": {
+  "1": "CONNECT_REQ",
+  "2": "CONNECT_ACK",
+  "3": "CONNECT_REJECT",
+  "4": "DISCONNECT",
+  "5": "DATA",
+  "6": "ID"
+ },
+ "cases": [
+  {
+   "name": "CONNECT_REQ, session id 1",
+   "item": "0101",
+   "type": "CONNECT_REQ",
+   "sid": 1,
+   "fields": {},
+   "pack_item": "40020101"
+  },
+  {
+   "name": "CONNECT_REQ, session id 255",
+   "item": "01ff",
+   "type": "CONNECT_REQ",
+   "sid": 255,
+   "fields": {},
+   "pack_item": "400201ff"
+  },
+  {
+   "name": "CONNECT_ACK",
+   "item": "024d",
+   "type": "CONNECT_ACK",
+   "sid": 77,
+   "fields": {},
+   "pack_item": "4002024d"
+  },
+  {
+   "name": "CONNECT_REJECT busy",
+   "item": "030501",
+   "type": "CONNECT_REJECT",
+   "sid": 5,
+   "fields": {
+    "reason": 1
+   },
+   "pack_item": "4003030501"
+  },
+  {
+   "name": "DISCONNECT, orderly, next seq 300",
+   "item": "044d012c00",
+   "type": "DISCONNECT",
+   "sid": 77,
+   "fields": {
+    "seq": 300,
+    "immediate": false
+   },
+   "pack_item": "4005044d012c00"
+  },
+  {
+   "name": "DISCONNECT, immediate (ABORT / link lost / idle time-out)",
+   "item": "044d000001",
+   "type": "DISCONNECT",
+   "sid": 77,
+   "fields": {
+    "seq": 0,
+    "immediate": true
+   },
+   "pack_item": "4005044d000001"
+  },
+  {
+   "name": "DATA seq 0, 5 bytes",
+   "item": "054d000068656c6c6f",
+   "type": "DATA",
+   "sid": 77,
+   "fields": {
+    "seq": 0,
+    "payload": "68656c6c6f"
+   },
+   "pack_item": "4009054d000068656c6c6f"
+  },
+  {
+   "name": "DATA seq 65535 (last before the wrap)",
+   "item": "0509ffff00ff00ff00ff",
+   "type": "DATA",
+   "sid": 9,
+   "fields": {
+    "seq": 65535,
+    "payload": "00ff00ff00ff"
+   },
+   "pack_item": "400a0509ffff00ff00ff00ff"
+  },
+  {
+   "name": "DATA seq 1, 1 byte",
+   "item": "0509000178",
+   "type": "DATA",
+   "sid": 9,
+   "fields": {
+    "seq": 1,
+    "payload": "78"
+   },
+   "pack_item": "40050509000178"
+  },
+  {
+   "name": "DATA seq 2, 496 bytes (one codeword's worth)",
+   "item": "05090002000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeef",
+   "type": "DATA",
+   "sid": 9,
+   "fields": {
+    "seq": 2,
+    "payload": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeef"
+   },
+   "pack_item": "41f405090002000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeef"
+  },
+  {
+   "name": "ID text with grid",
+   "item": "064f4533544543204a4e3838",
+   "type": "ID",
+   "sid": null,
+   "fields": {
+    "text": "OE3TEC JN88"
+   },
+   "pack_item": "400c064f4533544543204a4e3838"
+  },
+  {
+   "name": "ID text, call only",
+   "item": "064f453358595a2d42",
+   "type": "ID",
+   "sid": null,
+   "fields": {
+    "text": "OE3XYZ-B"
+   },
+   "pack_item": "4009064f453358595a2d42"
+  }
+ ],
+ "rejected_by_parse": [
+  {
+   "name": "too short",
+   "item": "05"
+  },
+  {
+   "name": "unknown type 9",
+   "item": "090100"
+  },
+  {
+   "name": "sid 0",
+   "item": "0200"
+  },
+  {
+   "name": "CONNECT_ACK with extra byte",
+   "item": "020100"
+  },
+  {
+   "name": "CONNECT_REQ with the old SSID bytes",
+   "item": "01010000"
+  },
+  {
+   "name": "DATA without payload",
+   "item": "05010000"
+  },
+  {
+   "name": "DISCONNECT, old 4-byte form",
+   "item": "04010001"
+  }
+ ],
+ "burst": {
+  "items": [
+   "0101",
+   "01ff",
+   "024d",
+   "030501",
+   "044d012c00",
+   "044d000001",
+   "054d000068656c6c6f",
+   "0509ffff00ff00ff00ff"
+  ],
+  "ack": true,
+  "codewords": [
+   "800040020101400201ff4002024d40030305014005044d012c004005044d0000014009054d000068656c6c6f400a0509ffff00ff00ff00ff"
+  ]
+ },
+ "ping": {
+  "snr_3khz_db": "round(es_n0_header + 10 log10(7075 / 3000)), at most 21",
+  "quality": "linear from 30 at 3.0 dB to 100 at 15.0 dB, clamped",
+  "offset_db": 3.7261,
+  "table": [
+   {
+    "es_n0_header_db": -6,
+    "snr_3khz_db": -2,
+    "quality": 30
+   },
+   {
+    "es_n0_header_db": -3,
+    "snr_3khz_db": 1,
+    "quality": 30
+   },
+   {
+    "es_n0_header_db": 0,
+    "snr_3khz_db": 4,
+    "quality": 30
+   },
+   {
+    "es_n0_header_db": 3,
+    "snr_3khz_db": 7,
+    "quality": 30
+   },
+   {
+    "es_n0_header_db": 6,
+    "snr_3khz_db": 10,
+    "quality": 48
+   },
+   {
+    "es_n0_header_db": 9,
+    "snr_3khz_db": 13,
+    "quality": 65
+   },
+   {
+    "es_n0_header_db": 12,
+    "snr_3khz_db": 16,
+    "quality": 82
+   },
+   {
+    "es_n0_header_db": 15,
+    "snr_3khz_db": 19,
+    "quality": 100
+   },
+   {
+    "es_n0_header_db": 18,
+    "snr_3khz_db": 21,
+    "quality": 100
+   },
+   {
+    "es_n0_header_db": 21,
+    "snr_3khz_db": 21,
+    "quality": 100
+   },
+   {
+    "es_n0_header_db": 24,
+    "snr_3khz_db": 21,
+    "quality": 100
+   }
+  ]
+ }
+}

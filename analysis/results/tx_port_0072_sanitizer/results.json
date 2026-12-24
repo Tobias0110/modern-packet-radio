@@ -1,0 +1,110 @@
+{
+ "params": {
+  "cases": 100000,
+  "chunk": 20,
+  "seed": 72005,
+  "jobs": 2,
+  "binary": "native-asan-vext"
+ },
+ "wall_seconds": 1076.9,
+ "cases_per_second": 92.86,
+ "cpu_seconds_python": 788.2,
+ "cpu_seconds_cpp": 1348.6,
+ "totals": {
+  "cases": 100000,
+  "payload_cases": 94021,
+  "header_only_cases": 5979,
+  "bad_cases": 0,
+  "header_bits": 36400000,
+  "payload_bits": 1075480817,
+  "samples": 7840350184
+ },
+ "mismatch_categories": {
+  "cpp_error": 0,
+  "header_bits": 0,
+  "payload_bits": 0,
+  "base_symbols": 0,
+  "payload_symbols": 0,
+  "pilot_stage": 0,
+  "samples": 0,
+  "info": 0
+ },
+ "largest_relative_errors": {
+  "max_rel_base_symbols": 5.96e-08,
+  "max_rel_payload_symbols": 8.822e-08,
+  "max_rel_pilot_stage": 4.122e-08,
+  "max_rel_samples": 6.623e-07
+ },
+ "worst_samples_case": {
+  "id": 83591,
+  "kind": "data",
+  "has_payload": true,
+  "mode": 4,
+  "rate": 1,
+  "n_user": 64,
+  "spacing": 8,
+  "type": 0,
+  "version": 1,
+  "source": "HSI8ANR/",
+  "dest": 55836,
+  "seq": 49024,
+  "ack": 0,
+  "sinr": 112,
+  "flags": 7,
+  "user_seed": 2724782581
+ },
+ "coverage": {
+  "mode_rate": {
+   "9/1": 2935,
+   "10/2": 2799,
+   "4/1": 2838,
+   "1/0": 2820,
+   "5/0": 2875,
+   "4/0": 2853,
+   "9/2": 2866,
+   "10/0": 2817,
+   "7/0": 2847,
+   "7/2": 2902,
+   "2/0": 2899,
+   "5/2": 2875,
+   "3/0": 2854,
+   "1/2": 2872,
+   "5/1": 2814,
+   "0/1": 2822,
+   "2/1": 2806,
+   "9/0": 2966,
+   "8/0": 2807,
+   "3/2": 2928,
+   "4/2": 2823,
+   "8/2": 2852,
+   "8/1": 2792,
+   "6/2": 2837,
+   "10/1": 2787,
+   "0/2": 2763,
+   "7/1": 2909,
+   "1/1": 2913,
+   "6/0": 2783,
+   "0/0": 2823,
+   "6/1": 2910,
+   "3/1": 2753,
+   "2/2": 2881
+  },
+  "pilot_spacing": {
+   "72": 24998,
+   "16": 24896,
+   "8": 25086,
+   "32": 25020
+  },
+  "kinds": {
+   "data": 90020,
+   "data_only_header": 1546,
+   "ack_payload": 4001,
+   "ack_only": 4433
+  },
+  "payload_bytes_min": 1,
+  "payload_bytes_max": 7936
+ },
+ "checker_failures": [],
+ "first_mismatches": [],
+ "pass": true
+}

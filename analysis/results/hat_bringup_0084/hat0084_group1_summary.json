@@ -1,0 +1,74 @@
+{
+ "group": "group1",
+ "date": "2026-12-05T20:37:08+0100",
+ "ok": true,
+ "n_pass": 12,
+ "n_fail": 0,
+ "items": [
+  {
+   "name": "spidev",
+   "result": "PASS",
+   "detail": "/dev/spidev0.0 accessible"
+  },
+  {
+   "name": "one_cs",
+   "result": "PASS",
+   "detail": "one chip select"
+  },
+  {
+   "name": "reset",
+   "result": "PASS",
+   "detail": "GPIO5 pulse done"
+  },
+  {
+   "name": "version",
+   "result": "PASS",
+   "detail": "VERSION 0x11"
+  },
+  {
+   "name": "rwcheck",
+   "result": "PASS",
+   "detail": "pattern written, read back, restored (FRFM_RX)"
+  },
+  {
+   "name": "xosc_ready",
+   "result": "PASS",
+   "detail": "STAT.xosc_ready 1"
+  },
+  {
+   "name": "freq",
+   "result": "PASS",
+   "detail": "FRF words [179, 42, 171] (actual 430000012.20703125 Hz)"
+  },
+  {
+   "name": "pll_lock_rx",
+   "result": "PASS",
+   "detail": "RX PLL locked at 430.0 MHz (MODE 0x03)"
+  },
+  {
+   "name": "pll_lock_tx",
+   "result": "INFO",
+   "detail": "not checked: needs MODE.tx_enable (group 4); now 0"
+  },
+  {
+   "name": "pll_lock_rx_437",
+   "result": "PASS",
+   "detail": "RX PLL locked at 437.7 MHz"
+  },
+  {
+   "name": "dump",
+   "result": "PASS",
+   "detail": "20 registers decoded (see log)"
+  },
+  {
+   "name": "txfe1_zero",
+   "result": "PASS",
+   "detail": "TXFE1 bits 6-0 = 0"
+  },
+  {
+   "name": "mode_tx_off",
+   "result": "PASS",
+   "detail": "MODE 3: tx_enable 0, driver_enable 0"
+  }
+ ]
+}

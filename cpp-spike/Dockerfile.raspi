@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Tobias Ecker and Matthias Preymann
+# Cross-compile image for the Raspberry Pi 4 bench board (task 0078 item 1d): AArch64 Linux, Cortex-A72.
+# Debian trixie matches the Pi OS (Debian 13 arm64); the binaries are linked statically anyway.
+# qemu-user: lets the PC run the static aarch64 binaries (cpp/build.sh cross-a64-test).
+# Build:  docker build -t raspi-spike-cross -f cpp-spike/Dockerfile.raspi cpp-spike/
+FROM debian:trixie-slim
+ENV DEBIAN_FRONTEND=noninteractive
+# arm64 multiarch for alsa-lib (task 0079 item 3b: i2s_duplex on the Pi, linked dynamically: Debian ships no libasound.a)
+RUN dpkg --add-architecture arm64 \
+ && apt-get update \
+ && apt-get install -y --no-install-recommends \
+        libasound2-dev:arm64 \
+        g++ gcc binutils bc time bash coreutils \
+        g++-aarch64-linux-gnu gcc-aarch64-linux-gnu binutils-aarch64-linux-gnu \
+        qemu-user \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /work

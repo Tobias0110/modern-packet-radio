@@ -1,0 +1,134 @@
+{
+ "kind": "v1",
+ "bursts_found": 1058,
+ "header_ok": 572,
+ "header_crc_rate": 0.5406427221172023,
+ "snr_db_34k_median": -1.7341482217424238,
+ "cfo_hz_median": -148.9233039676703,
+ "callsigns": [
+  "OE3TEC"
+ ],
+ "modes": [
+  {
+   "mode": "QPSK 1/2",
+   "rate": "28.3k",
+   "bursts": 44,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -8.659328997272599,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "28.3k",
+   "bursts": 44,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -7.066567695271791,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "28.3k",
+   "bursts": 54,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -6.177870962166436,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "28.3k",
+   "bursts": 49,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -7.348501656269973,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "28.3k",
+   "bursts": 65,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -5.690032913639476,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 50,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -4.908602668611554,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 55,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -3.3049381841407794,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 54,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -3.471614772227138,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 53,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -1.9842969576773695,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 59,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -3.8356179252905855,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 45,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -2.9287332709173466,
+   "goodput_kbps": 0.0
+  }
+ ],
+ "best": null,
+ "decode_s": 1262.1558310985565,
+ "burst_power_db": -50.26701379088286,
+ "noise_power_db": -52.49457914808151,
+ "burst_power_dbm": -107.63115108332065,
+ "noise_power_dbm": -109.85871644051932,
+ "recording": "rec_hackrf_20261024T201823Z.cf32",
+ "site": "NAME A/B hackrf",
+ "note": "",
+ "position": null,
+ "window_s": 10.0,
+ "jobs": 8,
+ "receiver": {
+  "device": "hackrf",
+  "gain_elements": {
+   "LNA": 40.0,
+   "AMP": 14.0,
+   "VGA": 20.0
+  },
+  "ppm": 0.0,
+  "rate": 250000.0
+ }
+}

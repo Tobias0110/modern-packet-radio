@@ -1,0 +1,165 @@
+{
+ "global": {
+  "core:datatype": "ci16_le",
+  "core:sample_rate": 226400.0,
+  "core:version": "1.0.0",
+  "core:description": "test excerpt (ladder_hackrf): 64-QAM 2/3 28.3k, gain step 0: near threshold, payload decoded; own transmission and noise only",
+  "core:dataset": "ladder_hackrf_g00_64-qam2-3_28.3k_00026.cs16",
+  "core:recorder": "tools/make_excerpts.py",
+  "excerpt:format_version": 1,
+  "excerpt:category": "ladder_hackrf",
+  "excerpt:tag": "64-QAM 2/3 28.3k, gain step 0: near threshold, payload decoded",
+  "excerpt:scale": 2.270127809287449e-06,
+  "excerpt:offset": 0.0,
+  "excerpt:samples": 52488,
+  "excerpt:signal_offset_hz": -75000.0,
+  "excerpt:centre_frequency_hz": 145000000.0,
+  "excerpt:source_recording": "latency_20261104/ladder_g0_hackrf.cf32 (device rate, decimated after recording, no sample loss)",
+  "excerpt:source_start_sample": 1221392,
+  "excerpt:source_datetime_utc": "2026-11-04T21:38:30.732Z",
+  "excerpt:site": "bench, conducted (Lime TX -> attenuators -> HackRF)",
+  "excerpt:site_state": null,
+  "excerpt:engine": null,
+  "excerpt:receiver": {
+   "device": "hackrf",
+   "gain": {
+    "LNA": 40.0,
+    "AMP": 0.0,
+    "VGA": 30.0,
+    "label": "40/30"
+   },
+   "ppm_setting": 0.0,
+   "sample_rate": 226400.0,
+   "hardware": "hackrf (HackRF One)",
+   "note": "HackRF One clone with TCXO; recorded at the device rate 2.0376 MS/s and decimated afterwards (task 0054 item 9)"
+  },
+  "excerpt:clock_offset_ppm": {
+   "value": -0.25,
+   "source": "docs/test-plan.md tasks 0008 / 0014 (HackRF TCXO clock, -0.2 .. -0.3 ppm)"
+  },
+  "excerpt:noise_power_run": 5.273342633644442e-06,
+  "excerpt:tolerance_db": 0.05,
+  "excerpt:impulses_per_s": 0.0,
+  "excerpt:target": {
+   "seq": 26,
+   "length": 254,
+   "mode": "64-QAM 2/3",
+   "rate": "28.3k",
+   "payload_sha256": "beed7d663b33fbb2eee976158f6094df0a3e156d689df17d3b627096547f3de2",
+   "payload_bytes": 250,
+   "payload_source": "sounder.frame_v1.test_payload(seq, payload_bytes)",
+   "snr_db": 15.456,
+   "sinr_db": 15.6142
+  },
+  "excerpt:expected": [
+   {
+    "start": 2424,
+    "t_s": 0.010707,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 26,
+    "length": 254,
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "beed7d663b33fbb2eee976158f6094df0a3e156d689df17d3b627096547f3de2",
+    "sinr_pay_db": 15.6142,
+    "sinr_pay_pilot_db": 15.2764,
+    "sinr_hdr_db": 20.9982,
+    "cfo_hz": -113.5396,
+    "snr_db": 15.456
+   },
+   {
+    "start": 20241,
+    "t_s": 0.089404,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 27,
+    "length": 254,
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "pay_ok": false,
+    "cw_bitmap": 0,
+    "is_test": false,
+    "bit_errors": 59,
+    "payload_sha256": null,
+    "sinr_pay_db": null,
+    "sinr_pay_pilot_db": 15.2028,
+    "sinr_hdr_db": 21.2215,
+    "cfo_hz": -113.5214,
+    "snr_db": 15.4264
+   },
+   {
+    "start": 37577,
+    "t_s": 0.165976,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 28,
+    "length": 254,
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "pay_ok": false,
+    "cw_bitmap": 0,
+    "is_test": false,
+    "bit_errors": 118,
+    "payload_sha256": null,
+    "sinr_pay_db": null,
+    "sinr_pay_pilot_db": 14.0157,
+    "sinr_hdr_db": 20.0517,
+    "cfo_hz": -113.9256,
+    "snr_db": 15.4602
+   }
+  ],
+  "excerpt:bursts": 3,
+  "excerpt:clock_grid": "full",
+  "excerpt:known_level": {
+   "gain_step": 0,
+   "lime_tx_dbm": -58.83,
+   "at_input_dbm": -91.55,
+   "hackrf_rx_gain": {
+    "LNA": 40.0,
+    "AMP": 0.0,
+    "VGA": 30.0,
+    "label": "40/30"
+   },
+   "expected_snr_34k_db": 14.3,
+   "measured_snr_34k_db": 16.3,
+   "level_dbfs_median": -35.7,
+   "lime_tx_gain_db": 0.0,
+   "source": "bench/results/latency_ladder_20261104/results.json"
+  }
+ },
+ "captures": [
+  {
+   "core:sample_start": 0,
+   "core:frequency": 145000000.0,
+   "core:datetime": "2026-11-04T21:38:30.732Z"
+  }
+ ],
+ "annotations": [
+  {
+   "core:sample_start": 2424,
+   "core:sample_count": 0,
+   "core:label": "64-QAM 2/3 28.3k seq 26"
+  },
+  {
+   "core:sample_start": 20241,
+   "core:sample_count": 0,
+   "core:label": "64-QAM 3/4 28.3k seq 27"
+  },
+  {
+   "core:sample_start": 37577,
+   "core:sample_count": 0,
+   "core:label": "64-QAM 3/4 28.3k seq 28"
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "overheads_ms": {
+  "conservative": 90.0,
+  "protocol": 53.25088339222614
+ },
+ "half_ta_ms": 7.100883392226146,
+ "burst_airtime_s_header_inconsistency_ms": {
+  "links_without_header_pilots": 34.91166077738516,
+  "airtime_with_pilots": 36.74911660777385
+ },
+ "sizes": [
+  {
+   "mode": "QPSK 1/2",
+   "user_bytes": 256,
+   "burst_s": 0.11487632508833923,
+   "conservative_kbps": 9.996274577440497,
+   "protocol_kbps": 12.181252627154267,
+   "measured_kbps": null
+  },
+  {
+   "mode": "QPSK 1/2",
+   "user_bytes": 512,
+   "burst_s": 0.1934982332155477,
+   "conservative_kbps": 14.448061822261002,
+   "protocol_kbps": 16.59985679507375,
+   "measured_kbps": null
+  },
+  {
+   "mode": "QPSK 1/2",
+   "user_bytes": 1024,
+   "burst_s": 0.3492932862190813,
+   "conservative_kbps": 18.64813384813385,
+   "protocol_kbps": 20.350561797752807,
+   "measured_kbps": null
+  },
+  {
+   "mode": "QPSK 1/2",
+   "user_bytes": 2048,
+   "burst_s": 0.6609187279151943,
+   "conservative_kbps": 21.818606183238437,
+   "protocol_kbps": 22.941328979268715,
+   "measured_kbps": null
+  },
+  {
+   "mode": "QPSK 1/2",
+   "user_bytes": 4096,
+   "burst_s": 1.2842049469964665,
+   "conservative_kbps": 23.845060426844945,
+   "protocol_kbps": 24.50024834874505,
+   "measured_kbps": null
+  },
+  {
+   "mode": "QPSK 1/2",
+   "user_bytes": 7936,
+   "burst_s": 2.452120141342756,
+   "conservative_kbps": 24.974429401462295,
+   "protocol_kbps": 25.34075766551014,
+   "measured_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "user_bytes": 256,
+   "burst_s": 0.062473498233215546,
+   "conservative_kbps": 13.431842410196989,
+   "protocol_kbps": 17.697221374045803,
+   "measured_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "user_bytes": 512,
+   "burst_s": 0.08869257950530035,
+   "conservative_kbps": 22.92204864544196,
+   "protocol_kbps": 28.85655962160817,
+   "measured_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "user_bytes": 1024,
+   "burst_s": 0.14060070671378092,
+   "conservative_kbps": 35.52460925528654,
+   "protocol_kbps": 42.25913233685746,
+   "measured_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "user_bytes": 2048,
+   "burst_s": 0.24452296819787986,
+   "conservative_kbps": 48.97720502799197,
+   "protocol_kbps": 55.02162098018275,
+   "measured_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "user_bytes": 4096,
+   "burst_s": 0.452226148409894,
+   "conservative_kbps": 60.43234929944607,
+   "protocol_kbps": 64.82589304439007,
+   "measured_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "user_bytes": 7936,
+   "burst_s": 0.8419434628975265,
+   "conservative_kbps": 68.12430423902329,
+   "protocol_kbps": 70.92091260756295,
+   "measured_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "user_bytes": 256,
+   "burst_s": 0.051978798586572436,
+   "conservative_kbps": 14.424688899950226,
+   "protocol_kbps": 19.462189388851577,
+   "measured_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "user_bytes": 512,
+   "burst_s": 0.06773851590106007,
+   "conservative_kbps": 25.967025089605734,
+   "protocol_kbps": 33.854205607476636,
+   "measured_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "user_bytes": 1024,
+   "burst_s": 0.09890459363957596,
+   "conservative_kbps": 43.36580621025066,
+   "protocol_kbps": 53.83966558290758,
+   "measured_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "user_bytes": 2048,
+   "burst_s": 0.1612367491166078,
+   "conservative_kbps": 65.21338959212378,
+   "protocol_kbps": 76.38668863261944,
+   "measured_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "user_bytes": 4096,
+   "burst_s": 0.28597173144876326,
+   "conservative_kbps": 87.1554887218045,
+   "protocol_kbps": 96.59733333333332,
+   "measured_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "user_bytes": 7936,
+   "burst_s": 0.5198939929328622,
+   "conservative_kbps": 104.09677867902666,
+   "protocol_kbps": 110.77129469790381,
+   "measured_kbps": null
+  }
+ ],
+ "ax25": {
+  "16-QAM 3/4": {
+   "conservative": {
+    "w7_unaggregated": 19.646263550095316,
+    "w7_aggregated": 26.037017070979342,
+    "w127_aggregated": 50.42366393238876,
+    "w127_frames": 28
+   },
+   "protocol": {
+    "w7_unaggregated": 20.688150362927153,
+    "w7_aggregated": 30.048052140423643,
+    "w127_aggregated": 53.907626893436095,
+    "w127_frames": 28
+   }
+  },
+  "64-QAM 5/6": {
+   "conservative": {
+    "w7_unaggregated": 22.062958824951323,
+    "w7_aggregated": 30.410673862529045,
+    "w127_aggregated": 69.63164850253155,
+    "w127_frames": 28
+   },
+   "protocol": {
+    "w7_unaggregated": 23.38556495780516,
+    "w7_aggregated": 36.027777284433,
+    "w127_aggregated": 76.45506454348441,
+    "w127_frames": 28
+   }
+  }
+ },
+ "adr26_clean_awgn_64qam56": {
+  "2048": {
+   "frames": 7,
+   "user_bytes": 1926,
+   "conservative": 62.5276472294749,
+   "protocol": 73.6360778954561
+  },
+  "7936": {
+   "frames": 28,
+   "user_bytes": 7704,
+   "conservative": 102.27548490420548,
+   "protocol": 108.99945634995892
+  }
+ },
+ "turnaround_64qam56": [
+  {
+   "user_bytes": 256,
+   "burst_s": 0.051978798586572436,
+   "conservative": 14.424688899950226,
+   "protocol": 19.462189388851577,
+   "overhead_400ms": 4.531185990149323,
+   "overhead_200ms": 8.127667928761744,
+   "overhead_100ms": 13.475563822366892,
+   "protocol_min_ack_delay_45ms": 14.308790545469805,
+   "conservative_min_ack_delay_45ms": 11.385499980846845
+  },
+  {
+   "user_bytes": 512,
+   "burst_s": 0.06773851590106007,
+   "conservative": 25.967025089605734,
+   "protocol": 33.854205607476636,
+   "overhead_400ms": 8.757029538415049,
+   "overhead_200ms": 15.29850864458229,
+   "overhead_100ms": 24.41895934274278,
+   "protocol_min_ack_delay_45ms": 25.779081494792113,
+   "conservative_min_ack_delay_45ms": 20.936667181428128
+  },
+  {
+   "user_bytes": 1024,
+   "burst_s": 0.09890459363957596,
+   "conservative": 43.36580621025066,
+   "protocol": 53.83966558290758,
+   "overhead_400ms": 16.4199730859126,
+   "overhead_200ms": 27.406738385151908,
+   "overhead_100ms": 41.185574702433826,
+   "protocol_min_ack_delay_45ms": 43.10340435935742,
+   "conservative_min_ack_delay_45ms": 36.11933857283856
+  },
+  {
+   "user_bytes": 2048,
+   "burst_s": 0.1612367491166078,
+   "conservative": 65.21338959212378,
+   "protocol": 76.38668863261944,
+   "overhead_400ms": 29.192671409683307,
+   "overhead_200ms": 45.35529687958525,
+   "overhead_100ms": 62.71705667523333,
+   "protocol_min_ack_delay_45ms": 64.91624483989949,
+   "conservative_min_ack_delay_45ms": 56.66540177903086
+  },
+  {
+   "user_bytes": 4096,
+   "burst_s": 0.28597173144876326,
+   "conservative": 87.1554887218045,
+   "protocol": 96.59733333333332,
+   "overhead_400ms": 47.76873229279349,
+   "overhead_200ms": 67.42779030029811,
+   "overhead_100ms": 84.89740913668406,
+   "protocol_min_ack_delay_45ms": 86.88971562078211,
+   "conservative_min_ack_delay_45ms": 79.17445781424959
+  },
+  {
+   "user_bytes": 7936,
+   "burst_s": 0.5198939929328622,
+   "conservative": 104.09677867902666,
+   "protocol": 110.77129469790381,
+   "overhead_400ms": 69.01664810048784,
+   "overhead_200ms": 88.19076228341432,
+   "overhead_100ms": 102.41751125805165,
+   "protocol_min_ack_delay_45ms": 103.90086595119456,
+   "conservative_min_ack_delay_45ms": 98.0065997383342
+  }
+ ],
+ "turnaround_16qam34": [
+  {
+   "user_bytes": 256,
+   "burst_s": 0.062473498233215546,
+   "conservative": 13.431842410196989,
+   "protocol": 17.697221374045803,
+   "overhead_400ms": 4.4283618581907085,
+   "overhead_200ms": 7.802692514808832,
+   "overhead_100ms": 12.605132666376685,
+   "protocol_min_ack_delay_45ms": 13.331293868148578,
+   "conservative_min_ack_delay_45ms": 10.757849818423791
+  },
+  {
+   "user_bytes": 512,
+   "burst_s": 0.08869257950530035,
+   "conservative": 22.92204864544196,
+   "protocol": 28.85655962160817,
+   "overhead_400ms": 8.381547360809833,
+   "overhead_200ms": 14.188102815177478,
+   "overhead_100ms": 21.707265917602996,
+   "protocol_min_ack_delay_45ms": 22.77547403549826,
+   "conservative_min_ack_delay_45ms": 18.91115898488387
+  },
+  {
+   "user_bytes": 1024,
+   "burst_s": 0.14060070671378092,
+   "conservative": 35.52460925528654,
+   "protocol": 42.25913233685746,
+   "overhead_400ms": 15.153513301522976,
+   "overhead_200ms": 24.051623612407923,
+   "overhead_100ms": 34.04811279189308,
+   "protocol_min_ack_delay_45ms": 35.34832802092538,
+   "conservative_min_ack_delay_45ms": 30.510262162032337
+  },
+  {
+   "user_bytes": 2048,
+   "burst_s": 0.24452296819787986,
+   "conservative": 48.97720502799197,
+   "protocol": 55.02162098018275,
+   "overhead_400ms": 25.42035087719298,
+   "overhead_200ms": 36.85748807631161,
+   "overhead_100ms": 47.555610256410255,
+   "protocol_min_ack_delay_45ms": 48.80941139812486,
+   "conservative_min_ack_delay_45ms": 43.99309457856103
+  },
+  {
+   "user_bytes": 4096,
+   "burst_s": 0.452226148409894,
+   "conservative": 60.43234929944607,
+   "protocol": 64.82589304439007,
+   "overhead_400ms": 38.44988805041877,
+   "overhead_200ms": 50.240242713186696,
+   "overhead_100ms": 59.33800870232915,
+   "protocol_min_ack_delay_45ms": 60.30445041780076,
+   "conservative_min_ack_delay_45ms": 56.484352563065904
+  },
+  {
+   "user_bytes": 7936,
+   "burst_s": 0.8419434628975265,
+   "conservative": 68.12430423902329,
+   "protocol": 70.92091260756295,
+   "overhead_400ms": 51.11987936381483,
+   "overhead_200ms": 60.932288805236205,
+   "overhead_100ms": 67.40107288892224,
+   "protocol_min_ack_delay_45ms": 68.04034378598183,
+   "conservative_min_ack_delay_45ms": 65.46217019300607
+  }
+ ],
+ "probe": {
+  "2048": {
+   "conservative": {
+    "without": 65.21338959212378,
+    "with_probe": 48.0135859997929,
+    "probe_s": 0.09
+   },
+   "protocol": {
+    "without": 76.38668863261944,
+    "with_probe": 53.808425205988165,
+    "probe_s": 0.09
+   }
+  },
+  "7936": {
+   "conservative": {
+    "without": 104.09677867902666,
+    "with_probe": 90.71087999192204,
+    "probe_s": 0.09
+   },
+   "protocol": {
+    "without": 110.77129469790381,
+    "with_probe": 95.73775243778974,
+    "probe_s": 0.09
+   }
+  }
+ }
+}

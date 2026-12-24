@@ -1,0 +1,110 @@
+{
+ "start": "2026-10-30T23:10:32.515Z",
+ "args": {
+  "steps": "path",
+  "states": "open,rx,tx_idle",
+  "att": "10.0",
+  "att_pad": "0.0",
+  "path_name": "hackrf_to_lime_tx",
+  "freqs": "144.0,144.5,144.925,145.5,146.0",
+  "path_desc": "W1: Wilkinson common (HackRF) -> output 1 -> pad A -> FSU; output 2 -> pad B -> 50 ohm",
+  "out": "bench/results/wilkinson_w1b_20261031",
+  "ip": "192.168.10.10"
+ },
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "7abc96c"
+ },
+ "cabling": "HackRF -> 0 dB attenuator -> FSU (C1, owner 2026-10-30); readings at the HackRF port",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "radio": {
+  "driver": "HackRF",
+  "hardware": "HackRF One",
+  "hardware_info": {
+   "clock source": "external",
+   "part id": "a000cb3c00664757",
+   "serial": "0000000000000000088869dc3357ac1b",
+   "version": "git-6738085"
+  },
+  "device_rate": 2943200.0,
+  "block_rate": 226400.0,
+  "frequency": 144925000.0,
+  "bandwidth": 1750000.0,
+  "gain_elements": {
+   "VGA": 0.0,
+   "AMP": 0.0
+  },
+  "antenna": "TX/RX"
+ },
+ "path": {
+  "name": "hackrf_to_lime_tx",
+  "rows": [
+   {
+    "freq_hz": 144010000.0,
+    "vga": 20,
+    "fsu_dbm": -67.08681054498152,
+    "floor_dbm_4k": -106.88392210879232,
+    "port_dbm_c1": -34.44865985764717,
+    "loss_db": 32.638150687334345,
+    "near_floor": "False",
+    "overload": 0
+   },
+   {
+    "freq_hz": 144510000.0,
+    "vga": 20,
+    "fsu_dbm": -67.1461855497178,
+    "floor_dbm_4k": -109.1835913783293,
+    "port_dbm_c1": -34.44865985764717,
+    "loss_db": 32.69752569207063,
+    "near_floor": "False",
+    "overload": 0
+   },
+   {
+    "freq_hz": 144935000.0,
+    "vga": 20,
+    "fsu_dbm": -67.1645314499635,
+    "floor_dbm_4k": -108.24711616608187,
+    "port_dbm_c1": -34.44865985764717,
+    "loss_db": 32.71587159231633,
+    "near_floor": "False",
+    "overload": 0
+   },
+   {
+    "freq_hz": 145510000.0,
+    "vga": 20,
+    "fsu_dbm": -67.25267918589888,
+    "floor_dbm_4k": -107.50689441217503,
+    "port_dbm_c1": -34.44865985764717,
+    "loss_db": 32.80401932825171,
+    "near_floor": "False",
+    "overload": 0
+   },
+   {
+    "freq_hz": 146010000.0,
+    "vga": 20,
+    "fsu_dbm": -67.2842660811283,
+    "floor_dbm_4k": -107.90938318303202,
+    "port_dbm_c1": -34.44865985764717,
+    "loss_db": 32.83560622348112,
+    "near_floor": "False",
+    "overload": 0
+   },
+   {
+    "freq_hz": 144935000.0,
+    "vga": 10,
+    "fsu_dbm": -78.17126659012743,
+    "floor_dbm_4k": -107.26486835996043,
+    "port_dbm_c1": -45.431922290339955,
+    "loss_db": 32.739344299787476,
+    "near_floor": "False",
+    "overload": 0
+   }
+  ],
+  "loss_db": 32.71587159231633
+ },
+ "stop": "2026-10-30T23:10:57.126Z"
+}

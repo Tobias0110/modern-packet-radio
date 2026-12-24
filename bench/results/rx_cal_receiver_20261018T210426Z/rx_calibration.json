@@ -1,0 +1,225 @@
+{
+ "schema": "rx_calibration/1",
+ "device": "rtlsdr",
+ "serial": "",
+ "freq_hz": 144925000.0,
+ "rate_hz": 250000.0,
+ "rx_offset_hz": 75000.0,
+ "measured": "2026-10-18T21:12:30Z",
+ "valid_for": "frequency, sample rate and gain settings measured",
+ "chain": {
+  "file": "bench/results/rx_cal_chain_20261018T191311Z/chain.json",
+  "measured": "2026-10-18T19:13:40Z",
+  "attenuation_db": {
+   "loss_mean_db": 48.50552988451757,
+   "loss_std_db": 0.3180585901276583,
+   "loss_median_db": 48.55550536126195,
+   "points": 14,
+   "note": "attenuators + receiver cable; operating-point table (without them) minus the FSU reading, so it includes any drift of the Lime since the table was measured"
+  },
+  "repeatability_db": 0.28804056297300334,
+  "fsu": {
+   "att_db": 20.0,
+   "ref_dbm": -20.0,
+   "noise_dbm_40k": -90.86365078655857,
+   "settings": {
+    "center": "144925000",
+    "span": "100000",
+    "rbw": "1000",
+    "vbw": "3000",
+    "points": "1001",
+    "sweep_time": "0.1",
+    "att": "20",
+    "ref": "-20",
+    "level_offset": "0",
+    "detector": "RMS",
+    "trace_mode": "AVER",
+    "count": "10",
+    "ref_osc": "INT"
+   },
+   "min_margin_wanted_db": 20.0
+  },
+  "operating_point_measured": "2026-10-15T21:04:42.301Z"
+ },
+ "waveform": "sounder v0 QPSK, -12 dBFS RMS",
+ "band_hz": 34000.0,
+ "definitions": {
+  "dbm_per_dbfs": "P_in_dBm - band power in 34 kHz (dBFS), i.e. dBm = dBFS + dbm_per_dbfs",
+  "offset_db": "P_in_dBm - power_db of analysis.analyze (mean of 10^(power_db/10), in dB)",
+  "noise": "TX muted (port NONE, stream stopped), band power in 34 kHz at the signal offset",
+  "linear_points": "clip fraction <= 0.0001 and band >= noise + 10 dB (dbm_per_dbfs) / + 20 dB (offset_db, frame power_db)",
+  "clip_input_dbm": "lowest input power with clip fraction > 1e-4 (null: no clipping seen up to the highest input)"
+ },
+ "uncertainty_components": {
+  "fsu_level": {
+   "status": "not verified",
+   "value_db": null,
+   "manual_statement": "FSU Operating Manual 1313.9646.12-02, channel power section: 'absolute measurement uncertainty < 0.3 dB and relative measurement uncertainty < 0.1 dB (each with a confidence level of 95 %)' for the RMS detector; a general statement, not the data-sheet level uncertainty at 145 MHz / this attenuation / this input level"
+  },
+  "lime_level_reproducibility_db": 0.28804056297300334,
+  "chain_repeat_reading_db": 1.0076844504679912,
+  "fit_residual_db": 0.27361138555944303,
+  "chain_loss_std_db": 0.3180585901276583
+ },
+ "uncertainty_db": 0.39727894007304604,
+ "uncertainty_note": "root sum of squares of the Lime level reproducibility (chain-loss scatter of the strong rows, repeat reading) and the fit residual of the reference setting; EXCLUDES the FSU absolute level uncertainty, which is not verified (see uncertainty_components.fsu_level)",
+ "reference_setting": "TUNER=28",
+ "offset_db": -59.03887473815365,
+ "dbm_per_dbfs": -51.866327424416134,
+ "settings": {
+  "TUNER=0": {
+   "offset_db": null,
+   "dbm_per_dbfs": -18.980641730523953,
+   "noise_dbfs_34k": -54.395089188395794,
+   "noise_dbm_34k": -73.37573091891974,
+   "clip_input_dbm": null,
+   "linear_range_db": 19.254205328011707,
+   "residual_db": null,
+   "points": 0,
+   "points_band": 3,
+   "slope": 0.9988423987337604,
+   "residual_band_db": 0.11209218196883121,
+   "valid": false,
+   "elements": {
+    "TUNER": 0.0
+   },
+   "uncertainty_db": null
+  },
+  "TUNER=8.7": {
+   "offset_db": -41.767702473106155,
+   "dbm_per_dbfs": -34.507853599828685,
+   "noise_dbfs_34k": -54.459844928676034,
+   "noise_dbm_34k": -88.96769852850471,
+   "clip_input_dbm": null,
+   "linear_range_db": 34.84617293759668,
+   "residual_db": 0.2190556366739185,
+   "points": 4,
+   "points_band": 7,
+   "slope": 1.0075608385073582,
+   "residual_band_db": 0.1964263727772499,
+   "valid": true,
+   "elements": {
+    "TUNER": 8.7
+   },
+   "uncertainty_db": 0.3618739253889682
+  },
+  "TUNER=14.4": {
+   "offset_db": -45.1856295459619,
+   "dbm_per_dbfs": -38.02124444474899,
+   "noise_dbfs_34k": -54.42372308481205,
+   "noise_dbm_34k": -92.44496752956104,
+   "clip_input_dbm": null,
+   "linear_range_db": 38.323441938653005,
+   "residual_db": 0.21100462766554187,
+   "points": 5,
+   "points_band": 8,
+   "slope": 0.9981146614462196,
+   "residual_band_db": 0.21001919767445978,
+   "valid": true,
+   "elements": {
+    "TUNER": 14.4
+   },
+   "uncertainty_db": 0.35705786479796053
+  },
+  "TUNER=19.7": {
+   "offset_db": -50.68142970459191,
+   "dbm_per_dbfs": -43.605038531252234,
+   "noise_dbfs_34k": -54.354117874839844,
+   "noise_dbm_34k": -97.95915640609208,
+   "clip_input_dbm": null,
+   "linear_range_db": 43.83763081518404,
+   "residual_db": 0.19852123553496828,
+   "points": 6,
+   "points_band": 9,
+   "slope": 0.9913459861819909,
+   "residual_band_db": 0.23393269507781145,
+   "valid": true,
+   "elements": {
+    "TUNER": 19.7
+   },
+   "uncertainty_db": 0.3498257378697786
+  },
+  "TUNER=28": {
+   "offset_db": -59.03887473815365,
+   "dbm_per_dbfs": -51.866327424416134,
+   "noise_dbfs_34k": -54.144034672141224,
+   "noise_dbm_34k": -106.01036209655736,
+   "clip_input_dbm": -54.121525590908035,
+   "linear_range_db": 48.14718049575872,
+   "residual_db": 0.27361138555944303,
+   "points": 7,
+   "points_band": 10,
+   "slope": 0.9951435405312273,
+   "residual_band_db": 0.2644954151371406,
+   "valid": true,
+   "elements": {
+    "TUNER": 28.0
+   },
+   "uncertainty_db": 0.39727894007304604
+  },
+  "TUNER=33.8": {
+   "offset_db": -64.67415334764965,
+   "dbm_per_dbfs": -57.42143454284886,
+   "noise_dbfs_34k": -53.880055368879624,
+   "noise_dbm_34k": -111.30148991172848,
+   "clip_input_dbm": -62.478246235566644,
+   "linear_range_db": 45.02559374855646,
+   "residual_db": 0.24724940062215053,
+   "points": 7,
+   "points_band": 9,
+   "slope": 0.9989500369566878,
+   "residual_band_db": 0.2476994310480633,
+   "valid": true,
+   "elements": {
+    "TUNER": 33.8
+   },
+   "uncertainty_db": 0.37960457324144214
+  },
+  "TUNER=38.6": {
+   "offset_db": -68.84761749279726,
+   "dbm_per_dbfs": -61.55154553416724,
+   "noise_dbfs_34k": -53.632533357107484,
+   "noise_dbm_34k": -115.18407889127472,
+   "clip_input_dbm": -66.27589616317202,
+   "linear_range_db": 45.20258576551241,
+   "residual_db": 0.2484039568077641,
+   "points": 7,
+   "points_band": 9,
+   "slope": 1.0077106104809688,
+   "residual_band_db": 0.30283477398435393,
+   "valid": true,
+   "elements": {
+    "TUNER": 38.6
+   },
+   "uncertainty_db": 0.38035758395956587
+  },
+  "TUNER=49.6": {
+   "offset_db": -70.62847379058591,
+   "dbm_per_dbfs": -63.31421088908479,
+   "noise_dbfs_34k": -53.16289973404835,
+   "noise_dbm_34k": -116.47711062313314,
+   "clip_input_dbm": -66.27589616317202,
+   "linear_range_db": 46.49561749737083,
+   "residual_db": 0.2529836968400156,
+   "points": 7,
+   "points_band": 10,
+   "slope": 1.008341977139811,
+   "residual_band_db": 0.29270758021319243,
+   "valid": true,
+   "elements": {
+    "TUNER": 49.6
+   },
+   "uncertainty_db": 0.383364209055365
+  }
+ },
+ "receiver": {
+  "driver_key": "RTLSDR",
+  "hardware_key": "R820T",
+  "device_rate": 250000.0,
+  "decimation": 1,
+  "frequency": 145000000.0,
+  "gain_elements": {
+   "TUNER": 49.0
+  }
+ }
+}

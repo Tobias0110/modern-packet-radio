@@ -1,0 +1,6023 @@
+{
+ "chain_s": 0.00404,
+ "ta2_s": 0.007100883392226146,
+ "ack_s": 0.03901060070671378,
+ "mix": [
+  [
+   250,
+   0.6
+  ],
+  [
+   2048,
+   0.25
+  ],
+  [
+   7936,
+   0.15
+  ]
+ ],
+ "clean": [
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 11.78485812399096,
+   "kbps_cons": 11.78485812399096,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 10.845914242544817,
+   "kbps_cons": 10.845914242544817,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 9.643144039779564,
+   "kbps_cons": 9.643144039779564,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 7.9238914426865765,
+   "kbps_cons": 7.9238914426865765,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 11.179342007153364,
+   "kbps_cons": 11.179342007153364,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 11.210365050813563,
+   "kbps_cons": 11.210365050813563,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 11.210365050813563,
+   "kbps_cons": 11.210365050813563,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 22.807553908301838,
+   "kbps_cons": 22.807553908301838,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 5.555547301457245,
+   "kbps_cons": 5.555547301457245,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 5.38748105766186,
+   "kbps_cons": 5.38748105766186,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 19.27573111324999,
+   "kbps_cons": 19.27573111324999,
+   "spurious_per_ex": 0.0595
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 18.775256642112524,
+   "kbps_cons": 18.775256642112524,
+   "spurious_per_ex": 0.0895
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 20.5169180421958,
+   "kbps_cons": 20.5169180421958,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 20.5169180421958,
+   "kbps_cons": 20.5169180421958,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 25.293847240764645,
+   "kbps_cons": 25.293847240764645,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 6.277282893809394,
+   "kbps_cons": 6.277282893809394,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 6.220697161374505,
+   "kbps_cons": 6.220697161374505,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 6.1128853924487245,
+   "kbps_cons": 6.1128853924487245,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 14.993005839488482,
+   "kbps_cons": 14.993005839488482,
+   "spurious_per_ex": 0.5095
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 22.396443275675754,
+   "kbps_cons": 22.396443275675754,
+   "spurious_per_ex": 0.00325
+  },
+  {
+   "variant": "neon",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 22.468388108222676,
+   "kbps_cons": 22.468388108222676,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 16.896611664140604,
+   "kbps_cons": 16.896611664140604,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 15.011052749528174,
+   "kbps_cons": 15.011052749528174,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 12.801215889339739,
+   "kbps_cons": 12.801215889339739,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 9.938621112897614,
+   "kbps_cons": 9.938621112897614,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 16.491136597487262,
+   "kbps_cons": 16.491136597487262,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 16.521962418311542,
+   "kbps_cons": 16.521962418311542,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 16.521962418311542,
+   "kbps_cons": 16.521962418311542,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 54.367758317593356,
+   "kbps_cons": 54.367758317593356,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 16.064276226972947,
+   "kbps_cons": 16.064276226972947,
+   "spurious_per_ex": 2.687
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 48.34325752807781,
+   "kbps_cons": 48.34325752807781,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 42.67941095117132,
+   "kbps_cons": 42.67941095117132,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 49.20645760522022,
+   "kbps_cons": 49.20645760522022,
+   "spurious_per_ex": 0.00075
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 49.438000006267,
+   "kbps_cons": 49.438000006267,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 49.438000006267,
+   "kbps_cons": 49.438000006267,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 70.6144934005434,
+   "kbps_cons": 70.6144934005434,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 17.284002207936904,
+   "kbps_cons": 17.284002207936904,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 16.861682449631957,
+   "kbps_cons": 16.861682449631957,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 16.38651240036878,
+   "kbps_cons": 16.38651240036878,
+   "spurious_per_ex": 3.88
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 52.052387241629994,
+   "kbps_cons": 52.052387241629994,
+   "spurious_per_ex": 0.19375
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 62.24376680549329,
+   "kbps_cons": 62.24376680549329,
+   "spurious_per_ex": 0.00075
+  },
+  {
+   "variant": "neon",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 62.289504050536934,
+   "kbps_cons": 62.289504050536934,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 18.500306683750456,
+   "kbps_cons": 18.500306683750456,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 16.261774343458203,
+   "kbps_cons": 16.261774343458203,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 13.699774050546464,
+   "kbps_cons": 13.699774050546464,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 10.471872568781906,
+   "kbps_cons": 10.471872568781906,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 18.22537764919277,
+   "kbps_cons": 18.22537764919277,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 18.25402154662839,
+   "kbps_cons": 18.25402154662839,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 18.25402154662839,
+   "kbps_cons": 18.25402154662839,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 75.16817744565303,
+   "kbps_cons": 75.16817744565303,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 68.65377317342117,
+   "kbps_cons": 68.65377317342117,
+   "spurious_per_ex": 0.00325
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 64.10037803511938,
+   "kbps_cons": 64.10037803511938,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 54.50448485973589,
+   "kbps_cons": 54.50448485973589,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 68.59582316724523,
+   "kbps_cons": 68.59582316724523,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 68.869297231021,
+   "kbps_cons": 68.869297231021,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 68.869297231021,
+   "kbps_cons": 68.869297231021,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 110.05362277711983,
+   "kbps_cons": 110.05362277711983,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 26.619422539516652,
+   "kbps_cons": 26.619422539516652,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 25.630741990492027,
+   "kbps_cons": 25.630741990492027,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 89.99170095810882,
+   "kbps_cons": 89.99170095810882,
+   "spurious_per_ex": 0.06675
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 88.30989784156328,
+   "kbps_cons": 88.30989784156328,
+   "spurious_per_ex": 0.0885
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 96.48984692981027,
+   "kbps_cons": 96.48984692981027,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 96.48984692981027,
+   "kbps_cons": 96.48984692981027,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "S streaming",
+   "kbps_prot": 70.93166856163938,
+   "kbps_cons": 70.93166856163938,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 30.23436202924945,
+   "kbps_cons": 30.23436202924945,
+   "spurious_per_ex": 0.58375
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 28.225677730708718,
+   "kbps_cons": 28.225677730708718,
+   "spurious_per_ex": 0.568
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 50.12564876899696,
+   "kbps_cons": 50.12564876899696,
+   "spurious_per_ex": 0.01025
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 63.17814040800447,
+   "kbps_cons": 63.17814040800447,
+   "spurious_per_ex": 0.01475
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 65.28453353291769,
+   "kbps_cons": 65.28453353291769,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 65.28453353291769,
+   "kbps_cons": 65.28453353291769,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 15.986854660811748,
+   "kbps_cons": 15.986854660811748,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 14.287318994687663,
+   "kbps_cons": 14.287318994687663,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 12.271122428295012,
+   "kbps_cons": 12.271122428295012,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 9.616111574076804,
+   "kbps_cons": 9.616111574076804,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 15.611806523069829,
+   "kbps_cons": 15.611806523069829,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 15.63920266727534,
+   "kbps_cons": 15.63920266727534,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 15.63920266727534,
+   "kbps_cons": 15.63920266727534,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 47.54879478871625,
+   "kbps_cons": 47.54879478871625,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 14.472701818420218,
+   "kbps_cons": 14.472701818420218,
+   "spurious_per_ex": 2.586
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 42.86460399087452,
+   "kbps_cons": 42.86460399087452,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 38.35144134118182,
+   "kbps_cons": 38.35144134118182,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 43.5599878044811,
+   "kbps_cons": 43.5599878044811,
+   "spurious_per_ex": 0.00075
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 43.74870383789233,
+   "kbps_cons": 43.74870383789233,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 43.74870383789233,
+   "kbps_cons": 43.74870383789233,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 59.77324604610189,
+   "kbps_cons": 59.77324604610189,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 14.675622989535729,
+   "kbps_cons": 14.675622989535729,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 14.370025166394726,
+   "kbps_cons": 14.370025166394726,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 14.103881694970347,
+   "kbps_cons": 14.103881694970347,
+   "spurious_per_ex": 3.86025
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 44.97261627870358,
+   "kbps_cons": 44.97261627870358,
+   "spurious_per_ex": 0.192
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 53.690384370777174,
+   "kbps_cons": 53.690384370777174,
+   "spurious_per_ex": 0.00075
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 53.72995474821555,
+   "kbps_cons": 53.72995474821555,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 12.571048796751985,
+   "kbps_cons": 12.571048796751985,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 11.495758654062392,
+   "kbps_cons": 11.495758654062392,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 10.153458948004362,
+   "kbps_cons": 10.153458948004362,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 8.265241228951114,
+   "kbps_cons": 8.265241228951114,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 12.131833384902574,
+   "kbps_cons": 12.131833384902574,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 12.156467556812348,
+   "kbps_cons": 12.156467556812348,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 12.156467556812348,
+   "kbps_cons": 12.156467556812348,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 27.407714408242896,
+   "kbps_cons": 27.407714408242896,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 6.634031656170248,
+   "kbps_cons": 6.634031656170248,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 13.740820989242195,
+   "kbps_cons": 13.740820989242195,
+   "spurious_per_ex": 0.91625
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 24.07915888876818,
+   "kbps_cons": 24.07915888876818,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 24.83229258653809,
+   "kbps_cons": 24.83229258653809,
+   "spurious_per_ex": 0.0155
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 25.29535928715278,
+   "kbps_cons": 25.29535928715278,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 25.29535928715278,
+   "kbps_cons": 25.29535928715278,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 31.233681147443992,
+   "kbps_cons": 31.233681147443992,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 7.734698992501229,
+   "kbps_cons": 7.734698992501229,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 7.648967103798932,
+   "kbps_cons": 7.648967103798932,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 7.486610890411357,
+   "kbps_cons": 7.486610890411357,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 21.058097089562665,
+   "kbps_cons": 21.058097089562665,
+   "spurious_per_ex": 0.3555
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 28.434876801315447,
+   "kbps_cons": 28.434876801315447,
+   "spurious_per_ex": 0.00175
+  },
+  {
+   "variant": "neon",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 28.48416407895283,
+   "kbps_cons": 28.48416407895283,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 11.62529124790296,
+   "kbps_cons": 11.62529124790296,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 10.845594169594762,
+   "kbps_cons": 10.845594169594762,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 9.643144039779564,
+   "kbps_cons": 9.643144039779564,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 7.9238914426865765,
+   "kbps_cons": 7.9238914426865765,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 11.025664355037739,
+   "kbps_cons": 11.025664355037739,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 11.061741309729813,
+   "kbps_cons": 11.061741309729813,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 11.061741309729813,
+   "kbps_cons": 11.061741309729813,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 22.689675977875208,
+   "kbps_cons": 22.689675977875208,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 5.555547301457245,
+   "kbps_cons": 5.555547301457245,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 5.38748105766186,
+   "kbps_cons": 5.38748105766186,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 8.930427572108153,
+   "kbps_cons": 8.930427572108153,
+   "spurious_per_ex": 1.43525
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 17.627218522840096,
+   "kbps_cons": 17.627218522840096,
+   "spurious_per_ex": 0.13525
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 20.06331792354325,
+   "kbps_cons": 20.06331792354325,
+   "spurious_per_ex": 0.0005
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 20.073120447131327,
+   "kbps_cons": 20.073120447131327,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 25.248954320981337,
+   "kbps_cons": 25.248954320981337,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 6.277282893809394,
+   "kbps_cons": 6.277282893809394,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 6.220697161374505,
+   "kbps_cons": 6.220697161374505,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 6.1128853924487245,
+   "kbps_cons": 6.1128853924487245,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 14.23213985326828,
+   "kbps_cons": 14.23213985326828,
+   "spurious_per_ex": 0.55725
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 21.846428275539076,
+   "kbps_cons": 21.846428275539076,
+   "spurious_per_ex": 0.0045
+  },
+  {
+   "variant": "scalar",
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 21.94388425199907,
+   "kbps_cons": 21.94388425199907,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 16.599791729993722,
+   "kbps_cons": 16.599791729993722,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 15.011052749528174,
+   "kbps_cons": 15.011052749528174,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 12.801215889339739,
+   "kbps_cons": 12.801215889339739,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 9.938621112897614,
+   "kbps_cons": 9.938621112897614,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 16.158896119166876,
+   "kbps_cons": 16.158896119166876,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 16.201149103242603,
+   "kbps_cons": 16.201149103242603,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 16.201149103242603,
+   "kbps_cons": 16.201149103242603,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 53.70701947770219,
+   "kbps_cons": 53.70701947770219,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 12.764684279524495,
+   "kbps_cons": 12.764684279524495,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 31.674559961461057,
+   "kbps_cons": 31.674559961461057,
+   "spurious_per_ex": 0.50975
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 42.67941095117132,
+   "kbps_cons": 42.67941095117132,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 46.06122657792974,
+   "kbps_cons": 46.06122657792974,
+   "spurious_per_ex": 0.0135
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 46.937434851080695,
+   "kbps_cons": 46.937434851080695,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 46.937434851080695,
+   "kbps_cons": 46.937434851080695,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 70.26596066189778,
+   "kbps_cons": 70.26596066189778,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 17.284002207936904,
+   "kbps_cons": 17.284002207936904,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 16.861682449631957,
+   "kbps_cons": 16.861682449631957,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 16.092371667057368,
+   "kbps_cons": 16.092371667057368,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 43.58474481670733,
+   "kbps_cons": 43.58474481670733,
+   "spurious_per_ex": 0.341
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 58.318220286715906,
+   "kbps_cons": 58.318220286715906,
+   "spurious_per_ex": 0.00175
+  },
+  {
+   "variant": "scalar",
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 58.41839173453016,
+   "kbps_cons": 58.41839173453016,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 18.15571775393197,
+   "kbps_cons": 18.15571775393197,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 16.261774343458203,
+   "kbps_cons": 16.261774343458203,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 13.699774050546464,
+   "kbps_cons": 13.699774050546464,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 10.471872568781906,
+   "kbps_cons": 10.471872568781906,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 17.82045219240524,
+   "kbps_cons": 17.82045219240524,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 17.863213863973133,
+   "kbps_cons": 17.863213863973133,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 17.863213863973133,
+   "kbps_cons": 17.863213863973133,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 73.91846299467494,
+   "kbps_cons": 73.91846299467494,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 17.264560427754542,
+   "kbps_cons": 17.264560427754542,
+   "spurious_per_ex": 3.99
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 63.54741791417626,
+   "kbps_cons": 63.54741791417626,
+   "spurious_per_ex": 0.0025
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 54.50448485973589,
+   "kbps_cons": 54.50448485973589,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 63.546341141865916,
+   "kbps_cons": 63.546341141865916,
+   "spurious_per_ex": 0.0025
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 64.11136139728424,
+   "kbps_cons": 64.11136139728424,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 64.11136139728424,
+   "kbps_cons": 64.11136139728424,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 109.21050930041345,
+   "kbps_cons": 109.21050930041345,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 26.619422539516652,
+   "kbps_cons": 26.619422539516652,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 25.630741990492027,
+   "kbps_cons": 25.630741990492027,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 23.89438919315222,
+   "kbps_cons": 23.89438919315222,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 68.9722687861637,
+   "kbps_cons": 68.9722687861637,
+   "spurious_per_ex": 0.265
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 87.38056534818914,
+   "kbps_cons": 87.38056534818914,
+   "spurious_per_ex": 0.0015
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 87.50749374007971,
+   "kbps_cons": 87.50749374007971,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "S streaming",
+   "kbps_prot": 69.95934230819677,
+   "kbps_cons": 69.95934230819677,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 21.99353574700978,
+   "kbps_cons": 21.99353574700978,
+   "spurious_per_ex": 1.53375
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 28.342631676628226,
+   "kbps_cons": 28.342631676628226,
+   "spurious_per_ex": 0.58375
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 25.03513665334728,
+   "kbps_cons": 25.03513665334728,
+   "spurious_per_ex": 0.568
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 54.71838928554035,
+   "kbps_cons": 54.71838928554035,
+   "spurious_per_ex": 0.043
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 60.96982734708659,
+   "kbps_cons": 60.96982734708659,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": "mix",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 61.846987885511254,
+   "kbps_cons": 61.846987885511254,
+   "spurious_per_ex": 0.00125
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 15.728884239077995,
+   "kbps_cons": 15.728884239077995,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 14.287318994687663,
+   "kbps_cons": 14.287318994687663,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 12.271122428295012,
+   "kbps_cons": 12.271122428295012,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 9.616111574076804,
+   "kbps_cons": 9.616111574076804,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 15.313742263020796,
+   "kbps_cons": 15.313742263020796,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 15.351456771562445,
+   "kbps_cons": 15.351456771562445,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 15.351456771562445,
+   "kbps_cons": 15.351456771562445,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 47.04566163296445,
+   "kbps_cons": 47.04566163296445,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 11.246355045160199,
+   "kbps_cons": 11.246355045160199,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 28.679579646620564,
+   "kbps_cons": 28.679579646620564,
+   "spurious_per_ex": 0.481
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 38.35144134118182,
+   "kbps_cons": 38.35144134118182,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 41.04018609023475,
+   "kbps_cons": 41.04018609023475,
+   "spurious_per_ex": 0.013
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 41.779085624435055,
+   "kbps_cons": 41.779085624435055,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 41.779085624435055,
+   "kbps_cons": 41.779085624435055,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 59.52366376391997,
+   "kbps_cons": 59.52366376391997,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 14.675622989535729,
+   "kbps_cons": 14.675622989535729,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 14.370025166394726,
+   "kbps_cons": 14.370025166394726,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 13.80748570883252,
+   "kbps_cons": 13.80748570883252,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 37.97434585256984,
+   "kbps_cons": 37.97434585256984,
+   "spurious_per_ex": 0.33925
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 50.737465296206274,
+   "kbps_cons": 50.737465296206274,
+   "spurious_per_ex": 0.00175
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 50.82483679685745,
+   "kbps_cons": 50.82483679685745,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "S streaming",
+   "kbps_prot": 12.410987321660787,
+   "kbps_cons": 12.410987321660787,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 11.495758654062392,
+   "kbps_cons": 11.495758654062392,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 10.153458948004362,
+   "kbps_cons": 10.153458948004362,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 8.265241228951114,
+   "kbps_cons": 8.265241228951114,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 11.951072591155986,
+   "kbps_cons": 11.951072591155986,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 11.981894259822047,
+   "kbps_cons": 11.981894259822047,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 11.981894259822047,
+   "kbps_cons": 11.981894259822047,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "S streaming",
+   "kbps_prot": 27.2397951523437,
+   "kbps_cons": 27.2397951523437,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 6.634031656170248,
+   "kbps_cons": 6.634031656170248,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 6.414912987372933,
+   "kbps_cons": 6.414912987372933,
+   "spurious_per_ex": 3.98025
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 24.070845059811052,
+   "kbps_cons": 24.070845059811052,
+   "spurious_per_ex": 0.00025
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 23.286204023454793,
+   "kbps_cons": 23.286204023454793,
+   "spurious_per_ex": 0.05375
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 24.624146880019616,
+   "kbps_cons": 24.624146880019616,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 24.624146880019616,
+   "kbps_cons": 24.624146880019616,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "S streaming",
+   "kbps_prot": 31.165398066809804,
+   "kbps_cons": 31.165398066809804,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "F fixed 22 ms",
+   "kbps_prot": 7.734698992501229,
+   "kbps_cons": 7.734698992501229,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "F fixed 45 ms",
+   "kbps_prot": 7.648967103798932,
+   "kbps_cons": 7.648967103798932,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 7.486610890411357,
+   "kbps_cons": 7.486610890411357,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "H hold f(burst)",
+   "kbps_prot": 19.09360486248401,
+   "kbps_cons": 19.09360486248401,
+   "spurious_per_ex": 0.456
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 27.578444410512798,
+   "kbps_cons": 27.578444410512798,
+   "spurious_per_ex": 0.0025
+  },
+  {
+   "variant": "scalar",
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 27.646430713058518,
+   "kbps_cons": 27.646430713058518,
+   "spurious_per_ex": 0.0
+  }
+ ],
+ "margins": [
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 13.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 20.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 4.0,
+   "worst_case": [
+    "16-QAM 3/4",
+    28.3,
+    2048
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 11.0,
+   "worst_case": [
+    "16-QAM 3/4",
+    28.3,
+    2048
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 1.5,
+   "worst_case": [
+    "16-QAM 3/4",
+    28.3,
+    2048
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 107.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 114.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 107.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 114.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 108.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 115.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 26.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 33.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 26.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 33.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 27.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 34.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 0.5,
+   "worst_case": [
+    "64-QAM 5/6",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 345.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 352.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 345.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 352.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 347.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 354.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 264.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 271.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 264.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 271.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 266.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 273.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 183.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 190.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 183.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 190.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 185.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 192.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "neon",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 13.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 20.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 2.0,
+   "worst_case": [
+    "64-QAM 5/6",
+    28.3,
+    2048
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 9.0,
+   "worst_case": [
+    "64-QAM 5/6",
+    28.3,
+    2048
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.0,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 131.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 138.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 131.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 138.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 132.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 139.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 33.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 40.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 33.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 40.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 34.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 41.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.1,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 0.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    250
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 419.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 426.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 419.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 426.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 423.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 430.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 321.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 328.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 321.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 328.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 325.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 332.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": 223.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": 230.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": 223.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": 230.5,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": 227.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.25,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": 234.0,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.0,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.25,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 0,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 1,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 0.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  },
+  {
+   "variant": "scalar",
+   "spread": 0.5,
+   "k": 0.5,
+   "heavy": 100,
+   "chip_ms": 7.0,
+   "margin_ms": null,
+   "worst_case": [
+    "QPSK 1/2",
+    28.3,
+    7936
+   ]
+  }
+ ],
+ "spurious_curve": [
+  {
+   "margin_ms": 0,
+   "s0_h0": 0.0,
+   "s0_h1": 2.4641653839746797e-05,
+   "s0_h100": 0.0024641653839746792,
+   "s0.1_h0": 0.19473697302010562,
+   "s0.1_h1": 0.19479787574803217,
+   "s0.1_h100": 0.2008272458127607,
+   "s0.25_h0": 0.3266333417948442,
+   "s0.25_h1": 0.3266911588763027,
+   "s0.25_h100": 0.33241504994069065,
+   "s0.5_h0": 0.34012780498388984,
+   "s0.5_h1": 0.340178555133602,
+   "s0.5_h100": 0.3452028199551094
+  },
+  {
+   "margin_ms": 2,
+   "s0_h0": 0.0,
+   "s0_h1": 2.4641653839746797e-05,
+   "s0_h100": 0.0024641653839746792,
+   "s0.1_h0": 0.14097662627268764,
+   "s0.1_h1": 0.14102839426441438,
+   "s0.1_h100": 0.14615342544536014,
+   "s0.25_h0": 0.29619468199061527,
+   "s0.25_h1": 0.2962480863658473,
+   "s0.25_h100": 0.30153511951382084,
+   "s0.5_h0": 0.3244868615398448,
+   "s0.5_h1": 0.3245353737203155,
+   "s0.5_h100": 0.3293380795869143
+  },
+  {
+   "margin_ms": 5,
+   "s0_h0": 0.0,
+   "s0_h1": 2.4641653839746797e-05,
+   "s0_h100": 0.0024641653839746792,
+   "s0.1_h0": 0.08218216244188248,
+   "s0.1_h1": 0.0822216064525936,
+   "s0.1_h100": 0.08612656351299527,
+   "s0.25_h0": 0.2542366317970845,
+   "s0.25_h1": 0.2542837116186765,
+   "s0.25_h100": 0.25894461395628815,
+   "s0.5_h0": 0.3021913130375293,
+   "s0.5_h1": 0.3022366129699031,
+   "s0.5_h100": 0.30672130627491145
+  },
+  {
+   "margin_ms": 10,
+   "s0_h0": 0.0,
+   "s0_h1": 2.4641653839746797e-05,
+   "s0_h100": 0.0024641653839746792,
+   "s0.1_h0": 0.029123553114251775,
+   "s0.1_h1": 0.029146803557325893,
+   "s0.1_h100": 0.03144859742166361,
+   "s0.25_h0": 0.19419702476945266,
+   "s0.25_h1": 0.19423452039652125,
+   "s0.25_h100": 0.19794658747631297,
+   "s0.5_h0": 0.2680350275731246,
+   "s0.5_h1": 0.2680753586848635,
+   "s0.5_h100": 0.27206813874701474
+  },
+  {
+   "margin_ms": 15,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.008822038114391573,
+   "s0.1_h1": 0.008834315233015597,
+   "s0.1_h100": 0.010049749976794002,
+   "s0.25_h0": 0.14589532032617863,
+   "s0.25_h1": 0.14592458554940427,
+   "s0.25_h100": 0.14882184264874285,
+   "s0.5_h0": 0.23742787951907662,
+   "s0.5_h1": 0.23746371236163444,
+   "s0.5_h100": 0.24101116377485932
+  },
+  {
+   "margin_ms": 20,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.0023255099220398268,
+   "s0.1_h1": 0.002331178121556292,
+   "s0.1_h100": 0.00289232987368634,
+   "s0.25_h0": 0.10802424130172772,
+   "s0.25_h1": 0.10804667049539002,
+   "s0.25_h100": 0.11026716066795722,
+   "s0.5_h0": 0.21010643627250414,
+   "s0.5_h1": 0.21013822004661187,
+   "s0.5_h100": 0.2132848136832784
+  },
+  {
+   "margin_ms": 30,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.00011369924553780298,
+   "s0.1_h1": 0.00011447036782534299,
+   "s0.1_h100": 0.00019081147429180387,
+   "s0.25_h0": 0.05710125361142218,
+   "s0.25_h1": 0.05711382313518117,
+   "s0.25_h100": 0.05835820598732099,
+   "s0.5_h0": 0.16421249061157048,
+   "s0.5_h1": 0.16423740849747437,
+   "s0.5_h100": 0.16670427920195932
+  },
+  {
+   "margin_ms": 40,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 3.8189225715224345e-06,
+   "s0.1_h1": 3.878366295104763e-06,
+   "s0.1_h100": 9.763294929755315e-06,
+   "s0.25_h0": 0.02904376573570863,
+   "s0.25_h1": 0.02905045829402536,
+   "s0.25_h100": 0.029713021567382012,
+   "s0.5_h0": 0.128183808450464,
+   "s0.5_h1": 0.1282032872451643,
+   "s0.5_h100": 0.1301316879204944
+  },
+  {
+   "margin_ms": 60,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 1.9639062710751104e-09,
+   "s0.1_h1": 2.0593992932827003e-09,
+   "s0.1_h100": 1.1513208491834107e-08,
+   "s0.25_h0": 0.006949134689806116,
+   "s0.25_h1": 0.006950837032553434,
+   "s0.25_h100": 0.007119368964537977,
+   "s0.5_h0": 0.07817701456019843,
+   "s0.5_h1": 0.07818888948095469,
+   "s0.5_h100": 0.07936450663582453
+  },
+  {
+   "margin_ms": 80,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 5.228155681591973e-13,
+   "s0.1_h1": 5.716305152142572e-13,
+   "s0.1_h100": 5.404310273665184e-12,
+   "s0.25_h0": 0.0015646368256300484,
+   "s0.25_h1": 0.0015650327443177139,
+   "s0.25_h100": 0.0016042286943965972,
+   "s0.5_h0": 0.04796908730952291,
+   "s0.5_h1": 0.04797635171285142,
+   "s0.5_h100": 0.04869552764237369
+  }
+ ],
+ "spurious_curve_scalar": [
+  {
+   "margin_ms": 0,
+   "s0_h0": 0.0,
+   "s0_h1": 4.340080898439669e-05,
+   "s0_h100": 0.004340080898439669,
+   "s0.1_h0": 0.3053480185986683,
+   "s0.1_h1": 0.30545630408811314,
+   "s0.1_h100": 0.3161765675431532,
+   "s0.25_h0": 0.37880071349134986,
+   "s0.25_h1": 0.3789006413700938,
+   "s0.25_h100": 0.3887935013657452,
+   "s0.5_h0": 0.3662446717989504,
+   "s0.5_h1": 0.3663328837314339,
+   "s0.5_h100": 0.3750658650472991
+  },
+  {
+   "margin_ms": 2,
+   "s0_h0": 0.0,
+   "s0_h1": 4.340080898439669e-05,
+   "s0_h100": 0.004340080898439669,
+   "s0.1_h0": 0.26312430332907094,
+   "s0.1_h1": 0.26322212084615804,
+   "s0.1_h100": 0.2729060550377804,
+   "s0.25_h0": 0.3599856427049852,
+   "s0.25_h1": 0.3600811149345766,
+   "s0.25_h100": 0.36953286566413146,
+   "s0.5_h0": 0.3569032811791623,
+   "s0.5_h1": 0.3569892934516602,
+   "s0.5_h100": 0.36550450842894805
+  },
+  {
+   "margin_ms": 5,
+   "s0_h0": 0.0,
+   "s0_h1": 4.340080898439669e-05,
+   "s0_h100": 0.004340080898439669,
+   "s0.1_h0": 0.20671550152146825,
+   "s0.1_h1": 0.2067981982224261,
+   "s0.1_h100": 0.21498517161725367,
+   "s0.25_h0": 0.3328168183941,
+   "s0.25_h1": 0.3329057773005805,
+   "s0.25_h100": 0.3417127090421518,
+   "s0.5_h0": 0.3432629500978646,
+   "s0.5_h1": 0.34334574360748854,
+   "s0.5_h100": 0.35154230106025885
+  },
+  {
+   "margin_ms": 10,
+   "s0_h0": 0.0,
+   "s0_h1": 4.340080898439669e-05,
+   "s0_h100": 0.004340080898439669,
+   "s0.1_h0": 0.13190930188810193,
+   "s0.1_h1": 0.1319692820596897,
+   "s0.1_h100": 0.13790731904687814,
+   "s0.25_h0": 0.29048636241648546,
+   "s0.25_h1": 0.29056498361817307,
+   "s0.25_h100": 0.2983484825852475,
+   "s0.5_h0": 0.32150938031256343,
+   "s0.5_h1": 0.3215870244215343,
+   "s0.5_h100": 0.3292737912096521
+  },
+  {
+   "margin_ms": 15,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.07953011186840737,
+   "s0.1_h1": 0.07957143445377254,
+   "s0.1_h100": 0.08366237040492462,
+   "s0.25_h0": 0.2519724228508443,
+   "s0.25_h1": 0.25204143268177065,
+   "s0.25_h100": 0.25887340594347724,
+   "s0.5_h0": 0.30095776713946615,
+   "s0.5_h1": 0.30103052899390814,
+   "s0.5_h100": 0.30823395258366504
+  },
+  {
+   "margin_ms": 20,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.04543292767328709,
+   "s0.1_h1": 0.04545998670909089,
+   "s0.1_h100": 0.04813883125366695,
+   "s0.25_h0": 0.21730152152310703,
+   "s0.25_h1": 0.21736170500849036,
+   "s0.25_h100": 0.2233198700614402,
+   "s0.5_h0": 0.28157481695220027,
+   "s0.5_h1": 0.2816429595094985,
+   "s0.5_h100": 0.2883890726820264
+  },
+  {
+   "margin_ms": 30,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.012768620755036994,
+   "s0.1_h1": 0.012778628046210454,
+   "s0.1_h100": 0.013769349872383006,
+   "s0.25_h0": 0.15907398305064005,
+   "s0.25_h1": 0.15911894842113886,
+   "s0.25_h100": 0.16357052010052162,
+   "s0.5_h0": 0.24615622593979258,
+   "s0.5_h1": 0.24621589323137477,
+   "s0.5_h100": 0.25212295509801036
+  },
+  {
+   "margin_ms": 40,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.0030016429797006376,
+   "s0.1_h1": 0.0030047121544599627,
+   "s0.1_h100": 0.003308560455633138,
+   "s0.25_h0": 0.11428691602114893,
+   "s0.25_h1": 0.11431980552685571,
+   "s0.25_h100": 0.11757586659182664,
+   "s0.5_h0": 0.21490396427902844,
+   "s0.5_h1": 0.21495611926018549,
+   "s0.5_h100": 0.2201194623947331
+  },
+  {
+   "margin_ms": 60,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 0.00010641521303010082,
+   "s0.1_h1": 0.00010659019719986686,
+   "s0.1_h100": 0.00012391363000670456,
+   "s0.25_h0": 0.05633431206254401,
+   "s0.25_h1": 0.056351003082447323,
+   "s0.25_h100": 0.0580034140528753,
+   "s0.5_h0": 0.16338124384742145,
+   "s0.5_h1": 0.16342095286368327,
+   "s0.5_h100": 0.16735214547360247
+  },
+  {
+   "margin_ms": 80,
+   "s0_h0": 0.0,
+   "s0_h1": 0.0,
+   "s0_h100": 0.0,
+   "s0.1_h0": 2.3749801394742425e-06,
+   "s0.1_h1": 2.3807046060045773e-06,
+   "s0.1_h100": 2.9474267925077227e-06,
+   "s0.25_h0": 0.026481928169642108,
+   "s0.25_h1": 0.02648994563089044,
+   "s0.25_h100": 0.027283674294475525,
+   "s0.5_h0": 0.12402315237120103,
+   "s0.5_h1": 0.12405331088050285,
+   "s0.5_h100": 0.12703900330138365
+  }
+ ],
+ "spurious_cost": [
+  {
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "burst_s": 0.11628975265017669,
+   "added_s": 0.18745459784952934,
+   "kbps": 11.210056919462335,
+   "kbps_1e3": 11.198291005497394,
+   "kbps_1e2": 11.093498819113105
+  },
+  {
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "burst_s": 0.6641696113074205,
+   "added_s": 0.8255549253345588,
+   "kbps": 20.516031042968155,
+   "kbps_1e3": 20.494844309432146,
+   "kbps_1e2": 20.306114717102297
+  },
+  {
+   "mode": "QPSK 1/2",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "burst_s": 2.4553710247349825,
+   "added_s": 2.911722404316319,
+   "kbps": 22.46735479811378,
+   "kbps_1e3": 22.44422803041451,
+   "kbps_1e2": 22.23820995297451
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "burst_s": 0.06512367491166078,
+   "added_s": 0.12849713852958786,
+   "kbps": 16.521639329310652,
+   "kbps_1e3": 16.5041203427356,
+   "kbps_1e2": 16.34810554764336
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "burst_s": 0.247773851590106,
+   "added_s": 0.34575195528884717,
+   "kbps": 49.43595314992881,
+   "kbps_1e3": 49.38443293231591,
+   "kbps_1e2": 48.92553838263643
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "burst_s": 0.8451943462897527,
+   "added_s": 1.0563539607451218,
+   "kbps": 62.28640097448163,
+   "kbps_1e3": 62.22191660754645,
+   "kbps_1e2": 61.64751022874898
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 250,
+   "burst_s": 0.05487632508833922,
+   "added_s": 0.11668936007462719,
+   "kbps": 18.253711748000637,
+   "kbps_1e3": 18.23429209979526,
+   "kbps_1e2": 18.06135703642774
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 2048,
+   "burst_s": 0.16448763250883394,
+   "added_s": 0.24978321798421865,
+   "kbps": 68.86653753598061,
+   "kbps_1e3": 68.79430978651787,
+   "kbps_1e2": 68.15101405963414
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 28.3,
+   "bytes": 7936,
+   "burst_s": 0.5231448763250883,
+   "added_s": 0.6852639854399099,
+   "kbps": 96.484757724171,
+   "kbps_1e3": 96.38438131940089,
+   "kbps_1e2": 95.49030474850724
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 250,
+   "burst_s": 0.07187279151943463,
+   "added_s": 0.13533809144463682,
+   "kbps": 15.638908988353204,
+   "kbps_1e3": 15.62237629545083,
+   "kbps_1e2": 15.475140214671276
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 2048,
+   "burst_s": 0.2910954063604241,
+   "added_s": 0.3888885243652551,
+   "kbps": 43.747111693822696,
+   "kbps_1e3": 43.701732870379224,
+   "kbps_1e2": 43.297520700885734
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 14.15,
+   "bytes": 7936,
+   "burst_s": 1.008409893992933,
+   "added_s": 1.218513151545843,
+   "kbps": 53.72766160193636,
+   "kbps_1e3": 53.672315524565214,
+   "kbps_1e2": 53.17928488536621
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 250,
+   "burst_s": 0.10586572438162543,
+   "added_s": 0.1726482418799914,
+   "kbps": 12.156210022515788,
+   "kbps_1e3": 12.143466982244213,
+   "kbps_1e2": 12.029970621266697
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 2048,
+   "burst_s": 0.5443109540636042,
+   "added_s": 0.6671095522335182,
+   "kbps": 25.294507068702725,
+   "kbps_1e3": 25.2684825562259,
+   "kbps_1e2": 25.036649637251234
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate_ksym": 7.075,
+   "bytes": 7936,
+   "burst_s": 1.9789399293286218,
+   "added_s": 2.285014420592152,
+   "kbps": 28.48313363149786,
+   "kbps_1e3": 28.453964207897577,
+   "kbps_1e2": 28.194103344721853
+  }
+ ],
+ "size_curve": [
+  {
+   "bytes": 256,
+   "S": 18.885662987836078,
+   "H": 18.62241596231588,
+   "A": 18.62241596231588
+  },
+  {
+   "bytes": 512,
+   "S": 32.97859689152781,
+   "H": 31.894914453750562,
+   "A": 31.917883901304613
+  },
+  {
+   "bytes": 1024,
+   "S": 52.72648291641176,
+   "H": 49.65830710974533,
+   "A": 49.65830710974533
+  },
+  {
+   "bytes": 2048,
+   "S": 75.18399412056037,
+   "H": 68.85584382765857,
+   "A": 68.86653753598061
+  },
+  {
+   "bytes": 3072,
+   "S": 87.67273259451115,
+   "H": 79.04202596514585,
+   "A": 79.07019148502589
+  },
+  {
+   "bytes": 4096,
+   "S": 95.5860283906309,
+   "H": 85.32031921002907,
+   "A": 85.32471226287511
+  },
+  {
+   "bytes": 6144,
+   "S": 105.11439779993326,
+   "H": 92.7097548354411,
+   "A": 92.71020928337687
+  },
+  {
+   "bytes": 7936,
+   "S": 110.05511018198274,
+   "H": 96.47716412491481,
+   "A": 96.484757724171
+  }
+ ],
+ "size_curve_scalar": [
+  {
+   "bytes": 256,
+   "S": 18.519739074660624,
+   "H": 18.216845496086826,
+   "A": 18.216845496086826
+  },
+  {
+   "bytes": 512,
+   "S": 32.41931633259554,
+   "H": 30.783299433214744,
+   "A": 30.804334958150914
+  },
+  {
+   "bytes": 1024,
+   "S": 51.679286166193656,
+   "H": 47.09464980241778,
+   "A": 47.09464980241778
+  },
+  {
+   "bytes": 2048,
+   "S": 73.91750480246245,
+   "H": 64.09829712121399,
+   "A": 64.10715471723955
+  },
+  {
+   "bytes": 3072,
+   "S": 86.44614296930885,
+   "H": 72.86816806541059,
+   "A": 72.89174094125676
+  },
+  {
+   "bytes": 4096,
+   "S": 94.45083100642783,
+   "H": 78.18950702990736,
+   "A": 78.19287281600892
+  },
+  {
+   "bytes": 6144,
+   "S": 104.16475212091679,
+   "H": 84.37223427336345,
+   "A": 84.37234460104594
+  },
+  {
+   "bytes": 7936,
+   "S": 109.20989029631198,
+   "H": 87.49357984535195,
+   "A": 87.49996968675892
+  }
+ ],
+ "mode_choice": [
+  {
+   "snr34_db": 6,
+   "best_S": "QPSK 5/6 @ 28.30 k",
+   "kbps_S": 40.78863348594224,
+   "best_A": "QPSK 5/6 @ 28.30 k",
+   "kbps_A": 36.1450391726519
+  },
+  {
+   "snr34_db": 8,
+   "best_S": "16-QAM 1/2 @ 28.30 k",
+   "kbps_S": 46.852599711574854,
+   "best_A": "16-QAM 1/2 @ 28.30 k",
+   "kbps_A": 41.454932093603674
+  },
+  {
+   "snr34_db": 10,
+   "best_S": "16-QAM 2/3 @ 28.30 k",
+   "kbps_S": 58.176643015968125,
+   "best_A": "16-QAM 2/3 @ 28.30 k",
+   "kbps_A": 51.36339976061245
+  },
+  {
+   "snr34_db": 12,
+   "best_S": "16-QAM 3/4 @ 28.30 k",
+   "kbps_S": 70.35841749291536,
+   "best_A": "16-QAM 3/4 @ 28.30 k",
+   "kbps_A": 62.060408292206546
+  },
+  {
+   "snr34_db": 14,
+   "best_S": "16-QAM 5/6 @ 28.30 k",
+   "kbps_S": 77.57454434846899,
+   "best_A": "16-QAM 5/6 @ 28.30 k",
+   "kbps_A": 68.35258262607978
+  },
+  {
+   "snr34_db": 16,
+   "best_S": "64-QAM 3/4 @ 28.30 k",
+   "kbps_S": 90.05097481420898,
+   "best_A": "64-QAM 2/3 @ 28.30 k",
+   "kbps_A": 79.08508755862869
+  },
+  {
+   "snr34_db": 18,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 108.21239975473873,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 94.86926282498413
+  },
+  {
+   "snr34_db": 20,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.03928972797739,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.47088801226697
+  },
+  {
+   "snr34_db": 22,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05497659259835,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.48464060703428
+  },
+  {
+   "snr34_db": 24,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.055109054101,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.48475673536278
+  },
+  {
+   "snr34_db": 26,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05511017246016,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.48475771582262
+  },
+  {
+   "snr34_db": 28,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05511018190235,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.48475772410053
+  },
+  {
+   "snr34_db": 30,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05511018198206,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.48475772417041
+  },
+  {
+   "snr34_db": 32,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05511018198274,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.484757724171
+  },
+  {
+   "snr34_db": 34,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05511018198274,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.484757724171
+  },
+  {
+   "snr34_db": 36,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05511018198274,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.484757724171
+  },
+  {
+   "snr34_db": 38,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 110.05511018198274,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 96.484757724171
+  }
+ ],
+ "mode_choice_scalar": [
+  {
+   "snr34_db": 6,
+   "best_S": "QPSK 5/6 @ 28.30 k",
+   "kbps_S": 40.670985041452134,
+   "best_A": "QPSK 5/6 @ 28.30 k",
+   "kbps_A": 34.79522377878339
+  },
+  {
+   "snr34_db": 8,
+   "best_S": "16-QAM 1/2 @ 28.30 k",
+   "kbps_S": 46.69242746392525,
+   "best_A": "16-QAM 1/2 @ 28.30 k",
+   "kbps_A": 39.63439606978378
+  },
+  {
+   "snr34_db": 10,
+   "best_S": "16-QAM 2/3 @ 28.30 k",
+   "kbps_S": 57.91801595929392,
+   "best_A": "16-QAM 2/3 @ 28.30 k",
+   "kbps_A": 48.47142264136198
+  },
+  {
+   "snr34_db": 12,
+   "best_S": "16-QAM 3/4 @ 28.30 k",
+   "kbps_S": 70.01075570484551,
+   "best_A": "16-QAM 3/4 @ 28.30 k",
+   "kbps_A": 58.20229838701466
+  },
+  {
+   "snr34_db": 14,
+   "best_S": "16-QAM 5/6 @ 28.30 k",
+   "kbps_S": 77.1535524730342,
+   "best_A": "16-QAM 5/6 @ 28.30 k",
+   "kbps_A": 63.71652063166947
+  },
+  {
+   "snr34_db": 16,
+   "best_S": "64-QAM 3/4 @ 28.30 k",
+   "kbps_S": 89.41787240366996,
+   "best_A": "64-QAM 2/3 @ 28.30 k",
+   "kbps_A": 72.87872258331033
+  },
+  {
+   "snr34_db": 18,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 107.38133182888213,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 86.03491180567816
+  },
+  {
+   "snr34_db": 20,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.1941913429103,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.48739154074089
+  },
+  {
+   "snr34_db": 22,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20975773288997,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49986347572461
+  },
+  {
+   "snr34_db": 24,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20988917709231,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996879002983
+  },
+  {
+   "snr34_db": 26,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20989028686253,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996967918794
+  },
+  {
+   "snr34_db": 28,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.2098902962322,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996968669501
+  },
+  {
+   "snr34_db": 30,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20989029631129,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996968675839
+  },
+  {
+   "snr34_db": 32,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20989029631198,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996968675892
+  },
+  {
+   "snr34_db": 34,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20989029631198,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996968675892
+  },
+  {
+   "snr34_db": 36,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20989029631198,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996968675892
+  },
+  {
+   "snr34_db": 38,
+   "best_S": "64-QAM 5/6 @ 28.30 k",
+   "kbps_S": 109.20989029631198,
+   "best_A": "64-QAM 5/6 @ 28.30 k",
+   "kbps_A": 87.49996968675892
+  }
+ ],
+ "fading": [
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "neon",
+   "policy": "S streaming",
+   "kbps_prot": 109.52608044592698,
+   "kbps_cons": 109.52608044592698,
+   "spurious_per_ex": 0.0,
+   "exchanges": 4144,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     4140
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "neon",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "neon",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 88.16699707726097,
+   "kbps_cons": 88.16699707726097,
+   "spurious_per_ex": 0.08328340323547034,
+   "exchanges": 3338,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3334
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "neon",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 95.97911418284994,
+   "kbps_cons": 95.97911418284994,
+   "spurious_per_ex": 0.0002752546105147261,
+   "exchanges": 3633,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3629
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "neon",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 95.98248961425166,
+   "kbps_cons": 95.98248961425166,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3633,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3629
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "scalar",
+   "policy": "S streaming",
+   "kbps_prot": 108.68608076363365,
+   "kbps_cons": 108.68608076363365,
+   "spurious_per_ex": 0.0,
+   "exchanges": 4112,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     4108
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "scalar",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "scalar",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 68.09627618677173,
+   "kbps_cons": 68.09627618677173,
+   "spurious_per_ex": 0.26364692218350755,
+   "exchanges": 2583,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     2576
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     7
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "scalar",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 86.90864803084139,
+   "kbps_cons": 86.90864803084139,
+   "spurious_per_ex": 0.00182370820668693,
+   "exchanges": 3290,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3286
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "clean",
+   "snr34_db": 30.0,
+   "variant": "scalar",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 86.94488505211962,
+   "kbps_cons": 86.94488505211962,
+   "spurious_per_ex": 0.001215066828675577,
+   "exchanges": 3292,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3288
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "S streaming",
+   "kbps_prot": 60.51353963402112,
+   "kbps_cons": 60.51353963402112,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2297,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     948
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     353
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     237
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 34.49667296315815,
+   "kbps_cons": 34.49667296315815,
+   "spurious_per_ex": 0.2505677517032551,
+   "exchanges": 1321,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     377
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     185
+    ],
+    [
+     "16-QAM 1/2 @ 28.30 k",
+     163
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 54.60077174119063,
+   "kbps_cons": 54.60077174119063,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2074,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     935
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     278
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     199
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 54.60077174119063,
+   "kbps_cons": 54.60077174119063,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2074,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     935
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     278
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     199
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "S streaming",
+   "kbps_prot": 59.87904474383085,
+   "kbps_cons": 59.87904474383085,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2276,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     950
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     343
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     252
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 28.84946828254706,
+   "kbps_cons": 28.84946828254706,
+   "spurious_per_ex": 0.3904418394950406,
+   "exchanges": 1109,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     245
+    ],
+    [
+     "16-QAM 1/2 @ 28.30 k",
+     208
+    ],
+    [
+     "QPSK 5/6 @ 28.30 k",
+     203
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 50.5625933226416,
+   "kbps_cons": 50.5625933226416,
+   "spurious_per_ex": 0.0020833333333333333,
+   "exchanges": 1920,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     815
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     265
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     223
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 51.02675386181672,
+   "kbps_cons": 51.02675386181672,
+   "spurious_per_ex": 0.0020639834881320948,
+   "exchanges": 1938,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     870
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     283
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     212
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "S streaming",
+   "kbps_prot": 105.07721796709748,
+   "kbps_cons": 105.07721796709748,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3978,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3954
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     10
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     7
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 84.81961876185312,
+   "kbps_cons": 84.81961876185312,
+   "spurious_per_ex": 0.0884459669884771,
+   "exchanges": 3211,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3193
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     9
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 92.55073556899698,
+   "kbps_cons": 92.55073556899698,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3504,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3488
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     10
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 92.55073556899698,
+   "kbps_cons": 92.55073556899698,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3504,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3488
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     10
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "S streaming",
+   "kbps_prot": 104.1952312480773,
+   "kbps_cons": 104.1952312480773,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3943,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3925
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     11
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 66.81781101991244,
+   "kbps_cons": 66.81781101991244,
+   "spurious_per_ex": 0.25582313462297673,
+   "exchanges": 2533,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     2503
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     13
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     8
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 84.03945743033786,
+   "kbps_cons": 84.03945743033786,
+   "spurious_per_ex": 0.001257071024512885,
+   "exchanges": 3182,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3167
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     7
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 83.93815214679431,
+   "kbps_cons": 83.93815214679431,
+   "spurious_per_ex": 0.0015733165512901196,
+   "exchanges": 3178,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3161
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     6
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "S streaming",
+   "kbps_prot": 67.0445530106699,
+   "kbps_cons": 67.0445530106699,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2545,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     1233
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     435
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     254
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 46.1717255210264,
+   "kbps_cons": 46.1717255210264,
+   "spurious_per_ex": 0.1980593607305936,
+   "exchanges": 1752,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     811
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     213
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     194
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 59.69014127819488,
+   "kbps_cons": 59.69014127819488,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2264,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     1074
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     381
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     238
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "neon",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 59.69014127819488,
+   "kbps_cons": 59.69014127819488,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2264,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     1074
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     381
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     238
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "S streaming",
+   "kbps_prot": 66.56591496096145,
+   "kbps_cons": 66.56591496096145,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2524,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     1193
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     442
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     262
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 32.55757194292853,
+   "kbps_cons": 32.55757194292853,
+   "spurious_per_ex": 0.3888888888888889,
+   "exchanges": 1242,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     391
+    ],
+    [
+     "16-QAM 1/2 @ 28.30 k",
+     194
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     159
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 55.63555237428762,
+   "kbps_cons": 55.63555237428762,
+   "spurious_per_ex": 0.0004734848484848485,
+   "exchanges": 2112,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     1012
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     360
+    ],
+    [
+     "16-QAM 3/4 @ 28.30 k",
+     227
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "variant": "scalar",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 55.468031939256406,
+   "kbps_cons": 55.468031939256406,
+   "spurious_per_ex": 0.0019002375296912114,
+   "exchanges": 2105,
+   "top_modes": [
+    [
+     "16-QAM 5/6 @ 28.30 k",
+     1007
+    ],
+    [
+     "64-QAM 2/3 @ 28.30 k",
+     380
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     186
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "S streaming",
+   "kbps_prot": 108.02825500294642,
+   "kbps_cons": 108.02825500294642,
+   "spurious_per_ex": 0.0,
+   "exchanges": 4089,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     4083
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     1
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 87.32553250588549,
+   "kbps_cons": 87.32553250588549,
+   "spurious_per_ex": 0.08013305110371938,
+   "exchanges": 3307,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3302
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     1
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 94.75600622049919,
+   "kbps_cons": 94.75600622049919,
+   "spurious_per_ex": 0.0005577244841048522,
+   "exchanges": 3586,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3580
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     2
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "neon",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 94.83559073358836,
+   "kbps_cons": 94.83559073358836,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3589,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3583
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     2
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "S streaming",
+   "kbps_prot": 107.17361417611916,
+   "kbps_cons": 107.17361417611916,
+   "spurious_per_ex": 0.0,
+   "exchanges": 4057,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     4052
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     1
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "F fixed 90 ms",
+   "kbps_prot": 1.5451628532144464,
+   "kbps_cons": 1.5451628532144464,
+   "spurious_per_ex": 4.0,
+   "exchanges": 192,
+   "top_modes": [
+    [
+     "QPSK 1/2 @ 7.08 k",
+     192
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "H hold f(burst)",
+   "kbps_prot": 67.76675258693666,
+   "kbps_cons": 67.76675258693666,
+   "spurious_per_ex": 0.25330739299610894,
+   "exchanges": 2570,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     2537
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     17
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     8
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "A ASAP, k 0.25, m 5 ms",
+   "kbps_prot": 85.95706311466587,
+   "kbps_cons": 85.95706311466587,
+   "spurious_per_ex": 0.0006146281499692685,
+   "exchanges": 3254,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3249
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     1
+    ]
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 26.0,
+   "variant": "scalar",
+   "policy": "L learned, k 0.25, m 5 ms",
+   "kbps_prot": 85.96073185422355,
+   "kbps_cons": 85.96073185422355,
+   "spurious_per_ex": 0.001229256299938537,
+   "exchanges": 3254,
+   "top_modes": [
+    [
+     "64-QAM 5/6 @ 28.30 k",
+     3248
+    ],
+    [
+     "QPSK 1/2 @ 7.08 k",
+     4
+    ],
+    [
+     "64-QAM 3/4 @ 28.30 k",
+     2
+    ]
+   ]
+  }
+ ]
+}

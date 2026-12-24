@@ -1,0 +1,61 @@
+#info host nanopineo
+#info date_start 2026-11-17T14:19:52+01:00
+#info governor performance
+#info freq_start_kHz 1296000
+#info temp_start_mC 37409
+#info load_start 0.74 0.18 0.05
+tx_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 21 repetitions, median of build_burst
+mode         symbols median ms minimum ms    air ms     ratio  shaping ms
+0              68407   128.093    127.674   2455.37    0.0522     116.369
+RESULT {"mode": 0, "bytes": 7936, "rate": 0, "symbols": 68407, "median_ms": 128.0928, "min_ms": 127.6743, "air_ms": 2455.371, "ratio": 0.05217, "shaping_median_ms": 116.3687, "reps": 21}
+1              51323    96.993     96.776   1851.70    0.0524      84.099
+RESULT {"mode": 1, "bytes": 7936, "rate": 0, "symbols": 51323, "median_ms": 96.9930, "min_ms": 96.7763, "air_ms": 1851.696, "ratio": 0.05238, "shaping_median_ms": 84.0987, "reps": 21}
+2              45623    88.132     86.555   1650.28    0.0534      74.361
+RESULT {"mode": 2, "bytes": 7936, "rate": 0, "symbols": 45623, "median_ms": 88.1320, "min_ms": 86.5552, "air_ms": 1650.283, "ratio": 0.05340, "shaping_median_ms": 74.3607, "reps": 21}
+3              41066    78.641     78.295   1489.26    0.0528      66.946
+RESULT {"mode": 3, "bytes": 7936, "rate": 0, "symbols": 41066, "median_ms": 78.6409, "min_ms": 78.2950, "air_ms": 1489.258, "ratio": 0.05281, "shaping_median_ms": 66.9457, "reps": 21}
+4              34222    68.702     68.456   1247.42    0.0551      55.718
+RESULT {"mode": 4, "bytes": 7936, "rate": 0, "symbols": 34222, "median_ms": 68.7018, "min_ms": 68.4563, "air_ms": 1247.420, "ratio": 0.05508, "shaping_median_ms": 55.7181, "reps": 21}
+5              25689    52.497     52.292    945.90    0.0555      41.639
+RESULT {"mode": 5, "bytes": 7936, "rate": 0, "symbols": 25689, "median_ms": 52.4971, "min_ms": 52.2919, "air_ms": 945.901, "ratio": 0.05550, "shaping_median_ms": 41.6393, "reps": 21}
+6              22839    47.000     46.890    845.19    0.0556      36.985
+RESULT {"mode": 6, "bytes": 7936, "rate": 0, "symbols": 22839, "median_ms": 47.0002, "min_ms": 46.8902, "air_ms": 845.194, "ratio": 0.05561, "shaping_median_ms": 36.9847, "reps": 21}
+7              20552    42.774     42.655    764.38    0.0560      33.205
+RESULT {"mode": 7, "bytes": 7936, "rate": 0, "symbols": 20552, "median_ms": 42.7741, "min_ms": 42.6547, "air_ms": 764.382, "ratio": 0.05596, "shaping_median_ms": 33.2047, "reps": 21}
+8              17138    37.572     37.439    643.75    0.0584      27.583
+RESULT {"mode": 8, "bytes": 7936, "rate": 0, "symbols": 17138, "median_ms": 37.5723, "min_ms": 37.4391, "air_ms": 643.746, "ratio": 0.05837, "shaping_median_ms": 27.5828, "reps": 21}
+9              15244    33.941     33.767    576.82    0.0588      24.462
+RESULT {"mode": 9, "bytes": 7936, "rate": 0, "symbols": 15244, "median_ms": 33.9413, "min_ms": 33.7669, "air_ms": 576.820, "ratio": 0.05884, "shaping_median_ms": 24.4623, "reps": 21}
+10             13725    30.941     30.832    523.14    0.0591      22.374
+RESULT {"mode": 10, "bytes": 7936, "rate": 0, "symbols": 13725, "median_ms": 30.9407, "min_ms": 30.8316, "air_ms": 523.145, "ratio": 0.05914, "shaping_median_ms": 22.3744, "reps": 21}
+#info temp_after_pass1_mC 41163
+#info freq_after_pass1_kHz 1296000
+tx_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 21 repetitions, median of build_burst
+mode         symbols median ms minimum ms    air ms     ratio  shaping ms
+0              68407   129.345    127.726   2455.37    0.0527     111.613
+RESULT {"mode": 0, "bytes": 7936, "rate": 0, "symbols": 68407, "median_ms": 129.3453, "min_ms": 127.7258, "air_ms": 2455.371, "ratio": 0.05268, "shaping_median_ms": 111.6127, "reps": 21}
+1              51323    97.089     96.728   1851.70    0.0524      83.665
+RESULT {"mode": 1, "bytes": 7936, "rate": 0, "symbols": 51323, "median_ms": 97.0891, "min_ms": 96.7282, "air_ms": 1851.696, "ratio": 0.05243, "shaping_median_ms": 83.6652, "reps": 21}
+2              45623    86.778     86.437   1650.28    0.0526      74.362
+RESULT {"mode": 2, "bytes": 7936, "rate": 0, "symbols": 45623, "median_ms": 86.7776, "min_ms": 86.4367, "air_ms": 1650.283, "ratio": 0.05258, "shaping_median_ms": 74.3623, "reps": 21}
+3              41066    78.579     78.277   1489.26    0.0528      66.928
+RESULT {"mode": 3, "bytes": 7936, "rate": 0, "symbols": 41066, "median_ms": 78.5791, "min_ms": 78.2775, "air_ms": 1489.258, "ratio": 0.05276, "shaping_median_ms": 66.9276, "reps": 21}
+4              34222    68.666     68.421   1247.42    0.0550      55.723
+RESULT {"mode": 4, "bytes": 7936, "rate": 0, "symbols": 34222, "median_ms": 68.6660, "min_ms": 68.4215, "air_ms": 1247.420, "ratio": 0.05505, "shaping_median_ms": 55.7228, "reps": 21}
+5              25689    52.493     52.312    945.90    0.0555      43.111
+RESULT {"mode": 5, "bytes": 7936, "rate": 0, "symbols": 25689, "median_ms": 52.4926, "min_ms": 52.3117, "air_ms": 945.901, "ratio": 0.05549, "shaping_median_ms": 43.1107, "reps": 21}
+6              22839    50.831     47.400    845.19    0.0601      37.134
+RESULT {"mode": 6, "bytes": 7936, "rate": 0, "symbols": 22839, "median_ms": 50.8308, "min_ms": 47.3999, "air_ms": 845.194, "ratio": 0.06014, "shaping_median_ms": 37.1341, "reps": 21}
+7              20552    42.819     42.700    764.38    0.0560      33.235
+RESULT {"mode": 7, "bytes": 7936, "rate": 0, "symbols": 20552, "median_ms": 42.8192, "min_ms": 42.7002, "air_ms": 764.382, "ratio": 0.05602, "shaping_median_ms": 33.2350, "reps": 21}
+8              17138    37.519     37.467    643.75    0.0583      27.625
+RESULT {"mode": 8, "bytes": 7936, "rate": 0, "symbols": 17138, "median_ms": 37.5187, "min_ms": 37.4675, "air_ms": 643.746, "ratio": 0.05828, "shaping_median_ms": 27.6254, "reps": 21}
+9              15244    33.816     33.744    576.82    0.0586      24.485
+RESULT {"mode": 9, "bytes": 7936, "rate": 0, "symbols": 15244, "median_ms": 33.8163, "min_ms": 33.7441, "air_ms": 576.820, "ratio": 0.05863, "shaping_median_ms": 24.4849, "reps": 21}
+10             13725    30.905     30.816    523.14    0.0591      22.025
+RESULT {"mode": 10, "bytes": 7936, "rate": 0, "symbols": 13725, "median_ms": 30.9054, "min_ms": 30.8164, "air_ms": 523.145, "ratio": 0.05908, "shaping_median_ms": 22.0250, "reps": 21}
+#info temp_end_mC 41527
+#info freq_end_kHz 1296000
+#info load_end 1.01 0.37 0.13
+#info date_end 2026-11-17T14:20:55+01:00
+#exit 0

@@ -1,0 +1,96 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Tobias Ecker and Matthias Preymann
+"""Task 0092 H.1: absolute weak-signal thresholds at J1 and the HAT noise figure from them (the receivers' own DC removal, block 1024).
+
+The level axis of bench/hat_0091_weak.py assumes 1 dB per Lime gain unit above an assumed minimum; the measured step is not that (task 0092
+CAL92 runs: +14.3 dB from gain 0 to 15; L: about 0.53 dB per unit below gain 8). The thresholds are therefore referred to the RX instead:
+J1 (dBm) = RX burst power (dBFS, noise subtracted) + (REF_J1_DBM - group 3 tone reading) = RX - 37.41 dB, the FSU-calibrated Lime tone
+(-101.68 dBm at J1) read by the chip at -64.27 dBFS at the same RX gain (1, 15) (analysis/results/hat_bringup_0084/group3). Per run the shift
+k = RX - axis is the median over the levels with a measured RX power (states A / Bt); a run without them (B / C only) takes k of the run at
+the same Lime gain, plus the measured gain step for gain 15. NF = S - (-128.7 dBm) - SNR34(mode) (docs/hardware/rx-sensitivity-target.md).
+  python3 analysis/h1_weak_0092.py        -> analysis/results/update80_0092/h1_weak.{json,md}
+"""
+import json
+import statistics
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
+from bench import hat_0091_weak as W   # noqa: E402
+
+SUMM = REPO / "analysis/results/lo_into_rx_0091"
+OUT = REPO / "analysis/results/update80_0092"
+TONE_RX_DBFS = W.COUPLING_DB + W.REF_RMS_DBFS          # -64.27 dBFS, group 3 (1, 15)
+J1_MINUS_RX_DB = W.REF_J1_DBM - TONE_RX_DBFS            # -37.41 dB
+KT34_DBM = -128.7
+STEP_0_TO_15_DB = 14.3                                  # CAL92n0 -> CAL92n15 (nulled Lime), task 0092 H.1
+SNR34 = {"qpsk": "QPSK 1/2", "qam64": "64-QAM 5/6"}
+RUNS = [  # label, mode, Lime gain, label whose k is used when the run has no A / Bt level (None: its own), extra dB on that k
+    ("LAq92", "qpsk", 0, None, 0.0), ("HBq92", "qpsk", 0, "LAq92", 0.0),
+    ("LA6492", "qam64", 0, None, 0.0), ("HB6492", "qam64", 15, "LA6492", STEP_0_TO_15_DB)]
+
+
+def summary(label):
+    return json.loads((SUMM / ("weak_summary_%s_dcrx_b1024.json" % label)).read_text())
+
+
+def own_k(s, mode):
+    ks = [lv["rx_dbfs"] - lv["level_abs_dbfs"] for st in s["modes"][mode]["states"].values() for lv in st["levels"]
+          if lv.get("rx_dbfs") is not None and not lv.get("rx_estimated")]
+    return (statistics.median(ks), len(ks)) if ks else (None, 0)
+
+
+def snr34(mode):
+    t = json.loads((REPO / "sim/real_thresholds.json").read_text())["thresholds"]
+    return next(r["real_db"] for r in t if r["mode"] == SNR34[mode] and r["rate"] == "28.3k")
+
+
+def main():
+    ks, rows = {}, []
+    for label, mode, gain, k_from, extra in RUNS:
+        s = summary(label)
+        k, n = own_k(s, mode)
+        src = "own (%d levels)" % n
+        if k is None:
+            k, src = ks[k_from] + extra, "from %s%s" % (k_from, " + %.1f dB (gain 0 -> 15)" % extra if extra else "")
+        ks[label] = k
+        m = s["modes"][mode]
+        top = max(lv["level_abs_dbfs"] for st in m["states"].values() for lv in st["levels"])
+        for rx in ("cpp", "py"):
+            for state, t in m["thresholds"][rx].items():
+                j1 = t["threshold"] + k + J1_MINUS_RX_DB
+                r = {"label": label, "mode": mode, "lime_gain": gain, "receiver": rx, "state": state, "status": t["status"],
+                     "threshold_axis": round(t["threshold"], 2), "sd_db": None if t.get("sd") is None else round(t["sd"], 2), "k_db": round(k, 2),
+                     "k_source": src, "j1_dbm": round(j1, 2), "top_j1_dbm": round(top + k + J1_MINUS_RX_DB, 2)}
+                if t["status"] == "ok":
+                    r["nf_db"] = round(j1 - KT34_DBM - snr34(mode), 2)
+                rows.append(r)
+    ref = {(r["mode"], r["receiver"]): r["j1_dbm"] for r in rows if r["state"] == "A"}
+    for r in rows:
+        a = ref.get((r["mode"], r["receiver"]))
+        if a is not None and r["state"] != "A":
+            r["vs_a_db"] = round(r["j1_dbm"] - a, 2) if r["status"] == "ok" else None
+            if r["status"] != "ok":
+                r["vs_a_bound_db"] = round(r["top_j1_dbm"] - a, 2)
+    OUT.mkdir(parents=True, exist_ok=True)
+    res = {"task": "0092 H.1", "j1_minus_rx_db": round(J1_MINUS_RX_DB, 2), "kt34_dbm": KT34_DBM,
+           "snr34_db": {m: snr34(m) for m in SNR34}, "rows": rows}
+    (OUT / "h1_weak.json").write_text(json.dumps(res, indent=1) + "\n")
+    md = ["<!-- SPDX-License-Identifier: GPL-3.0-or-later; Copyright (C) Tobias Ecker and Matthias Preymann -->",
+          "# Task 0092 H.1: weak-signal thresholds at J1 (10 % PER), receivers' own DC removal, block 1024", "",
+          "J1 = RX burst power + %.2f dB (the group 3 FSU-calibrated tone at RX gain (1, 15)); NF = S + 128.7 dBm - SNR34 (QPSK 1/2 %.2f dB, "
+          "64-QAM 5/6 %.2f dB, `sim/real_thresholds.json`). Generated by `analysis/h1_weak_0092.py`." % (J1_MINUS_RX_DB, snr34("qpsk"), snr34("qam64")), "",
+          "| mode | receiver | state | 10 % PER at J1 (dBm) | sd | NF (dB) | against A (dB) | run, Lime gain, k source |", "|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        thr = "%.1f" % r["j1_dbm"] if r["status"] == "ok" else "above %.1f (top level)" % r["top_j1_dbm"]
+        va = "%+.2f" % r["vs_a_db"] if r.get("vs_a_db") is not None else ("> %+.1f" % r["vs_a_bound_db"] if "vs_a_bound_db" in r else "-")
+        md.append("| %s | %s | %s | %s | %s | %s | %s | %s, %d, %s |" % (SNR34[r["mode"]], r["receiver"], r["state"], thr, r["sd_db"] if r["sd_db"] is not None else "-",
+                                                                     r.get("nf_db", "-"), va, r["label"], r["lime_gain"], r["k_source"]))
+    (OUT / "h1_weak.md").write_text("\n".join(md) + "\n")
+    print("\n".join(md))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

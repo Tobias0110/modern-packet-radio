@@ -1,0 +1,27 @@
+{
+ "what": "Pat v1.0.1 ARQCALL TEST9 10 against the emulator, nobody answers; the radio ACKs each CONNECT_REQ",
+ "runs": [
+  {
+   "connect_wait_s": 4.0,
+   "pat_wall_s": 40.15,
+   "arqcall_to_disconnected_s": 40.12,
+   "pat_last_lines": [
+    "2026/11/04 18:34:05 ARDOP TNC (modern-packet-radio ARDOP host profile 0.1 (host interface spec Rev 0.2)) initialized",
+    "2026/11/04 18:34:05 Connecting to TEST9 (ardop)...",
+    "2026/11/04 18:34:45 Unable to establish connection to remote: Connect timeout"
+   ],
+   "trace": "trace_noanswer_wait4.0_run0.txt"
+  },
+  {
+   "connect_wait_s": 1.5,
+   "pat_wall_s": 15.14,
+   "arqcall_to_disconnected_s": 15.12,
+   "pat_last_lines": [
+    "2026/11/04 18:34:49 ARDOP TNC (modern-packet-radio ARDOP host profile 0.1 (host interface spec Rev 0.2)) initialized",
+    "2026/11/04 18:34:49 Connecting to TEST9 (ardop)...",
+    "2026/11/04 18:35:04 Unable to establish connection to remote: Connect timeout"
+   ],
+   "trace": "trace_noanswer_wait1.5_run0.txt"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# apply.sh: install only (the owner enables it for a measurement: systemctl enable --now i2s-dma-irq.service)
+# DMA controller interrupt (I2S0 DMA) to the core of the I2S I/O thread (/etc/default/i2s-dma-irq, default core 2).
+# Task 0065 item 1(b), jitter matrix step 8b. Stop (systemctl disable --now) puts the interrupt back on cores 0-1.
+[Unit]
+Description=DMA controller interrupt (I2S0 DMA) to the I2S I/O thread's core
+After=sound.target armbian-hardware-optimize.service
+ConditionPathExists=/proc/interrupts
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/i2s-dma-irq.sh
+ExecStop=/usr/local/sbin/i2s-dma-irq.sh --restore
+
+[Install]
+WantedBy=multi-user.target

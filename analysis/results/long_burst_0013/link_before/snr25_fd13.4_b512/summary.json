@@ -1,0 +1,56 @@
+[
+ {
+  "exchanges": 433,
+  "protocol_s": 60.00114840989399,
+  "wall_s": 220.58984137998777,
+  "goodput_protocol_kbps": 26.521092381918486,
+  "goodput_wall_kbps": 7.213822676715359,
+  "codeword_per": 0.09584295612009242,
+  "header_loss": 0.009237875288683584,
+  "ack_loss": 0.006993006993006978,
+  "no_feedback_fraction": 0.0161662817551963,
+  "modes": {
+   "16-QAM 5/6 @ 28.30 k": 156,
+   "64-QAM 5/6 @ 28.30 k": 60,
+   "64-QAM 2/3 @ 28.30 k": 57,
+   "64-QAM 3/4 @ 28.30 k": 56,
+   "16-QAM 3/4 @ 28.30 k": 36,
+   "16-QAM 1/2 @ 28.30 k": 29,
+   "16-QAM 2/3 @ 28.30 k": 22,
+   "QPSK 5/6 @ 28.30 k": 13,
+   "QPSK 3/4 @ 28.30 k": 2,
+   "QPSK 1/2 @ 7.08 k": 1,
+   "QPSK 2/3 @ 28.30 k": 1
+  },
+  "overhead_proto_ms": 89.77913154179485,
+  "overhead_wall_ms": 460.6537111494017,
+  "t_ack_ms": 36.74911660777385,
+  "latency_ms": 40.00016747319549,
+  "decode_data_ms": 350.66088875037815,
+  "decode_ack_ms": 142.49767555177075,
+  "wall_per_exchange_ms": 509.4453611547062,
+  "turnaround_ms": 5.0,
+  "assumed_overhead_ms": 45.0,
+  "snr34_db": 25.0,
+  "fd_hz": 13.4,
+  "burst_bytes": 512,
+  "pipeline_latency_probe_ms": 40.003159680782424,
+  "thresholds": "design",
+  "controller": {
+   "snr34_db": 18.434902412735052,
+   "margin_db": 4.85899999999987,
+   "lost_acks": 0
+  },
+  "radio": {
+   "radio": "fake",
+   "snr34_db": 25.0,
+   "latency_s": 0.04,
+   "tx_samples": 30760710
+  },
+  "sim": {
+   "goodput_kbps": 25.869142132601734,
+   "cw_per": 0.10027406862571626,
+   "goodput_ratio": 1.0252018503735045
+  }
+ }
+]

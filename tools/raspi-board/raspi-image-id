@@ -1,0 +1,9 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Tobias Ecker and Matthias Preymann
+# Print the tree id of the PC's image/raspi (task 0095 A): the first 16 hex digits of a sha256 over apply.sh, verify.sh, kernel-args.txt, packages.txt,
+# files/** and i2s/** (not README.md). apply.sh and verify.sh on the board print the same id for their copy; they must agree before the owner applies.
+# Usage: tools/raspi-board/raspi-image-id [TREE]      (default: image/raspi of this repository)
+set -euo pipefail
+TREE=${1:-$(cd "$(dirname "$(readlink -f "$0")")/../.." && pwd)/image/raspi}
+cd "$TREE" && find apply.sh verify.sh kernel-args.txt packages.txt files i2s -type f | LC_ALL=C sort | xargs sha256sum | sha256sum | cut -c1-16

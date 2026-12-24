@@ -1,0 +1,7 @@
+# Hardware profile of the modem (tnc.hwprofile preset name): the decode model of the PEER for the ACK-ready rule (task 0072).
+# Read by tnc.server through the environment (the unit file of the service sources this file); `--hw-profile` on the command line wins.
+# h3_batch_neon = a peer that decodes in batch with the NEON Viterbi (the product today); later h3_streaming (streaming decoder).
+# Other presets: h3_batch_scalar (scalar build), protocol, sdr-dev, hackrf (PC / test hardware, not for the product).
+# h3_batch_neon is a test configuration of the batch decoder (owner 2026-11-21, task 0077 item 1: the batch-mode goodput is not accepted, the product
+# needs streaming); it stays the default here only until a streaming profile exists.
+MODEM_HW_PROFILE=h3_batch_neon

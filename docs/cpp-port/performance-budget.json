@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "status": "placeholders of review 2 point 3 (planning assistant), to be confirmed by the board spike; a changed number needs the owner; section 5 criteria A-E added by task 0061 (planning update 51, owner went ahead 2026-11-08); rows 1-4 superseded (informational); criteria A1, A2, D1, D2 of planning update 52 added by task 0062 (A and D superseded, no limit changed)",
+  "doc": "docs/cpp-port/performance-budget.md",
+  "target": {
+    "cpu": "Allwinner H3, 4 x Cortex-A7, armhf, NEON-VFPv4",
+    "input_rate_sps": 226400
+  },
+  "reference_burst": {
+    "bytes": 7936,
+    "mode": "64-QAM 5/6",
+    "ksym_s": 28.3,
+    "symbols": 14716,
+    "air_s": 0.52
+  },
+  "criteria": [
+    {
+      "id": "idle_search",
+      "name": "idle search (noise only), share of one A7 core at 226.4 kS/s",
+      "metric": "idle_core_fraction",
+      "op": "<=",
+      "limit": 0.25,
+      "unit": "core",
+      "superseded": "section 5 (planning update 51): informational number only, replaced by criteria A-C"
+    },
+    {
+      "id": "burst_decode",
+      "name": "7936 B 64-QAM 5/6 burst, decode time after the burst",
+      "metric": "burst_decode_ms",
+      "op": "<=",
+      "limit": 150,
+      "unit": "ms",
+      "superseded": "section 5 (planning update 51): informational number only, replaced by criteria A-C"
+    },
+    {
+      "id": "end_to_kiss",
+      "name": "end of burst to decoded frame at the KISS port (streaming: tail codeword)",
+      "metric": "end_of_burst_to_kiss_ms",
+      "op": "<=",
+      "limit": 50,
+      "unit": "ms",
+      "superseded": "section 5 (planning update 51): informational number only, replaced by criteria A-C"
+    },
+    {
+      "id": "whole_receiver",
+      "name": "whole receiver, idle search plus decoding at 100 % channel occupancy",
+      "metric": "receiver_cores",
+      "op": "<=",
+      "limit": 2.0,
+      "unit": "cores",
+      "superseded": "section 5 (planning update 51): informational number only, replaced by criteria A-C"
+    },
+    {
+      "id": "viterbi_rate",
+      "name": "Viterbi K=7 int16 scalar, steps per second (ADR 0017 needs about 133 k at the top rate)",
+      "metric": "viterbi_i16_steps_per_s",
+      "op": ">=",
+      "limit": 133000,
+      "unit": "steps/s",
+      "criterion": "E"
+    },
+    {
+      "id": "channel_fir",
+      "name": "channel-select FIR 125 taps, samples per second (stream is 226.4 k, must leave room)",
+      "metric": "fir125_samples_per_s",
+      "op": ">=",
+      "limit": 1131000,
+      "unit": "samples/s",
+      "criterion": "E"
+    },
+    {
+      "id": "A_rx_load",
+      "name": "A sustained load of the receiver instance on one core (max over the load-table cases: gated idle search plus back-to-back bursts, NEON Viterbi)",
+      "metric": "rx_load_max_gated",
+      "op": "<=",
+      "limit": 0.9,
+      "target": 0.7,
+      "unit": "core",
+      "superseded": "section 5 (planning update 52): informational, replaced by A1 (conforming traffic) and A2 (hostile traffic)"
+    },
+    {
+      "id": "B_rx_growth",
+      "name": "B receiver instance load concurrent (TX instance on a second core, two cores busy) over alone",
+      "metric": "rx_concurrent_over_alone",
+      "op": "<=",
+      "limit": 1.1,
+      "unit": "ratio"
+    },
+    {
+      "id": "B_rx_plus_tx",
+      "name": "B sum of receiver and transmitter instances",
+      "metric": "rx_plus_tx_cores",
+      "op": "<=",
+      "limit": 2.0,
+      "unit": "cores"
+    },
+    {
+      "id": "C_tail_ack",
+      "name": "C last 500 B codeword decoded plus mdm_tx_build_ack (8832 samples) after the end of a burst",
+      "metric": "tail500_plus_ack_ms",
+      "op": "<=",
+      "limit": 8,
+      "unit": "ms"
+    },
+    {
+      "id": "D_jitter_p9999",
+      "name": "D scheduling jitter, 99.99 % of 1 ms wake-ups late by at most (SCHED_FIFO, three cores busy, 10 min)",
+      "metric": "jitter_p9999_us",
+      "op": "<=",
+      "limit": 1000,
+      "unit": "us",
+      "superseded": "section 5 (planning update 52): informational, replaced by D1 (ACK chain <= 14 ms) and D2 (no xruns)"
+    },
+    {
+      "id": "D_jitter_max",
+      "name": "D scheduling jitter, maximum lateness",
+      "metric": "jitter_max_us",
+      "op": "<=",
+      "limit": 3000,
+      "unit": "us",
+      "superseded": "section 5 (planning update 52): informational, replaced by D1 (ACK chain <= 14 ms) and D2 (no xruns)"
+    },
+    {
+      "criterion": "A1",
+      "id": "A1_rx_load_exchange",
+      "metric": "rx_load_a1",
+      "op": "<=",
+      "limit": 0.9,
+      "target": 0.7,
+      "unit": "core",
+      "name": "A1 receiver load, conforming traffic: gated idle search + resampler + (data burst + ACK decode) per exchange (burst + 53.25 ms), max over modes, rates and sizes down to the smallest burst (cpp-spike/a1_exchange.py)"
+    },
+    {
+      "criterion": "A1",
+      "id": "A1_rx_load_sensitivity",
+      "metric": "rx_load_a1_sensitivity",
+      "op": "<=",
+      "limit": 0.9,
+      "target": 0.7,
+      "unit": "core",
+      "name": "A1 sensitivity line: share of airtime carrying the data burst doubled (collisions, retries)"
+    },
+    {
+      "criterion": "A2",
+      "id": "A2_recovery",
+      "metric": "overload_recovery_ms",
+      "op": "<=",
+      "limit": 1000,
+      "unit": "ms",
+      "name": "A2 recovery after a flood of worst-cost bursts at 1.3 x real time: backlog back to zero (bench_overload; the proxy is not the receiver)"
+    },
+    {
+      "criterion": "D1",
+      "id": "D1_ack_chain",
+      "metric": "d1_chain_ms",
+      "op": "<=",
+      "limit": 14,
+      "unit": "ms",
+      "name": "D1 ACK chain, end of burst to ACK start: I2S RX period + maximum wake-up jitter + tail codeword and ACK build (C) + I2S TX period; chip filter delays UNKNOWN and not included"
+    },
+    {
+      "criterion": "D2",
+      "id": "D2_xruns",
+      "metric": "d2_xruns_per_hour",
+      "op": "<=",
+      "limit": 0,
+      "unit": "xruns/h",
+      "name": "D2 no I2S xruns in a 1 h run with the chosen period and rings >= 20 ms (needs the I2S loopback or the SX1255; not measurable yet)"
+    }
+  ],
+  "impulse_fft_factor": 1.074,
+  "pilot_spacing": 16,
+  "burst_overhead_symbols": 100,
+  "burst_table_sizes_bytes": [
+    250,
+    2048
+  ],
+  "burst_table": [
+    {
+      "mode": "64-QAM 5/6",
+      "bits_per_symbol": 6,
+      "code_rate": 0.8333,
+      "ksym_s": 28.3
+    },
+    {
+      "mode": "16-QAM 3/4",
+      "bits_per_symbol": 4,
+      "code_rate": 0.75,
+      "ksym_s": 14.15
+    },
+    {
+      "mode": "QPSK 1/2",
+      "bits_per_symbol": 2,
+      "code_rate": 0.5,
+      "ksym_s": 7.075
+    }
+  ],
+  "python_pc_measurements": {
+    "machine": "Intel i5-4570S 2.9 GHz (2013), one thread, Python 3 / NumPy / SciPy",
+    "noise_cpu_ms_per_s_input": 278,
+    "ladder_cpu_ms_per_s_input": 473,
+    "impulse_idle_noise_cpu_ms_per_s_input": 292,
+    "burst_header_ms": 7.7,
+    "burst_payload_ms_ladder_mean": 31.7,
+    "source": "analysis/results/rx_opcount_20261030_fast/table.md (search v2 fast); docs/cpp-port/porting-notes-inputs.md section 2"
+  },
+  "assumptions": {
+    "a7_clock_mhz": 1008,
+    "a7_sustained_neon_mflops": 1000,
+    "a7_sustained_scalar_mflops": 250,
+    "note": "ASSUMPTIONS to be replaced by the spike: not measured on this board, not from a datasheet in the repo"
+  },
+  "section5_note": "limits of criteria A-E as written in performance-budget.md section 5; A: target 0.70, hard limit 0.90; D: proposal to be calibrated by the first measurement",
+  "d1_assumptions": {
+    "i2s_period_ms": 0.67,
+    "note": "proposal 0.33-0.67 ms (sx1255-interface.md section 5); the larger value is used for RX and TX; chip filter delays unknown",
+    "doc": "docs/cpp-port/performance-budget.md section 5"
+  }
+}

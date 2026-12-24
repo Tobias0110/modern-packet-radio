@@ -1,0 +1,11 @@
+# Baseline for the image. numpy pinned to the version used on the station (Python 3.12.3, NumPy 1.26.4, see docs/test-plan.md).
+# When the repo's requirements.txt changes, no rebuild needed: pip install -r /work/modern-packet-radio/requirements.txt
+numpy==1.26.4
+scipy
+matplotlib
+pyvisa
+pyvisa-py
+pyrtlsdr
+typst
+pyserial
+pytest

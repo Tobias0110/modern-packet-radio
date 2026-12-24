@@ -1,0 +1,16 @@
+#info temp 39589 freq 1296000 load 0.72 0.67 0.38 4/117 31722
+kernels: idle kernel variant neon: fir, gate_row, max_norm; scalar: window_sums, blanker kernel variant neon; median of 21 repetitions; us per call (calls per second of input in brackets)
+kernel (call size)                       scalar         neon   production   neon/sc   prod/sc
+idle_fir 125 taps step 4 x 1024 (55/s)     1064.785      523.396      524.463     0.492     0.493
+RESULT {"op": "kernel", "kernel": "idle_fir 125 taps step 4 x 1024 (55/s)", "scalar_us": 1064.7853, "neon_us": 523.3955, "production_us": 524.4632}
+idle_fir 129 taps step 4 x 367          370.845      189.091      189.030     0.510     0.510
+RESULT {"op": "kernel", "kernel": "idle_fir 129 taps step 4 x 367", "scalar_us": 370.8455, "neon_us": 189.0911, "production_us": 189.0296}
+idle_gate_row 64 points stride 2          1.013        1.168        1.169     1.154     1.155
+RESULT {"op": "kernel", "kernel": "idle_gate_row 64 points stride 2", "scalar_us": 1.0128, "neon_us": 1.1684, "production_us": 1.1693}
+idle_max_norm 64                          0.913        0.772        0.772     0.845     0.846
+RESULT {"op": "kernel", "kernel": "idle_max_norm 64", "scalar_us": 0.9130, "neon_us": 0.7715, "production_us": 0.7722}
+idle_window_sums 56600 w 452 (1/s)     2348.162            -     2347.804         -     1.000
+RESULT {"op": "kernel", "kernel": "idle_window_sums 56600 w 452 (1/s)", "scalar_us": 2348.1623, "neon_us": -1.0000, "production_us": 2347.8040}
+blanker_block_power 112 blocks (225/s)      393.337      190.801      190.799     0.485     0.485
+RESULT {"op": "kernel", "kernel": "blanker_block_power 112 blocks (225/s)", "scalar_us": 393.3367, "neon_us": 190.8008, "production_us": 190.7987}
+#info temp 42253 freq 1296000

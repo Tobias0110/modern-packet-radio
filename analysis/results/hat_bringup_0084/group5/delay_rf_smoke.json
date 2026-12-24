@@ -1,0 +1,352 @@
+{
+ "step": "delay",
+ "task": "0089 C.1 (HAT group 5)",
+ "start": "2026-12-09T01:13:17.593523+00:00",
+ "commit": "2ed6dd0",
+ "cabling": "J2 -> 40 dB -> J1 (owner, task 0089); no FSU; fan on",
+ "freq_mhz": 430.0,
+ "tx_offset_hz": 20000,
+ "board_id": "hat-4206e123",
+ "limits": {
+  "j1_limit_dbm": -30.0,
+  "j2_limit_dbm": 10.0,
+  "pads_db": 40.0,
+  "rx_peak_target_dbfs": -12.0,
+  "temp_stop_mc": 75000,
+  "max_starts_per_child": 40,
+  "max_tx_s_per_child": 60
+ },
+ "loop": "rf",
+ "rx_choice": {
+  "rx": [
+   6,
+   15
+  ],
+  "path": "loop",
+  "peak_dbfs": -42.76498788301459,
+  "lines_dbfs": [
+   -49.60000000000001,
+   -58.84
+  ],
+  "bin_noise_dbfs": -124.38328680240056
+ },
+ "pred_j2_dbm": -0.52,
+ "pred_j1_dbm": -40.52,
+ "dbfs": -12.0,
+ "tone_hz": 10000.0,
+ "gain": [
+  0,
+  0
+ ],
+ "starts_wanted": 3,
+ "batch": 3,
+ "setups": [
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "20000",
+    "--rx-lna",
+    "6",
+    "--rx-pga",
+    "15"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741321 delta 546",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 429.980000 MHz (word 11741321): offset 546 words = 19995.1 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 15, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 429.980000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (10 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  }
+ ],
+ "hat_uuid": null,
+ "board_args": [
+  "delay",
+  "--dac-gain",
+  "0",
+  "--mixer-gain",
+  "0",
+  "--dbfs",
+  "-12",
+  "--tone-hz",
+  "10000",
+  "--rx-lna",
+  "6",
+  "--rx-pga",
+  "15",
+  "--starts",
+  "3",
+  "--batch",
+  "3",
+  "--keep",
+  "5",
+  "--rfloop",
+  "--pred-dbm",
+  "-0.52"
+ ],
+ "board_s": 14.5,
+ "board_rc": 0,
+ "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+ "board_items": [
+  "PASS  stream: #g5_stream {\"file\": \"/home/klaus/work/hat0088/g5_stream.i2sf\", \"frames\": 72344, \"seconds\": 0.48229333333333335, \"dbfs\": -12.0, \"tone_hz\": 10000.0, \"layout\": {\"rate\": 150000, \"marker_len\": 2076, \"markers\": [3000, 18000, 33000], \"zeros\": [35826, 52210], \"tone\": [54460, 70844], \"tone_seg\": [53710, 7159",
+  "PASS  predict: {\"model_dbm\": -2.8, \"pc_dbm\": -0.52, \"used_dbm\": -0.52, \"limit_dbm\": 10.0, \"refused\": null}",
+  "PASS  pre_mode: MODE 0x03 before the burst",
+  "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+  "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+  "PASS  loopback_off: CK_SEL 2: no loopback bit",
+  "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+  "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+  "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 15, 'rx_zin_200': 0}",
+  "#batch first 0 n 3 temp 35537",
+  "PASS  burst: tx on, stream played (exit 0), TX bits off again",
+  "PASS  thermal: Pi 36511 -> 36024 mC, throttled 0x0",
+  "PASS  starts: 3 linked starts, each played and captured (analysis: the #g5 lines)",
+  "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+  "PASS  loopback_off: CK_SEL 2: no loopback bit",
+  "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+  "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+  "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+  "SUMMARY txcal_delay: OK (16 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_delay_summary.json"
+ ],
+ "rows": [
+  {
+   "start": 0,
+   "delay_samples": 4.881567980811724,
+   "delay_ms": 0.032543786538744825,
+   "marker_spread": 0.3654171660564316,
+   "markers_found": 3,
+   "gain_db": -47.92016751320591,
+   "peak_snr_db": 24.325088140578856,
+   "slot_phase": "0",
+   "det1": {
+    "decision": "in place",
+    "tnr_100hz_db": 62.034834935085954,
+    "plus_dbfs": -49.920330859286004,
+    "minus_dbfs": -104.55972655958435,
+    "noise_dbfs": -122.33845259677251
+   },
+   "det2": {
+    "decision": "in place",
+    "tnr_100hz_db": 52.63362851349566,
+    "in_place_dbfs": -61.37754435934176,
+    "shifted_dbfs": -106.09999588548538,
+    "noise_dbfs": -124.39445967523797,
+    "rx_conjugated": null
+   },
+   "peak_fs": 0.005715370178222656,
+   "clipped": false,
+   "error": null,
+   "linked": true,
+   "basis": "linked",
+   "trigger_diff_ns": 1838224488,
+   "play_ahead_est_frames": 50,
+   "play_delay_first_read": 3660,
+   "cap_avail_first_read": 2,
+   "xruns": 0,
+   "exit": 0,
+   "temp_c": 36.0
+  },
+  {
+   "start": 1,
+   "delay_samples": 3.744846839479578,
+   "delay_ms": 0.02496564559653052,
+   "marker_spread": 0.21343593281881112,
+   "markers_found": 3,
+   "gain_db": -47.182351751611264,
+   "peak_snr_db": 24.31363579355612,
+   "slot_phase": "0",
+   "det1": {
+    "decision": "in place",
+    "tnr_100hz_db": 61.35890588787058,
+    "plus_dbfs": -49.82583995710465,
+    "minus_dbfs": -104.1765080241141,
+    "noise_dbfs": -121.56803264737579
+   },
+   "det2": {
+    "decision": "in place",
+    "tnr_100hz_db": 49.15199151536208,
+    "in_place_dbfs": -61.372527357565346,
+    "shifted_dbfs": -104.92482016724281,
+    "noise_dbfs": -120.90780567532798,
+    "rx_conjugated": null
+   },
+   "peak_fs": 0.0056324005126953125,
+   "clipped": false,
+   "error": null,
+   "linked": true,
+   "basis": "linked",
+   "trigger_diff_ns": 1838237071,
+   "play_ahead_est_frames": 48,
+   "play_delay_first_read": 3660,
+   "cap_avail_first_read": 4,
+   "xruns": 0,
+   "exit": 0,
+   "temp_c": 35.0
+  },
+  {
+   "start": 2,
+   "delay_samples": 4.498282307424233,
+   "delay_ms": 0.029988548716161557,
+   "marker_spread": 0.3220762551286498,
+   "markers_found": 3,
+   "gain_db": -47.894386772839994,
+   "peak_snr_db": 24.28408953906611,
+   "slot_phase": "0",
+   "det1": {
+    "decision": "in place",
+    "tnr_100hz_db": 58.48015169677553,
+    "plus_dbfs": -49.825838716724185,
+    "minus_dbfs": -104.76162523021196,
+    "noise_dbfs": -118.68927721590026
+   },
+   "det2": {
+    "decision": "in place",
+    "tnr_100hz_db": 50.26967850021249,
+    "in_place_dbfs": -61.38763823598285,
+    "shifted_dbfs": -106.75703599089154,
+    "noise_dbfs": -122.04060353859589,
+    "rx_conjugated": null
+   },
+   "peak_fs": 0.005682945251464844,
+   "clipped": false,
+   "error": null,
+   "linked": true,
+   "basis": "linked",
+   "trigger_diff_ns": 1838249204,
+   "play_ahead_est_frames": 48,
+   "play_delay_first_read": 3660,
+   "cap_avail_first_read": 4,
+   "xruns": 0,
+   "exit": 0,
+   "temp_c": 35.0
+  }
+ ],
+ "summary": {
+  "starts": 3,
+  "used": 3,
+  "unlinked": 0,
+  "xrun_starts": 0,
+  "no_marker": 0,
+  "delay_samples": {
+   "n": 3,
+   "median": 4.498282307424233,
+   "mean": 4.374899042571845,
+   "std": 0.578317655637531,
+   "min": 3.744846839479578,
+   "max": 4.881567980811724,
+   "p05": 3.8201903862740436,
+   "p95": 4.843239413472975
+  },
+  "delay_ms": {
+   "n": 3,
+   "median": 0.029988548716161557,
+   "mean": 0.02916599361714563,
+   "std": 0.00385545103758354,
+   "min": 0.02496564559653052,
+   "max": 0.032543786538744825,
+   "p05": 0.025467935908493625,
+   "p95": 0.0322882627564865
+  },
+  "delay_integer_hist": {
+   "5": 1,
+   "4": 2
+  },
+  "marker_spread_max": 0.3654171660564316,
+  "gain_db": {
+   "n": 3,
+   "median": -47.894386772839994,
+   "mean": -47.665635345885725,
+   "std": 0.4187343262912456,
+   "min": -47.92016751320591,
+   "max": -47.182351751611264,
+   "p05": -47.91758943916932,
+   "p95": -47.253555253734135
+  },
+  "peak_snr_db_min": 24.28408953906611,
+  "slot_phase": {
+   "0": 3
+  },
+  "det1": {
+   "in place": 3
+  },
+  "det2": {
+   "in place": 3
+  },
+  "tnr_100hz_db": {
+   "n": 3,
+   "median": 61.35890588787058,
+   "mean": 60.62463083991069,
+   "std": 1.8876739961454272,
+   "min": 58.48015169677553,
+   "max": 62.034834935085954,
+   "p05": 58.76802711588503,
+   "p95": 61.96724203036442
+  },
+  "det2_tnr_100hz_db": {
+   "n": 3,
+   "median": 50.26967850021249,
+   "mean": 50.685099509690076,
+   "std": 1.7776051327642157,
+   "min": 49.15199151536208,
+   "max": 52.63362851349566,
+   "p05": 49.26376021384712,
+   "p95": 52.39723351216734
+  },
+  "play_ahead_est_frames": {
+   "n": 3,
+   "median": 48.0,
+   "mean": 48.666666666666664,
+   "std": 1.1547005383792517,
+   "min": 48.0,
+   "max": 50.0,
+   "p05": 48.0,
+   "p95": 49.8
+  },
+  "trigger_diff_ns": {
+   "n": 3,
+   "median": 1838237071.0,
+   "mean": 1838236921.0,
+   "std": 12358.682737249954,
+   "min": 1838224488.0,
+   "max": 1838249204.0,
+   "p05": 1838225746.3,
+   "p95": 1838247990.7
+  },
+  "clipped": 0,
+  "temp_c": {
+   "n": 3,
+   "median": 35.0,
+   "mean": 35.333333333333336,
+   "std": 0.5773502691896258,
+   "min": 35.0,
+   "max": 36.0,
+   "p05": 35.0,
+   "p95": 35.9
+  },
+  "detectors_pass": true,
+  "tnr_pass": true
+ },
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

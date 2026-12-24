@@ -1,0 +1,46 @@
+#!/bin/bash
+# Run a detached job on the board below NANO_WORK; log to NANO_WORK/NAME.log; returns at once.
+# Usage: nano-run [--sync PATH]... [--cwd SUBDIR] [--cpu N] [--fifo P] NAME CMD...
+#        nano-run --status NAME      (running or exit code, last 20 log lines; poll this, no retry loops)
+#   --sync PATH  copies the build output first (nano-sync-up PATH), repeatable;
+#                default: cpp-spike/build/cross/bin when run from the repo root and it exists.
+#   --cpu N      pin the command to core N (taskset -c N); --fifo P  SCHED_FIFO priority P (chrt -f P); task 0076 item 1, product
+#                configuration: RX core work core 3, TX build core 2, FIFO 70 (the run_board_*.sh scripts pin themselves)
+#   nano-run --cwd cpp-spike-run quick ./run_board.sh --quick
+set -euo pipefail
+HERE=$(dirname "$(readlink -f "$0")")
+. "$HERE/nano-common.sh"
+if [ "${1:-}" = --status ]; then
+    N=${2:?usage: nano-run --status NAME}; check_rel "$N"
+    run ssh "${SSH_OPTS[@]}" "$NANO_HOST" "cd $(printf '%q' "$NANO_WORK") && p=\$(cat $N.pid 2>/dev/null || true);
+        if [ -n \"\$p\" ] && kill -0 \"\$p\" 2>/dev/null; then echo \"$N: running (pid \$p)\"; elif [ -f $N.rc ]; then echo \"$N: finished, exit \$(cat $N.rc)\"; else echo \"$N: not running, no exit code\"; fi;
+        tail -n 20 $N.log 2>/dev/null"
+    exit 0
+fi
+SYNC=(); SUB=""; DEFAULT_SYNC=1; PIN=(); PIN_CPU=""; PIN_FIFO=""
+while [ $# -gt 0 ]; do
+    case "$1" in
+    --sync) SYNC+=("${2:?}"); DEFAULT_SYNC=0; shift 2 ;;
+    --no-sync) DEFAULT_SYNC=0; shift ;;
+    --cwd) SUB=${2:?}; check_rel "$SUB"; shift 2 ;;
+    --cpu) PIN_CPU=${2:?}; [[ "$PIN_CPU" =~ ^[0-3]$ ]] || { echo "--cpu takes 0..3" >&2; exit 2; }; shift 2 ;;
+    --fifo) PIN_FIFO=${2:?}; [[ "$PIN_FIFO" =~ ^[0-9]+$ ]] || { echo "--fifo takes a priority" >&2; exit 2; }; shift 2 ;;
+    *) break ;;
+    esac
+done
+NAME=${1:?usage: nano-run [--sync PATH]... [--cwd SUBDIR] NAME CMD...}; shift; check_rel "$NAME"
+case "$NAME" in */*) echo "NAME must not contain /" >&2; exit 2 ;; esac
+[ $# -gt 0 ] || { echo "no command given" >&2; exit 2; }
+if [ $DEFAULT_SYNC = 1 ] && [ -d cpp-spike/build/cross/bin ]; then SYNC=(cpp-spike/build/cross/bin); fi
+for p in "${SYNC[@]}"; do "$HERE/nano-sync-up" "$p"; done
+[ -n "$PIN_CPU" ] && PIN+=(taskset -c "$PIN_CPU")
+[ -n "$PIN_FIFO" ] && PIN+=(chrt -f "$PIN_FIFO")
+CMD=$(printf '%q ' "${PIN[@]}" "$@")
+W=$(printf '%q' "$NANO_WORK"); C=$(printf '%q' "$NANO_WORK/$SUB")
+# the command goes to NANO_WORK/NAME.sh over stdin, so no quoting layer of ssh can break it
+SCRIPT="cd $C || exit 1
+$CMD
+echo \$? > $W/$NAME.rc"
+if [ "${NANO_DRYRUN:-0}" = 1 ]; then echo "DRYRUN script $NAME.sh:"; echo "$SCRIPT"; fi
+printf '%s\n' "$SCRIPT" | run ssh "${SSH_OPTS[@]}" "$NANO_HOST" "mkdir -p $C && rm -f $W/$NAME.rc && cat > $W/$NAME.sh || exit 1
+    setsid nohup bash $W/$NAME.sh > $W/$NAME.log 2>&1 < /dev/null & echo \$! > $W/$NAME.pid; echo started $NAME pid \$(cat $W/$NAME.pid)"

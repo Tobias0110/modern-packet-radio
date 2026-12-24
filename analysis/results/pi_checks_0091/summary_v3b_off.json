@@ -1,0 +1,41 @@
+{
+ "label": "v3b_off",
+ "log": "analysis/results/pi_checks_0091/board_v3b_off.log",
+ "options": "--span 8 --tx-core 2 --tx-fifo 70 --io-fifo 80 --load-cores 0,1 --load-duty 0.5 --worker-core 2 --worker-policy other --monitor-core 1",
+ "results": 36,
+ "passes": 2,
+ "rt_second_max": 0.31766,
+ "rt_second_max_case": "0:1:0",
+ "a1_limit": 0.95,
+ "all_pass": true,
+ "core_load_max": {
+  "0": 0.5003,
+  "1": 0.50041,
+  "2": 0.11593,
+  "3": 0.26385
+ },
+ "core_load_mean": {
+  "0": 0.49863444444444455,
+  "1": 0.49934888888888884,
+  "2": 0.0824888888888889,
+  "3": 0.12135
+ },
+ "decode_frac_max": 0.14057,
+ "decode_frac_mean": 0.10732176470588237,
+ "idle_frac_max": 0.17536,
+ "occupancy": "100 % (exchanges back to back: burst + 14.2 ms turn-around + 39.05 ms ACK slot)",
+ "burst_frac_range": [
+  0.2801167975377816,
+  0.9787731900407395
+ ],
+ "data_ok": 1098,
+ "data_sent": 1098,
+ "hand_over_ms_mean": 17.264705882352942,
+ "hand_over_ms_range": [
+  1.7000000000000028,
+  61.3
+ ],
+ "hand_over_cases": 34,
+ "io_late_max_ms": 0.074,
+ "lag_max_s": 0.0216
+}

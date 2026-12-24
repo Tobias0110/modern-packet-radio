@@ -1,0 +1,502 @@
+{
+ "QPSK 1/2 7936 B": {
+  "board_call_ms": 1625.4587999999999,
+  "board_grid_ms": 858.49335,
+  "symbols": 68407,
+  "model_ms": 1295.4855890000001,
+  "stages": {
+   "grid regressors": 173.28879999999998,
+   "grid PRESS+training": 74.22335000000001,
+   "grid tracking": 117.2499,
+   "grid ramp FFT": 380.56044999999995,
+   "grid ramp magnitude": 22.61815,
+   "grid rest": 90.55269999999999
+  },
+  "opt": {
+   "i_A": {
+    "saved_ms": 83.28925499999998,
+    "board_after_ms": 1542.169545,
+    "kbps_cons": 16.29239935019641,
+    "kbps_prot": 16.4475095840088,
+    "decode_ms": 1212.196334,
+    "gain_kbps": 0.34071016082479133
+   },
+   "i_B": {
+    "saved_ms": 159.401345,
+    "board_after_ms": 1466.057455,
+    "kbps_cons": 16.616730493289182,
+    "kbps_prot": 16.7781083069203,
+    "decode_ms": 1136.0842440000004,
+    "gain_kbps": 0.6650413039175653
+   },
+   "i_C": {
+    "saved_ms": 245.14451499999998,
+    "board_after_ms": 1380.314285,
+    "kbps_cons": 16.99792389495573,
+    "kbps_prot": 17.166828388503617,
+    "decode_ms": 1050.3410740000002,
+    "gain_kbps": 1.0462347055841121
+   },
+   "ii_rec": {
+    "saved_ms": 0.0,
+    "board_after_ms": 1625.4587999999999,
+    "kbps_cons": 15.951689189371617,
+    "kbps_prot": 16.10035026159644,
+    "decode_ms": 1295.4855890000001,
+    "db_mean": 0.01,
+    "loss_pct_mean": 0.14679492890491594,
+    "loss_kbps_mean": 0.02341627080467123,
+    "net_kbps_mean": -0.02341627080467123,
+    "db_max": 0.0,
+    "loss_pct_max": 0.0,
+    "loss_kbps_max": 0.0,
+    "net_kbps_max": 0.0,
+    "gain_kbps": 0.0
+   },
+   "iii_refine7": {
+    "saved_ms": 396.2277,
+    "board_after_ms": 1229.2311,
+    "kbps_cons": 17.713955073162442,
+    "kbps_prot": 17.897466176704047,
+    "decode_ms": 899.257889,
+    "db_mean": 0.1,
+    "loss_pct_mean": 1.2915499515188156,
+    "loss_kbps_mean": 0.20602403399176128,
+    "net_kbps_mean": 1.5562418497990635,
+    "db_max": 0.36,
+    "loss_pct_max": 3.521280937028543,
+    "loss_kbps_max": 0.5617037905593857,
+    "net_kbps_max": 1.2005620932314391,
+    "gain_kbps": 1.7622658837908247
+   },
+   "iii_proposal": {
+    "saved_ms": 528.3036,
+    "board_after_ms": 1097.1552,
+    "kbps_cons": 18.39123039803786,
+    "kbps_prot": 18.589120874486202,
+    "decode_ms": 767.1819890000002,
+    "db_mean": 0.89,
+    "loss_pct_mean": 7.816987805242352,
+    "loss_kbps_mean": 1.2469415986633419,
+    "net_kbps_mean": 1.1925996100029,
+    "db_max": 3.02,
+    "loss_pct_max": 32.23556769034087,
+    "loss_kbps_max": 5.142117566392675,
+    "net_kbps_max": -2.702576357726433,
+    "gain_kbps": 2.439541208666242
+   }
+  },
+  "base": {
+   "kbps_cons": 15.951689189371617,
+   "kbps_prot": 16.10035026159644,
+   "decode_ms": 1295.4855890000001
+  },
+  "streaming": {
+   "kbps_cons": 23.56695544948546,
+   "kbps_prot": 23.892887734189124,
+   "decode_ms": 8.52929968,
+   "loss_pct": 0.9,
+   "net_kbps": 7.471701057409497
+  }
+ },
+ "64-QAM 5/6 7936 B": {
+  "board_call_ms": 280.8194,
+  "board_grid_ms": 99.79305,
+  "symbols": 13725,
+  "model_ms": 298.796775,
+  "stages": {
+   "grid regressors": 29.27995,
+   "grid PRESS+training": 15.4458,
+   "grid tracking": 21.19545,
+   "grid ramp FFT": 13.668949999999999,
+   "grid ramp magnitude": 2.5588499999999996,
+   "grid rest": 17.64405
+  },
+  "opt": {
+   "i_A": {
+    "saved_ms": 14.658994999999999,
+    "board_after_ms": 266.16040499999997,
+    "kbps_cons": 67.58686343735849,
+    "kbps_prot": 70.33862911604248,
+    "decode_ms": 284.13777999999996,
+    "gain_kbps": 1.0377980065269128
+   },
+   "i_B": {
+    "saved_ms": 17.392785,
+    "board_after_ms": 263.42661499999997,
+    "kbps_cons": 67.7839962846347,
+    "kbps_prot": 70.55216643550523,
+    "decode_ms": 281.40398999999996,
+    "gain_kbps": 1.234930853803121
+   },
+   "i_C": {
+    "saved_ms": 33.91869,
+    "board_after_ms": 246.90070999999998,
+    "kbps_cons": 69.00060151853758,
+    "kbps_prot": 71.8711351443526,
+    "decode_ms": 264.878085,
+    "gain_kbps": 2.4515360877060033
+   },
+   "ii_rec": {
+    "saved_ms": 46.05833076923077,
+    "board_after_ms": 234.7610692307692,
+    "kbps_cons": 69.92249342303167,
+    "kbps_prot": 72.87188310649275,
+    "decode_ms": 252.73844423076923,
+    "db_mean": 0.01,
+    "loss_pct_mean": 0.14679492890491594,
+    "loss_kbps_mean": 0.09769065328607521,
+    "net_kbps_mean": 3.275737338914017,
+    "db_max": 0.0,
+    "loss_pct_max": 0.0,
+    "loss_kbps_max": 0.0,
+    "net_kbps_max": 3.3734279922000923,
+    "gain_kbps": 3.3734279922000923
+   },
+   "iii_refine7": {
+    "saved_ms": 46.05833076923077,
+    "board_after_ms": 234.7610692307692,
+    "kbps_cons": 69.92249342303167,
+    "kbps_prot": 72.87188310649275,
+    "decode_ms": 252.73844423076923,
+    "db_mean": 0.1,
+    "loss_pct_mean": 1.2915499515188156,
+    "loss_kbps_mean": 0.8595144223081301,
+    "net_kbps_mean": 2.513913569891962,
+    "db_max": 0.36,
+    "loss_pct_max": 3.521280937028543,
+    "loss_kbps_max": 2.3433795547865244,
+    "net_kbps_max": 1.0300484374135679,
+    "gain_kbps": 3.3734279922000923
+   },
+   "iii_proposal": {
+    "saved_ms": 61.411107692307695,
+    "board_after_ms": 219.40829230769228,
+    "kbps_cons": 71.12427651733088,
+    "kbps_prot": 74.17813589203834,
+    "decode_ms": 237.38566730769233,
+    "db_mean": 0.89,
+    "loss_pct_mean": 7.816987805242352,
+    "loss_kbps_mean": 5.202132329230858,
+    "net_kbps_mean": -0.6269212427315498,
+    "db_max": 3.02,
+    "loss_pct_max": 32.23556769034087,
+    "loss_kbps_max": 21.45246903424495,
+    "net_kbps_max": -16.87725794774564,
+    "gain_kbps": 4.5752110864993085
+   }
+  },
+  "base": {
+   "kbps_cons": 66.54906543083158,
+   "kbps_prot": 69.21530618836162,
+   "decode_ms": 298.796775
+  },
+  "streaming": {
+   "kbps_cons": 95.75412294577173,
+   "kbps_prot": 101.37280153151032,
+   "decode_ms": 7.62167056,
+   "loss_pct": 0.9,
+   "net_kbps": 28.606115926062667
+  }
+ },
+ "QPSK 1/2 2048 B": {
+  "board_call_ms": 341.98965,
+  "board_grid_ms": 151.59105,
+  "symbols": 17716,
+  "model_ms": 351.3458312,
+  "stages": {
+   "grid regressors": 39.079049999999995,
+   "grid PRESS+training": 19.80705,
+   "grid tracking": 28.7481,
+   "grid ramp FFT": 35.654700000000005,
+   "grid ramp magnitude": 5.1126000000000005,
+   "grid rest": 23.189549999999997
+  },
+  "opt": {
+   "i_A": {
+    "saved_ms": 19.475054999999998,
+    "board_after_ms": 322.514595,
+    "kbps_cons": 14.48374923499946,
+    "kbps_prot": 14.970080392453259,
+    "decode_ms": 331.8707762,
+    "gain_kbps": 0.24496757861169804
+   },
+   "i_B": {
+    "saved_ms": 26.605995,
+    "board_after_ms": 315.383655,
+    "kbps_cons": 14.575567555190153,
+    "kbps_prot": 15.068189216265845,
+    "decode_ms": 324.73983619999996,
+    "gain_kbps": 0.3367858988023915
+   },
+   "i_C": {
+    "saved_ms": 48.168765,
+    "board_after_ms": 293.820885,
+    "kbps_cons": 14.86043153365004,
+    "kbps_prot": 15.37283535689031,
+    "decode_ms": 303.17706620000007,
+    "gain_kbps": 0.6216498772622785
+   },
+   "ii_rec": {
+    "saved_ms": 69.9651,
+    "board_after_ms": 272.02455,
+    "kbps_cons": 15.159925481749262,
+    "kbps_prot": 15.693562021090983,
+    "decode_ms": 281.3807312,
+    "db_mean": 0.0,
+    "loss_pct_mean": 0.0,
+    "loss_kbps_mean": 0.0,
+    "net_kbps_mean": 0.9211438253615007,
+    "db_max": 0.0,
+    "loss_pct_max": 0.0,
+    "loss_kbps_max": 0.0,
+    "net_kbps_max": 0.9211438253615007,
+    "gain_kbps": 0.9211438253615007
+   },
+   "iii_refine7": {
+    "saved_ms": 69.9651,
+    "board_after_ms": 272.02455,
+    "kbps_cons": 15.159925481749262,
+    "kbps_prot": 15.693562021090983,
+    "decode_ms": 281.3807312,
+    "db_mean": 0.0,
+    "loss_pct_mean": 0.0,
+    "loss_kbps_mean": 0.0,
+    "net_kbps_mean": 0.9211438253615007,
+    "db_max": 0.0,
+    "loss_pct_max": 0.0,
+    "loss_kbps_max": 0.0,
+    "net_kbps_max": 0.9211438253615007,
+    "gain_kbps": 0.9211438253615007
+   },
+   "iii_proposal": {
+    "saved_ms": 93.2868,
+    "board_after_ms": 248.70284999999998,
+    "kbps_cons": 15.494042111608445,
+    "kbps_prot": 16.05189276521132,
+    "decode_ms": 258.0590312,
+    "db_mean": 0.07,
+    "loss_pct_mean": 0.23198604768924128,
+    "loss_kbps_mean": 0.03303198680375465,
+    "net_kbps_mean": 1.2222284684169293,
+    "db_max": 0.27,
+    "loss_pct_max": 1.6789505295247267,
+    "loss_kbps_max": 0.23906210001779196,
+    "net_kbps_max": 1.0161983552028921,
+    "gain_kbps": 1.255260455220684
+   }
+  },
+  "base": {
+   "kbps_cons": 14.238781656387761,
+   "kbps_prot": 14.708534254912845,
+   "decode_ms": 351.3458312
+  },
+  "streaming": {
+   "kbps_cons": 20.286588202311236,
+   "kbps_prot": 21.25368563555802,
+   "decode_ms": 8.07258448,
+   "loss_pct": 0.5,
+   "net_kbps": 5.976612637641536
+  }
+ },
+ "64-QAM 5/6 2048 B": {
+  "board_call_ms": 84.5624,
+  "board_grid_ms": 24.131050000000002,
+  "symbols": 3575,
+  "model_ms": 93.5978242,
+  "stages": {
+   "grid regressors": 6.76005,
+   "grid PRESS+training": 5.0707,
+   "grid tracking": 5.19455,
+   "grid ramp FFT": 2.0948,
+   "grid ramp magnitude": 0.6393,
+   "grid rest": 4.371650000000001
+  },
+  "opt": {
+   "i_A": {
+    "saved_ms": 3.45893,
+    "board_after_ms": 81.10347,
+    "kbps_cons": 44.9284677631618,
+    "kbps_prot": 49.963489302778946,
+    "decode_ms": 90.13889420000001,
+    "gain_kbps": 0.4218557812935302
+   },
+   "i_B": {
+    "saved_ms": 3.8778900000000003,
+    "board_after_ms": 80.68451,
+    "kbps_cons": 44.980108300723806,
+    "kbps_prot": 50.02736108070444,
+    "decode_ms": 89.71993419999998,
+    "gain_kbps": 0.47349631885553833
+   },
+   "i_C": {
+    "saved_ms": 8.52016,
+    "board_after_ms": 76.04223999999999,
+    "kbps_cons": 45.56035689809401,
+    "kbps_prot": 50.746176534915854,
+    "decode_ms": 85.0776642,
+    "gain_kbps": 1.0537449162257388
+   },
+   "ii_rec": {
+    "saved_ms": 11.137407692307693,
+    "board_after_ms": 73.4249923076923,
+    "kbps_cons": 45.89414071376907,
+    "kbps_prot": 51.16061494277213,
+    "decode_ms": 82.4604165076923,
+    "db_mean": 0.0,
+    "loss_pct_mean": 0.0,
+    "loss_kbps_mean": 0.0,
+    "net_kbps_mean": 1.387528731900801,
+    "db_max": 0.0,
+    "loss_pct_max": 0.0,
+    "loss_kbps_max": 0.0,
+    "net_kbps_max": 1.387528731900801,
+    "gain_kbps": 1.387528731900801
+   },
+   "iii_refine7": {
+    "saved_ms": 11.137407692307693,
+    "board_after_ms": 73.4249923076923,
+    "kbps_cons": 45.89414071376907,
+    "kbps_prot": 51.16061494277213,
+    "decode_ms": 82.4604165076923,
+    "db_mean": 0.0,
+    "loss_pct_mean": 0.0,
+    "loss_kbps_mean": 0.0,
+    "net_kbps_mean": 1.387528731900801,
+    "db_max": 0.0,
+    "loss_pct_max": 0.0,
+    "loss_kbps_max": 0.0,
+    "net_kbps_max": 1.387528731900801,
+    "gain_kbps": 1.387528731900801
+   },
+   "iii_proposal": {
+    "saved_ms": 14.849876923076925,
+    "board_after_ms": 69.71252307692308,
+    "kbps_cons": 46.37607764659844,
+    "kbps_prot": 51.76022773065004,
+    "decode_ms": 78.74794727692309,
+    "db_mean": 0.07,
+    "loss_pct_mean": 0.23198604768924128,
+    "loss_kbps_mean": 0.10324913009712249,
+    "net_kbps_mean": 1.7662165346330487,
+    "db_max": 0.27,
+    "loss_pct_max": 1.6789505295247267,
+    "loss_kbps_max": 0.7472439975430928,
+    "net_kbps_max": 1.1222216671870786,
+    "gain_kbps": 1.8694656647301713
+   }
+  },
+  "base": {
+   "kbps_cons": 44.50661198186827,
+   "kbps_prot": 49.44233111937319,
+   "decode_ms": 93.5978242
+  },
+  "streaming": {
+   "kbps_cons": 58.11782306213428,
+   "kbps_prot": 66.82956350181833,
+   "decode_ms": 7.32245904,
+   "loss_pct": 0.5,
+   "net_kbps": 13.388678020356668
+  }
+ },
+ "QPSK 1/2 7936 B r2": {
+  "board_call_ms": 2157.72055,
+  "board_grid_ms": 860.5118,
+  "symbols": 68407,
+  "model_ms": 1853.276267,
+  "stages": {
+   "grid regressors": 190.9231,
+   "grid PRESS+training": 75.29555,
+   "grid tracking": 99.68725,
+   "grid ramp FFT": 356.4894,
+   "grid ramp magnitude": 22.5444,
+   "grid rest": 115.5721
+  },
+  "opt": {
+   "i_A": {
+    "saved_ms": 95.71610999999999,
+    "board_after_ms": 2062.00444,
+    "kbps_cons": 5.279077058143483,
+    "kbps_prot": 5.2952578724391115,
+    "decode_ms": 1757.560157,
+    "gain_kbps": 0.041654796171135544
+   },
+   "i_B": {
+    "saved_ms": 167.01398999999998,
+    "board_after_ms": 1990.70656,
+    "kbps_cons": 5.310538422736983,
+    "kbps_prot": 5.326912974287134,
+    "decode_ms": 1686.262277,
+    "gain_kbps": 0.073116160764636
+   },
+   "i_C": {
+    "saved_ms": 262.193255,
+    "board_after_ms": 1895.5272949999999,
+    "kbps_cons": 5.353126970272506,
+    "kbps_prot": 5.369765622034295,
+    "decode_ms": 1591.0830119999998,
+    "gain_kbps": 0.115704708300159
+   },
+   "ii_rec": {
+    "saved_ms": 0.0,
+    "board_after_ms": 2157.72055,
+    "kbps_cons": 5.237422261972347,
+    "kbps_prot": 5.253348347628207,
+    "decode_ms": 1853.276267,
+    "db_mean": 0.01,
+    "loss_pct_mean": 0.14679492890491594,
+    "loss_kbps_mean": 0.007688270285912548,
+    "net_kbps_mean": -0.007688270285912548,
+    "db_max": 0.0,
+    "loss_pct_max": 0.0,
+    "loss_kbps_max": 0.0,
+    "net_kbps_max": 0.0,
+    "gain_kbps": 0.0
+   },
+   "iii_refine7": {
+    "saved_ms": 397.15929230769234,
+    "board_after_ms": 1760.5612576923077,
+    "kbps_cons": 5.414702911187394,
+    "kbps_prot": 5.431727155269263,
+    "decode_ms": 1456.1169746923076,
+    "db_mean": 0.1,
+    "loss_pct_mean": 1.2915499515188156,
+    "loss_kbps_mean": 0.06764392468533952,
+    "net_kbps_mean": 0.1096367245297072,
+    "db_max": 0.36,
+    "loss_pct_max": 3.521280937028543,
+    "loss_kbps_max": 0.1844243517025214,
+    "net_kbps_max": -0.0071437024874746735,
+    "gain_kbps": 0.17728064921504672
+   },
+   "iii_proposal": {
+    "saved_ms": 529.5457230769231,
+    "board_after_ms": 1628.174826923077,
+    "kbps_cons": 5.476493893101056,
+    "kbps_prot": 5.493909530296452,
+    "decode_ms": 1323.730543923077,
+    "db_mean": 0.89,
+    "loss_pct_mean": 7.816987805242352,
+    "loss_kbps_mean": 0.40940865952742655,
+    "net_kbps_mean": -0.17033702839871812,
+    "db_max": 3.02,
+    "loss_pct_max": 32.23556769034087,
+    "loss_kbps_max": 1.688312798487078,
+    "net_kbps_max": -1.4492411673583696,
+    "gain_kbps": 0.23907163112870844
+   }
+  },
+  "base": {
+   "kbps_cons": 5.237422261972347,
+   "kbps_prot": 5.253348347628207,
+   "decode_ms": 1853.276267
+  },
+  "streaming": {
+   "kbps_cons": 6.1767658048160134,
+   "kbps_prot": 6.1989290350202815,
+   "decode_ms": 8.53002076,
+   "loss_pct": 0.9,
+   "net_kbps": 0.8922067424859149
+  }
+ }
+}

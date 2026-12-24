@@ -1,0 +1,60 @@
+{
+ "measured": "2026-10-21T19:49:34.790Z",
+ "path": {
+  "byte": 1,
+  "port": "fsu (RF1)",
+  "path": "fsu"
+ },
+ "setup": "Lime TX -> switch RF1 -> new FSU cable -> FSU (no filter), FSU att 20 dB, level offset 0",
+ "method": "bench.operating_point.measure (sounder QPSK -12 dBFS, channel power +-20 kHz, RMS, RBW 1 kHz, 10 averages)",
+ "rows": [
+  {
+   "modulation": "qpsk",
+   "gain_set": 20.0,
+   "gain": 20.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -41.25234753076798,
+   "overload": 0,
+   "table_lime_dbm": -40.67322895158284,
+   "old_fsu_reading_dbm": -42.163228951582845,
+   "table_lime_minus_new_reading_db": 0.5791185791851348,
+   "new_minus_old_reading_db": 0.9108814208148672
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 30.0,
+   "gain": 30.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -30.99458453082709,
+   "overload": 0,
+   "table_lime_dbm": -30.140749038405982,
+   "old_fsu_reading_dbm": -31.63074903840598,
+   "table_lime_minus_new_reading_db": 0.8538354924211085,
+   "new_minus_old_reading_db": 0.63616450757889
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 40.0,
+   "gain": 40.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -21.322075347788925,
+   "overload": 0,
+   "table_lime_dbm": -20.011612732273345,
+   "old_fsu_reading_dbm": -21.501612732273344,
+   "table_lime_minus_new_reading_db": 1.3104626155155792,
+   "new_minus_old_reading_db": 0.17953738448441925
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 50.0,
+   "gain": 50.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -11.114353442917867,
+   "overload": 0,
+   "table_lime_dbm": -10.079500743727861,
+   "old_fsu_reading_dbm": -11.569500743727861,
+   "table_lime_minus_new_reading_db": 1.0348526991900062,
+   "new_minus_old_reading_db": 0.455147300809994
+  }
+ ]
+}

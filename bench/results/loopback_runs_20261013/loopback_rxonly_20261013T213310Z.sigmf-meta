@@ -1,0 +1,60 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 226400.0,
+    "core:version": "1.0.0",
+    "core:description": "sounder.loopback rxonly",
+    "core:recorder": "sounder.tx",
+    "core:hw": "LimeSDR Mini v2 0x1dbb79bb097f95",
+    "core:host": "OE3TEC",
+    "core:dataset": "loopback_rxonly_20261013T213310Z.cf32",
+    "sounder:software": {
+      "python": "3.12.3",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "soapysdr_api": "0.8.0",
+      "soapysdr_lib": "0.8.1-4build1",
+      "git": "f390719"
+    },
+    "sounder:rx_only": true,
+    "sounder:conducted": false,
+    "sounder:rx": {
+      "frequency": 144974999.4277954,
+      "sample_rate": 226399.99787012738,
+      "antenna": "LNAW",
+      "gain": 30.0,
+      "gain_elements": {
+        "TIA": 0.0,
+        "LNA": 30.0,
+        "PGA": 0.0
+      }
+    },
+    "sounder:rx_offset_hz": 50000.0,
+    "sounder:cfo_hz": 0.0,
+    "sounder:nominal_offset_hz": -50000.0,
+    "sounder:signal_offset_hz": -50000.0,
+    "sounder:rx_level": {
+      "rms_dbfs": -65.52989959716797,
+      "peak_dbfs": -46.93214416503906
+    },
+    "sounder:rx_summary": {
+      "channel_offset_hz": -50000.0,
+      "channel_power_dbfs_median": -77.03438073907373,
+      "channel_power_dbfs_max": -76.75738883034403,
+      "channel_power_dbfs_p99": -76.8671647126267,
+      "noise_density_dbfs_hz": -122.34302520751953,
+      "noise_in_34k_dbfs": -77.02823647203687,
+      "dc_dbfs": -69.60361682563934
+    },
+    "sounder:rx_overflows": 0,
+    "sounder:stopped_near_full_scale": false
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 144975000.0,
+      "core:datetime": "2026-10-13T21:33:11.607Z"
+    }
+  ],
+  "annotations": []
+}

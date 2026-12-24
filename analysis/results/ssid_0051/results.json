@@ -1,0 +1,161 @@
+{
+ "what": "goodput of native messages with and without an SSID (kind 3, 2 bytes more), task 0051 item 2; bytes_pct = 2 bytes over the item (payload + 2 item header) in percent, the air-time cost is a little smaller (header and ramp are fixed)",
+ "messages_per_run": 40,
+ "seeds": 16,
+ "rows": [
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 256,
+   "channel": "lossless",
+   "runs": 1,
+   "kbps_no_ssid": 18.641,
+   "kbps_ssid": 18.623,
+   "diff_kbps": -0.018,
+   "diff_pct": -0.096,
+   "bytes_pct": -0.769
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 256,
+   "channel": "design+1dB",
+   "runs": 16,
+   "kbps_no_ssid": 18.641,
+   "kbps_ssid": 18.623,
+   "diff_kbps": -0.018,
+   "diff_pct": -0.096,
+   "bytes_pct": -0.769
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 256,
+   "channel": "10%cwPER",
+   "runs": 16,
+   "kbps_no_ssid": 16.457,
+   "kbps_ssid": 16.441,
+   "diff_kbps": -0.016,
+   "diff_pct": -0.096,
+   "bytes_pct": -0.769
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 2048,
+   "channel": "lossless",
+   "runs": 1,
+   "kbps_no_ssid": 74.615,
+   "kbps_ssid": 74.567,
+   "diff_kbps": -0.048,
+   "diff_pct": -0.064,
+   "bytes_pct": -0.097
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 2048,
+   "channel": "design+1dB",
+   "runs": 16,
+   "kbps_no_ssid": 74.615,
+   "kbps_ssid": 74.567,
+   "diff_kbps": -0.048,
+   "diff_pct": -0.064,
+   "bytes_pct": -0.097
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 2048,
+   "channel": "10%cwPER",
+   "runs": 16,
+   "kbps_no_ssid": 58.491,
+   "kbps_ssid": 58.458,
+   "diff_kbps": -0.034,
+   "diff_pct": -0.057,
+   "bytes_pct": -0.097
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size_B": 256,
+   "channel": "lossless",
+   "runs": 1,
+   "kbps_no_ssid": 16.996,
+   "kbps_ssid": 16.966,
+   "diff_kbps": -0.03,
+   "diff_pct": -0.176,
+   "bytes_pct": -0.769
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size_B": 256,
+   "channel": "design+1dB",
+   "runs": 16,
+   "kbps_no_ssid": 16.996,
+   "kbps_ssid": 16.966,
+   "diff_kbps": -0.03,
+   "diff_pct": -0.176,
+   "bytes_pct": -0.769
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size_B": 256,
+   "channel": "10%cwPER",
+   "runs": 16,
+   "kbps_no_ssid": 15.01,
+   "kbps_ssid": 14.984,
+   "diff_kbps": -0.026,
+   "diff_pct": -0.175,
+   "bytes_pct": -0.769
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size_B": 2048,
+   "channel": "lossless",
+   "runs": 1,
+   "kbps_no_ssid": 53.995,
+   "kbps_ssid": 53.97,
+   "diff_kbps": -0.025,
+   "diff_pct": -0.047,
+   "bytes_pct": -0.097
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size_B": 2048,
+   "channel": "design+1dB",
+   "runs": 16,
+   "kbps_no_ssid": 53.995,
+   "kbps_ssid": 53.97,
+   "diff_kbps": -0.025,
+   "diff_pct": -0.047,
+   "bytes_pct": -0.097
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size_B": 2048,
+   "channel": "10%cwPER",
+   "runs": 16,
+   "kbps_no_ssid": 43.852,
+   "kbps_ssid": 43.833,
+   "diff_kbps": -0.019,
+   "diff_pct": -0.042,
+   "bytes_pct": -0.097
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 64,
+   "channel": "lossless, aggregated",
+   "runs": 1,
+   "kbps_no_ssid": 104.119,
+   "kbps_ssid": 101.594,
+   "diff_kbps": -2.526,
+   "diff_pct": -2.426,
+   "bytes_pct": -2.941
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size_B": 256,
+   "channel": "lossless, aggregated",
+   "runs": 1,
+   "kbps_no_ssid": 106.029,
+   "kbps_ssid": 105.406,
+   "diff_kbps": -0.623,
+   "diff_pct": -0.587,
+   "bytes_pct": -0.769
+  }
+ ]
+}

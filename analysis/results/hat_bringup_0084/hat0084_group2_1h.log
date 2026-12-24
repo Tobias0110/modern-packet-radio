@@ -1,0 +1,434 @@
+#info cpu_pin 2 (wanted 2)
+#info sched pid 972's current scheduling policy: SCHED_FIFO pid 972's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=35.5'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)
+#info date_start 2026-12-05T22:18:22+01:00
+#info mode long=1 seconds=3600 rate=150000 period=128
+#info cpu_pin 2 (wanted 2)
+#info sched pid 972's current scheduling policy: SCHED_FIFO pid 972's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info governor performance  temp_start_mC 35050  load 0.00 0.00 0.00
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=34.5'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+Placement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: memory load cores 0 and 1, idle_bench loop core 3 FIFO 70, resident demod_bench core 2 SCHED_OTHER
+PASS  card: ALSA card sx1255 present
+PASS  device: capture device hw:1,0
+#ctl reset -> rc 0: {"cmd": "reset", "dry_run": false, "ok": true}
+#ctl init-rx-b2 -> rc 0: {"cmd": "init-rx-b2", "dry_run": false, "ok": true, "writes": [{"addr": 0, "name": "MODE", "value": 1}, {"addr": 8, "name": "TXFE1", "value": 0}, {"addr": 18, "name": "IISM", "value": 34}, {"addr": 19, "name": "DIG_BRIDGE", "value": 44}, {"addr": 12, "name": "RXFE1", "value": 62}, {"addr": 0, "name": "MODE", "value": 3}]}
+PASS  init: init-rx-b2: MODE ref+rx, IISM B2 150 kS/s 32-bit slots, TX off
+#ctl read DIG_BRIDGE -> rc 0: {"cmd": "read", "dry_run": false, "ok": true, "registers": [{"addr": 19, "name": "DIG_BRIDGE", "value": 44, "fields": {"int_dec_mantisse": 0, "int_dec_m_parameter": 0, "int_dec_n_parameter": 5, "iism_truncation": 1, "iism_status_flag": 0}}]}
+PASS  iism_flag_before: IISM_status_flag 0 before the stream
+#info loads pids: 1098 1099 1100 1101
+#irq_before  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq_before  16: 0 0 0 0 GICv2 116 Level DMA IRQ
+#irq_before  17: 0 0 0 0 GICv2 117 Level DMA IRQ
+#irq_before  18: 0 0 0 0 GICv2 118 Level DMA IRQ
+#irq_before  19: 0 0 0 0 GICv2 119 Level DMA IRQ
+#irq_before  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq_before  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#temp 22:18:23 35050 mC throttled 0x0
+#temp 22:18:33 42355 mC throttled 0x0
+#temp 22:18:44 42842 mC throttled 0x0
+#temp 22:18:54 44303 mC throttled 0x0
+#temp 22:19:04 43816 mC throttled 0x0
+#temp 22:19:14 45277 mC throttled 0x0
+#temp 22:19:24 45764 mC throttled 0x0
+#temp 22:19:34 46738 mC throttled 0x0
+#temp 22:19:44 46251 mC throttled 0x0
+#temp 22:19:55 46738 mC throttled 0x0
+#temp 22:20:05 45764 mC throttled 0x0
+#temp 22:20:15 46251 mC throttled 0x0
+#temp 22:20:25 46738 mC throttled 0x0
+#temp 22:20:35 46738 mC throttled 0x0
+#temp 22:20:45 47712 mC throttled 0x0
+#temp 22:20:55 47712 mC throttled 0x0
+#temp 22:21:06 47712 mC throttled 0x0
+#temp 22:21:16 46738 mC throttled 0x0
+#temp 22:21:26 48199 mC throttled 0x0
+#temp 22:21:36 47712 mC throttled 0x0
+#temp 22:21:46 47225 mC throttled 0x0
+#temp 22:21:56 47712 mC throttled 0x0
+#temp 22:22:06 47225 mC throttled 0x0
+#temp 22:22:17 47712 mC throttled 0x0
+#temp 22:22:27 47225 mC throttled 0x0
+#temp 22:22:37 47712 mC throttled 0x0
+#temp 22:22:47 47712 mC throttled 0x0
+#temp 22:22:57 48199 mC throttled 0x0
+#temp 22:23:07 48199 mC throttled 0x0
+#temp 22:23:17 47225 mC throttled 0x0
+#temp 22:23:27 47225 mC throttled 0x0
+#temp 22:23:38 47712 mC throttled 0x0
+#temp 22:23:48 47225 mC throttled 0x0
+#temp 22:23:58 48199 mC throttled 0x0
+#temp 22:24:08 48199 mC throttled 0x0
+#temp 22:24:18 47712 mC throttled 0x0
+#temp 22:24:28 47225 mC throttled 0x0
+#temp 22:24:38 48686 mC throttled 0x0
+#temp 22:24:49 48686 mC throttled 0x0
+#temp 22:24:59 47225 mC throttled 0x0
+#temp 22:25:09 46738 mC throttled 0x0
+#temp 22:25:19 48199 mC throttled 0x0
+#temp 22:25:29 48686 mC throttled 0x0
+#temp 22:25:39 48199 mC throttled 0x0
+#temp 22:25:49 47712 mC throttled 0x0
+#temp 22:26:00 48199 mC throttled 0x0
+#temp 22:26:10 48199 mC throttled 0x0
+#temp 22:26:20 48199 mC throttled 0x0
+#temp 22:26:30 47712 mC throttled 0x0
+#temp 22:26:40 47225 mC throttled 0x0
+#temp 22:26:50 48199 mC throttled 0x0
+#temp 22:27:00 47712 mC throttled 0x0
+#temp 22:27:11 48199 mC throttled 0x0
+#temp 22:27:21 47712 mC throttled 0x0
+#temp 22:27:31 48199 mC throttled 0x0
+#temp 22:27:41 48199 mC throttled 0x0
+#temp 22:27:51 48199 mC throttled 0x0
+#temp 22:28:01 47225 mC throttled 0x0
+#temp 22:28:11 48199 mC throttled 0x0
+#temp 22:28:22 48686 mC throttled 0x0
+#temp 22:28:32 48199 mC throttled 0x0
+#temp 22:28:42 47225 mC throttled 0x0
+#temp 22:28:52 48199 mC throttled 0x0
+#temp 22:29:02 48199 mC throttled 0x0
+#temp 22:29:12 48199 mC throttled 0x0
+#temp 22:29:22 48199 mC throttled 0x0
+#temp 22:29:33 48686 mC throttled 0x0
+#temp 22:29:43 48686 mC throttled 0x0
+#temp 22:29:53 47712 mC throttled 0x0
+#temp 22:30:03 48199 mC throttled 0x0
+#temp 22:30:13 48199 mC throttled 0x0
+#temp 22:30:23 47712 mC throttled 0x0
+#temp 22:30:33 47712 mC throttled 0x0
+#temp 22:30:44 47225 mC throttled 0x0
+#temp 22:30:54 47712 mC throttled 0x0
+#temp 22:31:04 47712 mC throttled 0x0
+#temp 22:31:14 47712 mC throttled 0x0
+#temp 22:31:24 46738 mC throttled 0x0
+#temp 22:31:34 48686 mC throttled 0x0
+#temp 22:31:44 49173 mC throttled 0x0
+#temp 22:31:54 47225 mC throttled 0x0
+#temp 22:32:05 48199 mC throttled 0x0
+#temp 22:32:15 48686 mC throttled 0x0
+#temp 22:32:25 48686 mC throttled 0x0
+#temp 22:32:35 47225 mC throttled 0x0
+#temp 22:32:45 48199 mC throttled 0x0
+#temp 22:32:55 48686 mC throttled 0x0
+#temp 22:33:05 49173 mC throttled 0x0
+#temp 22:33:16 48199 mC throttled 0x0
+#temp 22:33:26 47712 mC throttled 0x0
+#temp 22:33:36 47712 mC throttled 0x0
+#temp 22:33:46 47225 mC throttled 0x0
+#temp 22:33:56 48199 mC throttled 0x0
+#temp 22:34:06 48199 mC throttled 0x0
+#temp 22:34:16 47225 mC throttled 0x0
+#temp 22:34:27 48686 mC throttled 0x0
+#temp 22:34:37 48199 mC throttled 0x0
+#temp 22:34:47 47712 mC throttled 0x0
+#temp 22:34:57 47712 mC throttled 0x0
+#temp 22:35:07 48686 mC throttled 0x0
+#temp 22:35:17 48686 mC throttled 0x0
+#temp 22:35:27 48199 mC throttled 0x0
+#temp 22:35:38 48199 mC throttled 0x0
+#temp 22:35:48 47712 mC throttled 0x0
+#temp 22:35:58 48199 mC throttled 0x0
+#temp 22:36:08 47712 mC throttled 0x0
+#temp 22:36:18 47712 mC throttled 0x0
+#temp 22:36:28 47225 mC throttled 0x0
+#temp 22:36:38 47712 mC throttled 0x0
+#temp 22:36:49 47225 mC throttled 0x0
+#temp 22:36:59 47712 mC throttled 0x0
+#temp 22:37:09 48199 mC throttled 0x0
+#temp 22:37:19 47712 mC throttled 0x0
+#temp 22:37:29 47225 mC throttled 0x0
+#temp 22:37:39 47712 mC throttled 0x0
+#temp 22:37:49 48199 mC throttled 0x0
+#temp 22:37:59 47712 mC throttled 0x0
+#temp 22:38:10 48199 mC throttled 0x0
+#temp 22:38:20 49660 mC throttled 0x0
+#temp 22:38:30 47712 mC throttled 0x0
+#temp 22:38:40 48686 mC throttled 0x0
+#temp 22:38:50 48686 mC throttled 0x0
+#temp 22:39:00 48686 mC throttled 0x0
+#temp 22:39:10 47712 mC throttled 0x0
+#temp 22:39:21 48686 mC throttled 0x0
+#temp 22:39:31 48199 mC throttled 0x0
+#temp 22:39:41 47225 mC throttled 0x0
+#temp 22:39:51 47712 mC throttled 0x0
+#temp 22:40:01 47225 mC throttled 0x0
+#temp 22:40:11 48686 mC throttled 0x0
+#temp 22:40:21 48686 mC throttled 0x0
+#temp 22:40:32 48686 mC throttled 0x0
+#temp 22:40:42 47712 mC throttled 0x0
+#temp 22:40:52 47712 mC throttled 0x0
+#temp 22:41:02 47712 mC throttled 0x0
+#temp 22:41:12 48686 mC throttled 0x0
+#temp 22:41:22 47712 mC throttled 0x0
+#temp 22:41:32 48686 mC throttled 0x0
+#temp 22:41:43 47712 mC throttled 0x0
+#temp 22:41:53 48199 mC throttled 0x0
+#temp 22:42:03 47225 mC throttled 0x0
+#temp 22:42:13 48199 mC throttled 0x0
+#temp 22:42:23 48199 mC throttled 0x0
+#temp 22:42:33 47712 mC throttled 0x0
+#temp 22:42:43 48199 mC throttled 0x0
+#temp 22:42:54 47712 mC throttled 0x0
+#temp 22:43:04 47225 mC throttled 0x0
+#temp 22:43:14 49173 mC throttled 0x0
+#temp 22:43:24 48199 mC throttled 0x0
+#temp 22:43:34 47712 mC throttled 0x0
+#temp 22:43:44 47225 mC throttled 0x0
+#temp 22:43:54 48199 mC throttled 0x0
+#temp 22:44:05 48199 mC throttled 0x0
+#temp 22:44:15 48199 mC throttled 0x0
+#temp 22:44:25 47225 mC throttled 0x0
+#temp 22:44:35 48199 mC throttled 0x0
+#temp 22:44:45 48199 mC throttled 0x0
+#temp 22:44:55 48686 mC throttled 0x0
+#temp 22:45:05 47712 mC throttled 0x0
+#temp 22:45:15 48686 mC throttled 0x0
+#temp 22:45:26 47225 mC throttled 0x0
+#temp 22:45:36 48686 mC throttled 0x0
+#temp 22:45:46 47225 mC throttled 0x0
+#temp 22:45:56 48199 mC throttled 0x0
+#temp 22:46:06 48199 mC throttled 0x0
+#temp 22:46:16 48199 mC throttled 0x0
+#temp 22:46:26 47225 mC throttled 0x0
+#temp 22:46:37 48199 mC throttled 0x0
+#temp 22:46:47 47712 mC throttled 0x0
+#temp 22:46:57 48199 mC throttled 0x0
+#temp 22:47:07 47712 mC throttled 0x0
+#temp 22:47:17 47712 mC throttled 0x0
+#temp 22:47:27 48199 mC throttled 0x0
+#temp 22:47:37 47712 mC throttled 0x0
+#temp 22:47:48 48199 mC throttled 0x0
+#temp 22:47:58 48199 mC throttled 0x0
+#temp 22:48:08 48686 mC throttled 0x0
+#temp 22:48:18 47712 mC throttled 0x0
+#temp 22:48:28 48686 mC throttled 0x0
+#temp 22:48:38 48199 mC throttled 0x0
+#temp 22:48:48 47712 mC throttled 0x0
+#temp 22:48:59 48199 mC throttled 0x0
+#temp 22:49:09 46738 mC throttled 0x0
+#temp 22:49:19 47225 mC throttled 0x0
+#temp 22:49:29 48199 mC throttled 0x0
+#temp 22:49:39 47225 mC throttled 0x0
+#temp 22:49:49 48686 mC throttled 0x0
+#temp 22:49:59 48199 mC throttled 0x0
+#temp 22:50:10 47712 mC throttled 0x0
+#temp 22:50:20 48686 mC throttled 0x0
+#temp 22:50:30 48686 mC throttled 0x0
+#temp 22:50:40 48199 mC throttled 0x0
+#temp 22:50:50 48199 mC throttled 0x0
+#temp 22:51:00 47712 mC throttled 0x0
+#temp 22:51:10 48199 mC throttled 0x0
+#temp 22:51:21 48199 mC throttled 0x0
+#temp 22:51:31 48199 mC throttled 0x0
+#temp 22:51:41 48686 mC throttled 0x0
+#temp 22:51:51 48199 mC throttled 0x0
+#temp 22:52:01 48199 mC throttled 0x0
+#temp 22:52:11 47712 mC throttled 0x0
+#temp 22:52:21 48686 mC throttled 0x0
+#temp 22:52:31 48686 mC throttled 0x0
+#temp 22:52:42 48199 mC throttled 0x0
+#temp 22:52:52 47712 mC throttled 0x0
+#temp 22:53:02 47225 mC throttled 0x0
+#temp 22:53:12 47712 mC throttled 0x0
+#temp 22:53:22 48686 mC throttled 0x0
+#temp 22:53:32 48199 mC throttled 0x0
+#temp 22:53:42 47712 mC throttled 0x0
+#temp 22:53:53 48199 mC throttled 0x0
+#temp 22:54:03 48686 mC throttled 0x0
+#temp 22:54:13 48686 mC throttled 0x0
+#temp 22:54:23 47712 mC throttled 0x0
+#temp 22:54:33 48199 mC throttled 0x0
+#temp 22:54:43 48686 mC throttled 0x0
+#temp 22:54:53 48686 mC throttled 0x0
+#temp 22:55:04 47712 mC throttled 0x0
+#temp 22:55:14 48199 mC throttled 0x0
+#temp 22:55:24 47225 mC throttled 0x0
+#temp 22:55:34 48686 mC throttled 0x0
+#temp 22:55:44 48686 mC throttled 0x0
+#temp 22:55:54 47712 mC throttled 0x0
+#temp 22:56:04 48199 mC throttled 0x0
+#temp 22:56:15 48686 mC throttled 0x0
+#temp 22:56:25 47225 mC throttled 0x0
+#temp 22:56:35 47712 mC throttled 0x0
+#temp 22:56:45 48199 mC throttled 0x0
+#temp 22:56:55 47712 mC throttled 0x0
+#temp 22:57:05 49173 mC throttled 0x0
+#temp 22:57:15 48199 mC throttled 0x0
+#temp 22:57:26 46738 mC throttled 0x0
+#temp 22:57:36 48686 mC throttled 0x0
+#temp 22:57:46 47712 mC throttled 0x0
+#temp 22:57:56 47712 mC throttled 0x0
+#temp 22:58:06 48199 mC throttled 0x0
+#temp 22:58:16 48686 mC throttled 0x0
+#temp 22:58:26 48199 mC throttled 0x0
+#temp 22:58:36 48199 mC throttled 0x0
+#temp 22:58:47 48199 mC throttled 0x0
+#temp 22:58:57 47712 mC throttled 0x0
+#temp 22:59:07 48199 mC throttled 0x0
+#temp 22:59:17 47712 mC throttled 0x0
+#temp 22:59:27 48686 mC throttled 0x0
+#temp 22:59:37 48686 mC throttled 0x0
+#temp 22:59:47 47712 mC throttled 0x0
+#temp 22:59:58 48686 mC throttled 0x0
+#temp 23:00:08 48199 mC throttled 0x0
+#temp 23:00:18 48686 mC throttled 0x0
+#temp 23:00:28 48199 mC throttled 0x0
+#temp 23:00:38 49173 mC throttled 0x0
+#temp 23:00:48 48686 mC throttled 0x0
+#temp 23:00:58 48686 mC throttled 0x0
+#temp 23:01:09 48199 mC throttled 0x0
+#temp 23:01:19 48199 mC throttled 0x0
+#temp 23:01:29 47225 mC throttled 0x0
+#temp 23:01:39 47712 mC throttled 0x0
+#temp 23:01:49 48686 mC throttled 0x0
+#temp 23:01:59 48686 mC throttled 0x0
+#temp 23:02:09 48686 mC throttled 0x0
+#temp 23:02:19 48199 mC throttled 0x0
+#temp 23:02:30 48686 mC throttled 0x0
+#temp 23:02:40 47712 mC throttled 0x0
+#temp 23:02:50 48199 mC throttled 0x0
+#temp 23:03:00 47712 mC throttled 0x0
+#temp 23:03:10 47712 mC throttled 0x0
+#temp 23:03:20 48199 mC throttled 0x0
+#temp 23:03:30 48686 mC throttled 0x0
+#temp 23:03:41 48199 mC throttled 0x0
+#temp 23:03:51 48686 mC throttled 0x0
+#temp 23:04:01 48686 mC throttled 0x0
+#temp 23:04:11 47712 mC throttled 0x0
+#temp 23:04:21 47712 mC throttled 0x0
+#temp 23:04:31 47712 mC throttled 0x0
+#temp 23:04:41 48199 mC throttled 0x0
+#temp 23:04:52 48199 mC throttled 0x0
+#temp 23:05:02 48199 mC throttled 0x0
+#temp 23:05:12 48686 mC throttled 0x0
+#temp 23:05:22 47712 mC throttled 0x0
+#temp 23:05:32 48199 mC throttled 0x0
+#temp 23:05:42 48199 mC throttled 0x0
+#temp 23:05:52 48199 mC throttled 0x0
+#temp 23:06:02 47712 mC throttled 0x0
+#temp 23:06:13 48199 mC throttled 0x0
+#temp 23:06:23 48199 mC throttled 0x0
+#temp 23:06:33 47712 mC throttled 0x0
+#temp 23:06:43 48199 mC throttled 0x0
+#temp 23:06:53 48199 mC throttled 0x0
+#temp 23:07:03 47225 mC throttled 0x0
+#temp 23:07:13 48199 mC throttled 0x0
+#temp 23:07:24 48686 mC throttled 0x0
+#temp 23:07:34 47712 mC throttled 0x0
+#temp 23:07:44 47225 mC throttled 0x0
+#temp 23:07:54 48199 mC throttled 0x0
+#temp 23:08:04 48686 mC throttled 0x0
+#temp 23:08:14 48686 mC throttled 0x0
+#temp 23:08:24 46738 mC throttled 0x0
+#temp 23:08:35 48199 mC throttled 0x0
+#temp 23:08:45 48199 mC throttled 0x0
+#temp 23:08:55 48199 mC throttled 0x0
+#temp 23:09:05 47712 mC throttled 0x0
+#temp 23:09:15 46738 mC throttled 0x0
+#temp 23:09:25 49173 mC throttled 0x0
+#temp 23:09:35 48199 mC throttled 0x0
+#temp 23:09:46 46738 mC throttled 0x0
+#temp 23:09:56 47225 mC throttled 0x0
+#temp 23:10:06 48199 mC throttled 0x0
+#temp 23:10:16 47225 mC throttled 0x0
+#temp 23:10:26 48199 mC throttled 0x0
+#temp 23:10:36 48199 mC throttled 0x0
+#temp 23:10:46 48686 mC throttled 0x0
+#temp 23:10:57 47712 mC throttled 0x0
+#temp 23:11:07 48199 mC throttled 0x0
+#temp 23:11:17 49173 mC throttled 0x0
+#temp 23:11:27 48686 mC throttled 0x0
+#temp 23:11:37 47712 mC throttled 0x0
+#temp 23:11:47 48686 mC throttled 0x0
+#temp 23:11:57 47712 mC throttled 0x0
+#temp 23:12:07 48686 mC throttled 0x0
+#temp 23:12:18 48199 mC throttled 0x0
+#temp 23:12:28 48686 mC throttled 0x0
+#temp 23:12:38 48686 mC throttled 0x0
+#temp 23:12:48 47712 mC throttled 0x0
+#temp 23:12:58 48199 mC throttled 0x0
+#temp 23:13:08 47712 mC throttled 0x0
+#temp 23:13:18 47712 mC throttled 0x0
+#temp 23:13:29 48199 mC throttled 0x0
+#temp 23:13:39 48686 mC throttled 0x0
+#temp 23:13:49 47712 mC throttled 0x0
+#temp 23:13:59 47712 mC throttled 0x0
+#temp 23:14:09 48686 mC throttled 0x0
+#temp 23:14:19 48199 mC throttled 0x0
+#temp 23:14:29 47225 mC throttled 0x0
+#temp 23:14:40 48686 mC throttled 0x0
+#temp 23:14:50 48199 mC throttled 0x0
+#temp 23:15:00 48199 mC throttled 0x0
+#temp 23:15:10 47712 mC throttled 0x0
+#temp 23:15:20 47225 mC throttled 0x0
+#temp 23:15:30 47712 mC throttled 0x0
+#temp 23:15:40 47712 mC throttled 0x0
+#temp 23:15:51 48199 mC throttled 0x0
+#temp 23:16:01 48199 mC throttled 0x0
+#temp 23:16:11 48686 mC throttled 0x0
+#temp 23:16:21 48199 mC throttled 0x0
+#temp 23:16:31 47712 mC throttled 0x0
+#temp 23:16:41 47712 mC throttled 0x0
+#temp 23:16:51 48199 mC throttled 0x0
+#temp 23:17:02 48686 mC throttled 0x0
+#temp 23:17:12 47712 mC throttled 0x0
+#temp 23:17:22 47712 mC throttled 0x0
+#temp 23:17:32 47712 mC throttled 0x0
+#temp 23:17:42 47712 mC throttled 0x0
+#temp 23:17:52 47712 mC throttled 0x0
+#temp 23:18:02 48199 mC throttled 0x0
+#temp 23:18:12 47712 mC throttled 0x0
+#temp 23:18:23 47712 mC throttled 0x0
+#i2s_rec exit 0
+#i2s_rec {"tool":"i2s_rec","frames":540000000,"rate_hz":150000,"seconds":3600.000,"overruns":0,"stopped_by_signal":0,"exit":0}
+#irq_after  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq_after  16: 0 0 0 0 GICv2 116 Level DMA IRQ
+#irq_after  17: 0 0 0 0 GICv2 117 Level DMA IRQ
+#irq_after  18: 0 0 0 0 GICv2 118 Level DMA IRQ
+#irq_after  19: 4218750 0 0 0 GICv2 119 Level DMA IRQ
+#irq_after  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq_after  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#irq_delta 15 GICv2 114 Level DMA IRQ per core [0, 0, 0, 0]
+#irq_delta 16 GICv2 116 Level DMA IRQ per core [0, 0, 0, 0]
+#irq_delta 17 GICv2 117 Level DMA IRQ per core [0, 0, 0, 0]
+#irq_delta 18 GICv2 118 Level DMA IRQ per core [0, 0, 0, 0]
+#irq_delta 19 GICv2 119 Level DMA IRQ per core [4218750, 0, 0, 0]
+#irq_delta 21 GICv2 122 Level DMA IRQ per core [0, 0, 0, 0]
+#irq_delta 22 GICv2 123 Level DMA IRQ per core [0, 0, 0, 0]
+PASS  i2s_rec: exit 0, no overrun
+PASS  overruns: 0 overruns (xruns)
+PASS  frames: 540000000 frames of 540000000 wanted
+PASS  thermal: below 75000 mC and no throttle bit for the whole run (max 49660 mC)
+#rate_measured 149999 frames/s over 3600.030 s wall time
+PASS  real_rate: 149999 frames/s over 3600.030 s (want 150000 within 2 %)
+#ctl read DIG_BRIDGE -> rc 0: {"cmd": "read", "dry_run": false, "ok": true, "registers": [{"addr": 19, "name": "DIG_BRIDGE", "value": 44, "fields": {"int_dec_mantisse": 0, "int_dec_m_parameter": 0, "int_dec_n_parameter": 5, "iism_truncation": 1, "iism_status_flag": 0}}]}
+PASS  iism_flag_after: IISM_status_flag 0 after the stream
+#ctl status -> rc 0: {"cmd": "status", "dry_run": false, "ok": true, "registers": [{"addr": 17, "name": "STAT", "value": 6, "fields": {"eol": 0, "xosc_ready": 1, "pll_lock_rx": 1, "pll_lock_tx": 0}}], "status": {"eol": 0, "xosc_ready": 1, "pll_lock_rx": 1, "pll_lock_tx": 0}}
+PASS  xosc_after: xosc_ready after the stream
+#ctl write MODE 0x01 -> rc 0: {"cmd": "write", "dry_run": false, "ok": true, "writes": [{"addr": 0, "name": "MODE", "value": 1}]}
+#ctl read MODE -> rc 0: {"cmd": "read", "dry_run": false, "ok": true, "registers": [{"addr": 0, "name": "MODE", "value": 1, "fields": {"driver_enable": 0, "tx_enable": 0, "rx_enable": 0, "ref_enable": 1}}]}
+PASS  mode_tx_off: MODE 1 at the end: tx_enable 0, driver_enable 0
+#ctl read TXFE1 -> rc 0: {"cmd": "read", "dry_run": false, "ok": true, "registers": [{"addr": 8, "name": "TXFE1", "value": 0, "fields": {"tx_dac_gain": 0, "tx_mixer_gain": 0}}]}
+PASS  txfe1_zero: TXFE1 bits 6-0 = 0
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=47.2'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 47225  date_end 2026-12-05T23:18:25+01:00  load 4.52 4.28 4.15
+SUMMARY group2: OK (13 pass, 0 fail) -> /home/klaus/work/hat0084_group2_summary.json

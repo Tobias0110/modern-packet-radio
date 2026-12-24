@@ -1,0 +1,16 @@
+# 0015 Mixed-rate bursts replace the announce burst; ACK as header-only frame
+Status: proposed, 2026-10-16 (amends ADR 0003); base symbol rate now 7.075 ksym/s (ADR 0019), ACK and SINR field semantics in `docs/frame-v1.md`
+Superseded in part (2026-12-16): the header's destination hash (of the callsign) and the flags byte of the proposed header are superseded by task 0093 (owner, 2026-12-15): the hash covers the full call with SSID and byte 19 is `src_ssid` (`docs/frame-v1.md`, `docs/public/callsign-encoding.md` v1.1). The rest of the ADR stands.
+
+## Context
+ADR 0003 used a separate announce burst (in the base mode) to tell the receiver which format the next burst has. That was driven by chip modems, which cannot change modulation inside a burst. With the software modem the receiver has the I/Q samples and can decode the header at one symbol rate and the payload at another, as the PLCP header of Wi-Fi does. With the base mode now fixed at QPSK 1/2 and 14.15 ksym/s (ADR 0014) a 20-byte base-mode frame takes about 26 ms, so an announce burst plus an ACK would cost about 52 ms per exchange, which is large compared with a 60-200 ms data burst.
+
+## Decision (proposal)
+- One burst = preamble (Frank 8x8, 64 symbols, base symbol rate) + coded header (QPSK 1/2, base symbol rate) + payload in the mode named in the header, possibly at another symbol rate and constellation, preceded by a short constant-amplitude training sequence (at least 32 symbols, sidelobes at most -15 dB) at the payload rate for the equalizer, timing and AGC; pilots every 16 symbols as before.
+- The header is at least as robust as the base mode and carries everything a receiver or a third station needs. Proposed header v1 (22 bytes, CRC-16, coded QPSK 1/2, about 182 symbols = 12.9 ms at 14.15 ksym/s): type/version (1), source callsign in clear (8), destination address as 16-bit hash of the callsign (2), sequence number (2), payload mode id (1: constellation, code rate, symbol rate), payload length (2), acknowledged sequence number / bitmap (2), measured SINR report of the last received burst (1), flags (1), CRC-16 (2). Callsign rule of ADR 0008 is met by the source callsign; AX.25 frames in the payload carry their own addresses.
+- **ACK = header-only frame** (preamble + header, about 4.5 ms + 12.9 ms = 17.4 ms at 14.15 ksym/s) carrying the acknowledgement and the SINR report; no payload.
+- Third stations that decode the header know the duration of the burst and defer (virtual carrier sense), which also helps against hidden terminals that are heard only at the header level.
+- The rate rule of ADR 0003 stays: after every burst everybody listens in the base mode (14.15 ksym/s, QPSK 1/2); unknown peers, broadcast, beacons and UI frames use the base mode for header and payload.
+
+## Consequences
+Estimated overhead per data exchange about 17 ms (data preamble + header) + 17 ms (ACK) + turnarounds (about 10 ms, to be measured), roughly 45 ms instead of about 65 ms with an announce burst; with bursts of 2 kB or more at 16-QAM 3/4 (200 ms) this is about 18 %. The receiver needs a dual-rate parser (header then payload) and a re-training step at the payload rate; frame v1 and the receiver of task 0010 should implement this. Header fields beyond v0 are a proposal to be refined with measurements.

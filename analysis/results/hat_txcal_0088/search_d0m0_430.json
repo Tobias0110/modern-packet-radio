@@ -1,0 +1,387 @@
+{
+ "step": "search",
+ "start": "2026-12-07T22:13:16.512241+00:00",
+ "cabling": "j2-pads-fsu, J1 50 ohm",
+ "pads_db": 20.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "371a5d0",
+ "freq_mhz": 430.0,
+ "limits": {
+  "j2_limit_dbm": 10.0,
+  "jump_margin_db": 2.0,
+  "fs_tone_dbm_lowest": -0.34,
+  "leak_dbm_lowest": -2.8,
+  "dac_step_db": 3.0,
+  "mixer_step_db": 2.0,
+  "max_dc_fs": 0.9,
+  "clip_fs": 0.98
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "setups": [
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "0"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741867 delta 0",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 430.000000 MHz (word 11741867): offset 0 words = 0.0 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 0, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 430.000000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (9 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  }
+ ],
+ "board_id": "hat-4206e123",
+ "hat_uuid": null,
+ "entry": {
+  "method": "fsu",
+  "board_id": "hat-4206e123",
+  "date": "2026-12-07T22:21:44+00:00",
+  "commit": "496f2b9",
+  "freq_hz": 430000000.0,
+  "tx_dac_gain": 0,
+  "tx_mixer_gain": 0,
+  "txfe1": 0,
+  "correction": [
+   0.535127609564273,
+   0.4838453348143106
+  ],
+  "uncorrected_level": -3.063497543,
+  "residual_level": -44.34062958,
+  "suppression_db": 41.277132037,
+  "floor_level": -65.61882019,
+  "level_unit": "dBm at J2",
+  "n_readings": 32,
+  "seconds": 500.0,
+  "converged": false,
+  "feasible": true,
+  "stop_reason": "max_readings",
+  "residual_dbc_fullscale": -44.000629579999995,
+  "uncorrected_dbc_fullscale": -2.723497543,
+  "with_tone": {
+   "tone_dbm": -20.62565613,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -57.20602417,
+   "lo_dbm": -37.9401207,
+   "floor_dbm": -65.31210327,
+   "max_dbm": -20.62565613,
+   "c": [
+    0.535127609564273,
+    0.4838453348143106
+   ],
+   "dbfs": -20.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": false,
+   "mode_bits": "tx-driver",
+   "rx": null,
+   "predicted_dbm": 3.034604584008814,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": null
+  },
+  "readings": [
+   {
+    "c": [
+     0.0,
+     0.0
+    ],
+    "phase": "start",
+    "lo_dbm": -3.150478363,
+    "floor_dbm": -66.69779968
+   },
+   {
+    "c": [
+     0.25,
+     0.0
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -5.207714081,
+    "floor_dbm": -66.02982712
+   },
+   {
+    "c": [
+     -0.25,
+     0.0
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -1.01517868,
+    "floor_dbm": -65.36608124
+   },
+   {
+    "c": [
+     0.49096945332409087,
+     0.0
+    ],
+    "phase": "vertex",
+    "lo_dbm": -6.350959778,
+    "floor_dbm": -65.70289993
+   },
+   {
+    "c": [
+     0.49096945332409087,
+     0.25
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -12.30400085,
+    "floor_dbm": -65.948349
+   },
+   {
+    "c": [
+     0.49096945332409087,
+     -0.25
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -2.877536774,
+    "floor_dbm": -65.57433319
+   },
+   {
+    "c": [
+     0.49096945332409087,
+     0.5144092342275995
+    ],
+    "phase": "vertex",
+    "lo_dbm": -27.61618042,
+    "floor_dbm": -67.31240845
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.5144092342275995
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -32.62797546,
+    "floor_dbm": -66.36957931500001
+   },
+   {
+    "c": [
+     0.4468112970839088,
+     0.5144092342275995
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -21.42494202,
+    "floor_dbm": -66.201034545
+   },
+   {
+    "c": [
+     0.525260210826464,
+     0.5144092342275995
+    ],
+    "phase": "vertex",
+    "lo_dbm": -31.5425148,
+    "floor_dbm": -66.63491058
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.5366937984393108
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -26.43333817,
+    "floor_dbm": -64.71944046
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.4921246700158884
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -39.109375,
+    "floor_dbm": -65.91949081499999
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.49603433374534667
+    ],
+    "phase": "vertex",
+    "lo_dbm": -34.78313828,
+    "floor_dbm": -66.33918762
+   },
+   {
+    "c": [
+     0.5447878048352953,
+     0.4921246700158884
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -34.73618698,
+    "floor_dbm": -66.430576325
+   },
+   {
+    "c": [
+     0.5254674142932506,
+     0.4921246700158884
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -37.39949036,
+    "floor_dbm": -66.082611085
+   },
+   {
+    "c": [
+     0.5323972194736436,
+     0.4921246700158884
+    ],
+    "phase": "vertex",
+    "lo_dbm": -36.15442657,
+    "floor_dbm": -65.73104858
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.5012842395258318
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -33.99531937,
+    "floor_dbm": -65.18392181499999
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.48296510050594504
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -41.10083008,
+    "floor_dbm": -65.59657669
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.4857516124546155
+    ],
+    "phase": "vertex",
+    "lo_dbm": -40.37937164,
+    "floor_dbm": -65.11013030999999
+   },
+   {
+    "c": [
+     0.5426271171220276,
+     0.48296510050594504
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -35.68470383,
+    "floor_dbm": -66.36957931500001
+   },
+   {
+    "c": [
+     0.5276281020065183,
+     0.48296510050594504
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -39.3044281,
+    "floor_dbm": -64.93821335000001
+   },
+   {
+    "c": [
+     0.5326617186692961,
+     0.48296510050594504
+    ],
+    "phase": "vertex",
+    "lo_dbm": -31.60781479,
+    "floor_dbm": -66.309005735
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.48908676707701565
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -39.11675262,
+    "floor_dbm": -65.89063263
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.47684343393487444
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -37.99047089,
+    "floor_dbm": -65.36608124
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.4838453348143106
+    ],
+    "phase": "vertex",
+    "lo_dbm": -44.34062958,
+    "floor_dbm": -65.97739791999999
+   },
+   {
+    "c": [
+     0.53978753311405,
+     0.4838453348143106
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -32.00515366,
+    "floor_dbm": -66.430576325
+   },
+   {
+    "c": [
+     0.5304676860144959,
+     0.4838453348143106
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -29.82673645,
+    "floor_dbm": -66.082611085
+   },
+   {
+    "c": [
+     0.5357263920004354,
+     0.4838453348143106
+    ],
+    "phase": "vertex",
+    "lo_dbm": -37.47381973,
+    "floor_dbm": -65.8105011
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.48484215333697517
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -40.88352585,
+    "floor_dbm": -65.61882019
+   },
+   {
+    "c": [
+     0.535127609564273,
+     0.482848516291646
+    ],
+    "phase": "quadratic",
+    "lo_dbm": -36.34743881,
+    "floor_dbm": -65.61882019
+   }
+  ],
+  "fullscale_dbm_model": -0.34
+ },
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (5 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

@@ -1,0 +1,30 @@
+#!/bin/bash
+# Sync the repo (run from the repo root) and start a detached job in the container.
+# Usage: sim-start [--force] [--cwd SUBDIR] NAME CMD...
+#   sim-start v1sim python3 -m analysis.v1_sweep_sim --frames 300 --out analysis/results/v1_sim_remote
+#   sim-start --cwd sim fec2000 python3 fec_sweep.py 2000
+# Every job gets MODEM_JOBS=54 (modem.parallel default) unless MODEM_JOBS is set in the caller's environment.
+# Refuses to start (without --force) while another job with more than 8 processes runs: one 54-job run at a time.
+set -euo pipefail
+SUB=""; FORCE=0
+while [ $# -gt 0 ]; do
+    case "$1" in
+    --force) FORCE=1; shift ;;
+    --cwd) SUB=${2:?}; shift 2 ;;
+    *) break ;;
+    esac
+done
+NAME=${1:?usage: sim-start [--force] [--cwd SUBDIR] NAME CMD...}; shift
+[ $# -gt 0 ] || { echo "no command given" >&2; exit 2; }
+JOBS=${MODEM_JOBS:-54}
+# processes per running job (its process group, set up by `job start` with setsid)
+BUSY=$(ssh sim-box 'for f in /work/jobs/*.pid; do [ -f "$f" ] || continue; p=$(cat "$f"); kill -0 "$p" 2>/dev/null || continue;
+    echo "$(basename "$f" .pid) $(ps -e -o pgid= | awk -v g="$p" "\$1==g" | wc -l)"; done' | awk '$2 > 8')
+if [ -n "$BUSY" ]; then
+    echo "running on sim-box (job, processes):" >&2; echo "$BUSY" >&2
+    [ $FORCE -eq 1 ] || { echo "one 54-job run at a time: wait (ssh sim-box job wait NAME 90) or pass --force" >&2; exit 1; }
+fi
+"$(dirname "$(readlink -f "$0")")/sim-sync-up" .
+# task 0096 F1: the box source trees must now match the working tree (a warning with the list, the job still starts)
+"$(dirname "$(readlink -f "$0")")/sim-sync-up" --check . >&2 || echo "sim-start: WARNING: stale files above are on the box (not removed: no manifest entry or protected pattern)" >&2
+ssh sim-box "MODEM_JOBS=$(printf '%q' "$JOBS") JOB_CWD=$(printf '%q' "/work/modern-packet-radio/$SUB") job start $(printf '%q' "$NAME") $(printf '%q ' "$@")"

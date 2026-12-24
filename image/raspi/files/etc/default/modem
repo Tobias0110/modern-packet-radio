@@ -1,0 +1,11 @@
+# Hardware profile of the modem (tnc.hwprofile preset name): the decode model of the PEER for the ACK-ready rule (task 0072; Pi tree since task 0080).
+# Read by tnc.server itself (the last MODEM_HW_PROFILE= line of this file) and delivered to the modem service as environment by
+# EnvironmentFile= of modem.service (task 0097 F.1; the unit is installed, not enabled). Precedence: `--hw-profile` on the command line, then the
+# environment variable MODEM_HW_PROFILE, then this file, then `protocol` (task 0095).
+# pi4_hat150 = the PRODUCT (owner 2026-12-16, task 0094): the Raspberry Pi 4 with the SX1255 HAT as built, 150 kS/s device rate, V3b receiver, the measured chain.
+# The value is tnc.hwprofile.PRODUCT_PRESET; docs/hardware/hw-profiles.md says what every preset is. pi4_batch_neon is the Pi before the HAT (old measurements),
+# not the product. Others: pi4_batch_scalar, pi4_unknown_peer, the frozen H3 presets h3_*, protocol, sdr-dev, hackrf (PC / test hardware).
+MODEM_HW_PROFILE=pi4_hat150
+# Keys: MODEM_HW_PROFILE (the only one set; a preset name of tnc.hwprofile). The modem service (/usr/local/bin/modem-service, part G of task 0097) takes its thread
+# placement from its own configuration (threading-model.md section 2: RX core 3, TX / I/O core 2, rest cores 0-1); no placement key is defined here until the
+# program reads one (then it is added here and in tests/test_image_raspi_service_0097.py).

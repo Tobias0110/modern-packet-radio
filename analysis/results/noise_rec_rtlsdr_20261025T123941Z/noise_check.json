@@ -1,0 +1,76 @@
+{
+ "recording": "rec_rtlsdr_20261025T123941Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 49.6
+ },
+ "centre_hz": 144955030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 20.0,
+ "windows": 400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -21.221645765967267,
+  "median": -20.292857412594635,
+  "p90": -18.58583947795555
+ },
+ "noise_dbm": {
+  "p10": -84.53585665505206,
+  "median": -83.60706830167942,
+  "p90": -81.90005036704034
+ },
+ "dbm_per_dbfs": -63.31421088908479,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -116.47711062313314,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=49.6",
+ "noise_gaps_dbfs": -20.887288933208016,
+ "noise_gaps_dbm": -84.2014998222928,
+ "bursts_detected": false,
+ "noise_adjacent_dbfs": -21.105616486316528,
+ "noise_adjacent_dbm": -84.41982737540133,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": false,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -84.2014998222928,
+ "dynamic_range_limited": false,
+ "excess_db": 32.27561080084034,
+ "verdict": "site noise dominates (+32.3 dB): reduce it before range tests",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842542.20703125,
+   145005017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": 0.020234004434089507,
+  "floor_dbfs_per_bin_median": -48.2813720703125,
+  "dc_spike": {
+   "level_dbfs_bin": -38.72990417480469,
+   "above_floor_db": 9.120532989501953,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [],
+  "spurs_total": 0
+ },
+ "site": "indoor test at home, TX power 0dBm",
+ "note": "",
+ "position": {
+  "available": true,
+  "reason": null,
+  "log": "rec_rtlsdr_20261025T123941Z.gps.jsonl",
+  "fixes": 550,
+  "spread_m": 32.019429952365996,
+  "speed_mps": 0.3655,
+  "h_acc_m": 7.592499999999999,
+  "satellites": 4,
+  "stationary": false,
+  "state": "moving"
+ },
+ "analysis_s": 0.9343209266662598
+}

@@ -1,0 +1,140 @@
+{
+ "kind": "v1",
+ "bursts_found": 1256,
+ "header_ok": 1256,
+ "header_crc_rate": 1.0,
+ "snr_db_34k_median": 9.011548052650992,
+ "cfo_hz_median": -751.3947955500789,
+ "callsigns": [
+  "OE3TEC"
+ ],
+ "modes": [
+  {
+   "mode": "QPSK 1/2",
+   "rate": "28.3k",
+   "bursts": 119,
+   "payload_ok": 118,
+   "per": 0.008403361344537785,
+   "sinr_db": 12.39202235380759,
+   "goodput_kbps": 17.263724930144313
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 110,
+   "per": 0.0,
+   "sinr_db": 12.31822932829989,
+   "goodput_kbps": 20.901033973412115
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 110,
+   "per": 0.0,
+   "sinr_db": 12.3304134461875,
+   "goodput_kbps": 22.398100514444007
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 110,
+   "per": 0.0,
+   "sinr_db": 12.352952260024434,
+   "goodput_kbps": 23.761544920235096
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 110,
+   "per": 0.0,
+   "sinr_db": 12.504231745534128,
+   "goodput_kbps": 26.155268022181147
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 93,
+   "per": 0.15454545454545454,
+   "sinr_db": 12.601732812243085,
+   "goodput_kbps": 25.278778274023917
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 47,
+   "per": 0.5727272727272728,
+   "sinr_db": 12.891920718182977,
+   "goodput_kbps": 13.41299853779055
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 117,
+   "payload_ok": 8,
+   "per": 0.9316239316239316,
+   "sinr_db": 13.156175579575633,
+   "goodput_kbps": 2.2370436243268603
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 120,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": 13.265754420718684,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 120,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": 13.393731119518765,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 120,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": 13.280731758055097,
+   "goodput_kbps": 0.0
+  }
+ ],
+ "best": {
+  "mode": "16-QAM 1/2",
+  "rate": "28.3k",
+  "bursts": 110,
+  "payload_ok": 110,
+  "per": 0.0,
+  "sinr_db": 12.504231745534128,
+  "goodput_kbps": 26.155268022181147
+ },
+ "decode_s": 47.56364727020264,
+ "burst_power_db": -17.513486207001783,
+ "noise_power_db": -27.03871397394621,
+ "burst_power_dbm": -80.82769709608658,
+ "noise_power_dbm": -90.352924863031,
+ "recording": "rec_rtlsdr_20261024T200930Z.cf32",
+ "site": "NAME A/B rtlsdr",
+ "note": "",
+ "position": null,
+ "window_s": 10.0,
+ "jobs": 8,
+ "receiver": {
+  "device": "rtlsdr",
+  "gain_elements": {
+   "TUNER": 49.6
+  },
+  "ppm": 30.0,
+  "rate": 250000.0
+ }
+}

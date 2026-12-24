@@ -1,0 +1,83 @@
+// I2S0 for the SX1255 on the HAT, SLAVE mode, 32-bit slots, 150 kS/s: NOT APPLIED YET, HAT ABSENT.
+// Task 0068 item 4 (2026-11-16); numbers: docs/hardware/sx1255-rate-slot-options.md candidate 4 (section 5).
+// apply.sh compiles and installs it only with --with-i2s-slave32 (exclusive with --with-i2s and --with-i2s-loopback).
+//
+// WARNING: the SX1255 is the clock master, the H3 is slave for BCLK (PA19, J2-17) and LRCK (PA18, J2-15).
+//   Without a clock provider the H3 waits for a clock that is not there: streams start, then stall or xrun
+//   with no data. Do NOT enable this overlay without the HAT connected and the chip configured (registers
+//   0x12 / 0x13 below, written over SPI before the first stream). With nothing attached, use sx1255-i2s0-loopback.
+//
+// Difference to sx1255-i2s0-loopback.dts (H3 master): there the cpu node is bitclock-master and frame-master,
+//   the H3 divides its own 24.576 MHz clock (BCLK 12.288 MHz at 192 kHz) and the dummy codec follows.
+//   Here the codec node (sx1255_dai) is bitclock-master and frame-master, so the driver (sun4i-i2s.c, BC_FC
+//   on the SoC) takes BCLK and LRCK as inputs and programs no bit clock divider of its own; the real sample
+//   rate is whatever the chip generates. The slave binding is the same as in sx1255-i2s0.dts (24-bit slots,
+//   spdif-dir codec); differences to that file: slot width 32 instead of 24, and the dummy codec is "test-codec"
+//   (playback AND capture, continuous rates), because the link test needs both directions.
+//
+// Rate: ALSA is asked for 192000 (the "dummy rate", as sxxcvr does; hw_params needs mclk-fs = 128 and
+//   checks 24.576 MHz / 192 kHz = 128 although no MCLK is wired). The real rate is 150 kS/s from the chip:
+//   XTAL = TCXO 38.4 MHz, R = 256 (set 1, MANT 8, n = 5), clk_div 4: fs = 38.4 MHz / 256 = 150 kS/s,
+//   BCLK = 38.4 MHz / 4 = 9.6 MHz, 64 BCLK per frame = 2 slots x 32 bit (slot = R / (2 clk_div) = 32).
+//   Registers (rate-slot-options section 3 / 5): 0x12 IISM = 0x22 (bits 5:4 = 10 B2, bits 3:0 = 0010 div 4),
+//   0x13 DIG_BRIDGE = 0x2C (bit 7 = 0 set 1, bit 6 = 0 m = 0, bits 5:3 = 101 n = 5). These are sxxcvr's values
+//   and agree with the document for 38.4 MHz (the registers are the same as for candidate 2, only the XTAL
+//   differs; checked by decoding the bit fields above, no deviation). ALSA time stamps and durations are
+//   wrong by 150/192; the I/O layer counts frames itself. Core adapter 566/375 (226.4 kS/s).
+//
+// Open (bench steps of docs/hardware/sx1255-first-bench-plan.md): the chip's lock at 38.4 MHz (outside its
+//   32-36.864 MHz range), slave-mode timing, slot phase after the first start, whether the test-codec
+//   module autoloads (else modprobe snd-soc-test-component). PA18/PA19 are shared with TWI1: do not enable
+//   the i2c1 overlay together with this one.
+// Load: /boot/overlay-user/sx1255-i2s0-slave32.dtbo plus "user_overlays=sx1255-i2s0-slave32" in /boot/armbianEnv.txt.
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "allwinner,sun8i-h3";
+
+	fragment@0 {
+		target = <&i2s0>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&i2s0_pins>;
+			status = "okay";
+		};
+	};
+
+	fragment@1 {
+		target-path = "/";
+		__overlay__ {
+			sx1255_codec: sx1255-codec {
+				#sound-dai-cells = <0>;
+				compatible = "test-codec";
+				status = "okay";
+
+				port {
+					sx1255_codec_ep: endpoint {
+					};
+				};
+			};
+
+			sound_sx1255 {
+				compatible = "simple-audio-card";
+				simple-audio-card,name = "sx1255";
+				simple-audio-card,format = "i2s";
+				simple-audio-card,mclk-fs = <128>;
+				simple-audio-card,bitclock-master = <&sx1255_dai>;
+				simple-audio-card,frame-master = <&sx1255_dai>;
+				status = "okay";
+
+				simple-audio-card,cpu {
+					sound-dai = <&i2s0>;
+					dai-tdm-slot-num = <2>;
+					dai-tdm-slot-width = <32>;
+				};
+
+				sx1255_dai: simple-audio-card,codec {
+					sound-dai = <&sx1255_codec>;
+				};
+			};
+		};
+	};
+};

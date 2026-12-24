@@ -1,0 +1,97 @@
+{
+ "task": "0091 L.2",
+ "cabling": "Lime TX (minimum gain unless --lime-gain) -> 40 dB pads -> J1; J2 -> 20 dB / 1 W pads -> FSU (50 ohm input; task 0092 H.1 + H.3 cabling, owner 2026-12-13); Lime TX LO nulled at 430 MHz (stored, gain 40 entry); HAT RX (1, 15), RX LO = TX LO = 430.000 MHz, Lime LO 430.000 MHz never moved",
+ "freq_mhz": 430.0,
+ "rx_gain": [
+  1,
+  15
+ ],
+ "rx_lo_offset_hz": 0,
+ "lime_lo_mhz": 430.0,
+ "lime_gain": 0.0,
+ "lime_min_gain_assumed": 0.0,
+ "pads_db": 40.0,
+ "bursts_per_level": 200,
+ "rounds": 2,
+ "reps": 4,
+ "states": [
+  {
+   "state": "B",
+   "kind": "idle",
+   "what": "(3,4) enabled-idle, uncorrected",
+   "pred_j2_dbm": -3.1,
+   "file": "idle_zeros.i2sf"
+  },
+  {
+   "state": "C",
+   "kind": "idle",
+   "what": "(3,4) enabled-idle, corrected (the product's idle)",
+   "pred_j2_dbm": 2.93,
+   "file": "idle_c_d3m4.i2sf"
+  }
+ ],
+ "modes": {
+  "qpsk": {
+   "cycle_s": 7.052,
+   "bursts_per_cycle": 48,
+   "levels_dbfs": [
+    -22.5,
+    -21.5,
+    -20.5,
+    -19.5,
+    -18.5,
+    -17.5,
+    -16.5,
+    -15.5,
+    -14.5,
+    -13.5,
+    -12.5,
+    -11.5
+   ],
+   "levels_rel_db": [
+    -5.5,
+    -4.5,
+    -3.5,
+    -2.5,
+    -1.5,
+    -0.5,
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "peak_fs": 0.357,
+   "pred_j1_peak_dbm": -98.18,
+   "windows_per_state": 38,
+   "sent_per_level_per_window": 5.62,
+   "expected_snr_db": [
+    16.2,
+    17.2,
+    18.2,
+    19.2,
+    20.2,
+    21.2,
+    22.2,
+    23.2,
+    24.2,
+    25.2,
+    26.2,
+    27.2
+   ],
+   "time_min": 20.5
+  }
+ },
+ "limits": {
+  "j1_limit_dbm": -30.0,
+  "tool_cap_j1_dbm": -60.0,
+  "peak_allow_db": 3.0,
+  "j2_target_dbm": 9.5,
+  "clip_fs": 0.98,
+  "temp_stop_mc": 75000,
+  "ref_j1_dbm_at_minus12_dbfs": -101.68,
+  "lime_gain_db_per_unit": 1.0
+ },
+ "time_estimate_min": 21.0
+}

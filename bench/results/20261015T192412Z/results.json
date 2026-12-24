@@ -1,0 +1,84 @@
+{
+ "start": "2026-10-15T19:24:13.720Z",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "software": {
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-4build1",
+  "git": "45ffa62-dirty"
+ },
+ "fc": 144925000.0,
+ "fs": 226400.0,
+ "cw_offset": 10000.0,
+ "rms_dbfs": -12.0,
+ "path": {
+  "byte": 2,
+  "port": "fsu (RF2)",
+  "path": "fsu"
+ },
+ "switch_loss_corrected": true,
+ "switch_loss_db_at_fc": 1.32,
+ "dcnull": {
+  "serial": "0x1dbb79bb097f95",
+  "entries": [
+   {
+    "null_gain": 40.0,
+    "gain_max": 52.0,
+    "dc": [
+     -0.6775080228668527,
+     -0.24625689653109056
+    ],
+    "lo_dbc": -46.44204331,
+    "image_dbc": -41.02172470000001
+   },
+   {
+    "null_gain": 56.0,
+    "gain_max": 58.0,
+    "dc": [
+     -0.6915528059625762,
+     -0.0925605120562865
+    ],
+    "lo_dbc": -56.300246474,
+    "image_dbc": -42.200976614
+   },
+   {
+    "null_gain": 60.0,
+    "gain_max": 62.0,
+    "dc": [
+     -0.4732287214319898,
+     -0.1784353407869461
+    ],
+    "lo_dbc": -51.442294834,
+    "image_dbc": -43.213577034000004
+   },
+   {
+    "null_gain": 64.0,
+    "gain_max": 64.0,
+    "dc": [
+     -0.12417311065417269,
+     0.13553294776197275
+    ],
+    "lo_dbc": -57.766462805,
+    "image_dbc": -45.378771305
+   }
+  ]
+ },
+ "fsu_settings_last": {
+  "center": "144925000",
+  "span": "50000",
+  "rbw": "300",
+  "vbw": "1000",
+  "points": "1251",
+  "sweep_time": "0.56",
+  "att": "20",
+  "ref": "10",
+  "level_offset": "1.3",
+  "detector": "POS",
+  "trace_mode": "WRIT",
+  "count": "1",
+  "ref_osc": "INT"
+ },
+ "stop": "2026-10-15T19:26:25.081Z"
+}

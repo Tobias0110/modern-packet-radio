@@ -1,0 +1,148 @@
+{
+ "cpu": "Intel(R) Core(TM) i5-4570S CPU @ 2.90GHz",
+ "affinity": [
+  2
+ ],
+ "cases": [
+  {
+   "name": "burst_7936B_256Bframes",
+   "frames_in_burst": 30,
+   "codewords": 16,
+   "user_bytes": 7772,
+   "kiss_wire_bytes": 7770,
+   "sender": {
+    "kiss_decode": {
+     "median_ms": 1.0488,
+     "p90_ms": 1.153,
+     "min_ms": 1.0242
+    },
+    "ax25_add": {
+     "median_ms": 0.4446,
+     "p90_ms": 0.5033,
+     "min_ms": 0.4297
+    },
+    "build_pack": {
+     "median_ms": 0.1837,
+     "p90_ms": 0.2087,
+     "min_ms": 0.1793
+    },
+    "ack_side": {
+     "median_ms": 0.0906,
+     "p90_ms": 0.103,
+     "min_ms": 0.0893
+    },
+    "total": {
+     "median_ms": 1.8027,
+     "p90_ms": 1.9145,
+     "min_ms": 1.7325
+    }
+   },
+   "receiver": {
+    "assemble_ack": {
+     "median_ms": 0.009,
+     "p90_ms": 0.0102,
+     "min_ms": 0.0087
+    },
+    "unpack": {
+     "median_ms": 0.0349,
+     "p90_ms": 0.0394,
+     "min_ms": 0.0335
+    },
+    "deliver_kiss_encode": {
+     "median_ms": 0.0489,
+     "p90_ms": 0.055,
+     "min_ms": 0.0478
+    },
+    "total": {
+     "median_ms": 0.0929,
+     "p90_ms": 0.105,
+     "min_ms": 0.0909
+    }
+   },
+   "exchange_total": {
+    "total": {
+     "median_ms": 1.8976,
+     "p90_ms": 2.0092,
+     "min_ms": 1.8247
+    }
+   },
+   "run_exchange_crosscheck": {
+    "total": {
+     "median_ms": 0.0584,
+     "p90_ms": 0.0665,
+     "min_ms": 0.0566
+    }
+   }
+  },
+  {
+   "name": "single_256B_frame",
+   "frames_in_burst": 1,
+   "codewords": 1,
+   "user_bytes": 260,
+   "kiss_wire_bytes": 259,
+   "sender": {
+    "kiss_decode": {
+     "median_ms": 0.0431,
+     "p90_ms": 0.0485,
+     "min_ms": 0.0423
+    },
+    "ax25_add": {
+     "median_ms": 0.0244,
+     "p90_ms": 0.0275,
+     "min_ms": 0.0237
+    },
+    "build_pack": {
+     "median_ms": 0.0226,
+     "p90_ms": 0.0253,
+     "min_ms": 0.0216
+    },
+    "ack_side": {
+     "median_ms": 0.0262,
+     "p90_ms": 0.0296,
+     "min_ms": 0.0252
+    },
+    "total": {
+     "median_ms": 0.1163,
+     "p90_ms": 0.1314,
+     "min_ms": 0.1134
+    }
+   },
+   "receiver": {
+    "assemble_ack": {
+     "median_ms": 0.005,
+     "p90_ms": 0.0056,
+     "min_ms": 0.0047
+    },
+    "unpack": {
+     "median_ms": 0.0038,
+     "p90_ms": 0.0041,
+     "min_ms": 0.0035
+    },
+    "deliver_kiss_encode": {
+     "median_ms": 0.0107,
+     "p90_ms": 0.012,
+     "min_ms": 0.0103
+    },
+    "total": {
+     "median_ms": 0.0195,
+     "p90_ms": 0.022,
+     "min_ms": 0.0188
+    }
+   },
+   "exchange_total": {
+    "total": {
+     "median_ms": 0.1358,
+     "p90_ms": 0.1533,
+     "min_ms": 0.1323
+    }
+   },
+   "run_exchange_crosscheck": {
+    "total": {
+     "median_ms": 0.0132,
+     "p90_ms": 0.0148,
+     "min_ms": 0.0126
+    }
+   }
+  }
+ ]
+}

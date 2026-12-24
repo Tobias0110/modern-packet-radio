@@ -1,0 +1,90 @@
+{
+ "recording": "rec_rtlsdr_20261101T130601Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 49.6
+ },
+ "centre_hz": 144955030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 20.0,
+ "windows": 400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -46.703832546094624,
+  "median": -45.91361477519737,
+  "p90": -44.251279382021934
+ },
+ "noise_dbm": {
+  "p10": -110.01804343517941,
+  "median": -109.22782566428216,
+  "p90": -107.56549027110673
+ },
+ "dbm_per_dbfs": -63.31421088908479,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -116.47711062313314,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=49.6",
+ "noise_gaps_dbfs": -46.360060873053975,
+ "noise_gaps_dbm": -109.67427176213877,
+ "bursts_detected": false,
+ "noise_adjacent_dbfs": -47.03649368159321,
+ "noise_adjacent_dbm": -110.350704570678,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": false,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -109.67427176213877,
+ "dynamic_range_limited": false,
+ "excess_db": 6.80283886099437,
+ "verdict": "site noise dominates (+6.8 dB): reduce it before range tests",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842542.20703125,
+   145005017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": 0.02302420187654329,
+  "floor_dbfs_per_bin_median": -74.0113525390625,
+  "dc_spike": {
+   "level_dbfs_bin": -68.16316986083984,
+   "above_floor_db": 5.605224609375,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [
+   {
+    "rel_hz": 44311.5234375,
+    "rf_hz": 144999341.5234375,
+    "level_dbfs": -56.02306842803955,
+    "level_dbm": -119.33727931712434,
+    "above_floor_db": 16.395580291748047,
+    "width_bins": 1,
+    "in_channel": false
+   }
+  ],
+  "spurs_total": 1
+ },
+ "site": "front of home",
+ "note": "engine on",
+ "position": {
+  "available": true,
+  "reason": null,
+  "log": "rec_rtlsdr_20261101T130601Z.gps.jsonl",
+  "fixes": 550,
+  "spread_m": 2.032121157869813,
+  "speed_mps": 0.048,
+  "speed_max_mps": 0.152,
+  "speed_p90_mps": 0.085,
+  "moving_fraction": 0.0,
+  "duration_s": 21.960000038146973,
+  "h_acc_m": 0.389,
+  "satellites": 9,
+  "stationary": true,
+  "state": "stationary"
+ },
+ "analysis_s": 0.9663798809051514
+}

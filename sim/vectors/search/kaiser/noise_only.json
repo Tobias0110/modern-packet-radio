@@ -1,0 +1,17 @@
+{
+ "fs": 226400.0,
+ "n_samples": 12000,
+ "format": "interleaved float32 I/Q, little endian, <name>.cf32",
+ "seed": 20261107,
+ "noise": "complex Gaussian, unit power per sample",
+ "bursts": [],
+ "shaping": "F.Shaping(): RRC alpha 0.2 span 16, Kaiser window beta 6, unit energy",
+ "burst": "frame v1 ACK burst at the base rate (build_burst(header, None, None, BASE_RATE, None, 4, shaping=<shaping>)), scaled to unit RMS then sqrt(10^(snr/10) * 34e3 / 226400); n0 of preamble symbol 0 = start + 256",
+ "options": "default (ratio 1.15, win_ms 8, coh_threshold 0.3, top_k 2, nfft 128, n_fine 3, rank_after 2048, rank_before 1024, no progressive)",
+ "decimated_length": 3000,
+ "edges": [
+  3000,
+  9452
+ ],
+ "candidates": []
+}

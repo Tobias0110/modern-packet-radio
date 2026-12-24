@@ -1,0 +1,139 @@
+{
+ "step": "loop",
+ "start": "2026-12-07T11:03:21.904073+00:00",
+ "cabling": "j2-pads-j1",
+ "pads_db": 40.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "a8001c2",
+ "f_lo_hz": 430000000.0,
+ "offset_hz": 10000.0,
+ "limits": {
+  "j2_bound_dbm": 25.0,
+  "idle_limit_dbm": -30.0,
+  "tx_limit_dbm": 10.0,
+  "step_db": 3.0,
+  "jump_margin_db": 2.0,
+  "j1_limit_dbm": -30.0,
+  "j1_margin_db": 3.0
+ },
+ "dbfs": -24.0,
+ "j2_dbm_from_tx_json": -2.94777298,
+ "j1_dbm": -42.947772979999996,
+ "j2_tone_dbm": -24.30413055,
+ "j1_tone_dbm": -64.30413055,
+ "group3_gain_db": 37.410731940574564,
+ "expected_chip_dbfs": -26.893398609425432,
+ "setup": {
+  "rc": 0,
+  "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (second process, loop / rfloop only) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: bookkeeping cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa and the analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+  "items": [
+   "PASS  pa_safe: hat_pa safe (GPIO23 low read back, GPIO22 low read back, released in order)",
+   "INFO  devices: capture hw:1,0, playback hw:1,1 (1 playback entries of card sx1255)",
+   "PASS  init: init-rx-b2 (TX off)",
+   "PASS  freq: RX and TX LO 430.0 MHz (FRF words [179, 42, 171], actual 430000012.20703125 Hz)",
+   "PASS  pll_rx: RX PLL locked at 430.0 MHz",
+   "INFO  pll_tx: TX PLL lock now 0 (MODE.tx_enable is 0: the TX synthesiser runs only in a burst; _burst reads it after tx_enable and aborts without lock)",
+   "INFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 15, 'rx_zin_200': 0}",
+   "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+   "PASS  loopback_off: CK_SEL 2: no loopback bit",
+   "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+   "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+   "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY group4_setup: OK (9 pass, 0 fail) -> /home/klaus/work/hat0084_group4_setup_summary.json"
+  ]
+ },
+ "rc": 0,
+ "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (second process, loop / rfloop only) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: bookkeeping cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa and the analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+ "temp_end_mc": 39433,
+ "log_tail": "ds\": {\"tx_dac_gain\": 0, \"tx_mixer_gain\": 0}}]}\nPASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)\n#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}\nPASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}\n#info vcgencmd_throttled_end 0x0\n#info vcgencmd_temp_end temp=39.9'C\n#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1\nerror=1 error_msg=\"Command not registered\"\nSUMMARY group4_loop: OK (11 pass, 0 fail) -> /home/klaus/work/hat0084_group4_loop_summary.json\n#ctl read MODE -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 3, \"fields\": {\"driver_enable\": 0, \"tx_enable\": 0, \"rx_enable\": 1, \"ref_enable\": 1}}]}\n#ctl read CK_SEL -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 16, \"name\": \"CK_SEL\", \"value\": 2, \"fields\": {\"dig_loopback_en\": 0, \"rf_loopback_en\": 0, \"ckout_enable\": 1, \"ck_select_tx_dac\": 0}}]}\n#ctl read MODE -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 3, \"fields\": {\"driver_enable\": 0, \"tx_enable\": 0, \"rx_enable\": 1, \"ref_enable\": 1}}]}\n#trap TX bits off (MODE 3)\n{\"t\": 1796641418.512024, \"event\": \"read\", \"state\": \"rx23\", \"line\": 22, \"level\": 0}\n{\"t\": 1796641418.512139, \"event\": \"release\", \"state\": \"rx23\", \"line\": 23}\n{\"t\": 1796641418.512183, \"event\": \"state\", \"state\": \"idle\"}\nConnection to 10.66.1.113 closed.",
+ "metrics": {
+  "phase": 1,
+  "tone_hz": 9999.847412109375,
+  "tone_dbfs": -27.5816358296018,
+  "image_dbfs": -80.42697369356418,
+  "image_db": 52.84533786396238,
+  "level_plus_dbfs": -27.5816358296018,
+  "level_minus_dbfs": -74.86324086278229,
+  "floor_dbfs_hz": -104.04118696041631,
+  "spurs": [
+   [
+    211,
+    -63.8
+   ],
+   [
+    277,
+    -62.5
+   ],
+   [
+    357,
+    -64.8
+   ],
+   [
+    -611,
+    -65.6
+   ],
+   [
+    270,
+    -62.8
+   ]
+  ],
+  "dc_dbfs": -5.594361660808894,
+  "peak_abs_fs": 0.5855607986450195,
+  "frames": 225000,
+  "frames_analysed": 223976,
+  "rate": 150000,
+  "flags": 1
+ },
+ "measured_minus_expected_db": -0.6882372201763687,
+ "implied_pad_db": 40.688237220176376,
+ "tone_at_plus_offset": true,
+ "image_db_at_chip": 52.84533786396238,
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY group4_end: OK (5 pass, 0 fail) -> /home/klaus/work/hat0084_group4_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true,
+ "runs": [
+  {
+   "start": "2026-12-07T10:57:24.771141+00:00",
+   "pads_db": 80.0,
+   "dbfs": -12.0,
+   "j1_dbm": -82.828613281,
+   "expected_chip_dbfs": -54.93223222942544,
+   "measured_minus_expected_db": 20.02685842451971,
+   "implied_pad_db": 59.973141575480284,
+   "image_db_at_chip": 47.719495213450905,
+   "tone_dbfs": -34.90537380490573,
+   "tone_hz": 9999.847412109375
+  },
+  {
+   "start": "2026-12-07T11:02:57.784910+00:00",
+   "pads_db": 40.0,
+   "dbfs": -12.0,
+   "j1_dbm": -42.828613281,
+   "expected_chip_dbfs": -14.932232229425438,
+   "measured_minus_expected_db": -0.6725785424803092,
+   "implied_pad_db": 40.67257854248031,
+   "image_db_at_chip": 52.10433261226807,
+   "tone_dbfs": -15.604810771905747,
+   "tone_hz": 9999.847412109375
+  },
+  {
+   "start": "2026-12-07T11:03:21.904073+00:00",
+   "pads_db": 40.0,
+   "dbfs": -24.0,
+   "j1_dbm": -42.947772979999996,
+   "expected_chip_dbfs": -26.893398609425432,
+   "measured_minus_expected_db": -0.6882372201763687,
+   "implied_pad_db": 40.688237220176376,
+   "image_db_at_chip": 52.84533786396238,
+   "tone_dbfs": -27.5816358296018,
+   "tone_hz": 9999.847412109375
+  }
+ ]
+}

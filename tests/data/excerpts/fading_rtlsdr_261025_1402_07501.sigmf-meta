@@ -1,0 +1,94 @@
+{
+ "global": {
+  "core:datatype": "ci16_le",
+  "core:sample_rate": 250000.0,
+  "core:version": "1.0.0",
+  "core:description": "test excerpt (fading): failed; own transmission and noise only",
+  "core:dataset": "fading_rtlsdr_261025_1402_07501.cs16",
+  "core:recorder": "tools/make_excerpts.py",
+  "excerpt:format_version": 1,
+  "excerpt:category": "fading",
+  "excerpt:tag": "failed",
+  "excerpt:scale": 0.0078125,
+  "excerpt:offset": -0.003125011920928955,
+  "excerpt:samples": 67806,
+  "excerpt:signal_offset_hz": -75000.0,
+  "excerpt:centre_frequency_hz": 144955030.0,
+  "excerpt:source_recording": "rec_rtlsdr_20261025T140231Z.cf32",
+  "excerpt:source_start_sample": 44056875,
+  "excerpt:source_datetime_utc": "2026-10-25T14:02:32.583Z",
+  "excerpt:site": "Site A to Site G",
+  "excerpt:site_state": "moving",
+  "excerpt:engine": null,
+  "excerpt:receiver": {
+   "device": "rtlsdr",
+   "gain": {
+    "TUNER": 49.6
+   },
+   "ppm_setting": 30.0,
+   "sample_rate": 250000.0,
+   "hardware": "rtlsdr (R820T)"
+  },
+  "excerpt:clock_offset_ppm": {
+   "value": 17.6,
+   "field_range_ppm": [
+    16,
+    19
+   ],
+   "source": "analysis/results/sclock_field_20261031 (median of the burst estimates with 1000+ symbols, grid step 15 ppm); RTL-SDR field value +16 .. +19 ppm (docs/field-results-20261101.md)"
+  },
+  "excerpt:noise_power_run": 6.741603072165868e-06,
+  "excerpt:tolerance_db": 0.05,
+  "excerpt:impulses_per_s": 0.0,
+  "excerpt:target": {
+   "seq": 7501,
+   "length": 254,
+   "mode": "QPSK 3/4",
+   "rate": "7.08k",
+   "payload_sha256": "fcaf7c6de3dea9b89ce63cf324a77e667c22679b8cfee91aba3d3f59e3db52fa",
+   "payload_bytes": 250,
+   "payload_source": "sounder.frame_v1.test_payload(seq, payload_bytes)",
+   "snr_db": 2.2772,
+   "sinr_db": 9.0853
+  },
+  "excerpt:expected": [
+   {
+    "start": 2981,
+    "t_s": 0.013167,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 7501,
+    "length": 254,
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "pay_ok": false,
+    "cw_bitmap": 0,
+    "is_test": false,
+    "bit_errors": 362,
+    "payload_sha256": null,
+    "sinr_pay_db": null,
+    "sinr_pay_pilot_db": 7.3429,
+    "sinr_hdr_db": 9.0853,
+    "cfo_hz": -163.2481,
+    "snr_db": 2.2772
+   }
+  ],
+  "excerpt:bursts": 1
+ },
+ "captures": [
+  {
+   "core:sample_start": 0,
+   "core:frequency": 144955030.0,
+   "core:datetime": "2026-10-25T14:02:32.583Z"
+  }
+ ],
+ "annotations": [
+  {
+   "core:sample_start": 3292,
+   "core:sample_count": 0,
+   "core:label": "QPSK 3/4 7.08k seq 7501"
+  }
+ ]
+}

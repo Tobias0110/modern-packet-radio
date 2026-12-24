@@ -1,0 +1,107 @@
+{
+"A. product (MODEM_DC=1, 10/1024) minus 0091 published (10/4096)": {
+"groups": {
+"auto, scan/block X, short (1 B .. 10 kB)": {
+"rows": 18,
+"min": 0.0,
+"median": 0.8180000000000001,
+"max": 3.070000000000004
+},
+"auto, scan/block X, long (100 kB, 1 MB)": {
+"rows": 12,
+"min": -0.17350000000000065,
+"median": 1.087500000000004,
+"max": 2.571999999999999
+},
+"fixed, scan/block X, short (1 B .. 10 kB)": {
+"rows": 18,
+"min": 0.0,
+"median": 0.4734999999999998,
+"max": 4.476000000000001
+},
+"fixed, scan/block X, long (100 kB, 1 MB)": {
+"rows": 12,
+"min": -1.6655000000000015,
+"median": 0.6272500000000019,
+"max": 2.5444999999999958
+}
+},
+"down": [
+{
+"key": "STRESS|25|auto|1000000|X",
+"diff": -0.17350000000000065,
+"lo": -1.5420000000000016,
+"hi": 1.5210000000000008,
+"ref_range": 4.410000000000004,
+"all_lower": false,
+"beyond_range": false
+},
+{
+"key": "STRESS|25|fixed|100000|X",
+"diff": -1.6655000000000015,
+"lo": -13.960999999999999,
+"hi": 13.71,
+"ref_range": 13.582,
+"all_lower": false,
+"beyond_range": false
+},
+{
+"key": "STRESS|35|fixed|100000|X",
+"diff": -0.26849999999999596,
+"lo": -12.506,
+"hi": 4.530999999999999,
+"ref_range": 21.845999999999997,
+"all_lower": false,
+"beyond_range": false
+}
+]
+},
+"B. DC removal effect: MODEM_DC=1 minus MODEM_DC=0 (both 10/1024)": {
+"groups": {
+"auto, scan/block X, short (1 B .. 10 kB)": {
+"rows": 18,
+"min": -0.12849999999999984,
+"median": 0.0,
+"max": 0.0
+},
+"auto, scan/block X, long (100 kB, 1 MB)": {
+"rows": 12,
+"min": -0.1404999999999994,
+"median": 0.0,
+"max": 0.0
+},
+"fixed, scan/block X, short (1 B .. 10 kB)": {
+"rows": 18,
+"min": 0.0,
+"median": 0.0,
+"max": 0.0
+},
+"fixed, scan/block X, long (100 kB, 1 MB)": {
+"rows": 12,
+"min": -0.0045000000000001705,
+"median": 0.0,
+"max": 0.0
+}
+},
+"down": [
+{
+"key": "ALPINE|20|auto|1000000|X",
+"diff": -0.1404999999999994,
+"lo": -2.651999999999994,
+"hi": 2.0090000000000003,
+"ref_range": 7.9169999999999945,
+"all_lower": false,
+"beyond_range": false
+},
+{
+"key": "AWGN|15|auto|1000|X",
+"diff": -0.12849999999999984,
+"lo": -0.25399999999999956,
+"hi": 0.0039999999999995595,
+"ref_range": 0.2569999999999997,
+"all_lower": false,
+"beyond_range": false
+}
+]
+}
+}

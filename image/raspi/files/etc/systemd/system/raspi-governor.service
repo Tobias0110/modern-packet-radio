@@ -1,0 +1,12 @@
+[Unit]
+Description=CPU governor performance for the test board (image/raspi, task 0078)
+After=sysinit.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+# the cpufreq policy appears when the driver has loaded: wait up to 30 s, then set every policy
+ExecStart=/bin/bash -c 'for i in $(seq 30); do [ -e /sys/devices/system/cpu/cpufreq/policy0/scaling_governor ] && break; sleep 1; done; for p in /sys/devices/system/cpu/cpufreq/policy*; do echo performance > $p/scaling_governor; done'
+
+[Install]
+WantedBy=multi-user.target

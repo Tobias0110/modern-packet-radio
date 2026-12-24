@@ -1,0 +1,72 @@
+Disassembly check, task 0062 item 4b. Counts per function: all instructions / instructions touching vector registers.
+
+== x86-64, bench_vext (SSE2 baseline), xmm/ymm
+  <_ZN4kern11viterbi_i16ERKNS_13ViterbiTablesEPKaiPmPhPs.constprop.0>:: 201 instr, 52 vector-register instr
+  <_ZN2vx16viterbi_i16_vextILb0EEEiRKN4kern13ViterbiTablesERKNS_17Viterb: 518 instr, 410 vector-register instr
+  <_ZN2vx16viterbi_i16_vextILb1EEEiRKN4kern13ViterbiTablesERKNS_17Viterb: 382 instr, 266 vector-register instr
+
+== x86-64, bench_vext_avx2 (-mavx2), xmm/ymm
+  <_ZN4kern11viterbi_i16ERKNS_13ViterbiTablesEPKaiPmPhPs.constprop.0>:: 184 instr, 29 vector-register instr
+  <_ZN2vx16viterbi_i16_vextILb0EEEiRKN4kern13ViterbiTablesERKNS_17Viterb: 366 instr, 273 vector-register instr
+  <_ZN2vx16viterbi_i16_vextILb1EEEiRKN4kern13ViterbiTablesERKNS_17Viterb: 287 instr, 182 vector-register instr
+   ymm instructions in whole avx2 binary main code region: 508  (in vext Viterbi/FIR functions see above: kernels use 16-byte vectors, so xmm VEX forms)
+
+== ARM, bench_vext cross binary, q registers
+  <alloc_new_heap>:: 150 instr, 0 vector-register instr
+  <_IO_file_underflow_mmap>:: 32 instr, 0 vector-register instr
+  <_ZN4kern16viterbi_i16_neonERKNS_13ViterbiTablesERKNS_17ViterbiNeonTab: 569 instr, 98 vector-register instr
+  <__memchr_noneon>:: 56 instr, 0 vector-register instr
+  <__libc_scratch_buffer_grow_preserve>:: 41 instr, 0 vector-register instr
+  <_IO_new_file_seekoff>:: 396 instr, 0 vector-register instr
+  <_IO_new_file_overflow>:: 122 instr, 0 vector-register instr
+  <_ZN2vx16viterbi_i16_vextILb1EEEiRKN4kern13ViterbiTablesERKNS_17Viterb: 643 instr, 256 vector-register instr
+  <_ZN9__gnu_cxx30__throw_concurrence_lock_errorEv>:: 22 instr, 0 vector-register instr
+  <_IO_new_file_init_internal>:: 15 instr, 0 vector-register instr
+  <_dl_show_scope>:: 101 instr, 0 vector-register instr
+  <new_composite_name>:: 115 instr, 0 vector-register instr
+  <_IO_new_file_finish>:: 36 instr, 0 vector-register instr
+  <_IO_wfile_underflow_maybe_mmap>:: 13 instr, 0 vector-register instr
+  <_ZN2vx16viterbi_i16_vextILb0EEEiRKN4kern13ViterbiTablesERKNS_17Viterb: 393 instr, 152 vector-register instr
+  <_IO_new_file_setbuf>:: 10 instr, 0 vector-register instr
+  <_ZN4kern11viterbi_i16ERKNS_13ViterbiTablesEPKaiPyPhPs.constprop.0>:: 229 instr, 8 vector-register instr
+  <_IO_file_underflow_maybe_mmap>:: 19 instr, 0 vector-register instr
+  <new_do_write>:: 87 instr, 0 vector-register instr
+  <__new_getrlimit>:: 16 instr, 0 vector-register instr
+  <_IO_new_do_write>:: 10 instr, 0 vector-register instr
+  <_IO_wfile_underflow_mmap>:: 108 instr, 0 vector-register instr
+  <__memcpy_neon>:: 312 instr, 0 vector-register instr
+  <_IO_new_file_sync>:: 63 instr, 0 vector-register instr
+  <_IO_new_file_xsputn>:: 108 instr, 0 vector-register instr
+  <__new_exitfn>:: 72 instr, 0 vector-register instr
+  <_IO_new_file_underflow>:: 241 instr, 0 vector-register instr
+  <_IO_new_file_close_it>:: 91 instr, 0 vector-register instr
+  <_ZN9__gnu_cxx32__throw_concurrence_unlock_errorEv>:: 22 instr, 0 vector-register instr
+  <_IO_new_file_attach>:: 62 instr, 0 vector-register instr
+  <new_heap>:: 25 instr, 0 vector-register instr
+  <_IO_new_fopen>:: 2 instr, 0 vector-register instr
+  <_IO_new_file_write>:: 38 instr, 0 vector-register instr
+  <_dl_new_object>:: 165 instr, 0 vector-register instr
+  <_IO_new_file_init>:: 15 instr, 0 vector-register instr
+  <__memchr_neon>:: 70 instr, 9 vector-register instr
+  <_IO_new_fclose>:: 195 instr, 0 vector-register instr
+  <__libc_init_first>:: 21 instr, 0 vector-register instr
+  <_IO_new_file_fopen>:: 325 instr, 0 vector-register instr
+
+== ARM instruction mix inside vx::viterbi_i16_vext<true> (top mnemonics)
+    168 vldr
+    102 vstr
+     74 veor
+     48 vand
+     39 vadd.i16
+     16 vclt.s16
+     15 .word
+     14 vbsl
+     11 vuzp.16
+     11 mov
+     10 vorr
+      8 vsub.i16
+      8 vshr.s16
+      8 vmin.s16
+
+== ARM: fir_cplx_vext is inlined in main; q-register vmla/vmul count in bench_vext main:
+  vmla/vmul/vfma in main: 250

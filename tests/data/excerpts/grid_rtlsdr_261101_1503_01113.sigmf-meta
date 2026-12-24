@@ -1,0 +1,121 @@
+{
+ "global": {
+  "core:datatype": "ci16_le",
+  "core:sample_rate": 250000.0,
+  "core:version": "1.0.0",
+  "core:description": "test excerpt (grid): QPSK 2/3|14.15k; own transmission and noise only",
+  "core:dataset": "grid_rtlsdr_261101_1503_01113.cs16",
+  "core:recorder": "tools/make_excerpts.py",
+  "excerpt:format_version": 1,
+  "excerpt:category": "grid",
+  "excerpt:tag": "QPSK 2/3|14.15k",
+  "excerpt:scale": 0.0078125,
+  "excerpt:offset": -0.003125011920928955,
+  "excerpt:samples": 88502,
+  "excerpt:signal_offset_hz": -75000.0,
+  "excerpt:centre_frequency_hz": 144925030.0,
+  "excerpt:source_recording": "rec_rtlsdr_20261101T150330Z.cf32",
+  "excerpt:source_start_sample": 34369375,
+  "excerpt:source_datetime_utc": "2026-11-01T15:03:32.277Z",
+  "excerpt:site": "Site B",
+  "excerpt:site_state": "stationary",
+  "excerpt:engine": null,
+  "excerpt:receiver": {
+   "device": "rtlsdr",
+   "gain": {
+    "TUNER": 49.6
+   },
+   "ppm_setting": 30.0,
+   "sample_rate": 250000.0,
+   "hardware": "rtlsdr (R820T)"
+  },
+  "excerpt:clock_offset_ppm": {
+   "value": null,
+   "field_range_ppm": [
+    16,
+    19
+   ],
+   "source": "analysis/results/sclock_field_20261031 (median of the burst estimates with 1000+ symbols, grid step 15 ppm); RTL-SDR field value +16 .. +19 ppm (docs/field-results-20261101.md)"
+  },
+  "excerpt:noise_power_run": 8.713295912241338e-06,
+  "excerpt:tolerance_db": 0.05,
+  "excerpt:impulses_per_s": 0.0,
+  "excerpt:target": {
+   "seq": 1113,
+   "length": 254,
+   "mode": "QPSK 2/3",
+   "rate": "14.15k",
+   "payload_sha256": "39ca862e6b787ce8abfa886830fd10274169b6b6f39b8b94bb55efbcd83246c0",
+   "payload_bytes": 250,
+   "payload_source": "sounder.frame_v1.test_payload(seq, payload_bytes)",
+   "snr_db": 5.5258,
+   "sinr_db": 5.4551
+  },
+  "excerpt:expected": [
+   {
+    "start": 2762,
+    "t_s": 0.0122,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 1113,
+    "length": 254,
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "39ca862e6b787ce8abfa886830fd10274169b6b6f39b8b94bb55efbcd83246c0",
+    "sinr_pay_db": 5.4551,
+    "sinr_pay_pilot_db": 5.876,
+    "sinr_hdr_db": 8.9008,
+    "cfo_hz": -9.3068,
+    "snr_db": 5.5258
+   },
+   {
+    "start": 42684,
+    "t_s": 0.188534,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 1114,
+    "length": 254,
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "4c4537450136551dfd7ddbbd05b0d80f6aaf0bea491b214e6fa2d4b1e607e100",
+    "sinr_pay_db": 6.7103,
+    "sinr_pay_pilot_db": 8.1257,
+    "sinr_hdr_db": 11.8281,
+    "cfo_hz": -9.2553,
+    "snr_db": 5.0218
+   }
+  ],
+  "excerpt:bursts": 2
+ },
+ "captures": [
+  {
+   "core:sample_start": 0,
+   "core:frequency": 144925030.0,
+   "core:datetime": "2026-11-01T15:03:32.277Z"
+  }
+ ],
+ "annotations": [
+  {
+   "core:sample_start": 3050,
+   "core:sample_count": 0,
+   "core:label": "QPSK 2/3 14.15k seq 1113"
+  },
+  {
+   "core:sample_start": 47133,
+   "core:sample_count": 0,
+   "core:label": "QPSK 2/3 14.15k seq 1114"
+  }
+ ]
+}

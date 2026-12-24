@@ -1,0 +1,16 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Tobias Ecker and Matthias Preymann
+# Copy a local file or folder to the board, below RASPI_WORK, at the same relative path.
+# Usage: raspi-sync-up PATH      (PATH relative to the current directory; recordings are never copied)
+# Never deletes board files, never overwrites newer board files.
+set -euo pipefail
+. "$(dirname "$(readlink -f "$0")")/raspi-common.sh"
+P=${1:?usage: raspi-sync-up PATH}; check_rel "$P"
+[ -e "$P" ] || { echo "no such local path: $P" >&2; exit 1; }
+D=$(dirname "$P")
+run ssh "${SSH_OPTS[@]}" "$RASPI_HOST" "mkdir -p $(printf '%q' "$RASPI_WORK/$D")"
+run rsync -az --update --partial -e "ssh ${SSH_OPTS[*]}" \
+    --exclude '__pycache__/' --exclude '*.cf32' --exclude '*.cu8' --exclude '*.sigmf-data' \
+    "$P" "$RASPI_HOST:$RASPI_WORK/$D/"
+echo "up: $P -> $RASPI_HOST:$RASPI_WORK/$P"

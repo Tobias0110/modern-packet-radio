@@ -1,0 +1,75 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later; Copyright (C) Tobias Ecker and Matthias Preymann -->
+Superseded (task 0088): the exchange time counted the header twice (36.75 ms per exchange); corrected figures: analysis/results/accounting_fix_0088/report_A.md
+Written for: the project owner and the planning chat (task 0081 part A), Matthias for the receiver facts.
+
+# Search-scan wait and hand-over: where the time-out runs, measured on the Pi, rule A and goodput with the waits as terms
+
+**Analysis only: no preset, constant, default or code of the receiver changed. Nothing transmitted. Redundancy check: no protocol field changed. Batch decode stays a test configuration: every goodput number is modelled (clean channel, lossless exchange model of tasks 0076-0080, 3000 exchanges per cell), not an accepted goodput.**
+
+Reused: `cpp/tools/a1_bench.cpp` with its `--scan-ms` and `--block` options and `cpp/tools/run_board_a1.sh` (task 0077), the 0078 AArch64 binaries (`cpp/src` unchanged), the Pi decode fit and presets (`analysis/decode_model_pi_0079.py`, `analysis/pi_profile_0080.py`), rule A and the exchange model (`analysis/decode_model_0076.py`, `tnc/radio_ack.run_exchange`), `docs/cpp-port/module-interface.md` (S4 search look-ahead). Searches: `tools/find_existing.py` "scan wait", "hand-over", "ack timeout".
+New: `analysis/scan_wait_0081.py` (`results.json`, `tables.md`), the 12-variant board sweep `board_scan_pi0081.log` (decimated to the section, `#info` and RESULT lines; the full log is not tracked).
+
+**Placement:** read from the log headers of all 24 runs. `a1_bench` process on **core 3, SCHED_FIFO 70** (RX thread), TX thread core 2 FIFO 70, I/O proxy core 2 FIFO 80, decode worker core 2 SCHED_OTHER nice 0 (variant A), monitor core 1 FIFO 80, 50 % busy loads on cores 0 and 1. Kernel arguments read from the board `isolcpus=2-3 irqaffinity=0-1`, isolated 2-3, RT runtime 950 000 / 1 000 000 us; governor performance; `get_throttled` 0x0 at every reading; each variant started after an idle wait (load < 0.3), no "not idle" warning. Raspberry Pi 4 Model B Rev 1.1, 2026-12-02 10:39 - 11:29.
+
+## Facts
+
+### a. Where the time-out runs (code, `tnc/`)
+1. **The sender's time-out runs from the end of its own data burst to the end of the ACK on air, in modelled time.** `tnc/radio_ack.py:223` `t_out = hw.ack_timeout_for(...)`, `:224` the ACK is late when `TA/2 + ack_extra + ack_s > t_out`, i.e. `a + ACK > t_out` with the ACK start `a = max(TA/2, min_ack_delay, r)` (`:222`); on a time-out the exchange goes on at `t_out` after the burst end (`:232`). `ack_timeout_for` = `TA + ACK + m + max(0, g - TA/2)`, `g = max(min ACK delay, TA/2, f x (1 + k))` (`tnc/hwprofile.py:118`, `:128`). The clock is the emulator's virtual time (`tnc/radiolink.py:116`, `:124`); no sample counter and no host clock decides.
+2. **The real link does not exist yet:** `docs/tnc-design.md:104` ("the sender calls the ACK lost at t_end + 58 ms") does not say whether `t_end` and the lateness are stream time (the sample counter of the I/O path) or host time (when the sender's receiver has decoded the ACK). The two readings below follow from that gap. `tnc/session.py` has no radio-ACK time-out (`arq_timeout` 120 s, `:51`, `:508`, an idle time-out).
+3. **`rx_latency_s` (0.050) never enters the sender's time-out.** Its only effect: frames reach the peer's inbox `rx_latency_s` after the end of the exchange (`tnc/radiolink.py:203`; copied from the profile at `:433`). Its meaning differs between presets: "end of burst on air to the frame at the TNC" (`tnc/hwprofile.py:43`, protocol / H3 / Pi presets, 50 ms) and "Lime RX delivery lag, the decoder excluded" (`tnc/hwprofile.py:205`, sdr-dev presets, 5 ms). `tx_latency_s` acts only in the sdr-dev presets (through `ta_s` and the overhead, `:213-214`).
+4. **Which terms of the real receiver are in rule A** (f = `decode_ready_s` = c0 + c1 x bits + c2 x symbols, the Pi c0 = fitted `demodulate()` 4.608 ms + Pi CHAIN_S 21.11 ms, task 0080):
+
+| term | in f (the ACK-ready time) | in the sender's time-out |
+|---|---|---|
+| decode (`demodulate()`), ACK build + TX adapter proxy, I2S periods, FIFO, I/O lateness, adapter group delays | yes | through g = f (1 + k) |
+| hand-over: burst end + RX_PAD + 2048 samples in the stream, block granularity, copy, queue | yes on the Pi, as the 18.31 ms mean of long bursts; no on the H3 | through g |
+| **search-scan wait** (a burst is found only by the next scan) | **no** | **no** |
+| **search look-ahead** (ranking needs 2048 decimated samples = 8192 samples = 36 ms after the burst's edge, `module-interface.md` S4, `a1_bench.cpp:99` `LOOK_Z`) | **no** | **no** |
+| SX1255 filter / decimator delay | no (7 ms added in the simulations only, H3-era assumption) | through m = 10 ms only |
+| the sender's own detection of the ACK (its scan, look-ahead and decode of a header-only burst) | no | **no** (the check compares the ACK's end on air) |
+| frame to the TNC (`rx_latency_s`) | no | no |
+
+### b. Measured on the Pi (`tables.md`, sections "Variants" and "Per case")
+5. **The knobs:** `--scan-ms` and `--block` exist and do what they say, with one coupling: a scan is evaluated only when a block is processed (`a1_bench.cpp:1220`), so the **effective scan period is ceil(scan / block) x block**: 10 ms with 4096-sample blocks (21.3 ms) scans every 21.3 ms, 100 ms with 4096 every 106.7 ms. **p99 is not available:** `a1_bench` reports the mean and the maximum per case, not percentiles; the variant was run, the p99 column is missing (adding it is a tool change, not done in an analysis-only part).
+6. **Two floors, independent of the scan:**
+   * **Bursts found while still on air** (air time well above the scan period plus the look-ahead): burst end -> decode start **15 - 16 ms** with 1024 / 2048-sample blocks, 16 - 23 ms with 4096 (the hand-over: 2748 samples = 12.1 ms of margin and padding, block granularity, copy, queue).
+   * **Short bursts** (1-byte data bursts, every ACK; 40 ms air): **55 - 61 ms** at the shortest scans. That is the search look-ahead (36 ms after the edge) + the edge windows (8 ms) + the hand-over and the probe. The scan adds on top: 64-QAM 5/6 1 B 59 ms (scan 10, block 1024) against 114 ms (scan 100, block 4096), max 69 against 170 ms.
+7. **ACK latency at the sender** (burst end -> decoded): mean / max **104.7 / 168.8 ms** at the present setting (scan 100, block 4096), 77.9 - 78.2 / 110 - 121 ms at scan 50, 61 - 62 / 74 - 78 ms at scan 20, **55.5 / 63.4 ms** at scan 10 with 1024-sample blocks.
+8. **Cost on the RX core:** idle chain 0.101 - 0.107 core in every variant except scan 10 with 4096-sample blocks (0.127); highest core-3 load 0.224 - 0.234 (0.267 for scan 10 / 4096); highest RT second of core 3 0.246 - 0.262 (0.321); ring lag at most 0.030 s, 0 blocks over the cap, **0 `burst_dropped_busy`, every burst decoded** in all 24 runs. Shorter scans cost almost nothing on the Pi.
+9. **The task's uniform model is too optimistic for short bursts:** hand-over + U(0, scan) gives 30 - 32 ms for the short cases at scan 10 - 20, measured 61 - 65 ms (the look-ahead floor of fact 6 is missing from it). The analysis below therefore uses the **measured distribution** (each burst gets the wait of the measured case nearest in air time, uniform between 2 x mean - max and max; worst case = the measured maximum); the uniform model is kept as a column of the rule-A table.
+
+### c. Rule A and goodput with the waits (`tables.md`, sections "Rule A" and "Goodput")
+10. **Rule A, worst case, measured waits, the present receiver (scan 100, block 4096): `pi4_batch_neon` 32 of 198 rows too short in the stream reading** (smallest margin -101 ms; an extra m of 101 ms or k = 4.45 would cover it), **170 in the host reading** (-270 ms). `pi4_batch_scalar` 32 / 150 (margins -97.7 / -266.5 ms), `pi4_unknown_peer` 32 / 146 (-86.4 / -255.2 ms); the unknown peer's k 1.5 helps only in the stream reading of the fast scans (0 short at scan 10, margin +15 ms). The short cells are the 512 B and smaller ones at 16/64-QAM.
+11. **Rule A per variant** (`pi4_batch_neon`, stream reading, too short / margin): scan 10 with 1024 or 2048 blocks **0 / +0.5 to +0.8 ms**; scan 10 with 4096 10 / -10.4; scan 20: 10 / -4.7 to -10.2; scan 50: 18 / -40 to -52; scan 100: 32 / -95 to -101. **Host reading: no variant passes** (78 - 170 short); the sender's own ACK detection (55 - 169 ms) is always beyond the time-out.
+12. **Goodput, stream reading, conservative / protocol kbit/s, `pi4_batch_neon` sender and peer:**
+
+| cell | task 0080 model (no scan wait) | present receiver (100 / 4096) | scan 50 / 2048 | scan 20 / 2048 | scan 10 / 1024 |
+|---|---|---|---|---|---|
+| 64-QAM 5/6 7936 B | 89.43 / 94.31 | **78.11 / 81.81** | 81.37 / 85.39 | 83.19 / 87.40 | 83.97 / 88.26 |
+| 64-QAM 5/6 2048 B | 53.39 / 60.65 | 40.44 / 44.47 | 43.65 / 48.39 | 45.73 / 50.96 | 46.51 / 51.92 |
+| 64-QAM 5/6 512 B | 20.30 / 24.81 | **4.69 / 5.58** (3.7 spurious) | 5.62 / 6.64 (2.5) | 7.34 / 8.60 (1.4) | 10.49 / 12.20 (0.5) |
+| 16-QAM 3/4 512 B | 18.21 / 21.77 | 4.52 / 5.27 (3.2) | 5.42 / 6.27 (2.2) | 8.04 / 9.24 (0.9) | 13.22 / 15.01 (0.01) |
+| 16-QAM 3/4 7936 B | 59.64 / 61.77 | 54.38 / 56.15 | 55.94 / 57.81 | 56.80 / 58.73 | 57.16 / 59.11 |
+| QPSK 1/2 7936 B | 22.38 / 22.67 | 21.59 / 21.86 | 21.83 / 22.11 | 21.96 / 22.24 | 22.01 / 22.30 |
+| QPSK 1/2 512 B | 12.04 / 13.49 | 9.34 / 10.19 | 10.02 / 11.01 | 10.46 / 11.54 | 10.62 / 11.74 |
+
+   **The scan and look-ahead waits cost the present receiver 0.8 to 15.6 kbit/s per cell against the task-0080 model** (64-QAM 5/6 7936 B -11.3 / -12.5, 512 B -15.6 / -19.2); every number of the presets so far was too optimistic by that much. The best measured setting (scan 10, block 1024) takes back **+0.4 to +8.7 kbit/s** per cell (conservative) of it. Every variant in `tables.md` (12 x 2 readings x 11 cells), with the difference against the present receiver.
+13. **Host reading:** the cells with spurious time-outs up to the retry limit (4.00 per exchange) are **not meaningful in this model** (the lossless model counts their bytes although the sender gave up); where the time-outs stay below the limit the host reading costs a further 0 to 39 kbit/s per cell (64-QAM 5/6 7936 B at the present setting 38.92 against 78.11; at scan 10 / 1024 the long cells lose nothing).
+14. **What the model leaves out:** lost bursts and lost ACKs (a longer time-out costs only when an exchange is really lost: not in a clean lossless model); a real time-out implementation (stream or host time); the wait distribution beyond mean and maximum (no p99, nearest of 7 measured air times); the decode worker sharing core 2 with the bench's own data-burst builds (wall 1.1 - 1.2 x CPU); the chip delay (7 ms, H3-era); 1-byte bursts decoded by the RX thread's probe (their decode time is taken from the RX thread, not the worker).
+
+### d. Look-ahead after the burst end (code reading and a test with the Python receiver)
+15. **The demodulator reads at most `RX_PAD` + 1e-4 x n x sps = 700 - 768 samples after the burst end** (`cpp/src/rx/demodulator.cpp:465-466`: the payload window `hi = p0 + n sps (1 + 1e-4) + RX_PAD`, returns `truncated` when the stream is shorter; the header stage `hi = s + 260 x 32 + RX_PAD`, `:366`). By stage: matched filter half span 64 / 128 / 256 samples at 8 / 16 / 32 samples per symbol (`:264-297`), equaliser 9 taps at T/2 = 16 / 32 / 64 (`equalizer.cpp:156-168`), Lagrange 2 (`:150`), sample-clock slack up to 68 (3 s burst at 100 ppm), refine 0 (it reads before the payload, `refine.cpp:99-100`): the data dependence is **82 / 162 / 322 samples**.
+16. **The extra 2048 samples of the hand-over (`a1_bench.cpp:1123`, `:1151`) are read by no stage.** No document gives their reason (the S4 ranking look-ahead of 2048 *decimated* samples is a different quantity; probably the origin, not verified). Test (Python `rx_v1`, 30 generated bursts per symbol rate, clean / ALPINE / STRESS, CFO up to 12 kHz, SFO 50 ppm; the stream zeroed from end + X on): bit-identical equalised symbols, `cw_ok`, start, CFO and SFO for every X >= 710 (30 / 30 per rate), including 2048 and 2748; below 700 the library refuses the window (`truncated`). **Removing the 2048-sample margin is bit-identical by the code and the test and saves 9.05 ms** of the hand-over (12.1 -> 3.1 - 3.4 ms of padding; the block granularity stays). Shortening `RX_PAD` itself (to about 100 / 180 / 340) changes the last bits of the matched filter (1e-14 in Python float64) and is not bit-identical; not proposed. Not verified: the C++ demodulator on truncated input, 3 s and 7936 B bursts, the stored vector bursts (the scratch experiment used the Python receiver).
+
+## Options for the owner (cost in kbit/s and idle load; no recommendation of a constant)
+| option | effect on goodput (stream reading, conservative) | cost | bit-identical results | notes |
+|---|---|---|---|---|
+| A. scan 10 ms with 1024- or 2048-sample RX blocks | +0.4 to +8.7 kbit/s per cell against the present receiver; rule A 0 short | idle core +0.002 to +0.006 (0.101 -> 0.103 - 0.107), RT second core 3 0.25 - 0.26 | yes (search scans more often; the same candidates per edge are expected, not checked by a differential run) | a receiver constant (`a1_bench` default; the product constant does not exist yet: Modem layer) |
+| B. scan 20 ms with 1024 / 2048 blocks | +0.4 to +5.3 kbit/s | idle +0.001 | as A | rule A 10 short (-4.7 ms) |
+| C. drop the 2048-sample hand-over margin | about -9 ms in every data burst's ready time: not simulated; by the task-0080 chain table (17 ms of chain = 0.14 - 4.09 kbit/s) roughly +0.1 to +2 kbit/s per cell | none | yes (fact 16) | combines with A / B |
+| D. keep the receiver, widen the presets (m or k) to cover the waits | 0 kbit/s on a clean channel (stream reading: m +101 ms or k 4.45 makes rule A pass); each truly lost exchange waits up to 101 ms longer (not modelled) | none | yes | does not take back the 0.8 - 15.6 kbit/s of fact 12 |
+| E. specify the real time-out in stream time (the ACK's position in the sample counter) | the host reading costs up to 39 kbit/s per cell and fails rule A in every variant; the stream reading avoids that | Modem-layer design (the sample counter of the I/O path is the common time, `threading-model.md` section 2) | n/a | the decision that matters most for the link; the next burst still waits for the ACK detection (in the numbers above) |
+| F. a burst-end trigger for short bursts (do not wait for the 36 ms ranking look-ahead when the header is already found) | up to about 35 ms off every ACK detection and every short burst; not simulated | receiver design change (search) | no (the search changes) | the floor of fact 6; after the refactor |
+| G. the two-modem loop test of the owner (simulated transceiver and radio link) | measures the whole chain instead of these terms | the `Modem` layer (after update 71) | n/a | step (c) of the owner's method |
+
+None of these is applied in this task (owner, update 69: receiver changes wait for the decision and are made once, after the refactor).

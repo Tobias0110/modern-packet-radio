@@ -1,0 +1,4395 @@
+{
+ "build": {
+  "t0": 0.00033350541915763514,
+  "t1": 3.249791056657843e-08,
+  "t2": [
+   3.8685441284522397e-07,
+   7.364389493932689e-07,
+   1.4390480736577868e-06
+  ],
+  "n": 264,
+  "rms": 0.038643715923363936,
+  "largest": {
+   "rel": -0.10357856471115306,
+   "mode": 8,
+   "bytes": 64,
+   "rate": 0
+  },
+  "max_abs_ms": 0.5847251278645604,
+  "pass_ratio": [
+   0.9957936876305408,
+   1.0039323841068342
+  ],
+  "by_size_rate": [
+   {
+    "bytes": 7936,
+    "rate": 0,
+    "rms": 0.014819147982612468,
+    "largest": -0.03259619079414894,
+    "board_ms": [
+     7.5781,
+     29.0516
+    ]
+   },
+   {
+    "bytes": 7936,
+    "rate": 1,
+    "rms": 0.008562575181942655,
+    "largest": -0.018576490518147616,
+    "board_ms": [
+     12.4027,
+     53.0067
+    ]
+   },
+   {
+    "bytes": 7936,
+    "rate": 2,
+    "rms": 0.004831496863166881,
+    "largest": -0.01119193969713123,
+    "board_ms": [
+     22.0439,
+     101.0646
+    ]
+   },
+   {
+    "bytes": 2048,
+    "rate": 0,
+    "rms": 0.017559020907016016,
+    "largest": 0.031959806463383054,
+    "board_ms": [
+     2.2233,
+     7.7177
+    ]
+   },
+   {
+    "bytes": 2048,
+    "rate": 1,
+    "rms": 0.012199881967243037,
+    "largest": 0.021715242607964796,
+    "board_ms": [
+     3.436,
+     13.9427
+    ]
+   },
+   {
+    "bytes": 2048,
+    "rate": 2,
+    "rms": 0.006956001988995583,
+    "largest": 0.014288941982413938,
+    "board_ms": [
+     5.931,
+     26.4319
+    ]
+   },
+   {
+    "bytes": 512,
+    "rate": 0,
+    "rms": 0.02572474654207381,
+    "largest": -0.04596434624274093,
+    "board_ms": [
+     0.8569,
+     2.1912
+    ]
+   },
+   {
+    "bytes": 512,
+    "rate": 1,
+    "rms": 0.015327847847251311,
+    "largest": -0.022908285431818685,
+    "board_ms": [
+     1.1714,
+     3.7244
+    ]
+   },
+   {
+    "bytes": 512,
+    "rate": 2,
+    "rms": 0.011256885461716186,
+    "largest": 0.020390545666578025,
+    "board_ms": [
+     1.801,
+     6.8795
+    ]
+   },
+   {
+    "bytes": 64,
+    "rate": 0,
+    "rms": 0.08884581169732791,
+    "largest": -0.10357856471115306,
+    "board_ms": [
+     0.4577,
+     0.6334
+    ]
+   },
+   {
+    "bytes": 64,
+    "rate": 1,
+    "rms": 0.07302769627231151,
+    "largest": -0.09124481285189848,
+    "board_ms": [
+     0.5117,
+     0.8452
+    ]
+   },
+   {
+    "bytes": 64,
+    "rate": 2,
+    "rms": 0.05336839148123902,
+    "largest": -0.07500526107794661,
+    "board_ms": [
+     0.6205,
+     1.2719
+    ]
+   }
+  ]
+ },
+ "h3_build": {
+  "t0": 0.0015241,
+  "t1": 8.4625e-08,
+  "t2": [
+   1.7881e-06,
+   3.4061e-06,
+   6.6553e-06
+  ]
+ },
+ "a1": [
+  {
+   "section": "a1",
+   "case": "10:7936:0",
+   "scan_ms": 100,
+   "air_ms": 523.14,
+   "data_ms": 94.3,
+   "data_max_ms": 94.60000000000001,
+   "wall_ms": 71.4,
+   "cpu_ms": 58.4,
+   "copy_ms": 0.689,
+   "queue_max_ms": 0.1,
+   "wait_ms": 22.89999999999999,
+   "ack_lat_ms": 111.8,
+   "ack_lat_max_ms": 163.6,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.06417,
+   "io_late_max_ms": 0.068
+  },
+  {
+   "section": "a1",
+   "case": "10:2048:0",
+   "scan_ms": 100,
+   "air_ms": 164.49,
+   "data_ms": 37.6,
+   "data_max_ms": 56.7,
+   "wall_ms": 19.2,
+   "cpu_ms": 18.3,
+   "copy_ms": 0.221,
+   "queue_max_ms": 0.1,
+   "wait_ms": 18.400000000000002,
+   "ack_lat_ms": 103.9,
+   "ack_lat_max_ms": 163.5,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.08615,
+   "io_late_max_ms": 0.029
+  },
+  {
+   "section": "a1",
+   "case": "10:512:0",
+   "scan_ms": 100,
+   "air_ms": 70.99,
+   "data_ms": 88.0,
+   "data_max_ms": 130.89999999999998,
+   "wall_ms": 8.8,
+   "cpu_ms": 8.5,
+   "copy_ms": 0.107,
+   "queue_max_ms": 1.6,
+   "wait_ms": 79.2,
+   "ack_lat_ms": 106.1,
+   "ack_lat_max_ms": 164.5,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.81,
+   "idle_frac": 0.11443,
+   "io_late_max_ms": 0.018
+  },
+  {
+   "section": "a1",
+   "case": "10:1:0",
+   "scan_ms": 100,
+   "air_ms": 39.86,
+   "data_ms": 114.6,
+   "data_max_ms": 170.3,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.7,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 114.6,
+   "ack_lat_ms": 110.39999999999999,
+   "ack_lat_max_ms": 168.5,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 1.14,
+   "idle_frac": 0.13733,
+   "io_late_max_ms": 0.017
+  },
+  {
+   "section": "a1",
+   "case": "6:7936:0",
+   "scan_ms": 100,
+   "air_ms": 845.19,
+   "data_ms": 125.7,
+   "data_max_ms": 133.0,
+   "wall_ms": 109.4,
+   "cpu_ms": 89.8,
+   "copy_ms": 1.13,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.299999999999997,
+   "ack_lat_ms": 113.5,
+   "ack_lat_max_ms": 121.1,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.84,
+   "idle_frac": 0.0599,
+   "io_late_max_ms": 0.053
+  },
+  {
+   "section": "a1",
+   "case": "6:2048:0",
+   "scan_ms": 100,
+   "air_ms": 247.77,
+   "data_ms": 43.8,
+   "data_max_ms": 54.1,
+   "wall_ms": 28.2,
+   "cpu_ms": 25.5,
+   "copy_ms": 0.317,
+   "queue_max_ms": 0.1,
+   "wait_ms": 15.599999999999998,
+   "ack_lat_ms": 87.9,
+   "ack_lat_max_ms": 120.89999999999999,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.8,
+   "idle_frac": 0.07559,
+   "io_late_max_ms": 0.043
+  },
+  {
+   "section": "a1",
+   "case": "6:512:0",
+   "scan_ms": 100,
+   "air_ms": 91.94,
+   "data_ms": 70.3,
+   "data_max_ms": 111.0,
+   "wall_ms": 10.7,
+   "cpu_ms": 10.3,
+   "copy_ms": 0.134,
+   "queue_max_ms": 0.1,
+   "wait_ms": 59.599999999999994,
+   "ack_lat_ms": 100.9,
+   "ack_lat_max_ms": 163.6,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.10315,
+   "io_late_max_ms": 0.042
+  },
+  {
+   "section": "a1",
+   "case": "0:7936:0",
+   "scan_ms": 100,
+   "air_ms": 2455.37,
+   "data_ms": 335.9,
+   "data_max_ms": 341.8,
+   "wall_ms": 315.6,
+   "cpu_ms": 261.7,
+   "copy_ms": 3.326,
+   "queue_max_ms": 0.1,
+   "wait_ms": 20.299999999999955,
+   "ack_lat_ms": 73.80000000000001,
+   "ack_lat_max_ms": 95.3,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.83,
+   "idle_frac": 0.05368,
+   "io_late_max_ms": 0.056
+  },
+  {
+   "section": "a1",
+   "case": "0:2048:0",
+   "scan_ms": 100,
+   "air_ms": 664.17,
+   "data_ms": 97.3,
+   "data_max_ms": 104.6,
+   "wall_ms": 81.2,
+   "cpu_ms": 66.7,
+   "copy_ms": 0.89,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.099999999999994,
+   "ack_lat_ms": 106.39999999999999,
+   "ack_lat_max_ms": 163.5,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.06078,
+   "io_late_max_ms": 0.055
+  },
+  {
+   "section": "a1",
+   "case": "0:512:0",
+   "scan_ms": 100,
+   "air_ms": 196.75,
+   "data_ms": 37.1,
+   "data_max_ms": 46.4,
+   "wall_ms": 20.6,
+   "cpu_ms": 19.5,
+   "copy_ms": 0.256,
+   "queue_max_ms": 0.0,
+   "wait_ms": 16.5,
+   "ack_lat_ms": 104.4,
+   "ack_lat_max_ms": 163.8,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.83,
+   "idle_frac": 0.08058,
+   "io_late_max_ms": 0.033
+  },
+  {
+   "section": "a1",
+   "case": "0:1:0",
+   "scan_ms": 100,
+   "air_ms": 41.24,
+   "data_ms": 111.5,
+   "data_max_ms": 169.0,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.8,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 111.5,
+   "ack_lat_ms": 112.4,
+   "ack_lat_max_ms": 168.9,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.86,
+   "idle_frac": 0.13121,
+   "io_late_max_ms": 0.035
+  },
+  {
+   "section": "a1",
+   "case": "10:max:1",
+   "scan_ms": 100,
+   "air_ms": 1008.41,
+   "data_ms": 105.2,
+   "data_max_ms": 111.19999999999999,
+   "wall_ms": 86.9,
+   "cpu_ms": 65.1,
+   "copy_ms": 1.313,
+   "queue_max_ms": 0.1,
+   "wait_ms": 18.299999999999997,
+   "ack_lat_ms": 105.1,
+   "ack_lat_max_ms": 143.6,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.84,
+   "idle_frac": 0.05829,
+   "io_late_max_ms": 0.059
+  },
+  {
+   "section": "a1",
+   "case": "10:max:2",
+   "scan_ms": 100,
+   "air_ms": 1978.94,
+   "data_ms": 138.7,
+   "data_max_ms": 144.4,
+   "wall_ms": 119.1,
+   "cpu_ms": 79.3,
+   "copy_ms": 2.611,
+   "queue_max_ms": 0.1,
+   "wait_ms": 19.599999999999994,
+   "ack_lat_ms": 98.10000000000001,
+   "ack_lat_max_ms": 142.2,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.81,
+   "idle_frac": 0.05491,
+   "io_late_max_ms": 0.06
+  },
+  {
+   "section": "a1",
+   "case": "10:7936:0r",
+   "scan_ms": 100,
+   "air_ms": 523.14,
+   "data_ms": 82.69999999999999,
+   "data_max_ms": 95.3,
+   "wall_ms": 65.8,
+   "cpu_ms": 58.9,
+   "copy_ms": 0.709,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.89999999999999,
+   "ack_lat_ms": 100.2,
+   "ack_lat_max_ms": 142.4,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.83,
+   "idle_frac": 0.06051,
+   "io_late_max_ms": 0.061
+  },
+  {
+   "section": "a1",
+   "case": "10:512:0r",
+   "scan_ms": 100,
+   "air_ms": 70.99,
+   "data_ms": 82.8,
+   "data_max_ms": 148.10000000000002,
+   "wall_ms": 8.7,
+   "cpu_ms": 8.5,
+   "copy_ms": 0.106,
+   "queue_max_ms": 0.4,
+   "wait_ms": 74.1,
+   "ack_lat_ms": 108.5,
+   "ack_lat_max_ms": 164.5,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.09878,
+   "io_late_max_ms": 0.025
+  },
+  {
+   "section": "a1",
+   "case": "6:2048:0r",
+   "scan_ms": 100,
+   "air_ms": 247.77,
+   "data_ms": 43.6,
+   "data_max_ms": 54.199999999999996,
+   "wall_ms": 27.0,
+   "cpu_ms": 25.6,
+   "copy_ms": 0.328,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.6,
+   "ack_lat_ms": 101.5,
+   "ack_lat_max_ms": 142.3,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.81,
+   "idle_frac": 0.07145,
+   "io_late_max_ms": 0.048
+  },
+  {
+   "section": "a1",
+   "case": "0:7936:0r",
+   "scan_ms": 100,
+   "air_ms": 2455.37,
+   "data_ms": 310.90000000000003,
+   "data_max_ms": 340.9,
+   "wall_ms": 290.4,
+   "cpu_ms": 261.2,
+   "copy_ms": 3.371,
+   "queue_max_ms": 0.1,
+   "wait_ms": 20.500000000000057,
+   "ack_lat_ms": 63.0,
+   "ack_lat_max_ms": 73.7,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.05343,
+   "io_late_max_ms": 0.066
+  },
+  {
+   "section": "a1",
+   "case": "10:7936:0",
+   "scan_ms": 100,
+   "air_ms": 523.14,
+   "data_ms": 94.2,
+   "data_max_ms": 94.60000000000001,
+   "wall_ms": 71.2,
+   "cpu_ms": 58.3,
+   "copy_ms": 0.698,
+   "queue_max_ms": 0.1,
+   "wait_ms": 23.0,
+   "ack_lat_ms": 111.69999999999999,
+   "ack_lat_max_ms": 163.6,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.06418,
+   "io_late_max_ms": 0.064
+  },
+  {
+   "section": "a1",
+   "case": "10:2048:0",
+   "scan_ms": 100,
+   "air_ms": 164.49,
+   "data_ms": 37.5,
+   "data_max_ms": 56.7,
+   "wall_ms": 19.2,
+   "cpu_ms": 18.2,
+   "copy_ms": 0.225,
+   "queue_max_ms": 0.1,
+   "wait_ms": 18.3,
+   "ack_lat_ms": 104.0,
+   "ack_lat_max_ms": 163.6,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.08643,
+   "io_late_max_ms": 0.029
+  },
+  {
+   "section": "a1",
+   "case": "10:512:0",
+   "scan_ms": 100,
+   "air_ms": 70.99,
+   "data_ms": 87.9,
+   "data_max_ms": 131.0,
+   "wall_ms": 8.8,
+   "cpu_ms": 8.6,
+   "copy_ms": 0.106,
+   "queue_max_ms": 0.1,
+   "wait_ms": 79.10000000000001,
+   "ack_lat_ms": 106.1,
+   "ack_lat_max_ms": 164.39999999999998,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.11397,
+   "io_late_max_ms": 0.025
+  },
+  {
+   "section": "a1",
+   "case": "10:1:0",
+   "scan_ms": 100,
+   "air_ms": 39.86,
+   "data_ms": 114.4,
+   "data_max_ms": 170.1,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.7,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 114.4,
+   "ack_lat_ms": 110.3,
+   "ack_lat_max_ms": 168.4,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 1.26,
+   "idle_frac": 0.1363,
+   "io_late_max_ms": 0.021
+  },
+  {
+   "section": "a1",
+   "case": "6:7936:0",
+   "scan_ms": 100,
+   "air_ms": 845.19,
+   "data_ms": 125.7,
+   "data_max_ms": 133.3,
+   "wall_ms": 109.4,
+   "cpu_ms": 89.9,
+   "copy_ms": 1.174,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.299999999999997,
+   "ack_lat_ms": 113.4,
+   "ack_lat_max_ms": 121.1,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.05988,
+   "io_late_max_ms": 0.054
+  },
+  {
+   "section": "a1",
+   "case": "6:2048:0",
+   "scan_ms": 100,
+   "air_ms": 247.77,
+   "data_ms": 43.8,
+   "data_max_ms": 54.199999999999996,
+   "wall_ms": 28.3,
+   "cpu_ms": 25.6,
+   "copy_ms": 0.324,
+   "queue_max_ms": 0.1,
+   "wait_ms": 15.499999999999996,
+   "ack_lat_ms": 87.9,
+   "ack_lat_max_ms": 120.89999999999999,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.07563,
+   "io_late_max_ms": 0.036
+  },
+  {
+   "section": "a1",
+   "case": "6:512:0",
+   "scan_ms": 100,
+   "air_ms": 91.94,
+   "data_ms": 70.4,
+   "data_max_ms": 111.0,
+   "wall_ms": 10.7,
+   "cpu_ms": 10.3,
+   "copy_ms": 0.133,
+   "queue_max_ms": 0.1,
+   "wait_ms": 59.7,
+   "ack_lat_ms": 100.9,
+   "ack_lat_max_ms": 163.70000000000002,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.10423,
+   "io_late_max_ms": 0.02
+  },
+  {
+   "section": "a1",
+   "case": "0:7936:0",
+   "scan_ms": 100,
+   "air_ms": 2455.37,
+   "data_ms": 339.2,
+   "data_max_ms": 345.0,
+   "wall_ms": 318.9,
+   "cpu_ms": 265.4,
+   "copy_ms": 3.305,
+   "queue_max_ms": 0.1,
+   "wait_ms": 20.30000000000001,
+   "ack_lat_ms": 73.7,
+   "ack_lat_max_ms": 95.10000000000001,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.84,
+   "idle_frac": 0.05381,
+   "io_late_max_ms": 0.062
+  },
+  {
+   "section": "a1",
+   "case": "0:2048:0",
+   "scan_ms": 100,
+   "air_ms": 664.17,
+   "data_ms": 97.69999999999999,
+   "data_max_ms": 105.30000000000001,
+   "wall_ms": 81.6,
+   "cpu_ms": 67.2,
+   "copy_ms": 0.904,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.099999999999994,
+   "ack_lat_ms": 106.39999999999999,
+   "ack_lat_max_ms": 163.6,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.83,
+   "idle_frac": 0.06105,
+   "io_late_max_ms": 0.062
+  },
+  {
+   "section": "a1",
+   "case": "0:512:0",
+   "scan_ms": 100,
+   "air_ms": 196.75,
+   "data_ms": 37.0,
+   "data_max_ms": 46.4,
+   "wall_ms": 20.5,
+   "cpu_ms": 19.5,
+   "copy_ms": 0.251,
+   "queue_max_ms": 0.0,
+   "wait_ms": 16.5,
+   "ack_lat_ms": 104.3,
+   "ack_lat_max_ms": 163.70000000000002,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.08049,
+   "io_late_max_ms": 0.019
+  },
+  {
+   "section": "a1",
+   "case": "0:1:0",
+   "scan_ms": 100,
+   "air_ms": 41.24,
+   "data_ms": 111.4,
+   "data_max_ms": 168.8,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.8,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 111.4,
+   "ack_lat_ms": 112.19999999999999,
+   "ack_lat_max_ms": 168.7,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.13005,
+   "io_late_max_ms": 0.014
+  },
+  {
+   "section": "a1",
+   "case": "10:max:1",
+   "scan_ms": 100,
+   "air_ms": 1008.41,
+   "data_ms": 104.80000000000001,
+   "data_max_ms": 110.39999999999999,
+   "wall_ms": 86.5,
+   "cpu_ms": 64.8,
+   "copy_ms": 1.3,
+   "queue_max_ms": 0.1,
+   "wait_ms": 18.30000000000001,
+   "ack_lat_ms": 105.2,
+   "ack_lat_max_ms": 143.7,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.05837,
+   "io_late_max_ms": 0.064
+  },
+  {
+   "section": "a1",
+   "case": "10:max:2",
+   "scan_ms": 100,
+   "air_ms": 1978.94,
+   "data_ms": 138.2,
+   "data_max_ms": 143.7,
+   "wall_ms": 118.5,
+   "cpu_ms": 79.2,
+   "copy_ms": 2.678,
+   "queue_max_ms": 0.1,
+   "wait_ms": 19.69999999999999,
+   "ack_lat_ms": 98.10000000000001,
+   "ack_lat_max_ms": 142.2,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.8,
+   "idle_frac": 0.05496,
+   "io_late_max_ms": 0.055
+  },
+  {
+   "section": "a1",
+   "case": "10:7936:0r",
+   "scan_ms": 100,
+   "air_ms": 523.14,
+   "data_ms": 83.0,
+   "data_max_ms": 95.10000000000001,
+   "wall_ms": 66.1,
+   "cpu_ms": 59.2,
+   "copy_ms": 0.715,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.900000000000006,
+   "ack_lat_ms": 100.1,
+   "ack_lat_max_ms": 142.2,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.83,
+   "idle_frac": 0.06047,
+   "io_late_max_ms": 0.061
+  },
+  {
+   "section": "a1",
+   "case": "10:512:0r",
+   "scan_ms": 100,
+   "air_ms": 70.99,
+   "data_ms": 82.8,
+   "data_max_ms": 148.10000000000002,
+   "wall_ms": 8.7,
+   "cpu_ms": 8.5,
+   "copy_ms": 0.107,
+   "queue_max_ms": 0.5,
+   "wait_ms": 74.1,
+   "ack_lat_ms": 108.39999999999999,
+   "ack_lat_max_ms": 164.39999999999998,
+   "ack_after_ms": 0.78,
+   "ack_after_max_ms": 0.81,
+   "idle_frac": 0.09831,
+   "io_late_max_ms": 0.024
+  },
+  {
+   "section": "a1",
+   "case": "6:2048:0r",
+   "scan_ms": 100,
+   "air_ms": 247.77,
+   "data_ms": 43.5,
+   "data_max_ms": 54.0,
+   "wall_ms": 27.0,
+   "cpu_ms": 25.5,
+   "copy_ms": 0.324,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.5,
+   "ack_lat_ms": 101.4,
+   "ack_lat_max_ms": 142.2,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.81,
+   "idle_frac": 0.07122,
+   "io_late_max_ms": 0.043
+  },
+  {
+   "section": "a1",
+   "case": "0:7936:0r",
+   "scan_ms": 100,
+   "air_ms": 2455.37,
+   "data_ms": 310.2,
+   "data_max_ms": 339.4,
+   "wall_ms": 289.7,
+   "cpu_ms": 260.7,
+   "copy_ms": 3.42,
+   "queue_max_ms": 0.1,
+   "wait_ms": 20.5,
+   "ack_lat_ms": 63.1,
+   "ack_lat_max_ms": 73.89999999999999,
+   "ack_after_ms": 0.82,
+   "ack_after_max_ms": 0.85,
+   "idle_frac": 0.05313,
+   "io_late_max_ms": 0.06
+  },
+  {
+   "section": "a1_scan20",
+   "case": "10:512:0",
+   "scan_ms": 20,
+   "air_ms": 70.99,
+   "data_ms": 43.5,
+   "data_max_ms": 63.0,
+   "wall_ms": 9.1,
+   "cpu_ms": 8.5,
+   "copy_ms": 0.111,
+   "queue_max_ms": 1.1,
+   "wait_ms": 34.4,
+   "ack_lat_ms": 61.3,
+   "ack_lat_max_ms": 78.3,
+   "ack_after_ms": 0.77,
+   "ack_after_max_ms": 0.8,
+   "idle_frac": 0.11569,
+   "io_late_max_ms": 0.015
+  },
+  {
+   "section": "a1_scan20",
+   "case": "6:512:0",
+   "scan_ms": 20,
+   "air_ms": 91.94,
+   "data_ms": 30.3,
+   "data_max_ms": 44.3,
+   "wall_ms": 10.5,
+   "cpu_ms": 10.3,
+   "copy_ms": 0.131,
+   "queue_max_ms": 0.0,
+   "wait_ms": 19.8,
+   "ack_lat_ms": 61.199999999999996,
+   "ack_lat_max_ms": 78.10000000000001,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.81,
+   "idle_frac": 0.10509,
+   "io_late_max_ms": 0.021
+  },
+  {
+   "section": "a1_scan20",
+   "case": "0:512:0",
+   "scan_ms": 20,
+   "air_ms": 196.75,
+   "data_ms": 37.0,
+   "data_max_ms": 46.4,
+   "wall_ms": 20.4,
+   "cpu_ms": 19.4,
+   "copy_ms": 0.248,
+   "queue_max_ms": 0.0,
+   "wait_ms": 16.6,
+   "ack_lat_ms": 61.199999999999996,
+   "ack_lat_max_ms": 73.3,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.84,
+   "idle_frac": 0.08217,
+   "io_late_max_ms": 0.023
+  },
+  {
+   "section": "a1_scan20",
+   "case": "10:1:0",
+   "scan_ms": 20,
+   "air_ms": 39.86,
+   "data_ms": 65.3,
+   "data_max_ms": 79.69999999999999,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.7,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 65.3,
+   "ack_lat_ms": 62.6,
+   "ack_lat_max_ms": 78.3,
+   "ack_after_ms": 0.78,
+   "ack_after_max_ms": 0.79,
+   "idle_frac": 0.1416,
+   "io_late_max_ms": 0.017
+  },
+  {
+   "section": "a1_scan20",
+   "case": "0:1:0",
+   "scan_ms": 20,
+   "air_ms": 41.24,
+   "data_ms": 65.3,
+   "data_max_ms": 79.60000000000001,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.8,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 65.3,
+   "ack_lat_ms": 61.9,
+   "ack_lat_max_ms": 78.10000000000001,
+   "ack_after_ms": 0.78,
+   "ack_after_max_ms": 0.8,
+   "idle_frac": 0.13464,
+   "io_late_max_ms": 0.014
+  },
+  {
+   "section": "a1_scan20",
+   "case": "10:2048:0",
+   "scan_ms": 20,
+   "air_ms": 164.49,
+   "data_ms": 35.0,
+   "data_max_ms": 44.8,
+   "wall_ms": 18.9,
+   "cpu_ms": 18.2,
+   "copy_ms": 0.208,
+   "queue_max_ms": 0.0,
+   "wait_ms": 16.1,
+   "ack_lat_ms": 61.1,
+   "ack_lat_max_ms": 73.3,
+   "ack_after_ms": 0.78,
+   "ack_after_max_ms": 0.8,
+   "idle_frac": 0.0868,
+   "io_late_max_ms": 0.017
+  },
+  {
+   "section": "a1_scan20",
+   "case": "0:2048:0",
+   "scan_ms": 20,
+   "air_ms": 664.17,
+   "data_ms": 96.19999999999999,
+   "data_max_ms": 103.4,
+   "wall_ms": 80.1,
+   "cpu_ms": 65.8,
+   "copy_ms": 0.881,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.099999999999994,
+   "ack_lat_ms": 62.6,
+   "ack_lat_max_ms": 73.3,
+   "ack_after_ms": 0.81,
+   "ack_after_max_ms": 0.83,
+   "idle_frac": 0.06182,
+   "io_late_max_ms": 0.055
+  },
+  {
+   "section": "a1_scan20",
+   "case": "10:512:0",
+   "scan_ms": 20,
+   "air_ms": 70.99,
+   "data_ms": 43.4,
+   "data_max_ms": 63.1,
+   "wall_ms": 9.1,
+   "cpu_ms": 8.5,
+   "copy_ms": 0.113,
+   "queue_max_ms": 1.3,
+   "wait_ms": 34.3,
+   "ack_lat_ms": 61.199999999999996,
+   "ack_lat_max_ms": 78.10000000000001,
+   "ack_after_ms": 0.78,
+   "ack_after_max_ms": 0.8,
+   "idle_frac": 0.114,
+   "io_late_max_ms": 0.018
+  },
+  {
+   "section": "a1_scan20",
+   "case": "6:512:0",
+   "scan_ms": 20,
+   "air_ms": 91.94,
+   "data_ms": 30.3,
+   "data_max_ms": 44.3,
+   "wall_ms": 10.5,
+   "cpu_ms": 10.3,
+   "copy_ms": 0.134,
+   "queue_max_ms": 0.0,
+   "wait_ms": 19.8,
+   "ack_lat_ms": 61.3,
+   "ack_lat_max_ms": 78.2,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.10573,
+   "io_late_max_ms": 0.013
+  },
+  {
+   "section": "a1_scan20",
+   "case": "0:512:0",
+   "scan_ms": 20,
+   "air_ms": 196.75,
+   "data_ms": 37.1,
+   "data_max_ms": 46.5,
+   "wall_ms": 20.5,
+   "cpu_ms": 19.5,
+   "copy_ms": 0.251,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.6,
+   "ack_lat_ms": 61.199999999999996,
+   "ack_lat_max_ms": 73.3,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.83,
+   "idle_frac": 0.08123,
+   "io_late_max_ms": 0.024
+  },
+  {
+   "section": "a1_scan20",
+   "case": "10:1:0",
+   "scan_ms": 20,
+   "air_ms": 39.86,
+   "data_ms": 65.19999999999999,
+   "data_max_ms": 79.5,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.7,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 65.19999999999999,
+   "ack_lat_ms": 62.5,
+   "ack_lat_max_ms": 78.10000000000001,
+   "ack_after_ms": 0.79,
+   "ack_after_max_ms": 0.84,
+   "idle_frac": 0.13942,
+   "io_late_max_ms": 0.014
+  },
+  {
+   "section": "a1_scan20",
+   "case": "0:1:0",
+   "scan_ms": 20,
+   "air_ms": 41.24,
+   "data_ms": 65.3,
+   "data_max_ms": 79.60000000000001,
+   "wall_ms": 0.0,
+   "cpu_ms": 4.8,
+   "copy_ms": 0.0,
+   "queue_max_ms": 0.0,
+   "wait_ms": 65.3,
+   "ack_lat_ms": 61.9,
+   "ack_lat_max_ms": 78.10000000000001,
+   "ack_after_ms": 0.78,
+   "ack_after_max_ms": 0.8,
+   "idle_frac": 0.13409,
+   "io_late_max_ms": 0.014
+  },
+  {
+   "section": "a1_scan20",
+   "case": "10:2048:0",
+   "scan_ms": 20,
+   "air_ms": 164.49,
+   "data_ms": 35.2,
+   "data_max_ms": 45.0,
+   "wall_ms": 19.0,
+   "cpu_ms": 18.3,
+   "copy_ms": 0.208,
+   "queue_max_ms": 0.0,
+   "wait_ms": 16.200000000000003,
+   "ack_lat_ms": 61.199999999999996,
+   "ack_lat_max_ms": 73.3,
+   "ack_after_ms": 0.8,
+   "ack_after_max_ms": 0.82,
+   "idle_frac": 0.08713,
+   "io_late_max_ms": 0.017
+  },
+  {
+   "section": "a1_scan20",
+   "case": "0:2048:0",
+   "scan_ms": 20,
+   "air_ms": 664.17,
+   "data_ms": 95.9,
+   "data_max_ms": 103.5,
+   "wall_ms": 79.7,
+   "cpu_ms": 65.4,
+   "copy_ms": 0.916,
+   "queue_max_ms": 0.1,
+   "wait_ms": 16.200000000000003,
+   "ack_lat_ms": 62.7,
+   "ack_lat_max_ms": 73.4,
+   "ack_after_ms": 0.82,
+   "ack_after_max_ms": 0.84,
+   "idle_frac": 0.06189,
+   "io_late_max_ms": 0.057
+  }
+ ],
+ "chain": {
+  "total_s": 0.021109786764705887,
+  "parts": [
+   {
+    "term": "I2S RX period (128 frames at 192 kS/s)",
+    "s": 0.0006666666666666666,
+    "source": "arithmetic"
+   },
+   {
+    "term": "I/O wake-up lateness, p99.99",
+    "s": 0.000311,
+    "source": "task 0079 loopback, 1 h, product loads"
+   },
+   {
+    "term": "I2S FIFO / DMA round trip",
+    "s": 0.0002760416666666667,
+    "source": "task 0079 loopback, largest of 2000 starts"
+   },
+   {
+    "term": "hand-over to the decode worker (burst end + RX_PAD + 2048 samples in the stream, block granularity, copy, queue)",
+    "s": 0.018310000000000003,
+    "source": "a1_bench, mean of (latency - worker wall) over the 20 cases found while on air"
+   },
+   {
+    "term": "ACK build + TX adapter proxy after the decode",
+    "s": 0.0007994117647058825,
+    "source": "a1_bench ack_after_decode, mean over all cases (the TX adapter is a proxy: not ported)"
+   },
+   {
+    "term": "adapter group delays RX + TX",
+    "s": 8e-05,
+    "source": "design value, board-spike addendum 4 S4"
+   },
+   {
+    "term": "I2S TX period",
+    "s": 0.0006666666666666666,
+    "source": "arithmetic"
+   }
+  ],
+  "on_air_cases": [
+   "10:7936:0",
+   "6:7936:0",
+   "6:2048:0",
+   "0:7936:0",
+   "0:2048:0",
+   "10:max:1",
+   "10:max:2",
+   "10:7936:0r",
+   "6:2048:0r",
+   "0:7936:0r",
+   "10:7936:0",
+   "6:7936:0",
+   "6:2048:0",
+   "0:7936:0",
+   "0:2048:0",
+   "10:max:1",
+   "10:max:2",
+   "10:7936:0r",
+   "6:2048:0r",
+   "0:7936:0r"
+  ],
+  "hand_over_range_ms": [
+   15.499999999999996,
+   23.0
+  ],
+  "ack_after_max_ms": 1.26
+ },
+ "h3_chain_s": 0.00404,
+ "presets": {
+  "pi4_batch_neon": {
+   "name": "pi4_batch_neon",
+   "exchange_overhead_s": 0.09,
+   "ta_s": 0.014201766784452292,
+   "ack_s": 0.039049116607773854,
+   "ack_margin_s": 0.005,
+   "min_ack_delay_s": 0.0,
+   "tx_latency_s": 0.0,
+   "rx_latency_s": 0.05,
+   "blind_s": 0.0,
+   "prep_s": 0.01,
+   "probe_slack_s": 0.0,
+   "measured": [],
+   "decode_c0_s": 0.025718,
+   "decode_c1_s_per_bit": 1.395e-07,
+   "decode_c2_s_per_symbol": [
+    3.1902e-06,
+    3.6916e-06,
+    4.7319e-06
+   ],
+   "decode_streaming": false,
+   "ack_ready_k": 1.0,
+   "ack_ready_margin_s": 0.01,
+   "build_t0_s": 0.00033351,
+   "build_t1_s_per_bit": 3.2498e-08,
+   "build_t2_s_per_symbol": [
+    3.8685e-07,
+    7.3644e-07,
+    1.439e-06
+   ]
+  },
+  "pi4_batch_scalar": {
+   "name": "pi4_batch_scalar",
+   "exchange_overhead_s": 0.09,
+   "ta_s": 0.014201766784452292,
+   "ack_s": 0.039049116607773854,
+   "ack_margin_s": 0.005,
+   "min_ack_delay_s": 0.0,
+   "tx_latency_s": 0.0,
+   "rx_latency_s": 0.05,
+   "blind_s": 0.0,
+   "prep_s": 0.01,
+   "probe_slack_s": 0.0,
+   "measured": [],
+   "decode_c0_s": 0.025906,
+   "decode_c1_s_per_bit": 7.7408e-07,
+   "decode_c2_s_per_symbol": [
+    3.5425e-06,
+    4.116e-06,
+    5.3515e-06
+   ],
+   "decode_streaming": false,
+   "ack_ready_k": 1.0,
+   "ack_ready_margin_s": 0.01,
+   "build_t0_s": 0.00033351,
+   "build_t1_s_per_bit": 3.2498e-08,
+   "build_t2_s_per_symbol": [
+    3.8685e-07,
+    7.3644e-07,
+    1.439e-06
+   ]
+  },
+  "pi4_unknown_peer": {
+   "name": "pi4_unknown_peer",
+   "exchange_overhead_s": 0.09,
+   "ta_s": 0.014201766784452292,
+   "ack_s": 0.039049116607773854,
+   "ack_margin_s": 0.005,
+   "min_ack_delay_s": 0.0,
+   "tx_latency_s": 0.0,
+   "rx_latency_s": 0.05,
+   "blind_s": 0.0,
+   "prep_s": 0.01,
+   "probe_slack_s": 0.0,
+   "measured": [],
+   "decode_c0_s": 0.025718,
+   "decode_c1_s_per_bit": 1.395e-07,
+   "decode_c2_s_per_symbol": [
+    3.1902e-06,
+    3.6916e-06,
+    4.7319e-06
+   ],
+   "decode_streaming": false,
+   "ack_ready_k": 1.5,
+   "ack_ready_margin_s": 0.01,
+   "build_t0_s": 0.00033351,
+   "build_t1_s_per_bit": 3.2498e-08,
+   "build_t2_s_per_symbol": [
+    3.8685e-07,
+    7.3644e-07,
+    1.439e-06
+   ]
+  }
+ },
+ "fits": {
+  "neon": {
+   "c0": 0.004608068063986993,
+   "c1": 1.3949708166362302e-07,
+   "c2": [
+    3.19016973681839e-06,
+    3.6915535367782157e-06,
+    4.73194213730671e-06
+   ],
+   "rms": 0.022126915177902377,
+   "worst": {
+    "rel": -0.09313335575272433,
+    "mode": 0,
+    "bytes": 7936,
+    "rate": 0,
+    "pass_": 1,
+    "board_ms": 255.5677,
+    "model_ms": 231.7658224769945
+   }
+  },
+  "scalar": {
+   "c0": 0.004795953600172099,
+   "c1": 7.740765216159807e-07,
+   "c2": [
+    3.542498484805025e-06,
+    4.116030601811453e-06,
+    5.351535255282676e-06
+   ],
+   "rms": 0.021133944656313446,
+   "worst": {
+    "rel": -0.06535931282647188,
+    "mode": 4,
+    "bytes": 7936,
+    "rate": 0,
+    "pass_": 1,
+    "board_ms": 187.8457,
+    "model_ms": 175.56823413059243
+   }
+  }
+ },
+ "rule_a": {
+  "pi4_batch_neon": {
+   "rows": 198,
+   "too_short": 0,
+   "min_margin_ms": 46.217328227520255,
+   "worst": {
+    "mode": 10,
+    "bytes": 512,
+    "rate": 0,
+    "pass_": 1,
+    "measured_ms": 29.40758676470589,
+    "f_ms": 29.2620158,
+    "timeout_ms": 114.6740316,
+    "margin_ms": 46.217328227520255
+   }
+  },
+  "pi4_batch_scalar": {
+   "rows": 198,
+   "too_short": 0,
+   "min_margin_ms": 49.509407227520256,
+   "worst": {
+    "mode": 10,
+    "bytes": 512,
+    "rate": 0,
+    "pass_": 2,
+    "measured_ms": 32.42578676470589,
+    "f_ms": 32.4171553,
+    "timeout_ms": 120.9843106,
+    "margin_ms": 49.509407227520256
+   }
+  },
+  "pi4_unknown_peer": {
+   "rows": 198,
+   "too_short": 0,
+   "min_margin_ms": 60.84833612752025,
+   "worst": {
+    "mode": 10,
+    "bytes": 512,
+    "rate": 0,
+    "pass_": 1,
+    "measured_ms": 29.40758676470589,
+    "f_ms": 29.2620158,
+    "timeout_ms": 129.3050395,
+    "margin_ms": 60.84833612752025
+   }
+  },
+  "h3_batch_neon on Pi times": {
+   "rows": 198,
+   "too_short": 0,
+   "min_margin_ms": 67.89163862752027,
+   "worst": {
+    "mode": 10,
+    "bytes": 512,
+    "rate": 0,
+    "pass_": 1,
+    "measured_ms": 29.40758676470589,
+    "f_ms": 40.099171000000005,
+    "timeout_ms": 136.348342,
+    "margin_ms": 67.89163862752027
+   }
+  },
+  "h3_unknown_peer on Pi times": {
+   "rows": 198,
+   "too_short": 0,
+   "min_margin_ms": 87.94122412752026,
+   "worst": {
+    "mode": 10,
+    "bytes": 512,
+    "rate": 0,
+    "pass_": 1,
+    "measured_ms": 29.40758676470589,
+    "f_ms": 40.099171000000005,
+    "timeout_ms": 156.3979275,
+    "margin_ms": 87.94122412752026
+   }
+  },
+  "h3_batch_scalar on Pi times": {
+   "rows": 198,
+   "too_short": 0,
+   "min_margin_ms": 73.06398262752026,
+   "worst": {
+    "mode": 10,
+    "bytes": 512,
+    "rate": 0,
+    "pass_": 2,
+    "measured_ms": 32.42578676470589,
+    "f_ms": 44.194443,
+    "timeout_ms": 144.53888600000002,
+    "margin_ms": 73.06398262752026
+   }
+  }
+ },
+ "goodput": {
+  "0:512:0": {
+   "pi": {
+    "kbps_prot": 13.492065164538658,
+    "kbps_cons": 12.035201978704743,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 13.492065164538658,
+    "kbps_cons": 12.035201978704743,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:512:1": {
+   "pi": {
+    "kbps_prot": 8.789880861032115,
+    "kbps_cons": 8.147360523458936,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 8.789880861032115,
+    "kbps_cons": 8.147360523458936,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:512:2": {
+   "pi": {
+    "kbps_prot": 5.1783676386066855,
+    "kbps_cons": 4.948461771053803,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 5.1783676386066855,
+    "kbps_cons": 4.948461771053803,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:2048:0": {
+   "pi": {
+    "kbps_prot": 19.97004591126075,
+    "kbps_cons": 19.113885753539062,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 19.97004591126075,
+    "kbps_cons": 19.113885753539062,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:2048:1": {
+   "pi": {
+    "kbps_prot": 11.21034698910448,
+    "kbps_cons": 10.935380407094259,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 11.21034698910448,
+    "kbps_cons": 10.935380407094259,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:2048:2": {
+   "pi": {
+    "kbps_prot": 5.97000312024053,
+    "kbps_cons": 5.891117255693461,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 5.97000312024053,
+    "kbps_cons": 5.891117255693461,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:7936:0": {
+   "pi": {
+    "kbps_prot": 22.666015547073137,
+    "kbps_cons": 22.372490762891484,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 22.666015547073137,
+    "kbps_cons": 22.372490762891484,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:7936:1": {
+   "pi": {
+    "kbps_prot": 12.032390696079311,
+    "kbps_cons": 11.949167415980567,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 12.032390696079311,
+    "kbps_cons": 11.949167415980567,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:7936:2": {
+   "pi": {
+    "kbps_prot": 6.20604544743763,
+    "kbps_cons": 6.18383139212568,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 6.20604544743763,
+    "kbps_cons": 6.18383139212568,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:512:0": {
+   "pi": {
+    "kbps_prot": 15.734669021419988,
+    "kbps_cons": 13.788181753406137,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 15.734669021419988,
+    "kbps_cons": 13.788181753406137,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:512:1": {
+   "pi": {
+    "kbps_prot": 10.708996335132273,
+    "kbps_cons": 9.770263512971592,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 10.708996335132273,
+    "kbps_cons": 9.770263512971592,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:512:2": {
+   "pi": {
+    "kbps_prot": 6.533209708748616,
+    "kbps_cons": 6.171465285203178,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 6.533209708748616,
+    "kbps_cons": 6.171465285203178,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:2048:0": {
+   "pi": {
+    "kbps_prot": 25.26215213650959,
+    "kbps_cons": 23.90748911053574,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 25.26215213650959,
+    "kbps_cons": 23.90748911053574,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:2048:1": {
+   "pi": {
+    "kbps_prot": 14.501655654046957,
+    "kbps_cons": 14.044819246942495,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 14.501655654046957,
+    "kbps_cons": 14.044819246942495,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:2048:2": {
+   "pi": {
+    "kbps_prot": 7.828629595153699,
+    "kbps_cons": 7.693534795353639,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 7.828629595153699,
+    "kbps_cons": 7.693534795353639,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:7936:0": {
+   "pi": {
+    "kbps_prot": 29.719128780032396,
+    "kbps_cons": 29.216531666011246,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 29.719128780032396,
+    "kbps_cons": 29.216531666011246,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:7936:1": {
+   "pi": {
+    "kbps_prot": 15.897986897978686,
+    "kbps_cons": 15.753022523359842,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 15.897986897978686,
+    "kbps_cons": 15.753022523359842,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:7936:2": {
+   "pi": {
+    "kbps_prot": 8.234556867988182,
+    "kbps_cons": 8.195493417987525,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 8.234556867988182,
+    "kbps_cons": 8.195493417987525,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:512:0": {
+   "pi": {
+    "kbps_prot": 16.65846988761123,
+    "kbps_cons": 14.492443774532015,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 16.65846988761123,
+    "kbps_cons": 14.492443774532015,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:512:1": {
+   "pi": {
+    "kbps_prot": 11.55035792883527,
+    "kbps_cons": 10.465795302659718,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 11.55035792883527,
+    "kbps_cons": 10.465795302659718,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:512:2": {
+   "pi": {
+    "kbps_prot": 7.158035210368886,
+    "kbps_cons": 6.72607617029223,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 7.158035210368886,
+    "kbps_cons": 6.72607617029223,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:2048:0": {
+   "pi": {
+    "kbps_prot": 27.714742134556413,
+    "kbps_cons": 26.092718649360922,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 27.714742134556413,
+    "kbps_cons": 26.092718649360922,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:2048:1": {
+   "pi": {
+    "kbps_prot": 16.077980320985212,
+    "kbps_cons": 15.518346563229345,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 16.077980320985212,
+    "kbps_cons": 15.518346563229345,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:2048:2": {
+   "pi": {
+    "kbps_prot": 8.736956913591051,
+    "kbps_cons": 8.569030562855657,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 8.736956913591051,
+    "kbps_cons": 8.569030562855657,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:7936:0": {
+   "pi": {
+    "kbps_prot": 33.16209645229241,
+    "kbps_cons": 32.53752553506656,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 33.16209645229241,
+    "kbps_cons": 32.53752553506656,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:7936:1": {
+   "pi": {
+    "kbps_prot": 17.806663774363404,
+    "kbps_cons": 17.62500057608037,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 17.806663774363404,
+    "kbps_cons": 17.62500057608037,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:7936:2": {
+   "pi": {
+    "kbps_prot": 9.242503198062982,
+    "kbps_cons": 9.19331994595882,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 9.242503198062982,
+    "kbps_cons": 9.19331994595882,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:512:0": {
+   "pi": {
+    "kbps_prot": 17.480042150060115,
+    "kbps_cons": 15.11029327887728,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 17.480042150060115,
+    "kbps_cons": 15.11029327887728,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:512:1": {
+   "pi": {
+    "kbps_prot": 12.325575598457423,
+    "kbps_cons": 11.098278304338256,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 12.325575598457423,
+    "kbps_cons": 11.098278304338256,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:512:2": {
+   "pi": {
+    "kbps_prot": 7.7515081116070546,
+    "kbps_cons": 7.247474110250557,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 7.7515081116070546,
+    "kbps_cons": 7.247474110250557,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:2048:0": {
+   "pi": {
+    "kbps_prot": 30.04642334708048,
+    "kbps_cons": 28.14933365076087,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 30.04642334708048,
+    "kbps_cons": 28.14933365076087,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:2048:1": {
+   "pi": {
+    "kbps_prot": 17.607856791666627,
+    "kbps_cons": 16.938869476055295,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 17.607856791666627,
+    "kbps_cons": 16.938869476055295,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:2048:2": {
+   "pi": {
+    "kbps_prot": 9.630073188230076,
+    "kbps_cons": 9.426460331816264,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 9.630073188230076,
+    "kbps_cons": 9.426460331816264,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:7936:0": {
+   "pi": {
+    "kbps_prot": 36.54705565346727,
+    "kbps_cons": 35.78992907866333,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 36.54705565346727,
+    "kbps_cons": 35.78992907866333,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:7936:1": {
+   "pi": {
+    "kbps_prot": 19.69726713291269,
+    "kbps_cons": 19.475220791191564,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 19.69726713291269,
+    "kbps_cons": 19.475220791191564,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:7936:2": {
+   "pi": {
+    "kbps_prot": 10.2450775695215,
+    "kbps_cons": 10.184680216452351,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 10.2450775695215,
+    "kbps_cons": 10.184680216452351,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:512:0": {
+   "pi": {
+    "kbps_prot": 18.874792253060356,
+    "kbps_cons": 16.141354912763106,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 18.874792253060356,
+    "kbps_cons": 16.141354912763106,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:512:1": {
+   "pi": {
+    "kbps_prot": 13.703633681916704,
+    "kbps_cons": 12.203262696935065,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 13.703633681916704,
+    "kbps_cons": 12.203262696935065,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:512:2": {
+   "pi": {
+    "kbps_prot": 8.851031613066837,
+    "kbps_cons": 8.199871354941255,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 8.851031613066837,
+    "kbps_cons": 8.199871354941255,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:2048:0": {
+   "pi": {
+    "kbps_prot": 34.38441173850325,
+    "kbps_cons": 31.92243168844866,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 34.38441173850325,
+    "kbps_cons": 31.92243168844866,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:2048:1": {
+   "pi": {
+    "kbps_prot": 20.538492932039556,
+    "kbps_cons": 19.634001699248554,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 20.538492932039556,
+    "kbps_cons": 19.634001699248554,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:2048:2": {
+   "pi": {
+    "kbps_prot": 11.373531653271266,
+    "kbps_cons": 11.090602661861794,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 11.373531653271266,
+    "kbps_cons": 11.090602661861794,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:7936:0": {
+   "pi": {
+    "kbps_prot": 43.16411938885901,
+    "kbps_cons": 42.11195512408868,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 43.16411938885901,
+    "kbps_cons": 42.11195512408868,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:7936:1": {
+   "pi": {
+    "kbps_prot": 23.43403288516989,
+    "kbps_cons": 23.120417069025464,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 23.43403288516989,
+    "kbps_cons": 23.120417069025464,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:7936:2": {
+   "pi": {
+    "kbps_prot": 12.238976071763332,
+    "kbps_cons": 12.152880744823383,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 12.238976071763332,
+    "kbps_cons": 12.152880744823383,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:512:0": {
+   "pi": {
+    "kbps_prot": 20.960687113107696,
+    "kbps_cons": 17.642810440983393,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 20.960687113107696,
+    "kbps_cons": 17.642810440983393,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:512:1": {
+   "pi": {
+    "kbps_prot": 15.924123715891426,
+    "kbps_cons": 13.933445668239345,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 15.924123715891426,
+    "kbps_cons": 13.933445668239345,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:512:2": {
+   "pi": {
+    "kbps_prot": 10.753413109106207,
+    "kbps_cons": 9.80722114675751,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 10.753413109106207,
+    "kbps_cons": 9.80722114675751,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:2048:0": {
+   "pi": {
+    "kbps_prot": 41.93955425810834,
+    "kbps_cons": 38.33352283063956,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 41.93955425810834,
+    "kbps_cons": 38.33352283063956,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:2048:1": {
+   "pi": {
+    "kbps_prot": 25.92171635819735,
+    "kbps_cons": 24.497386827503867,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 25.92171635819735,
+    "kbps_cons": 24.497386827503867,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:2048:2": {
+   "pi": {
+    "kbps_prot": 14.692478814363216,
+    "kbps_cons": 14.22373485336293,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 14.692478814363216,
+    "kbps_cons": 14.22373485336293,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:7936:0": {
+   "pi": {
+    "kbps_prot": 55.748724907988574,
+    "kbps_cons": 54.00598690003923,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 55.748724907988574,
+    "kbps_cons": 54.00598690003923,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:7936:1": {
+   "pi": {
+    "kbps_prot": 30.694010491982368,
+    "kbps_cons": 30.15819624411383,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 30.694010491982368,
+    "kbps_cons": 30.15819624411383,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:7936:2": {
+   "pi": {
+    "kbps_prot": 16.16025517576556,
+    "kbps_cons": 16.010490937852328,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 16.16025517576556,
+    "kbps_cons": 16.010490937852328,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:512:0": {
+   "pi": {
+    "kbps_prot": 21.766855741504802,
+    "kbps_cons": 18.210504602360466,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 21.766855741504802,
+    "kbps_cons": 18.210504602360466,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:512:1": {
+   "pi": {
+    "kbps_prot": 16.838525595309125,
+    "kbps_cons": 14.628528692355768,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 16.838525595309125,
+    "kbps_cons": 14.628528692355768,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:512:2": {
+   "pi": {
+    "kbps_prot": 11.588125524362892,
+    "kbps_cons": 10.496793725782997,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 11.588125524362892,
+    "kbps_cons": 10.496793725782997,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:2048:0": {
+   "pi": {
+    "kbps_prot": 45.271888900706784,
+    "kbps_cons": 41.0985637319216,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 45.271888900706784,
+    "kbps_cons": 41.0985637319216,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:2048:1": {
+   "pi": {
+    "kbps_prot": 28.416817788544297,
+    "kbps_cons": 26.714098963620405,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 28.416817788544297,
+    "kbps_cons": 26.714098963620405,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:2048:2": {
+   "pi": {
+    "kbps_prot": 16.28437614046644,
+    "kbps_cons": 15.710538335569677,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 16.28437614046644,
+    "kbps_cons": 15.710538335569677,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:7936:0": {
+   "pi": {
+    "kbps_prot": 61.76307563527766,
+    "kbps_cons": 59.63121964430626,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 61.76307563527766,
+    "kbps_cons": 59.63121964430626,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:7936:1": {
+   "pi": {
+    "kbps_prot": 34.236610529277385,
+    "kbps_cons": 33.571315348439335,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 34.236610529277385,
+    "kbps_cons": 33.571315348439335,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:7936:2": {
+   "pi": {
+    "kbps_prot": 18.096800083163487,
+    "kbps_cons": 17.909199911832637,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 18.096800083163487,
+    "kbps_cons": 17.909199911832637,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:512:0": {
+   "pi": {
+    "kbps_prot": 22.458815026258062,
+    "kbps_cons": 18.69232286540597,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 22.458815026258062,
+    "kbps_cons": 18.69232286540597,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:512:1": {
+   "pi": {
+    "kbps_prot": 17.65044035437958,
+    "kbps_cons": 15.237453797015105,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 17.65044035437958,
+    "kbps_cons": 15.237453797015105,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:512:2": {
+   "pi": {
+    "kbps_prot": 12.35647436367132,
+    "kbps_cons": 11.123323794334917,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 12.35647436367132,
+    "kbps_cons": 11.123323794334917,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:2048:0": {
+   "pi": {
+    "kbps_prot": 48.332701378450864,
+    "kbps_cons": 43.60544892843389,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 48.332701378450864,
+    "kbps_cons": 43.60544892843389,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:2048:1": {
+   "pi": {
+    "kbps_prot": 30.77803650961036,
+    "kbps_cons": 28.790491578726183,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 30.77803650961036,
+    "kbps_cons": 28.790491578726183,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:2048:2": {
+   "pi": {
+    "kbps_prot": 17.823539783886385,
+    "kbps_cons": 17.138381776998834,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 17.823539783886385,
+    "kbps_cons": 17.138381776998834,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:7936:0": {
+   "pi": {
+    "kbps_prot": 67.61676253777998,
+    "kbps_cons": 65.069988800455,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 67.61676253777998,
+    "kbps_cons": 65.069988800455,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:7936:1": {
+   "pi": {
+    "kbps_prot": 37.73114895559367,
+    "kbps_cons": 36.92470839647224,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 37.73114895559367,
+    "kbps_cons": 36.92470839647224,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:7936:2": {
+   "pi": {
+    "kbps_prot": 20.022158353403906,
+    "kbps_cons": 19.79276928804581,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 20.022158353403906,
+    "kbps_cons": 19.79276928804581,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:512:0": {
+   "pi": {
+    "kbps_prot": 23.575450845199164,
+    "kbps_cons": 19.45943381848924,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 23.575450845199164,
+    "kbps_cons": 19.45943381848924,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:512:1": {
+   "pi": {
+    "kbps_prot": 19.016615249818862,
+    "kbps_cons": 16.244962115278383,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 19.016615249818862,
+    "kbps_cons": 16.244962115278383,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:512:2": {
+   "pi": {
+    "kbps_prot": 13.710978738492196,
+    "kbps_cons": 12.209087082258602,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 13.710978738492196,
+    "kbps_cons": 12.209087082258602,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:2048:0": {
+   "pi": {
+    "kbps_prot": 53.784092771295605,
+    "kbps_cons": 47.99421132417495,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 53.784092771295605,
+    "kbps_cons": 47.99421132417495,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:2048:1": {
+   "pi": {
+    "kbps_prot": 35.1575375450385,
+    "kbps_cons": 32.58773590592101,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 35.1575375450385,
+    "kbps_cons": 32.58773590592101,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:2048:2": {
+   "pi": {
+    "kbps_prot": 20.766010498179998,
+    "kbps_cons": 19.84181991847294,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 20.766010498179998,
+    "kbps_cons": 19.84181991847294,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:7936:0": {
+   "pi": {
+    "kbps_prot": 78.7597683554042,
+    "kbps_cons": 75.32574591556703,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 78.7597683554042,
+    "kbps_cons": 75.32574591556703,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:7936:1": {
+   "pi": {
+    "kbps_prot": 44.51364534928234,
+    "kbps_cons": 43.39551291648575,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 44.51364534928234,
+    "kbps_cons": 43.39551291648575,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:7936:2": {
+   "pi": {
+    "kbps_prot": 23.80248593997313,
+    "kbps_cons": 23.478998705725015,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 23.80248593997313,
+    "kbps_cons": 23.478998705725015,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:512:0": {
+   "pi": {
+    "kbps_prot": 24.248869150236356,
+    "kbps_cons": 19.91595911449091,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 24.248869150236356,
+    "kbps_cons": 19.91595911449091,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:512:1": {
+   "pi": {
+    "kbps_prot": 19.875918953296253,
+    "kbps_cons": 16.867931610158806,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 19.875918953296253,
+    "kbps_cons": 16.867931610158806,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:512:2": {
+   "pi": {
+    "kbps_prot": 14.605237434251904,
+    "kbps_cons": 12.91313286926494,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 14.605237434251904,
+    "kbps_cons": 12.91313286926494,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:2048:0": {
+   "pi": {
+    "kbps_prot": 57.38299718315912,
+    "kbps_cons": 50.8394793949097,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 57.38299718315912,
+    "kbps_cons": 50.8394793949097,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:2048:1": {
+   "pi": {
+    "kbps_prot": 38.17833416231615,
+    "kbps_cons": 35.166870280441586,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 38.17833416231615,
+    "kbps_cons": 35.166870280441586,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:2048:2": {
+   "pi": {
+    "kbps_prot": 22.864999558671187,
+    "kbps_cons": 21.74955366073374,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 22.864999558671187,
+    "kbps_cons": 21.74955366073374,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:7936:0": {
+   "pi": {
+    "kbps_prot": 86.68492831012196,
+    "kbps_cons": 82.54321319613881,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 86.68492831012196,
+    "kbps_cons": 82.54321319613881,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:7936:1": {
+   "pi": {
+    "kbps_prot": 49.44452254870339,
+    "kbps_cons": 48.068781922651716,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 49.44452254870339,
+    "kbps_cons": 48.068781922651716,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:7936:2": {
+   "pi": {
+    "kbps_prot": 26.587393361834593,
+    "kbps_cons": 26.184422157829186,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 26.587393361834593,
+    "kbps_cons": 26.184422157829186,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:512:0": {
+   "pi": {
+    "kbps_prot": 24.808932796864532,
+    "kbps_cons": 20.292201927227726,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 24.808932796864532,
+    "kbps_cons": 20.292201927227726,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:512:1": {
+   "pi": {
+    "kbps_prot": 20.61202171233552,
+    "kbps_cons": 17.395137601576238,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 20.61202171233552,
+    "kbps_cons": 17.395137601576238,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:512:2": {
+   "pi": {
+    "kbps_prot": 15.39900194735255,
+    "kbps_cons": 13.52974447949307,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 15.39900194735255,
+    "kbps_cons": 13.52974447949307,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:2048:0": {
+   "pi": {
+    "kbps_prot": 60.63898774312424,
+    "kbps_cons": 53.37880202651206,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 60.63898774312424,
+    "kbps_cons": 53.37880202651206,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:2048:1": {
+   "pi": {
+    "kbps_prot": 41.00556009033631,
+    "kbps_cons": 37.55173951468883,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 41.00556009033631,
+    "kbps_cons": 37.55173951468883,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:2048:2": {
+   "pi": {
+    "kbps_prot": 24.88326963483603,
+    "kbps_cons": 23.56787852847584,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 24.88326963483603,
+    "kbps_cons": 23.56787852847584,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:7936:0": {
+   "pi": {
+    "kbps_prot": 94.29464399017365,
+    "kbps_cons": 89.41431247278638,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 94.29464399017365,
+    "kbps_cons": 89.41431247278638,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:7936:1": {
+   "pi": {
+    "kbps_prot": 54.26546994929972,
+    "kbps_cons": 52.61285862225816,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 54.26546994929972,
+    "kbps_cons": 52.61285862225816,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:7936:2": {
+   "pi": {
+    "kbps_prot": 29.34057500481444,
+    "kbps_cons": 28.85059467275512,
+    "spurious_per_ex": 0.0
+   },
+   "h3": {
+    "kbps_prot": 29.34057500481444,
+    "kbps_cons": 28.85059467275512,
+    "spurious_per_ex": 0.0
+   }
+  }
+ },
+ "chain_effect": {
+  "0:512:0": {
+   "h3_chain": {
+    "kbps_prot": 14.295407277794,
+    "kbps_cons": 12.67033863249766,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 13.492065164538658,
+    "kbps_cons": 12.035201978704743,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:512:1": {
+   "h3_chain": {
+    "kbps_prot": 9.123914150348632,
+    "kbps_cons": 8.433549501722323,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 8.789880861032115,
+    "kbps_cons": 8.147360523458936,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:512:2": {
+   "h3_chain": {
+    "kbps_prot": 5.2925189413682485,
+    "kbps_cons": 5.052600127585069,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 5.1783676386066855,
+    "kbps_cons": 4.948461771053803,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 20.394127854204328,
+    "kbps_cons": 19.502031124447758,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 19.97004591126075,
+    "kbps_cons": 19.113885753539062,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 11.342751583758726,
+    "kbps_cons": 11.061332950067666,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 11.21034698910448,
+    "kbps_cons": 10.935380407094259,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 6.007347295982383,
+    "kbps_cons": 5.927478036477728,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 5.97000312024053,
+    "kbps_cons": 5.891117255693461,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 22.80491402759621,
+    "kbps_cons": 22.507804329565257,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 22.666015547073137,
+    "kbps_cons": 22.372490762891484,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 12.071421203930607,
+    "kbps_cons": 11.987659010307736,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 12.032390696079311,
+    "kbps_cons": 11.949167415980567,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "0:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 6.216412340978827,
+    "kbps_cons": 6.194124141974674,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 6.20604544743763,
+    "kbps_cons": 6.18383139212568,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:512:0": {
+   "h3_chain": {
+    "kbps_prot": 16.838184548808936,
+    "kbps_cons": 14.628271292722065,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 15.734669021419988,
+    "kbps_cons": 13.788181753406137,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:512:1": {
+   "h3_chain": {
+    "kbps_prot": 11.208961467309468,
+    "kbps_cons": 10.184721990380716,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 10.708996335132273,
+    "kbps_cons": 9.770263512971592,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:512:2": {
+   "h3_chain": {
+    "kbps_prot": 6.7159609486994505,
+    "kbps_cons": 6.334286720764433,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 6.533209708748616,
+    "kbps_cons": 6.171465285203178,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 25.944621669689802,
+    "kbps_cons": 24.51784312956545,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 25.26215213650959,
+    "kbps_cons": 23.90748911053574,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 14.723991104609686,
+    "kbps_cons": 14.253266482184145,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 14.501655654046957,
+    "kbps_cons": 14.044819246942495,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 7.892971193173458,
+    "kbps_cons": 7.755666119119138,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 7.828629595153699,
+    "kbps_cons": 7.693534795353639,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 29.95837672981272,
+    "kbps_cons": 29.447724448959423,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 29.719128780032396,
+    "kbps_cons": 29.216531666011246,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 15.966195232198071,
+    "kbps_cons": 15.819990005711535,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 15.897986897978686,
+    "kbps_cons": 15.753022523359842,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "1:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 8.252818365700985,
+    "kbps_cons": 8.213581876984101,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 8.234556867988182,
+    "kbps_cons": 8.195493417987525,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:512:0": {
+   "h3_chain": {
+    "kbps_prot": 17.900480689276392,
+    "kbps_cons": 15.423441194449378,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 16.65846988761123,
+    "kbps_cons": 14.492443774532015,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:512:1": {
+   "h3_chain": {
+    "kbps_prot": 12.13411071608226,
+    "kbps_cons": 10.942804149803345,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 11.55035792883527,
+    "kbps_cons": 10.465795302659718,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:512:2": {
+   "h3_chain": {
+    "kbps_prot": 7.378002550184765,
+    "kbps_cons": 6.919936736396112,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 7.158035210368886,
+    "kbps_cons": 6.72607617029223,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 28.538320311610136,
+    "kbps_cons": 26.821449500499195,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 27.714742134556413,
+    "kbps_cons": 26.092718649360922,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 16.351734591071917,
+    "kbps_cons": 15.773224063534673,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 16.077980320985212,
+    "kbps_cons": 15.518346563229345,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 8.81717181940806,
+    "kbps_cons": 8.646177989372136,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 8.736956913591051,
+    "kbps_cons": 8.569030562855657,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 33.46026735353129,
+    "kbps_cons": 32.82452217215015,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 33.16209645229241,
+    "kbps_cons": 32.53752553506656,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 17.892277234620202,
+    "kbps_cons": 17.70887197974282,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 17.806663774363404,
+    "kbps_cons": 17.62500057608037,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "2:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 9.26551512848145,
+    "kbps_cons": 9.216087314020763,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 9.242503198062982,
+    "kbps_cons": 9.19331994595882,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:512:0": {
+   "h3_chain": {
+    "kbps_prot": 18.852629457383856,
+    "kbps_cons": 16.125143755735092,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 17.480042150060115,
+    "kbps_cons": 15.11029327887728,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:512:1": {
+   "h3_chain": {
+    "kbps_prot": 12.99257915957371,
+    "kbps_cons": 11.636165325900928,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 12.325575598457423,
+    "kbps_cons": 11.098278304338256,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:512:2": {
+   "h3_chain": {
+    "kbps_prot": 8.010121423880335,
+    "kbps_cons": 7.473059347522314,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 7.7515081116070546,
+    "kbps_cons": 7.247474110250557,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 31.016834628178028,
+    "kbps_cons": 28.999339279793446,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 30.04642334708048,
+    "kbps_cons": 28.14933365076087,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 17.936719858558874,
+    "kbps_cons": 17.243002009988476,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 17.607856791666627,
+    "kbps_cons": 16.938869476055295,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 9.72761743289634,
+    "kbps_cons": 9.519903329565956,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 9.630073188230076,
+    "kbps_cons": 9.426460331816264,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 36.9095363278581,
+    "kbps_cons": 36.13747525777322,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 36.54705565346727,
+    "kbps_cons": 35.78992907866333,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 19.80207904350679,
+    "kbps_cons": 19.577676796187166,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 19.69726713291269,
+    "kbps_cons": 19.475220791191564,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "3:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 10.273360320169113,
+    "kbps_cons": 10.212630027068968,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 10.2450775695215,
+    "kbps_cons": 10.184680216452351,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:512:0": {
+   "h3_chain": {
+    "kbps_prot": 20.4852487326656,
+    "kbps_cons": 17.304760517070772,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 18.874792253060356,
+    "kbps_cons": 16.141354912763106,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:512:1": {
+   "h3_chain": {
+    "kbps_prot": 14.533142169566116,
+    "kbps_cons": 12.856742988154936,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 13.703633681916704,
+    "kbps_cons": 12.203262696935065,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:512:2": {
+   "h3_chain": {
+    "kbps_prot": 9.18981834217161,
+    "kbps_cons": 8.489826918790605,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 8.851031613066837,
+    "kbps_cons": 8.199871354941255,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 35.661212960332165,
+    "kbps_cons": 33.020018443940266,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 34.38441173850325,
+    "kbps_cons": 31.92243168844866,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 20.987332774877427,
+    "kbps_cons": 20.043784887838008,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 20.538492932039556,
+    "kbps_cons": 19.634001699248554,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 11.509842463757492,
+    "kbps_cons": 11.22017743319598,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 11.373531653271266,
+    "kbps_cons": 11.090602661861794,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 43.67065084740817,
+    "kbps_cons": 42.593955358378636,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 43.16411938885901,
+    "kbps_cons": 42.11195512408868,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 23.582534572394728,
+    "kbps_cons": 23.264958322310463,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 23.43403288516989,
+    "kbps_cons": 23.120417069025464,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "4:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 12.279360571838001,
+    "kbps_cons": 12.192698147900472,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 12.238976071763332,
+    "kbps_cons": 12.152880744823383,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:512:0": {
+   "h3_chain": {
+    "kbps_prot": 22.96566765494497,
+    "kbps_cons": 19.04210204211859,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 20.960687113107696,
+    "kbps_cons": 17.642810440983393,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:512:1": {
+   "h3_chain": {
+    "kbps_prot": 17.055328415868598,
+    "kbps_cons": 14.791880831943924,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 15.924123715891426,
+    "kbps_cons": 13.933445668239345,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:512:2": {
+   "h3_chain": {
+    "kbps_prot": 11.257631801524631,
+    "kbps_cons": 10.224888089356577,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 10.753413109106207,
+    "kbps_cons": 9.80722114675751,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 43.85471708725121,
+    "kbps_cons": 39.92724898778498,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 41.93955425810834,
+    "kbps_cons": 38.33352283063956,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 26.64079521332672,
+    "kbps_cons": 25.138636351330103,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 25.92171635819735,
+    "kbps_cons": 24.497386827503867,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 14.920750113353408,
+    "kbps_cons": 14.437567122345246,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 14.692478814363216,
+    "kbps_cons": 14.22373485336293,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 56.596574782623144,
+    "kbps_cons": 54.801278639574065,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 55.748724907988574,
+    "kbps_cons": 54.00598690003923,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 30.94927947793961,
+    "kbps_cons": 30.404594970387212,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 30.694010491982368,
+    "kbps_cons": 30.15819624411383,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "5:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 16.230737520254966,
+    "kbps_cons": 16.079670157386523,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 16.16025517576556,
+    "kbps_cons": 16.010490937852328,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:512:0": {
+   "h3_chain": {
+    "kbps_prot": 23.937013111245495,
+    "kbps_cons": 19.705109510550255,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 21.766855741504802,
+    "kbps_cons": 18.210504602360466,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:512:1": {
+   "h3_chain": {
+    "kbps_prot": 18.108553908829453,
+    "kbps_cons": 15.57766498206876,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 16.838525595309125,
+    "kbps_cons": 14.628528692355768,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:512:2": {
+   "h3_chain": {
+    "kbps_prot": 12.175799203074915,
+    "kbps_cons": 10.976697228068767,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 11.588125524362892,
+    "kbps_cons": 10.496793725782997,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 47.511610006638946,
+    "kbps_cons": 42.93600673060785,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 45.271888900706784,
+    "kbps_cons": 41.0985637319216,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 29.283302853823322,
+    "kbps_cons": 27.478459926516376,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 28.416817788544297,
+    "kbps_cons": 26.714098963620405,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 16.56526538048073,
+    "kbps_cons": 15.971821296612958,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 16.28437614046644,
+    "kbps_cons": 15.710538335569677,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 62.80544120688532,
+    "kbps_cons": 60.60230341661971,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 61.76307563527766,
+    "kbps_cons": 59.63121964430626,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 34.55450968197956,
+    "kbps_cons": 33.87692439473838,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 34.236610529277385,
+    "kbps_cons": 33.571315348439335,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "6:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 18.18523311906867,
+    "kbps_cons": 17.995804584786775,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 18.096800083163487,
+    "kbps_cons": 17.909199911832637,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:512:0": {
+   "h3_chain": {
+    "kbps_prot": 24.776487996480693,
+    "kbps_cons": 20.27049038327428,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 22.458815026258062,
+    "kbps_cons": 18.69232286540597,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:512:1": {
+   "h3_chain": {
+    "kbps_prot": 19.050990547613885,
+    "kbps_cons": 16.270040700349984,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 17.65044035437958,
+    "kbps_cons": 15.237453797015105,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:512:2": {
+   "h3_chain": {
+    "kbps_prot": 13.026917268082036,
+    "kbps_cons": 11.663700357498698,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 12.35647436367132,
+    "kbps_cons": 11.123323794334917,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 50.894080849959394,
+    "kbps_cons": 45.679541210148884,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 48.332701378450864,
+    "kbps_cons": 43.60544892843389,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 31.797082450669304,
+    "kbps_cons": 29.680271348572884,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 30.77803650961036,
+    "kbps_cons": 28.790491578726183,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 18.160585954209274,
+    "kbps_cons": 17.449786730387043,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 17.823539783886385,
+    "kbps_cons": 17.138381776998834,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 68.8680762329308,
+    "kbps_cons": 66.22800945957353,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 67.61676253777998,
+    "kbps_cons": 65.069988800455,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 38.117622444116336,
+    "kbps_cons": 37.294756965210496,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 37.73114895559367,
+    "kbps_cons": 36.92470839647224,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "7:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 20.130465868183702,
+    "kbps_cons": 19.898602753627973,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 20.022158353403906,
+    "kbps_cons": 19.79276928804581,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:512:0": {
+   "h3_chain": {
+    "kbps_prot": 26.14249023358361,
+    "kbps_cons": 21.175738283021516,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 23.575450845199164,
+    "kbps_cons": 19.45943381848924,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:512:1": {
+   "h3_chain": {
+    "kbps_prot": 20.652412942395998,
+    "kbps_cons": 17.423896273958942,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 19.016615249818862,
+    "kbps_cons": 16.244962115278383,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:512:2": {
+   "h3_chain": {
+    "kbps_prot": 14.541403629454791,
+    "kbps_cons": 12.863208027952139,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 13.710978738492196,
+    "kbps_cons": 12.209087082258602,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 56.9749189258166,
+    "kbps_cons": 50.518903016688455,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 53.784092771295605,
+    "kbps_cons": 47.99421132417495,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 36.49351690257174,
+    "kbps_cons": 33.73236985198959,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 35.1575375450385,
+    "kbps_cons": 32.58773590592101,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 21.224960677144995,
+    "kbps_cons": 20.26041627897165,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 20.766010498179998,
+    "kbps_cons": 19.84181991847294,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 80.46268273104232,
+    "kbps_cons": 76.88193227436572,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 78.7597683554042,
+    "kbps_cons": 75.32574591556703,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 45.05254306785248,
+    "kbps_cons": 43.90752195328933,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 44.51364534928234,
+    "kbps_cons": 43.39551291648575,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "8:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 23.955709386301336,
+    "kbps_cons": 23.628072650056282,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 23.80248593997313,
+    "kbps_cons": 23.478998705725015,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:512:0": {
+   "h3_chain": {
+    "kbps_prot": 26.973128029906654,
+    "kbps_cons": 21.717466096194517,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 24.248869150236356,
+    "kbps_cons": 19.91595911449091,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:512:1": {
+   "h3_chain": {
+    "kbps_prot": 21.669863274423093,
+    "kbps_cons": 18.142567524309708,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 19.875918953296253,
+    "kbps_cons": 16.867931610158806,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:512:2": {
+   "h3_chain": {
+    "kbps_prot": 15.551256009281767,
+    "kbps_cons": 13.647137425793744,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 14.605237434251904,
+    "kbps_cons": 12.91313286926494,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 61.02960775705914,
+    "kbps_cons": 53.68125191439223,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 57.38299718315912,
+    "kbps_cons": 50.8394793949097,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 39.75891638968215,
+    "kbps_cons": 36.503572499872796,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 38.17833416231615,
+    "kbps_cons": 35.166870280441586,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 23.422664148088174,
+    "kbps_cons": 22.253535571819448,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 22.864999558671187,
+    "kbps_cons": 21.74955366073374,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 88.75229278283881,
+    "kbps_cons": 84.41561051132456,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 86.68492831012196,
+    "kbps_cons": 82.54321319613881,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 50.11031550752114,
+    "kbps_cons": 48.69780470304153,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 49.44452254870339,
+    "kbps_cons": 48.068781922651716,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "9:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 26.778712904196464,
+    "kbps_cons": 26.369965953401262,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 26.587393361834593,
+    "kbps_cons": 26.184422157829186,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:512:0": {
+   "h3_chain": {
+    "kbps_prot": 27.667904977624797,
+    "kbps_cons": 22.165619645085947,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 24.808932796864532,
+    "kbps_cons": 20.292201927227726,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:512:1": {
+   "h3_chain": {
+    "kbps_prot": 22.547774266101477,
+    "kbps_cons": 18.753905112903777,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 20.61202171233552,
+    "kbps_cons": 17.395137601576238,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:512:2": {
+   "h3_chain": {
+    "kbps_prot": 16.454358213111917,
+    "kbps_cons": 14.337714199390431,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 15.39900194735255,
+    "kbps_cons": 13.52974447949307,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:2048:0": {
+   "h3_chain": {
+    "kbps_prot": 64.72590308410562,
+    "kbps_cons": 56.5203159098208,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 60.63898774312424,
+    "kbps_cons": 53.37880202651206,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:2048:1": {
+   "h3_chain": {
+    "kbps_prot": 42.83451140795706,
+    "kbps_cons": 39.07982719489885,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 41.00556009033631,
+    "kbps_cons": 37.55173951468883,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:2048:2": {
+   "h3_chain": {
+    "kbps_prot": 25.545153105602314,
+    "kbps_cons": 24.16080028501876,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 24.88326963483603,
+    "kbps_cons": 23.56787852847584,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:7936:0": {
+   "h3_chain": {
+    "kbps_prot": 96.74604359653364,
+    "kbps_cons": 91.6155666169773,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 94.29464399017365,
+    "kbps_cons": 89.41431247278638,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:7936:1": {
+   "h3_chain": {
+    "kbps_prot": 55.068479155221546,
+    "kbps_cons": 53.36736256314681,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 54.26546994929972,
+    "kbps_cons": 52.61285862225816,
+    "spurious_per_ex": 0.0
+   }
+  },
+  "10:7936:2": {
+   "h3_chain": {
+    "kbps_prot": 29.57374291869641,
+    "kbps_cons": 29.076010004820482,
+    "spurious_per_ex": 0.0
+   },
+   "pi_chain": {
+    "kbps_prot": 29.34057500481444,
+    "kbps_cons": 28.85059467275512,
+    "spurious_per_ex": 0.0
+   }
+  }
+ },
+ "mismatch": [
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 21.405976605889173,
+   "kbps_cons": 20.395148814113128,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 21.637833495350733,
+   "kbps_cons": 19.317212269087808,
+   "spurious_per_ex": 1.70075
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "10:512:0",
+   "kbps_prot": 23.281609518514742,
+   "kbps_cons": 19.258802216124405,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 14.139147929494033,
+   "kbps_cons": 13.690947775850582,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 10.236217395803868,
+   "kbps_cons": 9.378906901593789,
+   "spurious_per_ex": 3.96775
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "6:512:0",
+   "kbps_prot": 19.699996076402034,
+   "kbps_cons": 16.741057305180306,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 5.241946655977143,
+   "kbps_cons": 5.179088565488019,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 4.577946657890655,
+   "kbps_cons": 4.39733441792044,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 NEON peer",
+   "cell": "0:512:0",
+   "kbps_prot": 3.417358011175481,
+   "kbps_cons": 3.082889947207011,
+   "spurious_per_ex": 3.2565
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 21.405976605889173,
+   "kbps_cons": 20.395148814113128,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 13.822084751516332,
+   "kbps_cons": 12.32958458711755,
+   "spurious_per_ex": 3.84575
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "10:512:0",
+   "kbps_prot": 22.752292914354154,
+   "kbps_cons": 18.895174049542387,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 14.139147929494033,
+   "kbps_cons": 13.690947775850582,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 10.190252306473461,
+   "kbps_cons": 9.336734453075042,
+   "spurious_per_ex": 3.99925
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "6:512:0",
+   "kbps_prot": 19.28921101806705,
+   "kbps_cons": 16.440440876823317,
+   "spurious_per_ex": 0.00125
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 5.241946655977143,
+   "kbps_cons": 5.179088565488019,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 4.577946657890655,
+   "kbps_cons": 4.39733441792044,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_batch_neon",
+   "real": "H3 scalar peer",
+   "cell": "0:512:0",
+   "kbps_prot": 3.170536614257273,
+   "kbps_cons": 2.859893078761,
+   "spurious_per_ex": 3.70175
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 20.337020904676653,
+   "kbps_cons": 19.422744638368904,
+   "spurious_per_ex": 3.99825
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 48.09863010710623,
+   "kbps_cons": 43.18668859650659,
+   "spurious_per_ex": 0.05425
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "10:512:0",
+   "kbps_prot": 23.281609518514742,
+   "kbps_cons": 19.258802216124405,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 13.49303577220499,
+   "kbps_cons": 13.084270095921434,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 14.140437943964448,
+   "kbps_cons": 13.019993318469451,
+   "spurious_per_ex": 2.02325
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "6:512:0",
+   "kbps_prot": 19.699996076402034,
+   "kbps_cons": 16.741057305180306,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 5.0318265196446745,
+   "kbps_cons": 4.973878832072793,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 4.37141669540864,
+   "kbps_cons": 4.206439539115125,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 NEON peer",
+   "cell": "0:512:0",
+   "kbps_prot": 8.564921381763204,
+   "kbps_cons": 7.774933225624394,
+   "spurious_per_ex": 0.3265
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 20.33070934976192,
+   "kbps_cons": 19.416714948292086,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 25.163671444561416,
+   "kbps_cons": 22.614387398806514,
+   "spurious_per_ex": 1.08275
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "10:512:0",
+   "kbps_prot": 22.752292914354154,
+   "kbps_cons": 18.895174049542387,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 13.49303577220499,
+   "kbps_cons": 13.084270095921434,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 10.059550905856375,
+   "kbps_cons": 9.260143377437059,
+   "spurious_per_ex": 3.712
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "6:512:0",
+   "kbps_prot": 19.311043850149346,
+   "kbps_cons": 16.459336080251543,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 5.0318265196446745,
+   "kbps_cons": 4.973878832072793,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 4.37141669540864,
+   "kbps_cons": 4.206439539115125,
+   "spurious_per_ex": 4.0
+  },
+  {
+   "assumed": "pi4_unknown_peer",
+   "real": "H3 scalar peer",
+   "cell": "0:512:0",
+   "kbps_prot": 6.92105769647137,
+   "kbps_cons": 6.282711596661844,
+   "spurious_per_ex": 0.6635
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 94.29464399017365,
+   "kbps_cons": 89.41431247278638,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 60.63898774312424,
+   "kbps_cons": 53.37880202651206,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "10:512:0",
+   "kbps_prot": 24.808932796864532,
+   "kbps_cons": 20.292201927227726,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 61.76307563527766,
+   "kbps_cons": 59.63121964430626,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 45.271888900706784,
+   "kbps_cons": 41.0985637319216,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "6:512:0",
+   "kbps_prot": 21.766855741504802,
+   "kbps_cons": 18.210504602360466,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 22.666015547073137,
+   "kbps_cons": 22.372490762891484,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 19.97004591126075,
+   "kbps_cons": 19.113885753539062,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "h3_unknown_peer (old default)",
+   "real": "Pi NEON peer",
+   "cell": "0:512:0",
+   "kbps_prot": 13.492065164538658,
+   "kbps_cons": 12.035201978704743,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 94.29464399017365,
+   "kbps_cons": 89.41431247278638,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 60.63898774312424,
+   "kbps_cons": 53.37880202651206,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "10:512:0",
+   "kbps_prot": 24.808932796864532,
+   "kbps_cons": 20.292201927227726,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 61.76307563527766,
+   "kbps_cons": 59.63121964430626,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 45.271888900706784,
+   "kbps_cons": 41.0985637319216,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "6:512:0",
+   "kbps_prot": 21.766855741504802,
+   "kbps_cons": 18.210504602360466,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 22.666015547073137,
+   "kbps_cons": 22.372490762891484,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 19.97004591126075,
+   "kbps_cons": 19.113885753539062,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "pi4_unknown_peer (new default)",
+   "real": "Pi NEON peer",
+   "cell": "0:512:0",
+   "kbps_prot": 13.492065164538658,
+   "kbps_cons": 12.035201978704743,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 94.29464399017365,
+   "kbps_cons": 89.41431247278638,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 60.63898774312424,
+   "kbps_cons": 53.37880202651206,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "10:512:0",
+   "kbps_prot": 24.808932796864532,
+   "kbps_cons": 20.292201927227726,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 61.76307563527766,
+   "kbps_cons": 59.63121964430626,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 45.271888900706784,
+   "kbps_cons": 41.0985637319216,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "6:512:0",
+   "kbps_prot": 21.766855741504802,
+   "kbps_cons": 18.210504602360466,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 22.666015547073137,
+   "kbps_cons": 22.372490762891484,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 19.97004591126075,
+   "kbps_cons": 19.113885753539062,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: pi4_batch_neon",
+   "real": "Pi NEON peer",
+   "cell": "0:512:0",
+   "kbps_prot": 13.492065164538658,
+   "kbps_cons": 12.035201978704743,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 69.21231145500646,
+   "kbps_cons": 66.54629696915136,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 49.440531974314894,
+   "kbps_cons": 44.50515411135851,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "10:512:0",
+   "kbps_prot": 22.928531811659404,
+   "kbps_cons": 19.016564158148373,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 44.65736539228988,
+   "kbps_cons": 43.532092394153885,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 35.47659890134185,
+   "kbps_cons": 32.86167732102502,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "6:512:0",
+   "kbps_prot": 19.37018853852797,
+   "kbps_cons": 16.502283046899667,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 16.099665813871294,
+   "kbps_cons": 15.951017322597215,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 14.707916788686228,
+   "kbps_cons": 14.238203000123868,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_neon (H3 build)",
+   "real": "H3 NEON peer",
+   "cell": "0:512:0",
+   "kbps_prot": 10.905251469691352,
+   "kbps_cons": 9.933357869100133,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "10:7936:0",
+   "kbps_prot": 64.67274984338052,
+   "kbps_cons": 62.339092640980525,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "10:2048:0",
+   "kbps_prot": 47.086050473313406,
+   "kbps_cons": 42.588167218151455,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "10:512:0",
+   "kbps_prot": 22.414971118433225,
+   "kbps_cons": 18.66194170648202,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "6:7936:0",
+   "kbps_prot": 42.68053514468596,
+   "kbps_cons": 41.65153340639952,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "6:2048:0",
+   "kbps_prot": 34.220801474349265,
+   "kbps_cons": 31.781364090849866,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "6:512:0",
+   "kbps_prot": 18.99402625022704,
+   "kbps_cons": 16.22847505752992,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "0:7936:0",
+   "kbps_prot": 15.806526537401005,
+   "kbps_cons": 15.663217793585625,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "0:2048:0",
+   "kbps_prot": 14.463406615223757,
+   "kbps_cons": 14.008939138698898,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "assumed": "matched: h3_batch_scalar (H3 build)",
+   "real": "H3 scalar peer",
+   "cell": "0:512:0",
+   "kbps_prot": 10.771550871172497,
+   "kbps_cons": 9.822305216337636,
+   "spurious_per_ex": 0.0
+  }
+ ],
+ "n_ex": 4000
+}

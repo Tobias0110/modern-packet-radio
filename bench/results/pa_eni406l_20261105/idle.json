@@ -1,0 +1,61 @@
+{
+ "start": "2026-11-05T21:54:37.192Z",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "chain_db": 28.0,
+ "lime": "not opened (TX off)",
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "93a70b5-dirty"
+ },
+ "wide": {
+  "att": 20,
+  "rbw": 100000.0,
+  "max_dbm": -48.56996918,
+  "max_freq_hz": 1708984.7000000002,
+  "median_dbm": -55.24408722,
+  "max_below_1mhz_dbm": 22.43193817,
+  "overload": 0,
+  "top5": [
+   [
+    -48.56996918,
+    1708984.7000000002
+   ],
+   [
+    -49.26229858,
+    284706437.7
+   ],
+   [
+    -49.37190247,
+    447104976.1
+   ],
+   [
+    -49.4500885,
+    416205254.20000005
+   ],
+   [
+    -49.47949219,
+    247006777.0
+   ]
+  ]
+ },
+ "noise": {
+  "att10_pre0": {
+   "dbm_per_hz_at_amp_output": -115.87995238887277,
+   "dbm_in_100k": -65.87995238887277,
+   "fsu_input_dbm_per_hz": -143.87995238887277,
+   "max_dbm": -73.1222229
+  },
+  "att0_pre1": {
+   "dbm_per_hz_at_amp_output": -124.49423177892359,
+   "dbm_in_100k": -74.49423177892359,
+   "fsu_input_dbm_per_hz": -152.4942317789236,
+   "max_dbm": -81.53903961
+  }
+ },
+ "expected_from_datasheet": "NF < 10 dB, gain 40 dB: about -124 dBm/Hz at the output (-74 dBm in 100 kHz)",
+ "stop": "2026-11-05T21:54:44.116Z"
+}

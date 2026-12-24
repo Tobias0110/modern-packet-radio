@@ -1,0 +1,382 @@
+{
+ "step": "h1_run",
+ "task": "0090 H1 (HAT group 6a)",
+ "start": "2026-12-13T12:30:49.082115+00:00",
+ "commit": "c434f6a",
+ "cabling": "J2 -> 40 dB -> J1 (as left by task 0089); no FSU; fan on",
+ "freq_mhz": 430.0,
+ "tx_offset_hz": 20000,
+ "board_id": "hat-4206e123",
+ "limits": {
+  "j1_limit_dbm": -30.0,
+  "j2_limit_dbm": 10.0,
+  "j2_target_dbm": 9.5,
+  "pads_db": 40.0,
+  "jump_margin_db": 2.0,
+  "rx_peak_target_dbfs": -12.0,
+  "temp_stop_mc": 75000
+ },
+ "conditions": {
+  "corr": {
+   "condition": "corr",
+   "gain": [
+    3,
+    4
+   ],
+   "rx": {
+    "rx": [
+     1,
+     8
+    ],
+    "path": "cable",
+    "peak_dbfs": -4.14232691490132,
+    "lines_dbfs": [
+     -13.367422231746163,
+     -9.126692998019353
+    ],
+    "bin_noise_dbfs": -134.0,
+    "burst_mean_rx_dbfs": -19.53566910950245,
+    "peak_dbfs_corrected": -12.14232691490132,
+    "rx_offset_db": -8.0
+   },
+   "modes": {
+    "10": {
+     "board_rc": 0,
+     "board_s": 3616.4,
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0090_files/corr_m10.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--rx-lna",
+      "1",
+      "--rx-pga",
+      "8",
+      "--pred-dbm",
+      "9.50",
+      "--loop-seconds",
+      "3600"
+     ],
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "items": [
+      "PASS  stream: {\"frames\": 106420, \"seconds\": 0.7094666666666667, \"peak_comp_fs\": 0.26924045477062464, \"env_peak_fs\": 0.3594722334947364, \"env_peak_dbfs\": -8.886692998847714, \"mean_dbfs\": -17.181070541155304}",
+      "PASS  predict: {\"model_dbm\": 14.2, \"pc_dbm\": 9.5, \"used_dbm\": 9.5, \"limit_dbm\": 10.0, \"refused\": null}",
+      "PASS  pre_mode: MODE 0x03 before the burst",
+      "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+      "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+      "PASS  loopback_off: CK_SEL 2: no loopback bit",
+      "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+      "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+      "#temp_start 44303",
+      "#temp_end 44303 throttled 0x0",
+      "PASS  burst: tx on, stream played (exit 0), TX bits off again",
+      "PASS  thermal: Pi 44303 -> 44303 mC, throttled 0x0",
+      "PASS  loop: {\"exit\": 0, \"wall_s\": 3599.599, \"cycles\": 5075, \"mlock\": 1, \"fifo_ok\": 1, \"memory_mb\": 13.956, \"xruns_capture\": 0, \"xruns_playback\": 2, \"xrun_events_dropped\": 0, \"xrun_events\": [{\"frame\": 228280194, \"kind\": \"playback\", \"time_ns\": 1797166589132864290, \"temp_c\": 43.3}, {\"frame\": 457857404, \"kind\": \"playback\", \"time_ns\": 1797168119028445104, \"temp_c\": 44.3}], \"snapshots\": 15}",
+      "#play_done loop 3600 capdir /home/klaus/work/hat0088/playcap",
+      "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+      "PASS  loopback_off: CK_SEL 2: no loopback bit",
+      "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+      "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+      "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+      "SUMMARY txcal_play: OK (16 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_play_summary.json"
+     ],
+     "xrun_lines": [],
+     "loop_lines": [
+      "#play_file {\"frames\": 106420, \"seconds\": 0.7094666666666667, \"peak_comp_fs\": 0.26924045477062464, \"env_peak_fs\": 0.3594722334947364, \"env_peak_dbfs\": -8.886692998847714, \"mean_dbfs\": -17.181070541155304}",
+      "#loopstart temp 44790 seconds 3600",
+      "#play started 1797165067.213792821 loop 3600",
+      "#loop_t 60 s temp 43329",
+      "#loop_t 120 s temp 43816",
+      "#loop_t 180 s temp 43816",
+      "#loop_t 240 s temp 43816",
+      "#loop_t 300 s temp 43329",
+      "#loop_ps 300   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 300   3  FF     70  0.0 bash",
+      "#loop_ps 300   3  FF     70  119 a1_bench",
+      "#loop_t 360 s temp 42355",
+      "#loop_t 420 s temp 43329",
+      "#loop_t 480 s temp 44790",
+      "#loop_t 540 s temp 43329",
+      "#loop_t 600 s temp 43816",
+      "#loop_ps 600   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 600   3  FF     70  0.0 bash",
+      "#loop_ps 600   3  FF     70  103 a1_bench",
+      "#loop_t 660 s temp 43329",
+      "#loop_t 720 s temp 43816",
+      "#loop_t 780 s temp 44303",
+      "#loop_t 840 s temp 43329",
+      "#loop_t 900 s temp 44303",
+      "#loop_ps 900   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 900   3  FF     70  0.0 bash",
+      "#loop_ps 900   3  FF     70  119 a1_bench",
+      "#loop_t 960 s temp 44303",
+      "#loop_t 1020 s temp 43329",
+      "#loop_t 1080 s temp 43329",
+      "#loop_t 1140 s temp 44303",
+      "#loop_t 1200 s temp 43329",
+      "#loop_ps 1200   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 1200   3  FF     70  0.0 bash",
+      "#loop_ps 1200   3  FF     70  118 a1_bench",
+      "#loop_t 1260 s temp 43816",
+      "#loop_t 1320 s temp 43816",
+      "#loop_t 1380 s temp 43329",
+      "#loop_t 1440 s temp 42355",
+      "#loop_t 1500 s temp 44303",
+      "#loop_ps 1500   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 1500   3  FF     70  0.0 bash",
+      "#loop_ps 1500   3  FF     70  118 a1_bench",
+      "#loop_t 1560 s temp 43816",
+      "#loop_t 1620 s temp 44303",
+      "#loop_t 1680 s temp 43816",
+      "#loop_t 1740 s temp 44303",
+      "#loop_t 1800 s temp 43816",
+      "#loop_ps 1800   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 1800   3  FF     70  0.0 bash",
+      "#loop_ps 1800   3  FF     70  119 a1_bench",
+      "#loop_t 1860 s temp 43329",
+      "#loop_t 1920 s temp 43816",
+      "#loop_t 1980 s temp 43329",
+      "#loop_t 2040 s temp 43329",
+      "#loop_t 2100 s temp 43329",
+      "#loop_ps 2100   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 2100   3  FF     70  0.0 bash",
+      "#loop_ps 2100   3  FF     70  107 a1_bench",
+      "#loop_t 2160 s temp 43816",
+      "#loop_t 2220 s temp 44303",
+      "#loop_t 2280 s temp 44790",
+      "#loop_t 2340 s temp 44303",
+      "#loop_t 2400 s temp 44303",
+      "#loop_ps 2400   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 2400   3  FF     70  0.0 bash",
+      "#loop_ps 2400   3  FF     70  119 a1_bench",
+      "#loop_t 2460 s temp 43816",
+      "#loop_t 2520 s temp 43329",
+      "#loop_t 2580 s temp 43816",
+      "#loop_t 2640 s temp 43816",
+      "#loop_t 2700 s temp 44303",
+      "#loop_ps 2700   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 2700   3  FF     70  0.0 bash",
+      "#loop_ps 2700   3  FF     70  118 a1_bench",
+      "#loop_t 2760 s temp 44303",
+      "#loop_t 2820 s temp 44303",
+      "#loop_t 2880 s temp 42355",
+      "#loop_t 2940 s temp 43816",
+      "#loop_t 3000 s temp 43329",
+      "#loop_ps 3000   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 3000   3  FF     70  0.0 bash",
+      "#loop_ps 3000   3  FF     70  119 a1_bench",
+      "#loop_t 3060 s temp 43329",
+      "#loop_t 3120 s temp 43329",
+      "#loop_t 3180 s temp 43816",
+      "#loop_t 3240 s temp 44303",
+      "#loop_t 3300 s temp 43816",
+      "#loop_ps 3300   2  FF     80  2.5 i2s_duplex",
+      "#loop_ps 3300   3  FF     70  0.0 bash",
+      "#loop_ps 3300   3  FF     70  119 a1_bench",
+      "#loop_t 3360 s temp 44303",
+      "#loop_t 3420 s temp 44303",
+      "#loop_t 3480 s temp 44790",
+      "#loop_t 3540 s temp 43329",
+      "#loop_ps end   3  FF     70  0.0 bash",
+      "#loop_ps end   3  FF     70  112 a1_bench",
+      "#play done rc 0",
+      "#loop_summary {\"exit\": 0, \"wall_s\": 3599.599, \"cycles\": 5075, \"mlock\": 1, \"fifo_ok\": 1, \"memory_mb\": 13.956, \"xruns_capture\": 0, \"xruns_playback\": 2, \"xrun_events_dropped\": 0, \"xrun_events\": [{\"frame\": 228280194, \"kind\": \"playback\", \"time_ns\": 1797166589132864290, \"temp_c\": 43.3}, {\"frame\": 457857404, \"kind\": \"playback\", \"time_ns\": 1797168119028445104, \"temp_c\": 44.3}], \"snapshots\": 15}",
+      "#play_done loop 3600 capdir /home/klaus/work/hat0088/playcap"
+     ],
+     "captures": 15,
+     "loop": {
+      "exit": 0,
+      "wall_s": 3599.599,
+      "cycles": 5075,
+      "mlock": 1,
+      "fifo_ok": 1,
+      "memory_mb": 13.956,
+      "xruns_capture": 0,
+      "xruns_playback": 2,
+      "xrun_events_dropped": 0,
+      "xrun_events": [
+       {
+        "frame": 228280194,
+        "kind": "playback",
+        "time_ns": 1797166589132864290,
+        "temp_c": 43.3
+       },
+       {
+        "frame": 457857404,
+        "kind": "playback",
+        "time_ns": 1797168119028445104,
+        "temp_c": 44.3
+       }
+      ],
+      "snapshots": [
+       {
+        "index": 0,
+        "start_frame": 0,
+        "cycle": 0,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 1,
+        "start_frame": 36076380,
+        "cycle": 339,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 2,
+        "start_frame": 72046340,
+        "cycle": 677,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 3,
+        "start_frame": 108016300,
+        "cycle": 1015,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 4,
+        "start_frame": 144092680,
+        "cycle": 1354,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 5,
+        "start_frame": 180062640,
+        "cycle": 1692,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 6,
+        "start_frame": 216032600,
+        "cycle": 2030,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 7,
+        "start_frame": 252002560,
+        "cycle": 2368,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 8,
+        "start_frame": 288078940,
+        "cycle": 2707,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 9,
+        "start_frame": 324048900,
+        "cycle": 3045,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 10,
+        "start_frame": 360018860,
+        "cycle": 3383,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 11,
+        "start_frame": 396095240,
+        "cycle": 3722,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 12,
+        "start_frame": 432065200,
+        "cycle": 4060,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 13,
+        "start_frame": 468035160,
+        "cycle": 4398,
+        "xrun_inside": false,
+        "written": true
+       },
+       {
+        "index": 14,
+        "start_frame": 504005120,
+        "cycle": 4736,
+        "xrun_inside": false,
+        "written": true
+       }
+      ],
+      "temp_c": 43.3
+     },
+     "xrun_snapshots": [],
+     "burst_mean_rx_dbfs": -20.62,
+     "burst_mean_j2_dbm_est": -4.32
+    }
+   },
+   "setups": [
+    {
+     "args": [
+      "setup",
+      "--freq-mhz",
+      "430.0",
+      "--tx-offset-hz",
+      "20000",
+      "--rx-lna",
+      "1",
+      "--rx-pga",
+      "8"
+     ],
+     "rc": 0,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "words": "#words tx 11741867 rx 11741321 delta 546",
+     "items": [
+      "PASS  pa_safe: hat_pa safe",
+      "INFO  devices: capture hw:1,0, playback hw:1,1",
+      "PASS  init: init-rx-b2 (TX off)",
+      "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 429.980000 MHz (word 11741321): offset 546 words = 19995.1 Hz",
+      "INFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 8, 'rx_zin_200': 0}",
+      "PASS  pll_rx: RX PLL locked at 429.980000 MHz",
+      "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+      "PASS  loopback_off: CK_SEL 2: no loopback bit",
+      "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+      "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+      "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+      "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+      "SUMMARY txcal_setup: OK (10 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+     ]
+    }
+   ],
+   "board_id": "hat-4206e123",
+   "hat_uuid": null,
+   "delta_words": 546,
+   "end": {
+    "rc": 0,
+    "summary": [
+     "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+     "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+    ]
+   }
+  }
+ },
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

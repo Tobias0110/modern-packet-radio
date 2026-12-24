@@ -1,0 +1,103 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 226400.0,
+    "core:version": "1.0.0",
+    "core:description": "sounder.tx transmit, cw conducted",
+    "core:recorder": "sounder.tx",
+    "core:hw": "LimeSDR Mini v2 0x1dbb79bb097f95",
+    "core:host": "OE3TEC-LAB",
+    "sounder:software": {
+      "python": "3.14.4",
+      "numpy": "2.3.5",
+      "scipy": "1.16.3",
+      "soapysdr_api": "0.8.0",
+      "soapysdr_lib": "0.8.1-7build1",
+      "git": "8d38033-dirty"
+    },
+    "sounder:mode": "cw",
+    "sounder:frame": {
+      "modulation": "qpsk",
+      "pilot_spacing": 16,
+      "payload_symbols": 400,
+      "symbol_rate": 28300.0,
+      "crc32": false,
+      "callsign": "OE3TEC",
+      "mode_id": 4
+    },
+    "sounder:frame_symbols": 565,
+    "sounder:frame_duration_s": 0.019964664310954065,
+    "sounder:sps": 8,
+    "sounder:rrc_alpha": 0.2,
+    "sounder:rrc_span": 16,
+    "sounder:filter_delay_samples": 64,
+    "sounder:target_rms_dbfs": -12.0,
+    "sounder:measured": {
+      "rms_dbfs": -12.000000000000002,
+      "peak_dbfs": -11.999999999999996,
+      "papr_db": 5.329070518200751e-15,
+      "occupied_bw_99_hz": 0.0
+    },
+    "sounder:nominal_papr_db": 5.2,
+    "sounder:transmit": true,
+    "sounder:conducted": true,
+    "sounder:cw_offset_hz": -50000.0,
+    "sounder:switch": {
+      "byte": 2,
+      "port": "loopback (RF2)",
+      "path": "loopback"
+    },
+    "sounder:radio": {
+      "driver": "FT601",
+      "hardware": "LimeSDR-Mini_v2",
+      "hardware_info": {
+        "boardSerialNumber": "0x1dbb79bb097f95",
+        "firmwareVersion": "10",
+        "gatewareVersion": "2.6",
+        "hardwareVersion": "7",
+        "protocolVersion": "1"
+      },
+      "sample_rate": 226399.99787012738,
+      "frequency": 145054999.58992004,
+      "frequency_components": {
+        "RF": 145054999.58992004,
+        "BB": 0.0
+      },
+      "antenna": "BAND2",
+      "bandwidth": -1.0,
+      "gain": 48.0,
+      "gain_elements": {
+        "PAD": 48.0,
+        "IAMP": 0.0
+      },
+      "clock_source": "internal",
+      "lo_locked": "true",
+      "calibration_mode": "stored",
+      "calibration": "stored DC offset -0.6711-0.2435j",
+      "calibration_log": [],
+      "dc_offset": "(-0.6692913385826772-0.2440944881889764j)",
+      "iq_balance": "(1+0j)"
+    },
+    "sounder:stats": {
+      "samples": 2375680,
+      "blocks": 290,
+      "underflows": 0,
+      "write_errors": 0,
+      "interrupted": true,
+      "start": 1793299760.1071048,
+      "stop": 1793299770.4657135,
+      "first_counter": null,
+      "last_counter": null,
+      "peak_dbfs": -11.999999222748059,
+      "stop_time": "2026-10-29T18:49:30.590Z"
+    }
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 145055000.0,
+      "core:datetime": "2026-10-29T18:49:20.101Z"
+    }
+  ],
+  "annotations": []
+}

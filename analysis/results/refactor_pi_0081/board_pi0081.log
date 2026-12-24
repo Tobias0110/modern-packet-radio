@@ -1,0 +1,554 @@
+##### demod_neon
+#info cpu_pin 3 (wanted 3)
+#info sched pid 3457's current scheduling policy: SCHED_FIFO pid 3457's current scheduling priority: 70  (wanted SCHED_FIFO 70)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=37.9'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 3, SCHED_FIFO 70, isolcpus 2-3)
+#info host modem
+#info date_start 2026-12-02T12:32:22+01:00
+#info governor performance
+#info freq_start_kHz 1500000
+#info temp_start_mC 37972
+#info load_start 0.00 0.00 0.00
+demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          68407    254.535    254.518   2455.37   0.1037    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 68407, "median_ms": 254.5352, "min_ms": 254.5182, "air_ms": 2455.371, "ratio": 0.10366, "decoded": 1, "reps": 5}
+1          51323    178.120    178.018   1851.70   0.0962    yes
+RESULT {"mode": 1, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 51323, "median_ms": 178.1203, "min_ms": 178.0176, "air_ms": 1851.696, "ratio": 0.09619, "decoded": 1, "reps": 5}
+2          45623    161.133    161.062   1650.28   0.0976    yes
+RESULT {"mode": 2, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 45623, "median_ms": 161.1333, "min_ms": 161.0616, "air_ms": 1650.283, "ratio": 0.09764, "decoded": 1, "reps": 5}
+3          41066    147.751    147.602   1489.26   0.0992    yes
+RESULT {"mode": 3, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 41066, "median_ms": 147.7512, "min_ms": 147.6020, "air_ms": 1489.258, "ratio": 0.09921, "decoded": 1, "reps": 5}
+4          34222    131.017    130.909   1247.42   0.1050    yes
+RESULT {"mode": 4, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 34222, "median_ms": 131.0169, "min_ms": 130.9091, "air_ms": 1247.420, "ratio": 0.10503, "decoded": 1, "reps": 5}
+5          25689     95.799     95.768    945.90   0.1013    yes
+RESULT {"mode": 5, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 25689, "median_ms": 95.7993, "min_ms": 95.7681, "air_ms": 945.901, "ratio": 0.10128, "decoded": 1, "reps": 5}
+6          22839     87.048     87.035    845.19   0.1030    yes
+RESULT {"mode": 6, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 22839, "median_ms": 87.0477, "min_ms": 87.0349, "air_ms": 845.194, "ratio": 0.10299, "decoded": 1, "reps": 5}
+7          20552     80.091     80.051    764.38   0.1048    yes
+RESULT {"mode": 7, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 20552, "median_ms": 80.0911, "min_ms": 80.0511, "air_ms": 764.382, "ratio": 0.10478, "decoded": 1, "reps": 5}
+8          17138     71.529     71.491    643.75   0.1111    yes
+RESULT {"mode": 8, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 17138, "median_ms": 71.5289, "min_ms": 71.4906, "air_ms": 643.746, "ratio": 0.11111, "decoded": 1, "reps": 5}
+9          15244     61.840     61.832    576.82   0.1072    yes
+RESULT {"mode": 9, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 15244, "median_ms": 61.8404, "min_ms": 61.8324, "air_ms": 576.820, "ratio": 0.10721, "decoded": 1, "reps": 5}
+10         13725     56.997     56.978    523.14   0.1090    yes
+RESULT {"mode": 10, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 13725, "median_ms": 56.9967, "min_ms": 56.9781, "air_ms": 523.145, "ratio": 0.10895, "decoded": 1, "reps": 5}
+demod_bench: 7936 user bytes, payload rate 1 (16 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          68407    285.003    284.776   4872.86   0.0585    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 68407, "median_ms": 285.0033, "min_ms": 284.7760, "air_ms": 4872.862, "ratio": 0.05849, "decoded": 1, "reps": 5}
+1          51323    201.392    201.371   3665.51   0.0549    yes
+RESULT {"mode": 1, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 51323, "median_ms": 201.3915, "min_ms": 201.3711, "air_ms": 3665.512, "ratio": 0.05494, "decoded": 1, "reps": 5}
+2          45623    181.525    181.418   3262.69   0.0556    yes
+RESULT {"mode": 2, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 45623, "median_ms": 181.5251, "min_ms": 181.4177, "air_ms": 3262.686, "ratio": 0.05564, "decoded": 1, "reps": 5}
+3          41066    165.811    165.718   2940.64   0.0564    yes
+RESULT {"mode": 3, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 41066, "median_ms": 165.8113, "min_ms": 165.7179, "air_ms": 2940.636, "ratio": 0.05639, "decoded": 1, "reps": 5}
+4          34222    145.917    145.896   2456.96   0.0594    yes
+RESULT {"mode": 4, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 34222, "median_ms": 145.9168, "min_ms": 145.8957, "air_ms": 2456.961, "ratio": 0.05939, "decoded": 1, "reps": 5}
+5          25689    107.612    107.592   1853.92   0.0580    yes
+RESULT {"mode": 5, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 25689, "median_ms": 107.6125, "min_ms": 107.5920, "air_ms": 1853.922, "ratio": 0.05805, "decoded": 1, "reps": 5}
+6          22839     97.562     97.526   1652.51   0.0590    yes
+RESULT {"mode": 6, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 22839, "median_ms": 97.5625, "min_ms": 97.5262, "air_ms": 1652.509, "ratio": 0.05904, "decoded": 1, "reps": 5}
+7          20552     89.559     89.512   1490.88   0.0601    yes
+RESULT {"mode": 7, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 20552, "median_ms": 89.5592, "min_ms": 89.5120, "air_ms": 1490.883, "ratio": 0.06007, "decoded": 1, "reps": 5}
+8          17138     79.610     79.580   1249.61   0.0637    yes
+RESULT {"mode": 8, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 17138, "median_ms": 79.6100, "min_ms": 79.5804, "air_ms": 1249.611, "ratio": 0.06371, "decoded": 1, "reps": 5}
+9          15244     69.213     69.200   1115.76   0.0620    yes
+RESULT {"mode": 9, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 15244, "median_ms": 69.2130, "min_ms": 69.2005, "air_ms": 1115.760, "ratio": 0.06203, "decoded": 1, "reps": 5}
+10         13725     63.795     63.776   1008.41   0.0633    yes
+RESULT {"mode": 10, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 13725, "median_ms": 63.7953, "min_ms": 63.7764, "air_ms": 1008.410, "ratio": 0.06326, "decoded": 1, "reps": 5}
+demod_bench: 7936 user bytes, payload rate 2 (32 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          68407    356.141    356.098   9707.84   0.0367    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 68407, "median_ms": 356.1410, "min_ms": 356.0977, "air_ms": 9707.845, "ratio": 0.03669, "decoded": 1, "reps": 5}
+1          51323    255.235    255.161   7293.14   0.0350    yes
+RESULT {"mode": 1, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 51323, "median_ms": 255.2352, "min_ms": 255.1612, "air_ms": 7293.145, "ratio": 0.03500, "decoded": 1, "reps": 5}
+2          45623    229.274    229.162   6487.49   0.0353    yes
+RESULT {"mode": 2, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 45623, "median_ms": 229.2744, "min_ms": 229.1618, "air_ms": 6487.491, "ratio": 0.03534, "decoded": 1, "reps": 5}
+3          41066    208.814    208.742   5843.39   0.0357    yes
+RESULT {"mode": 3, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 41066, "median_ms": 208.8135, "min_ms": 208.7418, "air_ms": 5843.392, "ratio": 0.03573, "decoded": 1, "reps": 5}
+4          34222    182.438    182.366   4876.04   0.0374    yes
+RESULT {"mode": 4, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 34222, "median_ms": 182.4382, "min_ms": 182.3660, "air_ms": 4876.042, "ratio": 0.03742, "decoded": 1, "reps": 5}
+5          25689    134.951    134.928   3669.96   0.0368    yes
+RESULT {"mode": 5, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 25689, "median_ms": 134.9511, "min_ms": 134.9284, "air_ms": 3669.965, "ratio": 0.03677, "decoded": 1, "reps": 5}
+6          22839    121.739    121.701   3267.14   0.0373    yes
+RESULT {"mode": 6, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 22839, "median_ms": 121.7386, "min_ms": 121.7006, "air_ms": 3267.138, "ratio": 0.03726, "decoded": 1, "reps": 5}
+7          20552    111.375    111.344   2943.89   0.0378    yes
+RESULT {"mode": 7, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 20552, "median_ms": 111.3752, "min_ms": 111.3438, "air_ms": 2943.887, "ratio": 0.03783, "decoded": 1, "reps": 5}
+8          17138     97.772     97.726   2461.34   0.0397    yes
+RESULT {"mode": 8, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 17138, "median_ms": 97.7720, "min_ms": 97.7257, "air_ms": 2461.343, "ratio": 0.03972, "decoded": 1, "reps": 5}
+9          15244     85.222     85.196   2193.64   0.0388    yes
+RESULT {"mode": 9, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 15244, "median_ms": 85.2217, "min_ms": 85.1963, "air_ms": 2193.640, "ratio": 0.03885, "decoded": 1, "reps": 5}
+10         13725     78.076     78.048   1978.94   0.0395    yes
+RESULT {"mode": 10, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 13725, "median_ms": 78.0760, "min_ms": 78.0483, "air_ms": 1978.940, "ratio": 0.03945, "decoded": 1, "reps": 5}
+demod_bench: 2048 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          17716     64.757     64.736    664.17   0.0975    yes
+RESULT {"mode": 0, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 17716, "median_ms": 64.7574, "min_ms": 64.7362, "air_ms": 664.170, "ratio": 0.09750, "decoded": 1, "reps": 5}
+1          13299     48.040     48.026    508.09   0.0945    yes
+RESULT {"mode": 1, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 13299, "median_ms": 48.0401, "min_ms": 48.0260, "air_ms": 508.092, "ratio": 0.09455, "decoded": 1, "reps": 5}
+2          11824     43.628     43.596    455.97   0.0957    yes
+RESULT {"mode": 2, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 11824, "median_ms": 43.6283, "min_ms": 43.5958, "air_ms": 455.972, "ratio": 0.09568, "decoded": 1, "reps": 5}
+3          10645     40.109     40.093    414.31   0.0968    yes
+RESULT {"mode": 3, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 10645, "median_ms": 40.1092, "min_ms": 40.0930, "air_ms": 414.311, "ratio": 0.09681, "decoded": 1, "reps": 5}
+4           8877     35.749     35.741    351.84   0.1016    yes
+RESULT {"mode": 4, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 8877, "median_ms": 35.7491, "min_ms": 35.7411, "air_ms": 351.837, "ratio": 0.10161, "decoded": 1, "reps": 5}
+5           6671     27.487     27.465    273.89   0.1004    yes
+RESULT {"mode": 5, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 6671, "median_ms": 27.4873, "min_ms": 27.4654, "air_ms": 273.887, "ratio": 0.10036, "decoded": 1, "reps": 5}
+6           5932     25.256     25.253    247.77   0.1019    yes
+RESULT {"mode": 6, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 5932, "median_ms": 25.2556, "min_ms": 25.2527, "air_ms": 247.774, "ratio": 0.10193, "decoded": 1, "reps": 5}
+7           5343     23.553     23.537    226.96   0.1038    yes
+RESULT {"mode": 7, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 5343, "median_ms": 23.5535, "min_ms": 23.5368, "air_ms": 226.961, "ratio": 0.10378, "decoded": 1, "reps": 5}
+8           4460     21.501     21.492    195.76   0.1098    yes
+RESULT {"mode": 8, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 4460, "median_ms": 21.5005, "min_ms": 21.4917, "air_ms": 195.760, "ratio": 0.10983, "decoded": 1, "reps": 5}
+9           3969     19.263     19.241    178.41   0.1080    yes
+RESULT {"mode": 9, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 3969, "median_ms": 19.2629, "min_ms": 19.2405, "air_ms": 178.410, "ratio": 0.10797, "decoded": 1, "reps": 5}
+10          3575     18.077     18.061    164.49   0.1099    yes
+RESULT {"mode": 10, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 3575, "median_ms": 18.0771, "min_ms": 18.0610, "air_ms": 164.488, "ratio": 0.10990, "decoded": 1, "reps": 5}
+demod_bench: 2048 user bytes, payload rate 1 (16 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          17716     72.534     72.488   1290.46   0.0562    yes
+RESULT {"mode": 0, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 17716, "median_ms": 72.5338, "min_ms": 72.4879, "air_ms": 1290.459, "ratio": 0.05621, "decoded": 1, "reps": 5}
+1          13299     54.331     54.305    978.30   0.0555    yes
+RESULT {"mode": 1, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 13299, "median_ms": 54.3305, "min_ms": 54.3054, "air_ms": 978.304, "ratio": 0.05554, "decoded": 1, "reps": 5}
+2          11824     49.340     49.333    874.06   0.0564    yes
+RESULT {"mode": 2, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 11824, "median_ms": 49.3401, "min_ms": 49.3330, "air_ms": 874.064, "ratio": 0.05645, "decoded": 1, "reps": 5}
+3          10645     45.365     45.320    790.74   0.0574    yes
+RESULT {"mode": 3, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 10645, "median_ms": 45.3653, "min_ms": 45.3200, "air_ms": 790.742, "ratio": 0.05737, "decoded": 1, "reps": 5}
+4           8877     40.416     40.399    665.80   0.0607    yes
+RESULT {"mode": 4, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 8877, "median_ms": 40.4156, "min_ms": 40.3986, "air_ms": 665.795, "ratio": 0.06070, "decoded": 1, "reps": 5}
+5           6671     30.819     30.811    509.89   0.0604    yes
+RESULT {"mode": 5, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 6671, "median_ms": 30.8187, "min_ms": 30.8113, "air_ms": 509.894, "ratio": 0.06044, "decoded": 1, "reps": 5}
+6           5932     28.220     28.197    457.67   0.0617    yes
+RESULT {"mode": 6, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 5932, "median_ms": 28.2204, "min_ms": 28.1973, "air_ms": 457.668, "ratio": 0.06166, "decoded": 1, "reps": 5}
+7           5343     26.166     26.131    416.04   0.0629    yes
+RESULT {"mode": 7, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 5343, "median_ms": 26.1663, "min_ms": 26.1313, "air_ms": 416.042, "ratio": 0.06289, "decoded": 1, "reps": 5}
+8           4460     23.570     23.563    353.64   0.0667    yes
+RESULT {"mode": 8, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 4460, "median_ms": 23.5704, "min_ms": 23.5631, "air_ms": 353.640, "ratio": 0.06665, "decoded": 1, "reps": 5}
+9           3969     21.046     21.036    318.94   0.0660    yes
+RESULT {"mode": 9, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 3969, "median_ms": 21.0461, "min_ms": 21.0359, "air_ms": 318.940, "ratio": 0.06599, "decoded": 1, "reps": 5}
+10          3575     19.675     19.664    291.10   0.0676    yes
+RESULT {"mode": 10, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 3575, "median_ms": 19.6746, "min_ms": 19.6637, "air_ms": 291.095, "ratio": 0.06759, "decoded": 1, "reps": 5}
+demod_bench: 2048 user bytes, payload rate 2 (32 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          17716     91.230     91.196   2543.04   0.0359    yes
+RESULT {"mode": 0, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 17716, "median_ms": 91.2300, "min_ms": 91.1955, "air_ms": 2543.039, "ratio": 0.03587, "decoded": 1, "reps": 5}
+1          13299     68.165     68.150   1918.73   0.0355    yes
+RESULT {"mode": 1, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 13299, "median_ms": 68.1651, "min_ms": 68.1503, "air_ms": 1918.728, "ratio": 0.03553, "decoded": 1, "reps": 5}
+2          11824     61.594     61.580   1710.25   0.0360    yes
+RESULT {"mode": 2, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 11824, "median_ms": 61.5942, "min_ms": 61.5804, "air_ms": 1710.247, "ratio": 0.03601, "decoded": 1, "reps": 5}
+3          10645     56.393     56.388   1543.60   0.0365    yes
+RESULT {"mode": 3, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 10645, "median_ms": 56.3932, "min_ms": 56.3878, "air_ms": 1543.604, "ratio": 0.03653, "decoded": 1, "reps": 5}
+4           8877     49.572     49.541   1293.71   0.0383    yes
+RESULT {"mode": 4, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 8877, "median_ms": 49.5720, "min_ms": 49.5411, "air_ms": 1293.710, "ratio": 0.03832, "decoded": 1, "reps": 5}
+5           6671     37.909     37.904    981.91   0.0386    yes
+RESULT {"mode": 5, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 6671, "median_ms": 37.9089, "min_ms": 37.9042, "air_ms": 981.908, "ratio": 0.03861, "decoded": 1, "reps": 5}
+6           5932     34.598     34.531    877.46   0.0394    yes
+RESULT {"mode": 6, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 5932, "median_ms": 34.5984, "min_ms": 34.5306, "air_ms": 877.456, "ratio": 0.03943, "decoded": 1, "reps": 5}
+7           5343     31.894     31.887    794.20   0.0402    yes
+RESULT {"mode": 7, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 5343, "median_ms": 31.8945, "min_ms": 31.8871, "air_ms": 794.205, "ratio": 0.04016, "decoded": 1, "reps": 5}
+8           4460     28.439     28.437    669.40   0.0425    yes
+RESULT {"mode": 8, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 4460, "median_ms": 28.4390, "min_ms": 28.4367, "air_ms": 669.399, "ratio": 0.04248, "decoded": 1, "reps": 5}
+9           3969     25.313     25.308    600.00   0.0422    yes
+RESULT {"mode": 9, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 3969, "median_ms": 25.3129, "min_ms": 25.3077, "air_ms": 600.000, "ratio": 0.04219, "decoded": 1, "reps": 5}
+10          3575     23.578     23.565    544.31   0.0433    yes
+RESULT {"mode": 10, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 3575, "median_ms": 23.5776, "min_ms": 23.5653, "air_ms": 544.311, "ratio": 0.04332, "decoded": 1, "reps": 5}
+demod_bench: 512 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0           4488     19.283     19.264    196.75   0.0980    yes
+RESULT {"mode": 0, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 4488, "median_ms": 19.2828, "min_ms": 19.2638, "air_ms": 196.749, "ratio": 0.09801, "decoded": 1, "reps": 5}
+1           3376     15.432     15.428    157.46   0.0980    yes
+RESULT {"mode": 1, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 3376, "median_ms": 15.4319, "min_ms": 15.4284, "air_ms": 157.456, "ratio": 0.09801, "decoded": 1, "reps": 5}
+2           3005     14.389     14.380    144.35   0.0997    yes
+RESULT {"mode": 2, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 3005, "median_ms": 14.3888, "min_ms": 14.3797, "air_ms": 144.346, "ratio": 0.09968, "decoded": 1, "reps": 5}
+3           2708     13.544     13.532    133.85   0.1012    yes
+RESULT {"mode": 3, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 2708, "median_ms": 13.5441, "min_ms": 13.5321, "air_ms": 133.852, "ratio": 0.10119, "decoded": 1, "reps": 5}
+4           2263     12.553     12.547    118.13   0.1063    yes
+RESULT {"mode": 4, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 2263, "median_ms": 12.5530, "min_ms": 12.5474, "air_ms": 118.127, "ratio": 0.10627, "decoded": 1, "reps": 5}
+5           1708     10.570     10.562     98.52   0.1073    yes
+RESULT {"mode": 5, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1708, "median_ms": 10.5696, "min_ms": 10.5617, "air_ms": 98.516, "ratio": 0.10729, "decoded": 1, "reps": 5}
+6           1522     10.041     10.036     91.94   0.1092    yes
+RESULT {"mode": 6, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1522, "median_ms": 10.0407, "min_ms": 10.0357, "air_ms": 91.943, "ratio": 0.10920, "decoded": 1, "reps": 5}
+7           1373      9.628      9.602     86.68   0.1111    yes
+RESULT {"mode": 7, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1373, "median_ms": 9.6283, "min_ms": 9.6019, "air_ms": 86.678, "ratio": 0.11108, "decoded": 1, "reps": 5}
+8           1151      9.102      9.095     78.83   0.1155    yes
+RESULT {"mode": 8, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1151, "median_ms": 9.1019, "min_ms": 9.0949, "air_ms": 78.834, "ratio": 0.11546, "decoded": 1, "reps": 5}
+9           1027      8.555      8.548     74.45   0.1149    yes
+RESULT {"mode": 9, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1027, "median_ms": 8.5546, "min_ms": 8.5475, "air_ms": 74.452, "ratio": 0.11490, "decoded": 1, "reps": 5}
+10           929      8.268      8.264     70.99   0.1165    yes
+RESULT {"mode": 10, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 929, "median_ms": 8.2675, "min_ms": 8.2636, "air_ms": 70.989, "ratio": 0.11646, "decoded": 1, "reps": 5}
+demod_bench: 512 user bytes, payload rate 1 (16 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0           4488     21.806     21.800    355.62   0.0613    yes
+RESULT {"mode": 0, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 4488, "median_ms": 21.8058, "min_ms": 21.8004, "air_ms": 355.618, "ratio": 0.06132, "decoded": 1, "reps": 5}
+1           3376     17.099     17.084    277.03   0.0617    yes
+RESULT {"mode": 1, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 3376, "median_ms": 17.0987, "min_ms": 17.0842, "air_ms": 277.032, "ratio": 0.06172, "decoded": 1, "reps": 5}
+2           3005     15.880     15.871    250.81   0.0633    yes
+RESULT {"mode": 2, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 3005, "median_ms": 15.8801, "min_ms": 15.8709, "air_ms": 250.813, "ratio": 0.06331, "decoded": 1, "reps": 5}
+3           2708     14.875     14.860    229.82   0.0647    yes
+RESULT {"mode": 3, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 2708, "median_ms": 14.8752, "min_ms": 14.8602, "air_ms": 229.823, "ratio": 0.06472, "decoded": 1, "reps": 5}
+4           2263     13.680     13.670    198.37   0.0690    yes
+RESULT {"mode": 4, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 2263, "median_ms": 13.6800, "min_ms": 13.6701, "air_ms": 198.375, "ratio": 0.06896, "decoded": 1, "reps": 5}
+5           1708     11.532     11.518    159.15   0.0725    yes
+RESULT {"mode": 5, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1708, "median_ms": 11.5321, "min_ms": 11.5180, "air_ms": 159.152, "ratio": 0.07246, "decoded": 1, "reps": 5}
+6           1522     10.866     10.856    146.01   0.0744    yes
+RESULT {"mode": 6, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1522, "median_ms": 10.8661, "min_ms": 10.8560, "air_ms": 146.007, "ratio": 0.07442, "decoded": 1, "reps": 5}
+7           1373     10.406     10.391    135.48   0.0768    yes
+RESULT {"mode": 7, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1373, "median_ms": 10.4057, "min_ms": 10.3911, "air_ms": 135.477, "ratio": 0.07681, "decoded": 1, "reps": 5}
+8           1151      9.776      9.773    119.79   0.0816    yes
+RESULT {"mode": 8, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1151, "median_ms": 9.7760, "min_ms": 9.7728, "air_ms": 119.788, "ratio": 0.08161, "decoded": 1, "reps": 5}
+9           1027      9.104      9.096    111.02   0.0820    yes
+RESULT {"mode": 9, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1027, "median_ms": 9.1038, "min_ms": 9.0964, "air_ms": 111.025, "ratio": 0.08200, "decoded": 1, "reps": 5}
+10           929      8.829      8.821    104.10   0.0848    yes
+RESULT {"mode": 10, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 929, "median_ms": 8.8291, "min_ms": 8.8214, "air_ms": 104.099, "ratio": 0.08481, "decoded": 1, "reps": 5}
+demod_bench: 512 user bytes, payload rate 2 (32 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0           4488     26.290     26.275    673.36   0.0390    yes
+RESULT {"mode": 0, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 4488, "median_ms": 26.2902, "min_ms": 26.2753, "air_ms": 673.357, "ratio": 0.03904, "decoded": 1, "reps": 5}
+1           3376     20.678     20.674    516.18   0.0401    yes
+RESULT {"mode": 1, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 3376, "median_ms": 20.6778, "min_ms": 20.6736, "air_ms": 516.184, "ratio": 0.04006, "decoded": 1, "reps": 5}
+2           3005     19.012     19.004    463.75   0.0410    yes
+RESULT {"mode": 2, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 3005, "median_ms": 19.0117, "min_ms": 19.0042, "air_ms": 463.746, "ratio": 0.04100, "decoded": 1, "reps": 5}
+3           2708     17.719     17.708    421.77   0.0420    yes
+RESULT {"mode": 3, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 2708, "median_ms": 17.7195, "min_ms": 17.7084, "air_ms": 421.767, "ratio": 0.04201, "decoded": 1, "reps": 5}
+4           2263     16.042     16.028    358.87   0.0447    yes
+RESULT {"mode": 4, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 2263, "median_ms": 16.0421, "min_ms": 16.0280, "air_ms": 358.869, "ratio": 0.04470, "decoded": 1, "reps": 5}
+5           1708     13.181     13.162    280.42   0.0470    yes
+RESULT {"mode": 5, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1708, "median_ms": 13.1813, "min_ms": 13.1623, "air_ms": 280.424, "ratio": 0.04700, "decoded": 1, "reps": 5}
+6           1522     12.312     12.295    254.13   0.0484    yes
+RESULT {"mode": 6, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1522, "median_ms": 12.3117, "min_ms": 12.2951, "air_ms": 254.134, "ratio": 0.04845, "decoded": 1, "reps": 5}
+7           1373     11.680     11.675    233.07   0.0501    yes
+RESULT {"mode": 7, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1373, "median_ms": 11.6796, "min_ms": 11.6748, "air_ms": 233.074, "ratio": 0.05011, "decoded": 1, "reps": 5}
+8           1151     10.822     10.811    201.70   0.0537    yes
+RESULT {"mode": 8, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1151, "median_ms": 10.8220, "min_ms": 10.8106, "air_ms": 201.696, "ratio": 0.05366, "decoded": 1, "reps": 5}
+9           1027     10.120     10.098    184.17   0.0550    yes
+RESULT {"mode": 9, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1027, "median_ms": 10.1202, "min_ms": 10.0975, "air_ms": 184.170, "ratio": 0.05495, "decoded": 1, "reps": 5}
+10           929      9.697      9.676    170.32   0.0569    yes
+RESULT {"mode": 10, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 929, "median_ms": 9.6966, "min_ms": 9.6762, "air_ms": 170.318, "ratio": 0.05693, "decoded": 1, "reps": 5}
+demod_bench: header only, 7936 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0              0      4.329      4.327     39.01   0.1110    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 1, "symbols": 0, "median_ms": 4.3289, "min_ms": 4.3267, "air_ms": 39.011, "ratio": 0.11097, "decoded": 1, "reps": 5}
+#info temp_after_pass1_mC 41868
+#info vcgencmd_throttled_after_pass1 0x0
+#info vcgencmd_temp_after_pass1 temp=42.8'C
+#info vcgencmd_arm_clock_after_pass1 vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info freq_after_pass1_kHz 1500000
+demod_bench: 7936 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          68407    254.052    253.866   2455.37   0.1035    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 68407, "median_ms": 254.0525, "min_ms": 253.8664, "air_ms": 2455.371, "ratio": 0.10347, "decoded": 1, "reps": 5}
+1          51323    177.802    177.764   1851.70   0.0960    yes
+RESULT {"mode": 1, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 51323, "median_ms": 177.8022, "min_ms": 177.7643, "air_ms": 1851.696, "ratio": 0.09602, "decoded": 1, "reps": 5}
+2          45623    160.893    160.741   1650.28   0.0975    yes
+RESULT {"mode": 2, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 45623, "median_ms": 160.8933, "min_ms": 160.7413, "air_ms": 1650.283, "ratio": 0.09749, "decoded": 1, "reps": 5}
+3          41066    147.226    147.215   1489.26   0.0989    yes
+RESULT {"mode": 3, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 41066, "median_ms": 147.2264, "min_ms": 147.2152, "air_ms": 1489.258, "ratio": 0.09886, "decoded": 1, "reps": 5}
+4          34222    130.665    130.573   1247.42   0.1047    yes
+RESULT {"mode": 4, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 34222, "median_ms": 130.6650, "min_ms": 130.5730, "air_ms": 1247.420, "ratio": 0.10475, "decoded": 1, "reps": 5}
+5          25689     95.855     95.838    945.90   0.1013    yes
+RESULT {"mode": 5, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 25689, "median_ms": 95.8550, "min_ms": 95.8377, "air_ms": 945.901, "ratio": 0.10134, "decoded": 1, "reps": 5}
+6          22839     87.132     87.111    845.19   0.1031    yes
+RESULT {"mode": 6, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 22839, "median_ms": 87.1317, "min_ms": 87.1107, "air_ms": 845.194, "ratio": 0.10309, "decoded": 1, "reps": 5}
+7          20552     80.136     80.064    764.38   0.1048    yes
+RESULT {"mode": 7, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 20552, "median_ms": 80.1357, "min_ms": 80.0643, "air_ms": 764.382, "ratio": 0.10484, "decoded": 1, "reps": 5}
+8          17138     71.550     71.502    643.75   0.1111    yes
+RESULT {"mode": 8, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 17138, "median_ms": 71.5496, "min_ms": 71.5022, "air_ms": 643.746, "ratio": 0.11115, "decoded": 1, "reps": 5}
+9          15244     61.896     61.880    576.82   0.1073    yes
+RESULT {"mode": 9, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 15244, "median_ms": 61.8963, "min_ms": 61.8803, "air_ms": 576.820, "ratio": 0.10731, "decoded": 1, "reps": 5}
+10         13725     57.092     57.053    523.14   0.1091    yes
+RESULT {"mode": 10, "bytes": 7936, "rate": 0, "header_only": 0, "symbols": 13725, "median_ms": 57.0922, "min_ms": 57.0526, "air_ms": 523.145, "ratio": 0.10913, "decoded": 1, "reps": 5}
+demod_bench: 7936 user bytes, payload rate 1 (16 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          68407    283.791    283.745   4872.86   0.0582    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 68407, "median_ms": 283.7906, "min_ms": 283.7453, "air_ms": 4872.862, "ratio": 0.05824, "decoded": 1, "reps": 5}
+1          51323    200.028    199.995   3665.51   0.0546    yes
+RESULT {"mode": 1, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 51323, "median_ms": 200.0281, "min_ms": 199.9948, "air_ms": 3665.512, "ratio": 0.05457, "decoded": 1, "reps": 5}
+2          45623    180.322    180.253   3262.69   0.0553    yes
+RESULT {"mode": 2, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 45623, "median_ms": 180.3222, "min_ms": 180.2530, "air_ms": 3262.686, "ratio": 0.05527, "decoded": 1, "reps": 5}
+3          41066    164.770    164.730   2940.64   0.0560    yes
+RESULT {"mode": 3, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 41066, "median_ms": 164.7696, "min_ms": 164.7302, "air_ms": 2940.636, "ratio": 0.05603, "decoded": 1, "reps": 5}
+4          34222    145.131    145.095   2456.96   0.0591    yes
+RESULT {"mode": 4, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 34222, "median_ms": 145.1309, "min_ms": 145.0954, "air_ms": 2456.961, "ratio": 0.05907, "decoded": 1, "reps": 5}
+5          25689    107.120    107.054   1853.92   0.0578    yes
+RESULT {"mode": 5, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 25689, "median_ms": 107.1200, "min_ms": 107.0536, "air_ms": 1853.922, "ratio": 0.05778, "decoded": 1, "reps": 5}
+6          22839     97.067     97.015   1652.51   0.0587    yes
+RESULT {"mode": 6, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 22839, "median_ms": 97.0666, "min_ms": 97.0146, "air_ms": 1652.509, "ratio": 0.05874, "decoded": 1, "reps": 5}
+7          20552     89.180     89.149   1490.88   0.0598    yes
+RESULT {"mode": 7, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 20552, "median_ms": 89.1803, "min_ms": 89.1491, "air_ms": 1490.883, "ratio": 0.05982, "decoded": 1, "reps": 5}
+8          17138     79.243     79.228   1249.61   0.0634    yes
+RESULT {"mode": 8, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 17138, "median_ms": 79.2431, "min_ms": 79.2278, "air_ms": 1249.611, "ratio": 0.06341, "decoded": 1, "reps": 5}
+9          15244     68.885     68.848   1115.76   0.0617    yes
+RESULT {"mode": 9, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 15244, "median_ms": 68.8848, "min_ms": 68.8479, "air_ms": 1115.760, "ratio": 0.06174, "decoded": 1, "reps": 5}
+10         13725     63.516     63.515   1008.41   0.0630    yes
+RESULT {"mode": 10, "bytes": 7936, "rate": 1, "header_only": 0, "symbols": 13725, "median_ms": 63.5161, "min_ms": 63.5146, "air_ms": 1008.410, "ratio": 0.06299, "decoded": 1, "reps": 5}
+demod_bench: 7936 user bytes, payload rate 2 (32 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          68407    353.721    353.623   9707.84   0.0364    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 68407, "median_ms": 353.7208, "min_ms": 353.6232, "air_ms": 9707.845, "ratio": 0.03644, "decoded": 1, "reps": 5}
+1          51323    253.651    253.465   7293.14   0.0348    yes
+RESULT {"mode": 1, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 51323, "median_ms": 253.6506, "min_ms": 253.4649, "air_ms": 7293.145, "ratio": 0.03478, "decoded": 1, "reps": 5}
+2          45623    227.883    227.593   6487.49   0.0351    yes
+RESULT {"mode": 2, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 45623, "median_ms": 227.8827, "min_ms": 227.5932, "air_ms": 6487.491, "ratio": 0.03513, "decoded": 1, "reps": 5}
+3          41066    207.461    207.385   5843.39   0.0355    yes
+RESULT {"mode": 3, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 41066, "median_ms": 207.4609, "min_ms": 207.3850, "air_ms": 5843.392, "ratio": 0.03550, "decoded": 1, "reps": 5}
+4          34222    181.318    181.266   4876.04   0.0372    yes
+RESULT {"mode": 4, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 34222, "median_ms": 181.3180, "min_ms": 181.2659, "air_ms": 4876.042, "ratio": 0.03719, "decoded": 1, "reps": 5}
+5          25689    134.185    134.158   3669.96   0.0366    yes
+RESULT {"mode": 5, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 25689, "median_ms": 134.1854, "min_ms": 134.1585, "air_ms": 3669.965, "ratio": 0.03656, "decoded": 1, "reps": 5}
+6          22839    121.132    121.105   3267.14   0.0371    yes
+RESULT {"mode": 6, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 22839, "median_ms": 121.1323, "min_ms": 121.1046, "air_ms": 3267.138, "ratio": 0.03708, "decoded": 1, "reps": 5}
+7          20552    110.855    110.843   2943.89   0.0377    yes
+RESULT {"mode": 7, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 20552, "median_ms": 110.8555, "min_ms": 110.8428, "air_ms": 2943.887, "ratio": 0.03766, "decoded": 1, "reps": 5}
+8          17138     97.333     97.240   2461.34   0.0395    yes
+RESULT {"mode": 8, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 17138, "median_ms": 97.3330, "min_ms": 97.2398, "air_ms": 2461.343, "ratio": 0.03954, "decoded": 1, "reps": 5}
+9          15244     84.854     84.847   2193.64   0.0387    yes
+RESULT {"mode": 9, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 15244, "median_ms": 84.8538, "min_ms": 84.8473, "air_ms": 2193.640, "ratio": 0.03868, "decoded": 1, "reps": 5}
+10         13725     77.774     77.771   1978.94   0.0393    yes
+RESULT {"mode": 10, "bytes": 7936, "rate": 2, "header_only": 0, "symbols": 13725, "median_ms": 77.7743, "min_ms": 77.7705, "air_ms": 1978.940, "ratio": 0.03930, "decoded": 1, "reps": 5}
+demod_bench: 2048 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          17716     65.069     64.991    664.17   0.0980    yes
+RESULT {"mode": 0, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 17716, "median_ms": 65.0688, "min_ms": 64.9906, "air_ms": 664.170, "ratio": 0.09797, "decoded": 1, "reps": 5}
+1          13299     48.257     48.229    508.09   0.0950    yes
+RESULT {"mode": 1, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 13299, "median_ms": 48.2569, "min_ms": 48.2290, "air_ms": 508.092, "ratio": 0.09498, "decoded": 1, "reps": 5}
+2          11824     43.823     43.805    455.97   0.0961    yes
+RESULT {"mode": 2, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 11824, "median_ms": 43.8233, "min_ms": 43.8046, "air_ms": 455.972, "ratio": 0.09611, "decoded": 1, "reps": 5}
+3          10645     40.259     40.223    414.31   0.0972    yes
+RESULT {"mode": 3, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 10645, "median_ms": 40.2593, "min_ms": 40.2232, "air_ms": 414.311, "ratio": 0.09717, "decoded": 1, "reps": 5}
+4           8877     35.896     35.863    351.84   0.1020    yes
+RESULT {"mode": 4, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 8877, "median_ms": 35.8957, "min_ms": 35.8630, "air_ms": 351.837, "ratio": 0.10202, "decoded": 1, "reps": 5}
+5           6671     27.672     27.648    273.89   0.1010    yes
+RESULT {"mode": 5, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 6671, "median_ms": 27.6716, "min_ms": 27.6482, "air_ms": 273.887, "ratio": 0.10103, "decoded": 1, "reps": 5}
+6           5932     25.423     25.418    247.77   0.1026    yes
+RESULT {"mode": 6, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 5932, "median_ms": 25.4225, "min_ms": 25.4179, "air_ms": 247.774, "ratio": 0.10260, "decoded": 1, "reps": 5}
+7           5343     23.666     23.647    226.96   0.1043    yes
+RESULT {"mode": 7, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 5343, "median_ms": 23.6657, "min_ms": 23.6467, "air_ms": 226.961, "ratio": 0.10427, "decoded": 1, "reps": 5}
+8           4460     21.579     21.572    195.76   0.1102    yes
+RESULT {"mode": 8, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 4460, "median_ms": 21.5789, "min_ms": 21.5724, "air_ms": 195.760, "ratio": 0.11023, "decoded": 1, "reps": 5}
+9           3969     19.314     19.296    178.41   0.1083    yes
+RESULT {"mode": 9, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 3969, "median_ms": 19.3141, "min_ms": 19.2955, "air_ms": 178.410, "ratio": 0.10826, "decoded": 1, "reps": 5}
+10          3575     18.119     18.108    164.49   0.1102    yes
+RESULT {"mode": 10, "bytes": 2048, "rate": 0, "header_only": 0, "symbols": 3575, "median_ms": 18.1187, "min_ms": 18.1083, "air_ms": 164.488, "ratio": 0.11015, "decoded": 1, "reps": 5}
+demod_bench: 2048 user bytes, payload rate 1 (16 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          17716     73.078     73.049   1290.46   0.0566    yes
+RESULT {"mode": 0, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 17716, "median_ms": 73.0782, "min_ms": 73.0490, "air_ms": 1290.459, "ratio": 0.05663, "decoded": 1, "reps": 5}
+1          13299     54.722     54.692    978.30   0.0559    yes
+RESULT {"mode": 1, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 13299, "median_ms": 54.7220, "min_ms": 54.6920, "air_ms": 978.304, "ratio": 0.05594, "decoded": 1, "reps": 5}
+2          11824     49.696     49.681    874.06   0.0569    yes
+RESULT {"mode": 2, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 11824, "median_ms": 49.6959, "min_ms": 49.6805, "air_ms": 874.064, "ratio": 0.05686, "decoded": 1, "reps": 5}
+3          10645     45.663     45.657    790.74   0.0577    yes
+RESULT {"mode": 3, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 10645, "median_ms": 45.6629, "min_ms": 45.6573, "air_ms": 790.742, "ratio": 0.05775, "decoded": 1, "reps": 5}
+4           8877     40.698     40.672    665.80   0.0611    yes
+RESULT {"mode": 4, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 8877, "median_ms": 40.6984, "min_ms": 40.6724, "air_ms": 665.795, "ratio": 0.06113, "decoded": 1, "reps": 5}
+5           6671     31.182     31.172    509.89   0.0612    yes
+RESULT {"mode": 5, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 6671, "median_ms": 31.1823, "min_ms": 31.1717, "air_ms": 509.894, "ratio": 0.06115, "decoded": 1, "reps": 5}
+6           5932     28.436     28.427    457.67   0.0621    yes
+RESULT {"mode": 6, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 5932, "median_ms": 28.4357, "min_ms": 28.4268, "air_ms": 457.668, "ratio": 0.06213, "decoded": 1, "reps": 5}
+7           5343     26.392     26.375    416.04   0.0634    yes
+RESULT {"mode": 7, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 5343, "median_ms": 26.3917, "min_ms": 26.3747, "air_ms": 416.042, "ratio": 0.06344, "decoded": 1, "reps": 5}
+8           4460     23.706     23.676    353.64   0.0670    yes
+RESULT {"mode": 8, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 4460, "median_ms": 23.7060, "min_ms": 23.6757, "air_ms": 353.640, "ratio": 0.06703, "decoded": 1, "reps": 5}
+9           3969     21.227     21.219    318.94   0.0666    yes
+RESULT {"mode": 9, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 3969, "median_ms": 21.2268, "min_ms": 21.2190, "air_ms": 318.940, "ratio": 0.06655, "decoded": 1, "reps": 5}
+10          3575     19.803     19.790    291.10   0.0680    yes
+RESULT {"mode": 10, "bytes": 2048, "rate": 1, "header_only": 0, "symbols": 3575, "median_ms": 19.8033, "min_ms": 19.7902, "air_ms": 291.095, "ratio": 0.06803, "decoded": 1, "reps": 5}
+demod_bench: 2048 user bytes, payload rate 2 (32 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0          17716     91.765     91.736   2543.04   0.0361    yes
+RESULT {"mode": 0, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 17716, "median_ms": 91.7654, "min_ms": 91.7364, "air_ms": 2543.039, "ratio": 0.03608, "decoded": 1, "reps": 5}
+1          13299     68.432     68.410   1918.73   0.0357    yes
+RESULT {"mode": 1, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 13299, "median_ms": 68.4323, "min_ms": 68.4099, "air_ms": 1918.728, "ratio": 0.03567, "decoded": 1, "reps": 5}
+2          11824     61.905     61.893   1710.25   0.0362    yes
+RESULT {"mode": 2, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 11824, "median_ms": 61.9053, "min_ms": 61.8931, "air_ms": 1710.247, "ratio": 0.03620, "decoded": 1, "reps": 5}
+3          10645     56.683     56.653   1543.60   0.0367    yes
+RESULT {"mode": 3, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 10645, "median_ms": 56.6826, "min_ms": 56.6525, "air_ms": 1543.604, "ratio": 0.03672, "decoded": 1, "reps": 5}
+4           8877     49.781     49.769   1293.71   0.0385    yes
+RESULT {"mode": 4, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 8877, "median_ms": 49.7813, "min_ms": 49.7686, "air_ms": 1293.710, "ratio": 0.03848, "decoded": 1, "reps": 5}
+5           6671     38.105     38.085    981.91   0.0388    yes
+RESULT {"mode": 5, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 6671, "median_ms": 38.1053, "min_ms": 38.0852, "air_ms": 981.908, "ratio": 0.03881, "decoded": 1, "reps": 5}
+6           5932     34.768     34.749    877.46   0.0396    yes
+RESULT {"mode": 6, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 5932, "median_ms": 34.7685, "min_ms": 34.7487, "air_ms": 877.456, "ratio": 0.03962, "decoded": 1, "reps": 5}
+7           5343     32.102     32.085    794.20   0.0404    yes
+RESULT {"mode": 7, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 5343, "median_ms": 32.1015, "min_ms": 32.0851, "air_ms": 794.205, "ratio": 0.04042, "decoded": 1, "reps": 5}
+8           4460     28.592     28.577    669.40   0.0427    yes
+RESULT {"mode": 8, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 4460, "median_ms": 28.5917, "min_ms": 28.5771, "air_ms": 669.399, "ratio": 0.04271, "decoded": 1, "reps": 5}
+9           3969     25.508     25.492    600.00   0.0425    yes
+RESULT {"mode": 9, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 3969, "median_ms": 25.5075, "min_ms": 25.4922, "air_ms": 600.000, "ratio": 0.04251, "decoded": 1, "reps": 5}
+10          3575     23.695     23.681    544.31   0.0435    yes
+RESULT {"mode": 10, "bytes": 2048, "rate": 2, "header_only": 0, "symbols": 3575, "median_ms": 23.6952, "min_ms": 23.6811, "air_ms": 544.311, "ratio": 0.04353, "decoded": 1, "reps": 5}
+demod_bench: 512 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0           4488     19.303     19.292    196.75   0.0981    yes
+RESULT {"mode": 0, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 4488, "median_ms": 19.3029, "min_ms": 19.2916, "air_ms": 196.749, "ratio": 0.09811, "decoded": 1, "reps": 5}
+1           3376     15.441     15.433    157.46   0.0981    yes
+RESULT {"mode": 1, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 3376, "median_ms": 15.4411, "min_ms": 15.4331, "air_ms": 157.456, "ratio": 0.09807, "decoded": 1, "reps": 5}
+2           3005     14.415     14.406    144.35   0.0999    yes
+RESULT {"mode": 2, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 3005, "median_ms": 14.4154, "min_ms": 14.4064, "air_ms": 144.346, "ratio": 0.09987, "decoded": 1, "reps": 5}
+3           2708     13.557     13.551    133.85   0.1013    yes
+RESULT {"mode": 3, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 2708, "median_ms": 13.5570, "min_ms": 13.5512, "air_ms": 133.852, "ratio": 0.10128, "decoded": 1, "reps": 5}
+4           2263     12.573     12.570    118.13   0.1064    yes
+RESULT {"mode": 4, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 2263, "median_ms": 12.5734, "min_ms": 12.5705, "air_ms": 118.127, "ratio": 0.10644, "decoded": 1, "reps": 5}
+5           1708     10.601     10.598     98.52   0.1076    yes
+RESULT {"mode": 5, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1708, "median_ms": 10.6010, "min_ms": 10.5980, "air_ms": 98.516, "ratio": 0.10761, "decoded": 1, "reps": 5}
+6           1522     10.067     10.053     91.94   0.1095    yes
+RESULT {"mode": 6, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1522, "median_ms": 10.0671, "min_ms": 10.0532, "air_ms": 91.943, "ratio": 0.10949, "decoded": 1, "reps": 5}
+7           1373      9.625      9.623     86.68   0.1110    yes
+RESULT {"mode": 7, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1373, "median_ms": 9.6246, "min_ms": 9.6232, "air_ms": 86.678, "ratio": 0.11104, "decoded": 1, "reps": 5}
+8           1151      9.103      9.101     78.83   0.1155    yes
+RESULT {"mode": 8, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1151, "median_ms": 9.1030, "min_ms": 9.1013, "air_ms": 78.834, "ratio": 0.11547, "decoded": 1, "reps": 5}
+9           1027      8.576      8.565     74.45   0.1152    yes
+RESULT {"mode": 9, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 1027, "median_ms": 8.5758, "min_ms": 8.5649, "air_ms": 74.452, "ratio": 0.11518, "decoded": 1, "reps": 5}
+10           929      8.271      8.262     70.99   0.1165    yes
+RESULT {"mode": 10, "bytes": 512, "rate": 0, "header_only": 0, "symbols": 929, "median_ms": 8.2706, "min_ms": 8.2620, "air_ms": 70.989, "ratio": 0.11650, "decoded": 1, "reps": 5}
+demod_bench: 512 user bytes, payload rate 1 (16 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0           4488     21.559     21.501    355.62   0.0606    yes
+RESULT {"mode": 0, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 4488, "median_ms": 21.5585, "min_ms": 21.5013, "air_ms": 355.618, "ratio": 0.06062, "decoded": 1, "reps": 5}
+1           3376     17.052     17.041    277.03   0.0616    yes
+RESULT {"mode": 1, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 3376, "median_ms": 17.0517, "min_ms": 17.0407, "air_ms": 277.032, "ratio": 0.06155, "decoded": 1, "reps": 5}
+2           3005     15.864     15.858    250.81   0.0633    yes
+RESULT {"mode": 2, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 3005, "median_ms": 15.8645, "min_ms": 15.8576, "air_ms": 250.813, "ratio": 0.06325, "decoded": 1, "reps": 5}
+3           2708     14.848     14.836    229.82   0.0646    yes
+RESULT {"mode": 3, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 2708, "median_ms": 14.8476, "min_ms": 14.8357, "air_ms": 229.823, "ratio": 0.06460, "decoded": 1, "reps": 5}
+4           2263     13.667     13.660    198.37   0.0689    yes
+RESULT {"mode": 4, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 2263, "median_ms": 13.6666, "min_ms": 13.6598, "air_ms": 198.375, "ratio": 0.06889, "decoded": 1, "reps": 5}
+5           1708     11.526     11.508    159.15   0.0724    yes
+RESULT {"mode": 5, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1708, "median_ms": 11.5260, "min_ms": 11.5084, "air_ms": 159.152, "ratio": 0.07242, "decoded": 1, "reps": 5}
+6           1522     10.855     10.835    146.01   0.0743    yes
+RESULT {"mode": 6, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1522, "median_ms": 10.8550, "min_ms": 10.8347, "air_ms": 146.007, "ratio": 0.07435, "decoded": 1, "reps": 5}
+7           1373     10.381     10.373    135.48   0.0766    yes
+RESULT {"mode": 7, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1373, "median_ms": 10.3810, "min_ms": 10.3730, "air_ms": 135.477, "ratio": 0.07663, "decoded": 1, "reps": 5}
+8           1151      9.766      9.757    119.79   0.0815    yes
+RESULT {"mode": 8, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1151, "median_ms": 9.7658, "min_ms": 9.7575, "air_ms": 119.788, "ratio": 0.08153, "decoded": 1, "reps": 5}
+9           1027      9.101      9.091    111.02   0.0820    yes
+RESULT {"mode": 9, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 1027, "median_ms": 9.1011, "min_ms": 9.0913, "air_ms": 111.025, "ratio": 0.08197, "decoded": 1, "reps": 5}
+10           929      8.815      8.812    104.10   0.0847    yes
+RESULT {"mode": 10, "bytes": 512, "rate": 1, "header_only": 0, "symbols": 929, "median_ms": 8.8151, "min_ms": 8.8115, "air_ms": 104.099, "ratio": 0.08468, "decoded": 1, "reps": 5}
+demod_bench: 512 user bytes, payload rate 2 (32 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0           4488     26.397     26.360    673.36   0.0392    yes
+RESULT {"mode": 0, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 4488, "median_ms": 26.3968, "min_ms": 26.3605, "air_ms": 673.357, "ratio": 0.03920, "decoded": 1, "reps": 5}
+1           3376     20.650     20.639    516.18   0.0400    yes
+RESULT {"mode": 1, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 3376, "median_ms": 20.6499, "min_ms": 20.6389, "air_ms": 516.184, "ratio": 0.04001, "decoded": 1, "reps": 5}
+2           3005     19.003     18.997    463.75   0.0410    yes
+RESULT {"mode": 2, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 3005, "median_ms": 19.0032, "min_ms": 18.9967, "air_ms": 463.746, "ratio": 0.04098, "decoded": 1, "reps": 5}
+3           2708     17.708     17.678    421.77   0.0420    yes
+RESULT {"mode": 3, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 2708, "median_ms": 17.7075, "min_ms": 17.6776, "air_ms": 421.767, "ratio": 0.04198, "decoded": 1, "reps": 5}
+4           2263     16.042     16.032    358.87   0.0447    yes
+RESULT {"mode": 4, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 2263, "median_ms": 16.0422, "min_ms": 16.0323, "air_ms": 358.869, "ratio": 0.04470, "decoded": 1, "reps": 5}
+5           1708     13.192     13.181    280.42   0.0470    yes
+RESULT {"mode": 5, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1708, "median_ms": 13.1915, "min_ms": 13.1812, "air_ms": 280.424, "ratio": 0.04704, "decoded": 1, "reps": 5}
+6           1522     12.333     12.323    254.13   0.0485    yes
+RESULT {"mode": 6, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1522, "median_ms": 12.3329, "min_ms": 12.3228, "air_ms": 254.134, "ratio": 0.04853, "decoded": 1, "reps": 5}
+7           1373     11.678     11.662    233.07   0.0501    yes
+RESULT {"mode": 7, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1373, "median_ms": 11.6777, "min_ms": 11.6623, "air_ms": 233.074, "ratio": 0.05010, "decoded": 1, "reps": 5}
+8           1151     10.809     10.793    201.70   0.0536    yes
+RESULT {"mode": 8, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1151, "median_ms": 10.8089, "min_ms": 10.7926, "air_ms": 201.696, "ratio": 0.05359, "decoded": 1, "reps": 5}
+9           1027     10.128     10.116    184.17   0.0550    yes
+RESULT {"mode": 9, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 1027, "median_ms": 10.1279, "min_ms": 10.1165, "air_ms": 184.170, "ratio": 0.05499, "decoded": 1, "reps": 5}
+10           929      9.698      9.681    170.32   0.0569    yes
+RESULT {"mode": 10, "bytes": 512, "rate": 2, "header_only": 0, "symbols": 929, "median_ms": 9.6985, "min_ms": 9.6810, "air_ms": 170.318, "ratio": 0.05694, "decoded": 1, "reps": 5}
+demod_bench: header only, 7936 user bytes, payload rate 0 (8 samples per symbol), 5 repetitions, median of demodulate
+mode     symbols  median ms minimum ms    air ms    ratio     ok
+0              0      4.346      4.345     39.01   0.1114    yes
+RESULT {"mode": 0, "bytes": 7936, "rate": 0, "header_only": 1, "symbols": 0, "median_ms": 4.3460, "min_ms": 4.3453, "air_ms": 39.011, "ratio": 0.11141, "decoded": 1, "reps": 5}
+#info temp_end_mC 41868
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=41.8'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info freq_end_kHz 1500000
+#info load_end 1.14 0.39 0.14
+#info date_end 2026-12-02T12:33:52+01:00
+#exit 0
+##### a1
+#info cpu_pin 3 (wanted 3)
+#info sched pid 3584's current scheduling policy: SCHED_FIFO pid 3584's current scheduling priority: 70  (wanted SCHED_FIFO 70)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=39.4'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 3, SCHED_FIFO 70, isolcpus 2-3)
+#info noise_file cpp/build-pi81/stage/idle_noise_226k.iq32 (6362944 bytes)
+#info host modem
+#info date_start 2026-12-02T12:35:32+01:00
+#info governor performance
+#info freq_start_kHz 1500000
+#info temp_start_mC 38459
+#info load_start 0.21 0.28 0.12
+#info mem_available_kB 3606488
+#info a1_bench_options --span 8 --tx-core 2 --tx-fifo 70 --io-fifo 80 --load-cores 0,1 --load-duty 0.5 --worker-core 2 --worker-policy other --monitor-core 1 --noise-file cpp/build-pi81/stage/idle_noise_226k.iq32 --cases 0:7936:0,10:7936:0
+#pass 1
+a1_bench: whole receiver (task 0076 item 4), device rate 192000, block 4096 (21.3 ms), scan 100 ms, gate B, pacing real time, cap 0.50 s, noise cpp/build-pi81/stage/idle_noise_226k.iq32
+#info process cpus 3, SCHED_FIFO priority 70 nice 0; RX thread asked: core -1 fifo 0 (-1 / 0: as inherited); TX neighbour: core 2 fifo 70, I/O proxy fifo 80 (core -1: no TX neighbour); load threads on cores 0,1 at duty 0.50
+#info kernels: fft pffft-neon, idle neon: fir; scalar: gate_row, max_norm, window_sums, blanker neon, rate adapter neon; rate adapter L / M = 283 / 240
+#info decode: decode WORKER thread (header probe on the RX thread, burst copied into a slot and queued); worker thread asked: core 2 policy other (nice 0 / fifo 0); queue: 1 waiting + the one in decode = 2 slots of 695584 samples (5.56 MB each) = 11.13 MB; demodulator arena 12.75 MB, probe instance 0.81 MB; monitor core 1
+load = CPU of the test threads on the core / wall of the window (end of lead to end of tail); rt-s = highest 1 s interval of the real-time threads (limit 0.95); old-sum = idle + decode over two windows (history)
+case           air ms exch ms   n | per core and per thread | verdict per core (0.70 / 0.90) | RT second | row 1 | backlog | counts
+0:7936:0       2455.4  2508.6   4 | core3 0.059 core2 0.110 (rx 0.059 wk 0.077 tx 0.022 io 0.011) PASS | rt-s c2 0.063 c3 0.098 (cpu-s 0.322 0.098) | idle 0.055 | lag max 0.011 p99 0.010 over 0 | data 4/4 ack 4/4 bad 0 drop 0 | io late max 0.06 p99.99 0.10 ms | old-sum 0.163
+RESULT {"op": "a1", "case": "0:7936:0", "mode": 0, "bytes": 7936, "rate": 0, "retry": 0, "burst_air_ms": 2455.37, "exchange_ms": 2508.62, "exchanges": 4, "stream_s": 14.49, "pacing": "real_time", "gate": "B", "device_rate": 192000, "block": 4096, "scan_ms": 100, "idle_frac": 0.05493, "decode_frac": 0.10821, "decode_frac_no_probe": 0.10509, "a1_sum_old": 0.16314, "row1_idle_le_0.25": 1, "cap_exceeded": 0, "thread_frac": 0.05923, "load_def": "cpu of the test threads on the core in the window / wall of the window (end of lead to end of tail), one clock", "load_wall_s": 13.484, "load_core": {"0": 0.49842, "1": 0.49987, "2": 0.10971, "3": 0.05923}, "load_threads": {"rx": 0.05923, "worker": 0.07689, "tx": 0.02195, "io": 0.01087, "housekeeping_load": 0.99828}, "rt_second_max": 0.09796, "rt_second": {"core2": 0.06255, "core3": 0.09796, "seconds": 13}, "cpu_second_max": {"core0": 0.50023, "core1": 0.50027, "core2": 0.32180, "core3": 0.09796}, "rt_threads": {"core2": "tx io ", "core3": "rx"}, "a1_verdict": "PASS", "a1_verdict_core2": "PASS", "a1_verdict_core3": "PASS", "rt_second_below_0.95": 1, "cpu_s": {"adapter": 0.10939, "blanker": 0.39007, "fused_filter": 0.08967, "power_edges": 0.02840, "rank_gate": 0.08548, "search": 0.03797, "probe": 0.01817, "demod_data": 1.03633, "demod_ack": 0.01815, "demod_failed": 0.00000, "burst_copy": 0.01317}, "calls": {"adapter": 633, "blanker": 633, "fused_filter": 633, "power_edges": 135, "rank_gate": 88, "search": 11, "probe": 4, "demod_data": 4, "demod_ack": 4, "demod_failed": 0, "burst_copy": 4}, "decode_ms": {"data_mean": 259.082, "ack_mean": 4.538, "probe_mean": 4.543, "data_max": 259.434, "ack_max": 4.569}, "lag_s": {"max": 0.0109, "p50": 0.010, "p99": 0.010, "p999": 0.020, "mean": 0.0013, "cap": 0.50, "blocks": 679, "over_cap": 0, "max_block_cpu_s": 0.0109}, "decoded": {"data_ok": 4, "data_sent": 4, "ack_ok": 4, "ack_sent": 4, "bad": 0, "unfinished": 0}, "latency_s": {"data_mean": 0.3335, "data_max": 0.3391, "ack_mean": 0.0739, "ack_max": 0.0955}, "idle_counts": {"edges": 113, "skipped_busy": 0, "unranked": 0, "gated": 101, "searched": 12, "candidates": 8, "probes": 4, "retries": 0, "header_failed": 0, "other": 0, "dropped_pending": 0, "gate_evals": 88, "gate_passes": 11}, "blanker_events": 10, "tx": {"cpu_frac": 0.0219, "exchanges": 6, "acks": 4, "max_exchange_cpu_ms": 48.95, "data_build_cpu_ms": {"mean": 48.05, "max": 48.19}, "ack_build_cpu_ms": {"mean": 0.76, "max": 0.76}, "ack_after_decode_ms": {"mean": 0.81, "max": 0.82}, "overflow_samples": 0}, "io": {"cpu_frac": 0.0109, "wakes": 21730, "max_late_ms": 0.062, "late_p9999_ms": 0.1, "late_over_1ms": 0, "late_over_5ms": 0}, "load_cores": 2, "load_duty": 0.50, "worker": {"mode": "worker", "core": 2, "policy": "other", "granted": 1, "queue_waiting_capacity": 1, "slots": 2, "burst_buffer_bytes": 11129344, "burst_dropped_busy": 0, "burst_too_big": 0, "queue_max_waiting": 1, "pushed": 4, "probe_decoded_on_rx": 0, "copy_ms_mean": 3.292, "decode_wall_ms": {"mean": 313.2, "max": 313.5}, "decode_cpu_ms": {"mean": 259.1, "max": 259.4}, "queue_wait_ms": {"mean": 0.1, "max": 0.1}}, "all_ok": 1}
+#info tx_thread cpus 2, SCHED_FIFO priority 70 nice 0 (real-time)
+#info io_thread cpus 2, SCHED_FIFO priority 80 nice 0 (real-time)
+#info worker_thread cpus 2, SCHED_OTHER priority 0 nice 0
+#info monitor_thread cpus 1, SCHED_FIFO priority 80 nice 0 (real-time)
+#info rx_thread cpus 3, SCHED_FIFO priority 70 nice 0 (real-time)
+10:7936:0       523.1   576.4  14 | core3 0.079 core2 0.118 (rx 0.079 wk 0.085 tx 0.022 io 0.010) PASS | rt-s c2 0.036 c3 0.088 (cpu-s 0.153 0.088) | idle 0.064 | lag max 0.020 p99 0.020 over 0 | data 14/14 ack 14/14 bad 0 drop 0 | io late max 0.05 p99.99 0.10 ms | old-sum 0.182
+RESULT {"op": "a1", "case": "10:7936:0", "mode": 10, "bytes": 7936, "rate": 0, "retry": 0, "burst_air_ms": 523.14, "exchange_ms": 576.40, "exchanges": 14, "stream_s": 10.59, "pacing": "real_time", "gate": "B", "device_rate": 192000, "block": 4096, "scan_ms": 100, "idle_frac": 0.06397, "decode_frac": 0.11779, "decode_frac_no_probe": 0.10894, "a1_sum_old": 0.18176, "row1_idle_le_0.25": 1, "cap_exceeded": 0, "thread_frac": 0.07866, "load_def": "cpu of the test threads on the core in the window / wall of the window (end of lead to end of tail), one clock", "load_wall_s": 9.580, "load_core": {"0": 0.49933, "1": 0.49955, "2": 0.11768, "3": 0.07866}, "load_threads": {"rx": 0.07866, "worker": 0.08538, "tx": 0.02246, "io": 0.00984, "housekeeping_load": 0.99888}, "rt_second_max": 0.08826, "rt_second": {"core2": 0.03607, "core3": 0.08826, "seconds": 9}, "cpu_second_max": {"core0": 0.50024, "core1": 0.50022, "core2": 0.15285, "core3": 0.08826}, "rt_threads": {"core2": "tx io ", "core3": "rx"}, "a1_verdict": "PASS", "a1_verdict_core2": "PASS", "a1_verdict_core3": "PASS", "rt_second_below_0.95": 1, "cpu_s": {"adapter": 0.06269, "blanker": 0.27662, "fused_filter": 0.06449, "power_edges": 0.02058, "rank_gate": 0.08290, "search": 0.10639, "probe": 0.06180, "demod_data": 0.81653, "demod_ack": 0.06258, "demod_failed": 0.00000, "burst_copy": 0.00956}, "calls": {"adapter": 450, "blanker": 450, "fused_filter": 450, "power_edges": 96, "rank_gate": 85, "search": 31, "probe": 14, "demod_data": 14, "demod_ack": 14, "demod_failed": 0, "burst_copy": 14}, "decode_ms": {"data_mean": 58.323, "ack_mean": 4.470, "probe_mean": 4.414, "data_max": 58.419, "ack_max": 4.480}, "lag_s": {"max": 0.0201, "p50": 0.010, "p99": 0.020, "p999": 0.030, "mean": 0.0017, "cap": 0.50, "blocks": 496, "over_cap": 0, "max_block_cpu_s": 0.0201}, "decoded": {"data_ok": 14, "data_sent": 14, "ack_ok": 14, "ack_sent": 14, "bad": 0, "unfinished": 0}, "latency_s": {"data_mean": 0.0943, "data_max": 0.0945, "ack_mean": 0.1118, "ack_max": 0.1636}, "idle_counts": {"edges": 151, "skipped_busy": 41, "unranked": 0, "gated": 78, "searched": 32, "candidates": 28, "probes": 14, "retries": 0, "header_failed": 0, "other": 0, "dropped_pending": 0, "gate_evals": 85, "gate_passes": 31}, "blanker_events": 2, "tx": {"cpu_frac": 0.0225, "exchanges": 17, "acks": 14, "max_exchange_cpu_ms": 12.68, "data_build_cpu_ms": {"mean": 11.84, "max": 11.91}, "ack_build_cpu_ms": {"mean": 0.76, "max": 0.77}, "ack_after_decode_ms": {"mean": 0.80, "max": 0.82}, "overflow_samples": 0}, "io": {"cpu_frac": 0.0098, "wakes": 15874, "max_late_ms": 0.051, "late_p9999_ms": 0.1, "late_over_1ms": 0, "late_over_5ms": 0}, "load_cores": 2, "load_duty": 0.50, "worker": {"mode": "worker", "core": 2, "policy": "other", "granted": 1, "queue_waiting_capacity": 1, "slots": 2, "burst_buffer_bytes": 11129344, "burst_dropped_busy": 0, "burst_too_big": 0, "queue_max_waiting": 1, "pushed": 14, "probe_decoded_on_rx": 0, "copy_ms_mean": 0.683, "decode_wall_ms": {"mean": 71.3, "max": 71.4}, "decode_cpu_ms": {"mean": 58.3, "max": 58.4}, "queue_wait_ms": {"mean": 0.0, "max": 0.1}}, "all_ok": 1}
+#info tx_thread cpus 2, SCHED_FIFO priority 70 nice 0 (real-time)
+#info io_thread cpus 2, SCHED_FIFO priority 80 nice 0 (real-time)
+#info worker_thread cpus 2, SCHED_OTHER priority 0 nice 0
+#info monitor_thread cpus 1, SCHED_FIFO priority 80 nice 0 (real-time)
+#info rx_thread cpus 3, SCHED_FIFO priority 70 nice 0 (real-time)
+#info temp_after_pass1_mC 42355
+#info vcgencmd_throttled_after_pass1 0x0
+#info vcgencmd_temp_after_pass1 temp=42.3'C
+#info vcgencmd_arm_clock_after_pass1 vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info freq_after_pass1_kHz 1500000
+#pass 2
+a1_bench: whole receiver (task 0076 item 4), device rate 192000, block 4096 (21.3 ms), scan 100 ms, gate B, pacing real time, cap 0.50 s, noise cpp/build-pi81/stage/idle_noise_226k.iq32
+#info process cpus 3, SCHED_FIFO priority 70 nice 0; RX thread asked: core -1 fifo 0 (-1 / 0: as inherited); TX neighbour: core 2 fifo 70, I/O proxy fifo 80 (core -1: no TX neighbour); load threads on cores 0,1 at duty 0.50
+#info kernels: fft pffft-neon, idle neon: fir; scalar: gate_row, max_norm, window_sums, blanker neon, rate adapter neon; rate adapter L / M = 283 / 240
+#info decode: decode WORKER thread (header probe on the RX thread, burst copied into a slot and queued); worker thread asked: core 2 policy other (nice 0 / fifo 0); queue: 1 waiting + the one in decode = 2 slots of 695584 samples (5.56 MB each) = 11.13 MB; demodulator arena 12.75 MB, probe instance 0.81 MB; monitor core 1
+load = CPU of the test threads on the core / wall of the window (end of lead to end of tail); rt-s = highest 1 s interval of the real-time threads (limit 0.95); old-sum = idle + decode over two windows (history)
+case           air ms exch ms   n | per core and per thread | verdict per core (0.70 / 0.90) | RT second | row 1 | backlog | counts
+0:7936:0       2455.4  2508.6   4 | core3 0.058 core2 0.108 (rx 0.058 wk 0.077 tx 0.022 io 0.010) PASS | rt-s c2 0.061 c3 0.096 (cpu-s 0.320 0.096) | idle 0.053 | lag max 0.011 p99 0.010 over 0 | data 4/4 ack 4/4 bad 0 drop 0 | io late max 0.06 p99.99 0.10 ms | old-sum 0.161
+RESULT {"op": "a1", "case": "0:7936:0", "mode": 0, "bytes": 7936, "rate": 0, "retry": 0, "burst_air_ms": 2455.37, "exchange_ms": 2508.62, "exchanges": 4, "stream_s": 14.49, "pacing": "real_time", "gate": "B", "device_rate": 192000, "block": 4096, "scan_ms": 100, "idle_frac": 0.05340, "decode_frac": 0.10798, "decode_frac_no_probe": 0.10488, "a1_sum_old": 0.16138, "row1_idle_le_0.25": 1, "cap_exceeded": 0, "thread_frac": 0.05770, "load_def": "cpu of the test threads on the core in the window / wall of the window (end of lead to end of tail), one clock", "load_wall_s": 13.484, "load_core": {"0": 0.49813, "1": 0.50024, "2": 0.10805, "3": 0.05770}, "load_threads": {"rx": 0.05770, "worker": 0.07672, "tx": 0.02167, "io": 0.00967, "housekeeping_load": 0.99837}, "rt_second_max": 0.09647, "rt_second": {"core2": 0.06097, "core3": 0.09647, "seconds": 13}, "cpu_second_max": {"core0": 0.50015, "core1": 0.50031, "core2": 0.31964, "core3": 0.09647}, "rt_threads": {"core2": "tx io ", "core3": "rx"}, "a1_verdict": "PASS", "a1_verdict_core2": "PASS", "a1_verdict_core3": "PASS", "rt_second_below_0.95": 1, "cpu_s": {"adapter": 0.08923, "blanker": 0.38903, "fused_filter": 0.08947, "power_edges": 0.02836, "rank_gate": 0.08554, "search": 0.03871, "probe": 0.01794, "demod_data": 1.03404, "demod_ack": 0.01835, "demod_failed": 0.00000, "burst_copy": 0.01324}, "calls": {"adapter": 633, "blanker": 633, "fused_filter": 633, "power_edges": 135, "rank_gate": 88, "search": 11, "probe": 4, "demod_data": 4, "demod_ack": 4, "demod_failed": 0, "burst_copy": 4}, "decode_ms": {"data_mean": 258.510, "ack_mean": 4.586, "probe_mean": 4.485, "data_max": 258.635, "ack_max": 4.739}, "lag_s": {"max": 0.0108, "p50": 0.010, "p99": 0.010, "p999": 0.020, "mean": 0.0012, "cap": 0.50, "blocks": 679, "over_cap": 0, "max_block_cpu_s": 0.0107}, "decoded": {"data_ok": 4, "data_sent": 4, "ack_ok": 4, "ack_sent": 4, "bad": 0, "unfinished": 0}, "latency_s": {"data_mean": 0.3324, "data_max": 0.3380, "ack_mean": 0.0740, "ack_max": 0.0953}, "idle_counts": {"edges": 113, "skipped_busy": 0, "unranked": 0, "gated": 101, "searched": 12, "candidates": 8, "probes": 4, "retries": 0, "header_failed": 0, "other": 0, "dropped_pending": 0, "gate_evals": 88, "gate_passes": 11}, "blanker_events": 10, "tx": {"cpu_frac": 0.0217, "exchanges": 6, "acks": 4, "max_exchange_cpu_ms": 48.30, "data_build_cpu_ms": {"mean": 47.41, "max": 47.54}, "ack_build_cpu_ms": {"mean": 0.75, "max": 0.75}, "ack_after_decode_ms": {"mean": 0.80, "max": 0.80}, "overflow_samples": 0}, "io": {"cpu_frac": 0.0097, "wakes": 21730, "max_late_ms": 0.062, "late_p9999_ms": 0.1, "late_over_1ms": 0, "late_over_5ms": 0}, "load_cores": 2, "load_duty": 0.50, "worker": {"mode": "worker", "core": 2, "policy": "other", "granted": 1, "queue_waiting_capacity": 1, "slots": 2, "burst_buffer_bytes": 11129344, "burst_dropped_busy": 0, "burst_too_big": 0, "queue_max_waiting": 1, "pushed": 4, "probe_decoded_on_rx": 0, "copy_ms_mean": 3.311, "decode_wall_ms": {"mean": 312.0, "max": 312.2}, "decode_cpu_ms": {"mean": 258.5, "max": 258.6}, "queue_wait_ms": {"mean": 0.1, "max": 0.1}}, "all_ok": 1}
+#info tx_thread cpus 2, SCHED_FIFO priority 70 nice 0 (real-time)
+#info io_thread cpus 2, SCHED_FIFO priority 80 nice 0 (real-time)
+#info worker_thread cpus 2, SCHED_OTHER priority 0 nice 0
+#info monitor_thread cpus 1, SCHED_FIFO priority 80 nice 0 (real-time)
+#info rx_thread cpus 3, SCHED_FIFO priority 70 nice 0 (real-time)
+10:7936:0       523.1   576.4  14 | core3 0.079 core2 0.119 (rx 0.079 wk 0.085 tx 0.022 io 0.011) PASS | rt-s c2 0.037 c3 0.089 (cpu-s 0.154 0.089) | idle 0.064 | lag max 0.020 p99 0.020 over 0 | data 14/14 ack 14/14 bad 0 drop 0 | io late max 0.07 p99.99 0.10 ms | old-sum 0.182
+RESULT {"op": "a1", "case": "10:7936:0", "mode": 10, "bytes": 7936, "rate": 0, "retry": 0, "burst_air_ms": 523.14, "exchange_ms": 576.40, "exchanges": 14, "stream_s": 10.59, "pacing": "real_time", "gate": "B", "device_rate": 192000, "block": 4096, "scan_ms": 100, "idle_frac": 0.06419, "decode_frac": 0.11784, "decode_frac_no_probe": 0.10899, "a1_sum_old": 0.18203, "row1_idle_le_0.25": 1, "cap_exceeded": 0, "thread_frac": 0.07887, "load_def": "cpu of the test threads on the core in the window / wall of the window (end of lead to end of tail), one clock", "load_wall_s": 9.580, "load_core": {"0": 0.49907, "1": 0.49946, "2": 0.11862, "3": 0.07887}, "load_threads": {"rx": 0.07887, "worker": 0.08543, "tx": 0.02224, "io": 0.01095, "housekeeping_load": 0.99853}, "rt_second_max": 0.08856, "rt_second": {"core2": 0.03694, "core3": 0.08856, "seconds": 9}, "cpu_second_max": {"core0": 0.50019, "core1": 0.50026, "core2": 0.15412, "core3": 0.08856}, "rt_threads": {"core2": "tx io ", "core3": "rx"}, "a1_verdict": "PASS", "a1_verdict_core2": "PASS", "a1_verdict_core3": "PASS", "rt_second_below_0.95": 1, "cpu_s": {"adapter": 0.06460, "blanker": 0.27862, "fused_filter": 0.06406, "power_edges": 0.02042, "rank_gate": 0.08309, "search": 0.10500, "probe": 0.06175, "demod_data": 0.81702, "demod_ack": 0.06251, "demod_failed": 0.00000, "burst_copy": 0.00964}, "calls": {"adapter": 450, "blanker": 450, "fused_filter": 450, "power_edges": 96, "rank_gate": 85, "search": 31, "probe": 14, "demod_data": 14, "demod_ack": 14, "demod_failed": 0, "burst_copy": 14}, "decode_ms": {"data_mean": 58.359, "ack_mean": 4.465, "probe_mean": 4.411, "data_max": 58.758, "ack_max": 4.480}, "lag_s": {"max": 0.0200, "p50": 0.010, "p99": 0.020, "p999": 0.030, "mean": 0.0017, "cap": 0.50, "blocks": 496, "over_cap": 0, "max_block_cpu_s": 0.0200}, "decoded": {"data_ok": 14, "data_sent": 14, "ack_ok": 14, "ack_sent": 14, "bad": 0, "unfinished": 0}, "latency_s": {"data_mean": 0.0942, "data_max": 0.0947, "ack_mean": 0.1117, "ack_max": 0.1636}, "idle_counts": {"edges": 151, "skipped_busy": 41, "unranked": 0, "gated": 78, "searched": 32, "candidates": 28, "probes": 14, "retries": 0, "header_failed": 0, "other": 0, "dropped_pending": 0, "gate_evals": 85, "gate_passes": 31}, "blanker_events": 2, "tx": {"cpu_frac": 0.0222, "exchanges": 17, "acks": 14, "max_exchange_cpu_ms": 12.54, "data_build_cpu_ms": {"mean": 11.72, "max": 11.77}, "ack_build_cpu_ms": {"mean": 0.75, "max": 0.76}, "ack_after_decode_ms": {"mean": 0.79, "max": 0.81}, "overflow_samples": 0}, "io": {"cpu_frac": 0.0109, "wakes": 15874, "max_late_ms": 0.074, "late_p9999_ms": 0.1, "late_over_1ms": 0, "late_over_5ms": 0}, "load_cores": 2, "load_duty": 0.50, "worker": {"mode": "worker", "core": 2, "policy": "other", "granted": 1, "queue_waiting_capacity": 1, "slots": 2, "burst_buffer_bytes": 11129344, "burst_dropped_busy": 0, "burst_too_big": 0, "queue_max_waiting": 1, "pushed": 14, "probe_decoded_on_rx": 0, "copy_ms_mean": 0.688, "decode_wall_ms": {"mean": 71.2, "max": 71.7}, "decode_cpu_ms": {"mean": 58.4, "max": 58.8}, "queue_wait_ms": {"mean": 0.0, "max": 0.1}}, "all_ok": 1}
+#info tx_thread cpus 2, SCHED_FIFO priority 70 nice 0 (real-time)
+#info io_thread cpus 2, SCHED_FIFO priority 80 nice 0 (real-time)
+#info worker_thread cpus 2, SCHED_OTHER priority 0 nice 0
+#info monitor_thread cpus 1, SCHED_FIFO priority 80 nice 0 (real-time)
+#info rx_thread cpus 3, SCHED_FIFO priority 70 nice 0 (real-time)
+#info temp_after_pass2_mC 42842
+#info vcgencmd_throttled_after_pass2 0x0
+#info vcgencmd_temp_after_pass2 temp=42.8'C
+#info vcgencmd_arm_clock_after_pass2 vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info freq_after_pass2_kHz 1500000
+#info load_end 0.67 0.40 0.17
+#info date_end 2026-12-02T12:36:26+01:00
+#exit 0
+##### done

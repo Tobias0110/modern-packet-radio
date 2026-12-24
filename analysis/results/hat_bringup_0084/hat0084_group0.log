@@ -1,0 +1,30 @@
+#info date 2026-12-05T20:31:36+01:00
+#info uname Linux modem 6.18.60+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.60-1+rpt1 (2026-11-03) aarch64 GNU/Linux
+#info uptime up 27 minutes, load 0.00 0.00 0.00
+#info vcgencmd_throttled throttled=0x0
+PASS  throttled: throttled=0x0
+#info temperature temp=60.8'C (60861 m degC)
+#info arm clock 1500000 kHz (cpufreq; vcgencmd measure_clk is not registered on this firmware)
+#hat vendor = OH2EAT
+#hat product = SXceiver
+#hat product_id = 0x1255
+#hat product_ver = 0x0102
+#hat uuid = 4206e123-301a-41dd-ac42-44835b072184
+PASS  hat_eeprom: product_id 0x1255, OH2EAT / SXceiver
+#config marked blocks:
+#config line 11:dtparam=audio=on
+#config line 26:dtoverlay=vc4-kms-v3d
+#config line 49:dtoverlay=dwc2,dr_mode=host
+#config line 52:dtoverlay=nospi10
+#info cmdline coherent_pool=1M 8250.nr_uarts=0 snd_bcm2835.enable_headphones=0 cgroup_disable=memory numa_policy=interleave nvme.max_host_mem_size_mb=32 snd_bcm2835.enable_headphones=1 snd_bcm2835.enable_hdmi=1 snd_bcm2835.enable_hdmi=0  numa=fake=2 system_heap.max_order=0 iommu_dma_numa_policy=interleave smsc95xx.macaddr=DC:A6:32:2C:E7:33 vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000  console=ttyS0,115200 console=tty1 root=PARTUUID=dd4af09b-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=AT ds=nocloud;i=rpi-imager-1795690442076 isolcpus=2-3 irqaffinity=0-1
+#overlays No overlays loaded 
+#dev crw-rw---- 1 root spi 153, 0 Dec  5 20:04 /dev/spidev0.0
+#dev crw-rw---- 1 root spi 153, 1 Dec  5 20:04 /dev/spidev0.1
+#spi0 status okay
+#info spidev nodes on bus 0: 2
+#groups klaus audio video users
+#asound  0 [Headphones     ]: bcm2835_headpho - bcm2835 Headphones                       bcm2835 Headphones  1 [SX1255         ]: simple-card - SX1255                       SX1255  2 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0                       vc4-hdmi-0  3 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1                       vc4-hdmi-1 
+#pin not readable (klaus is not in group gpio yet: apply.sh --with-hat): Must be root (or group 'gpio' on RPiOS)
+INFO  pins: not readable without group gpio
+#dmesg no line about spi / i2s / hat / under-voltage / sx1255 since boot
+SUMMARY group0: OK (2 pass, 0 fail) -> /home/klaus/work/hat0084_group0_summary.json

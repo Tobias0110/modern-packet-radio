@@ -1,0 +1,199 @@
+{
+ "schema": "rx_cal_chain/1",
+ "measured": "2026-10-18T19:13:40Z",
+ "freq_hz": 144925000.0,
+ "waveform": "sounder v0 QPSK, -12 dBFS RMS",
+ "path": "fsu (RF2)",
+ "bandwidth_hz": 40000.0,
+ "detector": "RMS, RBW 1 kHz, 10 averages",
+ "fsu": {
+  "att_db": 20.0,
+  "ref_dbm": -20.0,
+  "noise_dbm_40k": -90.86365078655857,
+  "settings": {
+   "center": "144925000",
+   "span": "100000",
+   "rbw": "1000",
+   "vbw": "3000",
+   "points": "1001",
+   "sweep_time": "0.1",
+   "att": "20",
+   "ref": "-20",
+   "level_offset": "0",
+   "detector": "RMS",
+   "trace_mode": "AVER",
+   "count": "10",
+   "ref_osc": "INT"
+  },
+  "min_margin_wanted_db": 20.0
+ },
+ "operating_point_file": "operating_point.json",
+ "operating_point_measured": "2026-10-15T21:04:42.301Z",
+ "attenuation_db": {
+  "loss_mean_db": 48.50552988451757,
+  "loss_std_db": 0.3180585901276583,
+  "loss_median_db": 48.55550536126195,
+  "points": 14,
+  "note": "attenuators + receiver cable; operating-point table (without them) minus the FSU reading, so it includes any drift of the Lime since the table was measured"
+ },
+ "repeatability_db": 1.0076844504679912,
+ "rows": [
+  {
+   "tx_gain": 30.0,
+   "fsu_dbm": -80.2465293081419,
+   "p_in_dbm": -80.64064994820713,
+   "above_noise_db": 10.617121478416664,
+   "overload": 0,
+   "table_dbm_no_attenuators": -31.63074903840598,
+   "loss_db": 49.009900909801146,
+   "flags": [
+    "below_fsu_margin"
+   ]
+  },
+  {
+   "tx_gain": 32.0,
+   "fsu_dbm": -77.85379898549385,
+   "p_in_dbm": -78.07658652102201,
+   "above_noise_db": 13.009851801064713,
+   "overload": 0,
+   "table_dbm_no_attenuators": -29.89890965020344,
+   "loss_db": 48.17767687081857,
+   "flags": [
+    "below_fsu_margin"
+   ]
+  },
+  {
+   "tx_gain": 34.0,
+   "fsu_dbm": -75.97541304565871,
+   "p_in_dbm": -76.11866596960263,
+   "above_noise_db": 14.888237740899854,
+   "overload": 0,
+   "table_dbm_no_attenuators": -27.542296518342145,
+   "loss_db": 48.57636945126049,
+   "flags": [
+    "below_fsu_margin"
+   ]
+  },
+  {
+   "tx_gain": 36.0,
+   "fsu_dbm": -74.33732510649291,
+   "p_in_dbm": -74.43505537528812,
+   "above_noise_db": 16.526325680065654,
+   "overload": 0,
+   "table_dbm_no_attenuators": -25.552685430274607,
+   "loss_db": 48.88236994501351,
+   "flags": [
+    "below_fsu_margin"
+   ]
+  },
+  {
+   "tx_gain": 38.0,
+   "fsu_dbm": -71.9586644905974,
+   "p_in_dbm": -72.01491092128487,
+   "above_noise_db": 18.904986295961166,
+   "overload": 0,
+   "table_dbm_no_attenuators": -23.902733256333182,
+   "loss_db": 48.11217766495169,
+   "flags": [
+    "below_fsu_margin"
+   ]
+  },
+  {
+   "tx_gain": 40.0,
+   "fsu_dbm": -70.50898900438048,
+   "p_in_dbm": -70.54919835408272,
+   "above_noise_db": 20.354661782178084,
+   "overload": 0,
+   "table_dbm_no_attenuators": -21.501612732273344,
+   "loss_db": 49.047585621809375,
+   "flags": []
+  },
+  {
+   "tx_gain": 42.0,
+   "fsu_dbm": -67.94900428059753,
+   "p_in_dbm": -67.97125950340951,
+   "above_noise_db": 22.91464650596103,
+   "overload": 0,
+   "table_dbm_no_attenuators": -19.812074617018247,
+   "loss_db": 48.159184886391266,
+   "flags": []
+  },
+  {
+   "tx_gain": 44.0,
+   "fsu_dbm": -66.12171740991417,
+   "p_in_dbm": -66.1363163294581,
+   "above_noise_db": 24.741933376644397,
+   "overload": 0,
+   "table_dbm_no_attenuators": -17.796015769683052,
+   "loss_db": 48.340300559775045,
+   "flags": []
+  },
+  {
+   "tx_gain": 46.0,
+   "fsu_dbm": -64.10115741795414,
+   "p_in_dbm": -64.11031947511094,
+   "above_noise_db": 26.762493368604424,
+   "overload": 0,
+   "table_dbm_no_attenuators": -15.985415269252217,
+   "loss_db": 48.124904205858726,
+   "flags": []
+  },
+  {
+   "tx_gain": 48.0,
+   "fsu_dbm": -62.17697966414451,
+   "p_in_dbm": -62.18286012263669,
+   "above_noise_db": 28.686671122414054,
+   "overload": 0,
+   "table_dbm_no_attenuators": -13.998365842077675,
+   "loss_db": 48.184494280559015,
+   "flags": []
+  },
+  {
+   "tx_gain": 50.0,
+   "fsu_dbm": -60.25154244592898,
+   "p_in_dbm": -60.255316100523174,
+   "above_noise_db": 30.612108340629582,
+   "overload": 0,
+   "table_dbm_no_attenuators": -11.569500743727861,
+   "loss_db": 48.68581535679532,
+   "flags": []
+  },
+  {
+   "tx_gain": 52.0,
+   "fsu_dbm": -58.044404536051275,
+   "p_in_dbm": -58.046674260666094,
+   "above_noise_db": 32.81924625050729,
+   "overload": 0,
+   "table_dbm_no_attenuators": -9.383301207309675,
+   "loss_db": 48.66337305335642,
+   "flags": []
+  },
+  {
+   "tx_gain": 54.0,
+   "fsu_dbm": -58.39850378318512,
+   "p_in_dbm": -58.400966376719154,
+   "above_noise_db": 32.465147003373446,
+   "overload": 0,
+   "table_dbm_no_attenuators": -9.86632510545574,
+   "loss_db": 48.53464127126341,
+   "flags": []
+  },
+  {
+   "tx_gain": 56.0,
+   "fsu_dbm": -54.219328915619805,
+   "p_in_dbm": -54.220269503011224,
+   "above_noise_db": 36.64432187093876,
+   "overload": 0,
+   "table_dbm_no_attenuators": -5.641645197419067,
+   "loss_db": 48.57862430559216,
+   "flags": []
+  }
+ ],
+ "warnings": [
+  "TX gain 30: below_fsu_margin",
+  "TX gain 32: below_fsu_margin",
+  "TX gain 34: below_fsu_margin",
+  "TX gain 36: below_fsu_margin",
+  "TX gain 38: below_fsu_margin"
+ ]
+}

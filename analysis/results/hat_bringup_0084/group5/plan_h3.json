@@ -1,0 +1,64 @@
+{
+ "cabling": "Lime TX (minimum gain) -> pads 40 dB -> J1; J2 not connected to the HAT's outputs except pads / termination as the owner chooses; chip TX never enabled",
+ "limits": [
+  {
+   "name": "J1 level",
+   "value_dbm": -30.0,
+   "reason": "group 3 / hat-datasheet-notes: J1 at most -30 dBm (X1 and the LNA); predicted -101.3 dBm"
+  },
+  {
+   "name": "Lime",
+   "value": "minimum TX gain",
+   "reason": "CLAUDE.md: set first thing after opening; the tone level is the group 3 calibration's (-101.3 dBm at the pad output)"
+  },
+  {
+   "name": "pads",
+   "value_db": 40.0,
+   "reason": "at least 40 dB (task 0090 H3)"
+  },
+  {
+   "name": "stop: level rise",
+   "value_db": 3.0,
+   "reason": "an in-band reading more than 3 dB above the first: the Lime or the cabling changed"
+  },
+  {
+   "name": "stop: J1 estimate",
+   "value_dbm": -33.0,
+   "reason": "reading (dBFS) minus the group 3 chip gain 37.4 dB"
+  },
+  {
+   "name": "stop: RX peak",
+   "value_fs": 0.5,
+   "reason": "the RX must not near full scale"
+  }
+ ],
+ "predicted_j1_dbm": -101.2983474,
+ "group3_chip_gain_db": 37.410731940574564,
+ "group3_tone_dbfs": -64.26781105942544,
+ "group3_pad_output_dbm": -101.678543,
+ "expected_inband_dbfs": -64.26781105942544,
+ "noise_reading_dbfs": -112.0,
+ "measurable_rejection_db": 47.73218894057456,
+ "points": {
+  "total": 58,
+  "centre": 2,
+  "inband": 24,
+  "transition": 12,
+  "alias": 20
+ },
+ "repeats": 3,
+ "captures": 174,
+ "chip_lo_range_mhz": [
+  429.68,
+  430.34
+ ],
+ "estimate_s": 1104,
+ "estimate_note": "6 s per capture is an estimate (ssh, PLL wait 0.3 s, 1 s capture, analysis); nothing measured yet",
+ "board_steps": [
+  "group3.sh setup",
+  "group3.sh tone --freq F --label L (OFFSET_HZ = |b|)",
+  "group3.sh end"
+ ],
+ "freq_resolution_note": "the chip LO is set with `ctl freq --rx`; the tone's measured baseband frequency (tone_hz) is stored with every reading and the first reading's offset is corrected in all later LOs",
+ "dynamic_range_note": "the tone at J1 is about 48 dB above the 1 s noise reading, so an alias rejection above about 48 dB is reported as a lower bound"
+}

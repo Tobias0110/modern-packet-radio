@@ -1,0 +1,5 @@
+# Files that earlier versions of this tree installed and that apply.sh removes (systemd units are disabled first).
+# One absolute path per line. verify.sh fails while one of them still exists.
+# Task 0065 (2026-11-13): replaced by i2s-dma-irq.service / i2s-dma-irq.sh with the core as a parameter.
+/etc/systemd/system/i2s-dma-irq-core3.service
+/usr/local/sbin/i2s-dma-irq-core3.sh

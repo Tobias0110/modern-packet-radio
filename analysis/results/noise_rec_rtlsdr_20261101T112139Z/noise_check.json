@@ -1,0 +1,143 @@
+{
+ "recording": "rec_rtlsdr_20261101T112139Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 49.6
+ },
+ "centre_hz": 144955030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 20.0,
+ "windows": 400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -44.33766614877627,
+  "median": -43.28558060701575,
+  "p90": -41.64266101306588
+ },
+ "noise_dbm": {
+  "p10": -107.65187703786106,
+  "median": -106.59979149610055,
+  "p90": -104.95687190215068
+ },
+ "dbm_per_dbfs": -63.31421088908479,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -116.47711062313314,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=49.6",
+ "noise_gaps_dbfs": -44.576300128521964,
+ "noise_gaps_dbm": -107.89051101760676,
+ "bursts_detected": false,
+ "noise_adjacent_dbfs": -40.84903187842624,
+ "noise_adjacent_dbm": -104.16324276751104,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": false,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -107.89051101760676,
+ "dynamic_range_limited": false,
+ "excess_db": 8.586599605526388,
+ "verdict": "site noise dominates (+8.6 dB): reduce it before range tests",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842542.20703125,
+   145005017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": -0.40871929299965365,
+  "floor_dbfs_per_bin_median": -71.84165954589844,
+  "dc_spike": {
+   "level_dbfs_bin": -50.77986145019531,
+   "above_floor_db": 17.005897521972656,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [
+   {
+    "rel_hz": 48461.9140625,
+    "rf_hz": 145003491.9140625,
+    "level_dbfs": -48.16725730895996,
+    "level_dbm": -111.48146819804475,
+    "above_floor_db": 18.494918823242188,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": 49377.44140625,
+    "rf_hz": 145004407.44140625,
+    "level_dbfs": -48.84425163269043,
+    "level_dbm": -112.15846252177522,
+    "above_floor_db": 18.112396240234375,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -47485.3515625,
+    "rf_hz": 144907544.6484375,
+    "level_dbfs": -51.67157173156738,
+    "level_dbm": -114.98578262065217,
+    "above_floor_db": 14.177249908447266,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": 2563.4765625,
+    "rf_hz": 144957593.4765625,
+    "level_dbfs": -51.76846981048584,
+    "level_dbm": -115.08268069957063,
+    "above_floor_db": 14.093093872070312,
+    "width_bins": 1,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -3662.109375,
+    "rf_hz": 144951367.890625,
+    "level_dbfs": -55.06366729736328,
+    "level_dbm": -118.37787818644807,
+    "above_floor_db": 13.21756362915039,
+    "width_bins": 1,
+    "in_channel": false
+   },
+   {
+    "rel_hz": 44311.5234375,
+    "rf_hz": 144999341.5234375,
+    "level_dbfs": -55.57082176208496,
+    "level_dbm": -118.88503265116975,
+    "above_floor_db": 12.865928649902344,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -51635.7421875,
+    "rf_hz": 144903394.2578125,
+    "level_dbfs": -57.2002649307251,
+    "level_dbm": -120.51447581980989,
+    "above_floor_db": 11.531883239746094,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -95520.01953125,
+    "rf_hz": 144859509.98046875,
+    "level_dbfs": -55.9044075012207,
+    "level_dbm": -119.2186183903055,
+    "above_floor_db": 10.818103790283203,
+    "width_bins": 1,
+    "in_channel": false
+   }
+  ],
+  "spurs_total": 8
+ },
+ "site": "home next room",
+ "note": "",
+ "position": {
+  "available": false,
+  "reason": "no datagrams received on UDP port 5005: tracker not running, wrong port or host",
+  "log": "rec_rtlsdr_20261101T112139Z.gps.jsonl",
+  "station_note": "no station file station.local.json (copy bench/station.example.json and enter the transmitter position): no distance"
+ },
+ "analysis_s": 1.3721396923065186
+}

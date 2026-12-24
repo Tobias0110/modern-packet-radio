@@ -1,0 +1,418 @@
+{
+ "variants": {
+  "cable": {
+   "starts": 100,
+   "used": 100,
+   "unlinked": 0,
+   "xrun_starts": 0,
+   "no_marker": 0,
+   "delay_samples": {
+    "n": 100,
+    "median": 4.702357307922284,
+    "mean": 4.533461925752176,
+    "std": 0.37724254086506365,
+    "min": 3.7001229741072166,
+    "max": 4.710025350857904,
+    "p05": 3.702524859003097,
+    "p95": 4.707046847241486
+   },
+   "delay_ms": {
+    "n": 100,
+    "median": 0.031349048719481895,
+    "mean": 0.030223079505014506,
+    "std": 0.0025149502724337576,
+    "min": 0.02466748649404811,
+    "max": 0.03140016900571936,
+    "p05": 0.024683499060020646,
+    "p95": 0.03138031231494324
+   },
+   "delay_integer_hist": {
+    "5": 83,
+    "4": 17
+   },
+   "marker_spread_max": 0.019483089723507874,
+   "gain_db": {
+    "n": 100,
+    "median": -14.148200706967746,
+    "mean": -14.147975261927037,
+    "std": 0.017247702002298845,
+    "min": -14.178948910154174,
+    "max": -14.090295163785473,
+    "p05": -14.170398590248238,
+    "p95": -14.117285415540218
+   },
+   "peak_snr_db_min": 37.39306987451386,
+   "slot_phase": {
+    "0": 100
+   },
+   "det1": {
+    "in place": 100
+   },
+   "det2": {
+    "in place": 100
+   },
+   "tnr_100hz_db": {
+    "n": 100,
+    "median": 63.83189984140812,
+    "mean": 63.89425756388171,
+    "std": 1.2995672983064381,
+    "min": 61.44315379168147,
+    "max": 67.82118621597547,
+    "p05": 61.82992479950274,
+    "p95": 66.0535110016198
+   },
+   "det2_tnr_100hz_db": {
+    "n": 100,
+    "median": 54.638843461232995,
+    "mean": 54.61696466746573,
+    "std": 1.3808867492296455,
+    "min": 51.09818509502632,
+    "max": 57.58898722074064,
+    "p05": 52.23835510805005,
+    "p95": 56.801695816643154
+   },
+   "play_ahead_est_frames": {
+    "n": 100,
+    "median": 48.0,
+    "mean": 48.44,
+    "std": 0.8798530639495521,
+    "min": 46.0,
+    "max": 50.0,
+    "p05": 48.0,
+    "p95": 50.0
+   },
+   "trigger_diff_ns": {
+    "n": 100,
+    "median": 1844331290.5,
+    "mean": 1844331552.12,
+    "std": 949445.9941945974,
+    "min": 1842921190.0,
+    "max": 1845742154.0,
+    "p05": 1842982953.75,
+    "p95": 1845680866.0
+   },
+   "clipped": 0,
+   "temp_c": {
+    "n": 100,
+    "median": 35.5,
+    "mean": 35.705,
+    "std": 0.6805189641781194,
+    "min": 34.6,
+    "max": 38.0,
+    "p05": 34.98,
+    "p95": 37.0
+   },
+   "detectors_pass": true,
+   "tnr_pass": true
+  },
+  "dig": {
+   "starts": 0,
+   "used": 0,
+   "unlinked": 0,
+   "xrun_starts": 0,
+   "no_marker": 0,
+   "delay_samples": null,
+   "delay_ms": null,
+   "delay_integer_hist": {},
+   "marker_spread_max": null,
+   "gain_db": null,
+   "peak_snr_db_min": null,
+   "slot_phase": {},
+   "det1": {},
+   "det2": {},
+   "tnr_100hz_db": null,
+   "det2_tnr_100hz_db": null,
+   "play_ahead_est_frames": null,
+   "trigger_diff_ns": null,
+   "clipped": 0,
+   "temp_c": null,
+   "detectors_pass": false,
+   "tnr_pass": false
+  },
+  "rf": {
+   "starts": 100,
+   "used": 100,
+   "unlinked": 0,
+   "xrun_starts": 0,
+   "no_marker": 0,
+   "delay_samples": {
+    "n": 100,
+    "median": 4.588141187871315,
+    "mean": 4.4594143369518084,
+    "std": 0.4431566070235718,
+    "min": 3.442401843209609,
+    "max": 4.932500565735154,
+    "p05": 3.509863293723606,
+    "p95": 4.920388220377572
+   },
+   "delay_ms": {
+    "n": 100,
+    "median": 0.0305876079191421,
+    "mean": 0.02972942891301206,
+    "std": 0.0029543773801571456,
+    "min": 0.022949345621397395,
+    "max": 0.032883337104901024,
+    "p05": 0.023399088624824038,
+    "p95": 0.032802588135850484
+   },
+   "delay_integer_hist": {
+    "5": 58,
+    "4": 38,
+    "3": 4
+   },
+   "marker_spread_max": 0.5082188423029947,
+   "gain_db": {
+    "n": 100,
+    "median": -47.584843464878986,
+    "mean": -47.61310818559622,
+    "std": 0.3321129541439359,
+    "min": -48.13339745230958,
+    "max": -47.09556626239018,
+    "p05": -48.08353535926857,
+    "p95": -47.14744232722106
+   },
+   "peak_snr_db_min": 23.92363430524356,
+   "slot_phase": {
+    "0": 100
+   },
+   "det1": {
+    "in place": 100
+   },
+   "det2": {
+    "in place": 100
+   },
+   "tnr_100hz_db": {
+    "n": 100,
+    "median": 60.42892985263303,
+    "mean": 60.49779497061439,
+    "std": 1.4375143247432844,
+    "min": 56.976361169316576,
+    "max": 64.82344803896322,
+    "p05": 58.28295729053128,
+    "p95": 63.067440618728476
+   },
+   "det2_tnr_100hz_db": {
+    "n": 100,
+    "median": 48.71164957980674,
+    "mean": 48.93998407011914,
+    "std": 1.7968571015423958,
+    "min": 45.02905800035808,
+    "max": 53.907874930903304,
+    "p05": 46.05464735342285,
+    "p95": 51.906433183177796
+   },
+   "play_ahead_est_frames": {
+    "n": 100,
+    "median": 48.0,
+    "mean": 48.59,
+    "std": 1.1467565151550285,
+    "min": 42.0,
+    "max": 50.0,
+    "p05": 48.0,
+    "p95": 50.0
+   },
+   "trigger_diff_ns": {
+    "n": 100,
+    "median": 1840556694.0,
+    "mean": 1840555675.34,
+    "std": 959414.4788622746,
+    "min": 1839130741.0,
+    "max": 1841978692.0,
+    "p05": 1839192205.2,
+    "p95": 1841917240.5
+   },
+   "clipped": 0,
+   "temp_c": {
+    "n": 100,
+    "median": 35.5,
+    "mean": 35.33,
+    "std": 0.7149909937979082,
+    "min": 33.1,
+    "max": 37.0,
+    "p05": 34.1,
+    "p95": 36.5
+   },
+   "detectors_pass": true,
+   "tnr_pass": true
+  },
+  "rf_smoke": {
+   "starts": 3,
+   "used": 3,
+   "unlinked": 0,
+   "xrun_starts": 0,
+   "no_marker": 0,
+   "delay_samples": {
+    "n": 3,
+    "median": 4.498282307424233,
+    "mean": 4.374899042571845,
+    "std": 0.578317655637531,
+    "min": 3.744846839479578,
+    "max": 4.881567980811724,
+    "p05": 3.8201903862740436,
+    "p95": 4.843239413472975
+   },
+   "delay_ms": {
+    "n": 3,
+    "median": 0.029988548716161557,
+    "mean": 0.02916599361714563,
+    "std": 0.00385545103758354,
+    "min": 0.02496564559653052,
+    "max": 0.032543786538744825,
+    "p05": 0.025467935908493625,
+    "p95": 0.0322882627564865
+   },
+   "delay_integer_hist": {
+    "5": 1,
+    "4": 2
+   },
+   "marker_spread_max": 0.3654171660564316,
+   "gain_db": {
+    "n": 3,
+    "median": -47.894386772839994,
+    "mean": -47.665635345885725,
+    "std": 0.4187343262912456,
+    "min": -47.92016751320591,
+    "max": -47.182351751611264,
+    "p05": -47.91758943916932,
+    "p95": -47.253555253734135
+   },
+   "peak_snr_db_min": 24.28408953906611,
+   "slot_phase": {
+    "0": 3
+   },
+   "det1": {
+    "in place": 3
+   },
+   "det2": {
+    "in place": 3
+   },
+   "tnr_100hz_db": {
+    "n": 3,
+    "median": 61.35890588787058,
+    "mean": 60.62463083991069,
+    "std": 1.8876739961454272,
+    "min": 58.48015169677553,
+    "max": 62.034834935085954,
+    "p05": 58.76802711588503,
+    "p95": 61.96724203036442
+   },
+   "det2_tnr_100hz_db": {
+    "n": 3,
+    "median": 50.26967850021249,
+    "mean": 50.685099509690076,
+    "std": 1.7776051327642157,
+    "min": 49.15199151536208,
+    "max": 52.63362851349566,
+    "p05": 49.26376021384712,
+    "p95": 52.39723351216734
+   },
+   "play_ahead_est_frames": {
+    "n": 3,
+    "median": 48.0,
+    "mean": 48.666666666666664,
+    "std": 1.1547005383792517,
+    "min": 48.0,
+    "max": 50.0,
+    "p05": 48.0,
+    "p95": 49.8
+   },
+   "trigger_diff_ns": {
+    "n": 3,
+    "median": 1838237071.0,
+    "mean": 1838236921.0,
+    "std": 12358.682737249954,
+    "min": 1838224488.0,
+    "max": 1838249204.0,
+    "p05": 1838225746.3,
+    "p95": 1838247990.7
+   },
+   "clipped": 0,
+   "temp_c": {
+    "n": 3,
+    "median": 35.0,
+    "mean": 35.333333333333336,
+    "std": 0.5773502691896258,
+    "min": 35.0,
+    "max": 36.0,
+    "p05": 35.0,
+    "p95": 35.9
+   },
+   "detectors_pass": true,
+   "tnr_pass": true
+  }
+ },
+ "compare_rf_cable": {
+  "pair": [
+   "rf",
+   "cable"
+  ],
+  "delay_diff_samples": -0.11421612005096904,
+  "tolerance_samples": 1.7959374034835165,
+  "same_delay": true,
+  "gain_diff_db": -33.436642757911244
+ },
+ "compare_rf_dig": null,
+ "profile_fields": [
+  {
+   "field": "chip filter delay (sim.iqloop ChipParams.rx_filter_delay_s + tx_filter_delay_s)",
+   "assumed": "7 ms (H3-era, one number on the RX side)",
+   "measured": "TX stream -> RX stream 0.031 ms (4.59 samples at 150 kS/s), chip share -0.323 ms after the SoC FIFO / DMA estimate",
+   "status": "measured (total); split TX / RX open (external reference)"
+  },
+  {
+   "field": "adapter delays at 150 kS/s (566/375)",
+   "assumed": "0.08 ms (design, in CHAIN_S)",
+   "measured": null,
+   "status": "not measured here (inside the C++ chain, not the chip); design value stays"
+  },
+  {
+   "field": "I2S period terms of CHAIN_S",
+   "assumed": "2 x 0.667 ms (128 frames at 192 kS/s)",
+   "measured": "2 x 0.853 ms at 150 kS/s (derived)",
+   "status": "derived from the rate"
+  },
+  {
+   "field": "I2S FIFO / DMA round trip (CHAIN_S)",
+   "assumed": "0.276 ms (53 frames, Pi master wire loopback, task 0079)",
+   "measured": "ALSA pointer estimate per start: median 48.0 frames (spread 1.1)",
+   "status": "estimate only (the DMA pointers, not the wire); a slave-mode wire loopback would measure it"
+  },
+  {
+   "field": "I/O lateness",
+   "assumed": "0.311 ms p99.99 (task 0079)",
+   "measured": null,
+   "status": "not measured in group 5 (a timing run of its own)"
+  },
+  {
+   "field": "slave-mode start behaviour",
+   "assumed": "static slot phase (group 3: 1200 starts)",
+   "measured": "slot phase {'0': 100}, detector 1 {'in place': 100}, detector 2 {'in place': 100} over 100 linked duplex starts",
+   "status": "measured"
+  }
+ ],
+ "skipped": [
+  "TX / RX split of the delay: needs an external time reference (the Lime into J1 against the RX stream time, or a scope on the I2S data line and J2)",
+  "decimator droop and alias rejection with a swept tone (bench plan step 9): needs the group 3 cabling and the Lime"
+ ],
+ "pi4_hat150_draft": {
+  "chip": {
+   "device_rate": 150000,
+   "rx_filter_delay_s": -0.0003227457254141912,
+   "tx_filter_delay_s": 0.0
+  },
+  "hw_overrides": {
+   "decode_c0_s": 0.026091
+  },
+  "loop_table_args": [
+   "--rx-filter-delay-ms",
+   "-0.323",
+   "--tx-filter-delay-ms",
+   "0"
+  ],
+  "notes": [
+   "chip delay = measured TX stream -> RX stream delay 0.031 ms - SoC FIFO / DMA 53 frames (task 0079, Pi master; not measured in slave mode)",
+   "TX / RX split not measured (needs an external reference): the whole chip delay on the RX side, as the 7 ms assumption was",
+   "c0: + 0.373 ms for the two I2S periods at 150000 S/s (derived)"
+  ]
+ }
+}

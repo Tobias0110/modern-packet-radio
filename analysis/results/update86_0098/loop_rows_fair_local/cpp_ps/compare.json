@@ -1,0 +1,110 @@
+{
+ "ack_header_decode_s": 0.00464,
+ "ack_verdicts": 307,
+ "best_row_delta": 1.47,
+ "course_differs_goodput_delta_kbps": {
+  "max": 2.6,
+  "mean": -1.1687,
+  "min": -7.66
+ },
+ "differing_course": 16,
+ "differing_timing_only": 5,
+ "differing_transfers": 21,
+ "effect_ack_decode_mean_kbps": -0.0206,
+ "effect_rows": {
+  "ALPINE|20|auto|100000|10/1024": [
+   0.0,
+   -0.027
+  ],
+  "ALPINE|20|auto|1000|10/1024": [
+   0.0,
+   -0.039
+  ],
+  "ALPINE|20|fixed|100000|10/1024": [
+   0.159,
+   -0.03
+  ],
+  "ALPINE|20|fixed|1000|10/1024": [
+   0.601,
+   -0.032
+  ],
+  "ALPINE|30|auto|100000|10/1024": [
+   0.0,
+   -0.036
+  ],
+  "ALPINE|30|auto|1000|10/1024": [
+   0.0,
+   0.0
+  ],
+  "ALPINE|30|fixed|100000|10/1024": [
+   0.713,
+   -0.03
+  ],
+  "ALPINE|30|fixed|1000|10/1024": [
+   1.573,
+   0.0
+  ]
+ },
+ "effect_timeout_lag_mean_kbps": 0.5917,
+ "effect_timeout_lag_rows_median_kbps": 0.08,
+ "effect_timeout_lag_rows_worst_kbps": 0.0,
+ "fields_differing": {
+  "ack_end_ms": 20,
+  "ack_late": 12,
+  "bursts": 15,
+  "cw_lost": 8,
+  "dec_ms": 16,
+  "delivered_kbps": 17,
+  "findings": 3,
+  "gave_up": 10,
+  "goodput": 17,
+  "modes": 15,
+  "post_ms": 17,
+  "retries": 15,
+  "seconds": 17,
+  "timeouts": 12,
+  "wait_ms": 20
+ },
+ "findings": {
+  "finding_cpp_confirmed_differs": 3,
+  "finding_cpp_late_acks_differ": 3
+ },
+ "first_divergence_kinds": {
+  "ACK verdict (received / late / lost) differs": 7,
+  "decode result differs (same burst, other noise / timing)": 2,
+  "start time only (the later transmissions follow the shifted time)": 12
+ },
+ "identical_transfers": 3,
+ "keys_only_one_side": [],
+ "lag_s_per_repeat_mean": 0.052,
+ "lag_s_per_transfer_mean": 0.0911,
+ "mean_delta_all": -0.7804,
+ "mean_goodput_cpp": 34.846,
+ "mean_goodput_ref": 35.626,
+ "python_rerun_differing_values": 0,
+ "reference": 24,
+ "repeats_after_ack": 26,
+ "repeats_after_timeout": 42,
+ "rows": 8,
+ "rows_median_changed": 5,
+ "rows_median_down": 4,
+ "rows_median_up": 1,
+ "tighter_frontier_gain_mean_kbps": 0.4265,
+ "timing_only_goodput_delta_kbps": {
+  "max": 0.13,
+  "max_abs_relative": 0.0273,
+  "mean": -0.006,
+  "min": -0.16
+ },
+ "timing_only_lag_seconds_total": 1.425,
+ "timing_only_seconds_delta_total": 1.046,
+ "timing_only_transfers": 12,
+ "transfers": 24,
+ "verdict_flip_margin_ms_max": 1.318,
+ "verdict_flip_margin_ms_median": 1.024,
+ "verdict_flips": 12,
+ "worst_row_delta": -1.8,
+ "xcounts": {
+  "late_verdict_flips": 12
+ }
+}

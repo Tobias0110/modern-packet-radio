@@ -1,0 +1,1937 @@
+{
+ "tool": "bench.latency_lime_tx",
+ "step": "lime_tx",
+ "created": "2026-11-04T21:15:11Z",
+ "args": {
+  "transmit": "True",
+  "conducted": "True",
+  "out": "None",
+  "raw": "/tmp/latency_raw",
+  "reps": "50",
+  "freq": "144925000.0",
+  "lime_dbm": "-20.0",
+  "lime_rx_gain": "50.0",
+  "lead_ms": "100"
+ },
+ "metrics": {
+  "lime_tx_stamp_lead100ms_hw_s": {
+   "unit": "s",
+   "description": "stamp: first RF sample at the Lime RX minus stamp (one hardware clock)",
+   "values": [
+    0.00048807478445231915,
+    0.0004880737844521999,
+    0.00048807378445243834,
+    0.00048807478445243835,
+    0.00048807378445243834,
+    0.0004924917455825805,
+    0.00048807378445243834,
+    0.00048807378445243834,
+    0.00048807478445243835,
+    0.00048807378445243834,
+    0.0004924917455825805,
+    0.00048807378445243834,
+    0.00048807378445243834,
+    0.00048807478445243835,
+    0.00048807378445243834,
+    0.00048807478445243835,
+    0.000488073784450531,
+    0.000488073784450531,
+    0.000488074784450531,
+    0.000488073784450531,
+    0.000488074784450531,
+    0.000488073784450531,
+    0.000488073784450531,
+    0.000488074784450531,
+    0.000488073784450531,
+    0.000488073784450531,
+    0.000488074784450531,
+    0.000488073784450531,
+    0.000488074784450531,
+    0.0004924907455825805,
+    0.000488073784450531,
+    0.000488074784450531,
+    0.0004880737844543457,
+    0.0004880747844543457,
+    0.0004924907455825805,
+    0.0004880737844543457,
+    0.0004880747844543457,
+    0.0004880737844543457,
+    0.0004880747844543457,
+    0.0004880737844543457,
+    0.0004880737844543457,
+    0.0004880747844543457,
+    0.0004880737844543457,
+    0.0004880747844543457,
+    0.0004880737844543457,
+    0.0004880737844543457,
+    0.0004880747844543457,
+    0.0004880737844543457,
+    0.0004880747844543457,
+    0.0004880747844543457
+   ],
+   "stats": {
+    "n": 50,
+    "median": 0.0004880737844543457,
+    "p90": 0.0004880747844543457,
+    "max": 0.0004924917455825805,
+    "min": 0.000488073784450531
+   }
+  },
+  "lime_tx_stamp_lead100ms_host_s": {
+   "unit": "s",
+   "description": "stamp: RX chunk arrival (host clock) minus host time of the submit; upper bound, chunk resolution",
+   "values": [
+    0.0990978550107684,
+    0.09910151199437678,
+    0.09903990698512644,
+    0.09905396099202335,
+    0.09922862099483609,
+    0.09905728700687177,
+    0.0990406479977537,
+    0.09900505698169582,
+    0.09905350900953636,
+    0.09922937100054696,
+    0.09912771900417283,
+    0.09914084401680157,
+    0.09911024800385348,
+    0.09908979598549195,
+    0.0991573900100775,
+    0.09908847699989565,
+    0.09913229200174101,
+    0.0990683319978416,
+    0.09904867500881664,
+    0.09884178198990412,
+    0.0990600649965927,
+    0.09911451599327847,
+    0.09908957197330892,
+    0.099083816021448,
+    0.09908528998494148,
+    0.09914634897722863,
+    0.09904628500225954,
+    0.09887350699864328,
+    0.09911786697921343,
+    0.09908082301262766,
+    0.0990944649965968,
+    0.09906827300437726,
+    0.0991059009975288,
+    0.09912474598968402,
+    0.09906727701309137,
+    0.09927546099061146,
+    0.09904899599496275,
+    0.09909043999505229,
+    0.09912765098852105,
+    0.09896545097581111,
+    0.09882916900096461,
+    0.09907922401907854,
+    0.09912192000774667,
+    0.09907164602191187,
+    0.09906670599593781,
+    0.09910045098513365,
+    0.09913552302168682,
+    0.09907122701406479,
+    0.09911808298784308,
+    0.09913997701369226
+   ],
+   "stats": {
+    "n": 50,
+    "median": 0.09908902448660228,
+    "p90": 0.09914084401680157,
+    "max": 0.09927546099061146,
+    "min": 0.09882916900096461
+   }
+  },
+  "lime_tx_now_hw_s": {
+   "unit": "s",
+   "description": "now: first RF sample at the Lime RX minus getHardwareTime() before the write (one hardware clock)",
+   "values": [
+    0.010505741696113586,
+    0.010240725028266907,
+    0.010002208127204894,
+    0.010125883038871766,
+    0.01020538933922577,
+    0.010125883038871766,
+    0.010435071318023681,
+    0.010081713427558899,
+    0.010090547349822999,
+    0.010081714427558898,
+    0.010099381272087097,
+    0.010125884038871765,
+    0.010117049116607666,
+    0.010099381272087097,
+    0.010002209127212525,
+    0.010028709893997192,
+    0.010090548349822998,
+    0.010081713427566528,
+    0.010086130388687133,
+    0.010011043049468994,
+    0.010002208127212524,
+    0.010143550883392334,
+    0.010081713427566528,
+    0.010373232862197875,
+    0.010099382272079467,
+    0.010019875971725463,
+    0.0100728795052948,
+    0.010143551883392334,
+    0.01032906325088501,
+    0.010108216194351196,
+    0.010143550883392334,
+    0.01032906325088501,
+    0.0100728805052948,
+    0.010125883038864136,
+    0.010028710893997192,
+    0.010011042049468994,
+    0.010055211660781861,
+    0.010037544816253663,
+    0.010143550883392334,
+    0.010046378738510131,
+    0.010055211660781861,
+    0.010086130388687133,
+    0.010024293932861328,
+    0.010011042049468994,
+    0.010046377738510132,
+    0.010055211660781861,
+    0.010152384805648803,
+    0.010028710893997192,
+    0.010046377738510132,
+    0.010055211660781861
+   ],
+   "stats": {
+    "n": 50,
+    "median": 0.010083922408123017,
+    "p90": 0.010240725028266907,
+    "max": 0.010505741696113586,
+    "min": 0.010002208127204894
+   }
+  },
+  "lime_tx_now_host_s": {
+   "unit": "s",
+   "description": "now: RX chunk arrival (host clock) minus host time of the submit; upper bound, chunk resolution",
+   "values": [
+    0.008531516999937594,
+    0.00887331401463598,
+    0.009016579977469519,
+    0.008917769999243319,
+    0.00888807198498398,
+    0.00890919502126053,
+    0.008782176999375224,
+    0.00903437499073334,
+    0.008960651990491897,
+    0.008943059016019106,
+    0.008962074993178248,
+    0.008905603986931965,
+    0.008945311012212187,
+    0.009052531007910147,
+    0.008942065993323922,
+    0.00901445301133208,
+    0.009046869003213942,
+    0.008992794988444075,
+    0.008979095990071073,
+    0.008992260991362855,
+    0.009015799005283043,
+    0.008879061992047355,
+    0.008951914991484955,
+    0.008767808001721278,
+    0.009001611004350707,
+    0.008957444981206208,
+    0.00894926898763515,
+    0.008865003008395433,
+    0.00879182101925835,
+    0.008934076002333313,
+    0.008894028986105695,
+    0.00877575998310931,
+    0.00903216699953191,
+    0.00893449698924087,
+    0.00898263999260962,
+    0.008947916998295113,
+    0.009399383998243138,
+    0.008995505020720884,
+    0.008916252991184592,
+    0.008990519010694697,
+    0.008967187983216718,
+    0.009010655019665137,
+    0.009071253007277846,
+    0.008948689996032044,
+    0.00899884500540793,
+    0.009043407015269622,
+    0.008888420008588582,
+    0.009019015997182578,
+    0.008947283000452444,
+    0.008909281983505934
+   ],
+   "stats": {
+    "n": 50,
+    "median": 0.008950591989560053,
+    "p90": 0.00903437499073334,
+    "max": 0.009399383998243138,
+    "min": 0.008531516999937594
+   }
+  }
+ },
+ "setup": {
+  "lime_tx": {
+   "gain": 40.0,
+   "rms_dbfs": -11.99,
+   "antenna_dbm": -21.49,
+   "lime_dbm": -20.0,
+   "table_row": null,
+   "table_measured": "2026-10-15T21:04:42.301Z",
+   "antenna_path_loss_db": 1.49,
+   "path": "antenna"
+  },
+  "levels": {
+   "lime_tx_port_dbm": -20.0,
+   "at_hackrf_input_dbm": -52.72,
+   "at_lime_rx_own_dbm": -86.2,
+   "hackrf_input_margin_db": 47.72
+  },
+  "rx_gain": 50.0,
+  "rx_k_floor": [
+   -51.4,
+   -120.9
+  ],
+  "stream_args": "sounder.lime TX_STREAM_ARGS / RX_STREAM_ARGS",
+  "fs": 226400.0,
+  "floor_dbfs": -60.50399390706674
+ },
+ "info": {
+  "fallback": null,
+  "rows": [
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 959628975,
+    "stamp_ns": 1059628975,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.73030979156213,
+    "latency_hw_s": 0.00048807478445231915,
+    "latency_host_s": 0.0990978550107684,
+    "rf_hw_ns": 1060117049.7844523,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 2022879859,
+    "stamp_ns": 2122879859,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.73318045679649,
+    "latency_hw_s": 0.0004880737844521999,
+    "latency_host_s": 0.09910151199437678,
+    "rf_hw_ns": 2123367932.7844522,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 3086130742,
+    "stamp_ns": 3186130742,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.74326350069063,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.09903990698512644,
+    "rf_hw_ns": 3186618815.7844524,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 4149381625,
+    "stamp_ns": 4249381625,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.745427935011286,
+    "latency_hw_s": 0.00048807478445243835,
+    "latency_host_s": 0.09905396099202335,
+    "rf_hw_ns": 4249869699.7844524,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 5212632509,
+    "stamp_ns": 5312632509,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.741270671917796,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.09922862099483609,
+    "rf_hw_ns": 5313120582.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 6275883392,
+    "stamp_ns": 6375883392,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.743188974398656,
+    "latency_hw_s": 0.0004924917455825805,
+    "latency_host_s": 0.09905728700687177,
+    "rf_hw_ns": 6376375883.745583,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 7339134276,
+    "stamp_ns": 7439134276,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.73779851122627,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.0990406479977537,
+    "rf_hw_ns": 7439622349.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 8402385159,
+    "stamp_ns": 8502385159,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.75204536200918,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.09900505698169582,
+    "rf_hw_ns": 8502873232.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 9465636042,
+    "stamp_ns": 9565636042,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.756854775530904,
+    "latency_hw_s": 0.00048807478445243835,
+    "latency_host_s": 0.09905350900953636,
+    "rf_hw_ns": 9566124116.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 10528886926,
+    "stamp_ns": 10628886926,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.75183191033086,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.09922937100054696,
+    "rf_hw_ns": 10629374999.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 11592137809,
+    "stamp_ns": 11692137809,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.759742862293336,
+    "latency_hw_s": 0.0004924917455825805,
+    "latency_host_s": 0.09912771900417283,
+    "rf_hw_ns": 11692630300.745583,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 12655388693,
+    "stamp_ns": 12755388693,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.75097741599569,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.09914084401680157,
+    "rf_hw_ns": 12755876766.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 13718639576,
+    "stamp_ns": 13818639576,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.7624186891571,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.09911024800385348,
+    "rf_hw_ns": 13819127649.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 14781890459,
+    "stamp_ns": 14881890459,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.75247273626526,
+    "latency_hw_s": 0.00048807478445243835,
+    "latency_host_s": 0.09908979598549195,
+    "rf_hw_ns": 14882378533.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 15845141343,
+    "stamp_ns": 15945141343,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.76177631566476,
+    "latency_hw_s": 0.00048807378445243834,
+    "latency_host_s": 0.0991573900100775,
+    "rf_hw_ns": 15945629416.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 16908392226,
+    "stamp_ns": 17008392226,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.761423069947114,
+    "latency_hw_s": 0.00048807478445243835,
+    "latency_host_s": 0.09908847699989565,
+    "rf_hw_ns": 17008880300.784452,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 17971643110,
+    "stamp_ns": 18071643110,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.761851317110604,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.09913229200174101,
+    "rf_hw_ns": 18072131183.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 19034893993,
+    "stamp_ns": 19134893993,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.75792415229826,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.0990683319978416,
+    "rf_hw_ns": 19135382066.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 20098144876,
+    "stamp_ns": 20198144876,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.7635645320841,
+    "latency_hw_s": 0.000488074784450531,
+    "latency_host_s": 0.09904867500881664,
+    "rf_hw_ns": 20198632950.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 21161395760,
+    "stamp_ns": 21261395760,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.76820423472801,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.09884178198990412,
+    "rf_hw_ns": 21261883833.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 22224646643,
+    "stamp_ns": 22324646643,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.77378293578033,
+    "latency_hw_s": 0.000488074784450531,
+    "latency_host_s": 0.0990600649965927,
+    "rf_hw_ns": 22325134717.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 23287897527,
+    "stamp_ns": 23387897527,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.773536025736526,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.09911451599327847,
+    "rf_hw_ns": 23388385600.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 24351148410,
+    "stamp_ns": 24451148410,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.78119639411585,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.09908957197330892,
+    "rf_hw_ns": 24451636483.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 25414399293,
+    "stamp_ns": 25514399293,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.769062158308536,
+    "latency_hw_s": 0.000488074784450531,
+    "latency_host_s": 0.099083816021448,
+    "rf_hw_ns": 25514887367.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 26477650177,
+    "stamp_ns": 26577650177,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.787114792342216,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.09908528998494148,
+    "rf_hw_ns": 26578138250.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 27540901060,
+    "stamp_ns": 27640901060,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.78808400361609,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.09914634897722863,
+    "rf_hw_ns": 27641389133.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 28604151943,
+    "stamp_ns": 28704151943,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.78299262635465,
+    "latency_hw_s": 0.000488074784450531,
+    "latency_host_s": 0.09904628500225954,
+    "rf_hw_ns": 28704640017.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 29667402827,
+    "stamp_ns": 29767402827,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.787620908716804,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.09887350699864328,
+    "rf_hw_ns": 29767890900.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 30730653710,
+    "stamp_ns": 30830653710,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.792394277273374,
+    "latency_hw_s": 0.000488074784450531,
+    "latency_host_s": 0.09911786697921343,
+    "rf_hw_ns": 30831141784.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 31793904594,
+    "stamp_ns": 31893904594,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.77732687734155,
+    "latency_hw_s": 0.0004924907455825805,
+    "latency_host_s": 0.09908082301262766,
+    "rf_hw_ns": 31894397084.745583,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 32857155477,
+    "stamp_ns": 32957155477,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.7881916628491,
+    "latency_hw_s": 0.000488073784450531,
+    "latency_host_s": 0.0990944649965968,
+    "rf_hw_ns": 32957643550.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 33920406360,
+    "stamp_ns": 34020406360,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.797216084580675,
+    "latency_hw_s": 0.000488074784450531,
+    "latency_host_s": 0.09906827300437726,
+    "rf_hw_ns": 34020894434.78445,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 34983657244,
+    "stamp_ns": 35083657244,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.80045514235425,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.0991059009975288,
+    "rf_hw_ns": 35084145317.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 36046908127,
+    "stamp_ns": 36146908127,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.79616919611336,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09912474598968402,
+    "rf_hw_ns": 36147396201.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 37110159011,
+    "stamp_ns": 37210159011,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.80110331299588,
+    "latency_hw_s": 0.0004924907455825805,
+    "latency_host_s": 0.09906727701309137,
+    "rf_hw_ns": 37210651501.74558,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 38173409894,
+    "stamp_ns": 38273409894,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.81119383949719,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09927546099061146,
+    "rf_hw_ns": 38273897967.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 39236660777,
+    "stamp_ns": 39336660777,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.79573780852297,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09904899599496275,
+    "rf_hw_ns": 39337148851.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 40299911661,
+    "stamp_ns": 40399911661,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.79905129156013,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09909043999505229,
+    "rf_hw_ns": 40400399734.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 41363162544,
+    "stamp_ns": 41463162544,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.801535396106644,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09912765098852105,
+    "rf_hw_ns": 41463650618.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 42426413428,
+    "stamp_ns": 42526413428,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.79872730770308,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09896545097581111,
+    "rf_hw_ns": 42526901501.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 43489664311,
+    "stamp_ns": 43589664311,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.806107882463664,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09882916900096461,
+    "rf_hw_ns": 43590152384.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 44552915194,
+    "stamp_ns": 44652915194,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.81206027729606,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09907922401907854,
+    "rf_hw_ns": 44653403268.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 45616166078,
+    "stamp_ns": 45716166078,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.80758990842121,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09912192000774667,
+    "rf_hw_ns": 45716654151.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 46679416961,
+    "stamp_ns": 46779416961,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.80553470701819,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09907164602191187,
+    "rf_hw_ns": 46779905035.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 47742667845,
+    "stamp_ns": 47842667845,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.80697327703449,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09906670599593781,
+    "rf_hw_ns": 47843155918.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 48805918728,
+    "stamp_ns": 48905918728,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.804345367336204,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09910045098513365,
+    "rf_hw_ns": 48906406801.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 49869169611,
+    "stamp_ns": 49969169611,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.81159471268483,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09913552302168682,
+    "rf_hw_ns": 49969657685.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 50932420495,
+    "stamp_ns": 51032420495,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.81401013107289,
+    "latency_hw_s": 0.0004880737844543457,
+    "latency_host_s": 0.09907122701406479,
+    "rf_hw_ns": 51032908568.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 51995671378,
+    "stamp_ns": 52095671378,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.82547773428196,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09911808298784308,
+    "rf_hw_ns": 52096159452.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "stamp",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 53058922261,
+    "stamp_ns": 53158922261,
+    "lead_ms": 100.0,
+    "level_dbfs": -33.81715333439804,
+    "latency_hw_s": 0.0004880747844543457,
+    "latency_host_s": 0.09913997701369226,
+    "rf_hw_ns": 53159410335.784454,
+    "lead_ms_planned": 100.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 54122173145,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.81846556114586,
+    "latency_hw_s": 0.010505741696113586,
+    "latency_host_s": 0.008531516999937594,
+    "rf_hw_ns": 54132678886.69611,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 55185424028,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.82048340718147,
+    "latency_hw_s": 0.010240725028266907,
+    "latency_host_s": 0.00887331401463598,
+    "rf_hw_ns": 55195664753.02827,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 56248674912,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.82409827020092,
+    "latency_hw_s": 0.010002208127204894,
+    "latency_host_s": 0.009016579977469519,
+    "rf_hw_ns": 56258677120.127205,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 57311925795,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.82243697698517,
+    "latency_hw_s": 0.010125883038871766,
+    "latency_host_s": 0.008917769999243319,
+    "rf_hw_ns": 57322051678.03887,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 58375176678,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.8306192268058,
+    "latency_hw_s": 0.01020538933922577,
+    "latency_host_s": 0.00888807198498398,
+    "rf_hw_ns": 58385382067.339226,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 59438427562,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.815928334271916,
+    "latency_hw_s": 0.010125883038871766,
+    "latency_host_s": 0.00890919502126053,
+    "rf_hw_ns": 59448553445.03887,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 60501678445,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.828194453654625,
+    "latency_hw_s": 0.010435071318023681,
+    "latency_host_s": 0.008782176999375224,
+    "rf_hw_ns": 60512113516.31802,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 61564929329,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.84205450394904,
+    "latency_hw_s": 0.010081713427558899,
+    "latency_host_s": 0.00903437499073334,
+    "rf_hw_ns": 61575011042.42756,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 62628180212,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.83886036836161,
+    "latency_hw_s": 0.010090547349822999,
+    "latency_host_s": 0.008960651990491897,
+    "rf_hw_ns": 62638270759.34982,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 63691431095,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.8264882639497,
+    "latency_hw_s": 0.010081714427558898,
+    "latency_host_s": 0.008943059016019106,
+    "rf_hw_ns": 63701512809.42756,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 64754681979,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.83308884079964,
+    "latency_hw_s": 0.010099381272087097,
+    "latency_host_s": 0.008962074993178248,
+    "rf_hw_ns": 64764781360.27209,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 65817932862,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.838097747934455,
+    "latency_hw_s": 0.010125884038871765,
+    "latency_host_s": 0.008905603986931965,
+    "rf_hw_ns": 65828058746.03887,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 66881183746,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.84467252874883,
+    "latency_hw_s": 0.010117049116607666,
+    "latency_host_s": 0.008945311012212187,
+    "rf_hw_ns": 66891300795.11661,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 67944434629,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.84114947530313,
+    "latency_hw_s": 0.010099381272087097,
+    "latency_host_s": 0.009052531007910147,
+    "rf_hw_ns": 67954534010.27209,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 69007685512,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.84270888017983,
+    "latency_hw_s": 0.010002209127212525,
+    "latency_host_s": 0.008942065993323922,
+    "rf_hw_ns": 69017687721.12721,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 70070936396,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.83769459789186,
+    "latency_hw_s": 0.010028709893997192,
+    "latency_host_s": 0.00901445301133208,
+    "rf_hw_ns": 70080965105.894,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 71134187279,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.841509347140665,
+    "latency_hw_s": 0.010090548349822998,
+    "latency_host_s": 0.009046869003213942,
+    "rf_hw_ns": 71144277827.34982,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 72197438163,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.84216360661895,
+    "latency_hw_s": 0.010081713427566528,
+    "latency_host_s": 0.008992794988444075,
+    "rf_hw_ns": 72207519876.42757,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 73260689046,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.852208062020296,
+    "latency_hw_s": 0.010086130388687133,
+    "latency_host_s": 0.008979095990071073,
+    "rf_hw_ns": 73270775176.38869,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 74323939929,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.84925774180826,
+    "latency_hw_s": 0.010011043049468994,
+    "latency_host_s": 0.008992260991362855,
+    "rf_hw_ns": 74333950972.04947,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 75387190813,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.85469001728326,
+    "latency_hw_s": 0.010002208127212524,
+    "latency_host_s": 0.009015799005283043,
+    "rf_hw_ns": 75397193021.12721,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 76450441696,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.849367200257554,
+    "latency_hw_s": 0.010143550883392334,
+    "latency_host_s": 0.008879061992047355,
+    "rf_hw_ns": 76460585246.88339,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 77513692580,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.834068346465074,
+    "latency_hw_s": 0.010081713427566528,
+    "latency_host_s": 0.008951914991484955,
+    "rf_hw_ns": 77523774293.42757,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 78576943463,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.85188009511953,
+    "latency_hw_s": 0.010373232862197875,
+    "latency_host_s": 0.008767808001721278,
+    "rf_hw_ns": 78587316695.8622,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 79640194346,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.85665905439776,
+    "latency_hw_s": 0.010099382272079467,
+    "latency_host_s": 0.009001611004350707,
+    "rf_hw_ns": 79650293728.27208,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 80703445230,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.85537907118527,
+    "latency_hw_s": 0.010019875971725463,
+    "latency_host_s": 0.008957444981206208,
+    "rf_hw_ns": 80713465105.97173,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 81766696113,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.85381515909789,
+    "latency_hw_s": 0.0100728795052948,
+    "latency_host_s": 0.00894926898763515,
+    "rf_hw_ns": 81776768992.5053,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 82829946996,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.85800522860527,
+    "latency_hw_s": 0.010143551883392334,
+    "latency_host_s": 0.008865003008395433,
+    "rf_hw_ns": 82840090547.88339,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 83893197880,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.864906023668794,
+    "latency_hw_s": 0.01032906325088501,
+    "latency_host_s": 0.00879182101925835,
+    "rf_hw_ns": 83903526943.25089,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 84956448763,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.8571296222604,
+    "latency_hw_s": 0.010108216194351196,
+    "latency_host_s": 0.008934076002333313,
+    "rf_hw_ns": 84966556979.19435,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 86019699647,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.858300650099366,
+    "latency_hw_s": 0.010143550883392334,
+    "latency_host_s": 0.008894028986105695,
+    "rf_hw_ns": 86029843197.88339,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 87082950530,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86600252807297,
+    "latency_hw_s": 0.01032906325088501,
+    "latency_host_s": 0.00877575998310931,
+    "rf_hw_ns": 87093279593.25089,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 88146201413,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86380996326323,
+    "latency_hw_s": 0.0100728805052948,
+    "latency_host_s": 0.00903216699953191,
+    "rf_hw_ns": 88156274293.5053,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 89209452297,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86249505153182,
+    "latency_hw_s": 0.010125883038864136,
+    "latency_host_s": 0.00893449698924087,
+    "rf_hw_ns": 89219578180.03886,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 90272703180,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86315243890691,
+    "latency_hw_s": 0.010028710893997192,
+    "latency_host_s": 0.00898263999260962,
+    "rf_hw_ns": 90282731890.894,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 91335954064,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86973235806571,
+    "latency_hw_s": 0.010011042049468994,
+    "latency_host_s": 0.008947916998295113,
+    "rf_hw_ns": 91345965106.04947,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 92399204947,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.87346537933524,
+    "latency_hw_s": 0.010055211660781861,
+    "latency_host_s": 0.009399383998243138,
+    "rf_hw_ns": 92409260158.66078,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7,
+     -7
+    ],
+    "t_submit_hw_ns": 93462455830,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.876838895420946,
+    "latency_hw_s": 0.010037544816253663,
+    "latency_host_s": 0.008995505020720884,
+    "rf_hw_ns": 93472493374.81625,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 94525706714,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86731850502935,
+    "latency_hw_s": 0.010143550883392334,
+    "latency_host_s": 0.008916252991184592,
+    "rf_hw_ns": 94535850264.88339,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 95588957597,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.87028112699547,
+    "latency_hw_s": 0.010046378738510131,
+    "latency_host_s": 0.008990519010694697,
+    "rf_hw_ns": 95599003975.73851,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 96652208481,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.87478360384019,
+    "latency_hw_s": 0.010055211660781861,
+    "latency_host_s": 0.008967187983216718,
+    "rf_hw_ns": 96662263692.66078,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 97715459364,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.872696563361885,
+    "latency_hw_s": 0.010086130388687133,
+    "latency_host_s": 0.009010655019665137,
+    "rf_hw_ns": 97725545494.38869,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 98778710247,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.880060968670534,
+    "latency_hw_s": 0.010024293932861328,
+    "latency_host_s": 0.009071253007277846,
+    "rf_hw_ns": 98788734540.93286,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 99841961131,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.870610493190334,
+    "latency_hw_s": 0.010011042049468994,
+    "latency_host_s": 0.008948689996032044,
+    "rf_hw_ns": 99851972173.04947,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 100905212014,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86951282623879,
+    "latency_hw_s": 0.010046377738510132,
+    "latency_host_s": 0.00899884500540793,
+    "rf_hw_ns": 100915258391.73851,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 101968462898,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.874640811437324,
+    "latency_hw_s": 0.010055211660781861,
+    "latency_host_s": 0.009043407015269622,
+    "rf_hw_ns": 101978518109.66078,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 103031713781,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.86820707420993,
+    "latency_hw_s": 0.010152384805648803,
+    "latency_host_s": 0.008888420008588582,
+    "rf_hw_ns": 103041866165.80565,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 104094964664,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.8884297089477,
+    "latency_hw_s": 0.010028710893997192,
+    "latency_host_s": 0.009019015997182578,
+    "rf_hw_ns": 104104993374.894,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 105158215548,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.88842966185889,
+    "latency_hw_s": 0.010046377738510132,
+    "latency_host_s": 0.008947283000452444,
+    "rf_hw_ns": 105168261925.73851,
+    "lead_ms_planned": 0.0
+   },
+   {
+    "method": "now",
+    "found": true,
+    "status_events": [
+     -7
+    ],
+    "t_submit_hw_ns": 106221466431,
+    "stamp_ns": null,
+    "lead_ms": 0.0,
+    "level_dbfs": -33.87914785300573,
+    "latency_hw_s": 0.010055211660781861,
+    "latency_host_s": 0.008909281983505934,
+    "rf_hw_ns": 106231521642.66078,
+    "lead_ms_planned": 0.0
+   }
+  ],
+  "status_events": [
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7,
+   -7
+  ],
+  "rx_overflows": 0,
+  "method": "hw_time",
+  "missing": {
+   "lime_tx_stamp_lead100ms": 0,
+   "lime_tx_now": 0
+  }
+ }
+}

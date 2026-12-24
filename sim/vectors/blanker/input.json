@@ -1,0 +1,86 @@
+{
+ "fs": 226400.0,
+ "n_samples": 100000,
+ "format": "interleaved float32 I/Q, little endian, input.cf32",
+ "channel_offset_hz": -75000.0,
+ "layout": "r226_o-75_n12",
+ "params": {
+  "thr": 12.0,
+  "guard_us": 40.0,
+  "merge_us": 100.0,
+  "agree_db": 10.0,
+  "occ_db": 6.0,
+  "strict_db": 6.0,
+  "max_duty": 0.1,
+  "band_lo": [
+   -37500.0,
+   -25000.0
+  ],
+  "band_hi": [
+   25000.0,
+   37500.0
+  ],
+  "block_us": 40.0
+ },
+ "seed": 20261027,
+ "noise": "complex Gaussian, unit power per sample",
+ "shaping": "plain RRC (F.PLAIN)",
+ "sfo_grid": "full",
+ "bursts": [
+  {
+   "start_sample": 20000,
+   "mode": "16-QAM 1/2",
+   "seq": 77,
+   "payload_bytes": 250,
+   "snr_db": 14.0,
+   "channel_offset_hz": -75000.0
+  },
+  {
+   "start_sample": 45000,
+   "mode": "QPSK 1/2",
+   "seq": 78,
+   "payload_bytes": 250,
+   "snr_db": 6.0,
+   "channel_offset_hz": -75000.0
+  }
+ ],
+ "pulses_noise_only": [
+  {
+   "sample": 5000,
+   "amp": 100.0
+  },
+  {
+   "sample": 9000,
+   "amp": 100.0
+  },
+  {
+   "sample": 15000,
+   "amp": 100.0
+  }
+ ],
+ "pulses_in_burst": [
+  {
+   "sample": 24000,
+   "amp": 300.0,
+   "where": "burst 1 header"
+  },
+  {
+   "sample": 29000,
+   "amp": 300.0,
+   "where": "burst 1 payload"
+  },
+  {
+   "sample": 59000,
+   "amp": 300.0,
+   "where": "burst 2 payload"
+  }
+ ],
+ "pulse_shape": "amp * [1, 0.3, 0.15, 0.075, 0.0375, 0.01875], added to samples k .. k+5 (real, flat spectrum)",
+ "narrow_band_step": {
+  "start": 85000,
+  "stop": 89000,
+  "freq_hz": -43750.0,
+  "amp": 10.0,
+  "note": "tone inside the side band for 4000 samples, after the last burst; must NOT be detected"
+ }
+}

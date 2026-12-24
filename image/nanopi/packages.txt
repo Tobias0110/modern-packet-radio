@@ -1,0 +1,12 @@
+# Packages beyond the Armbian image, one per line: NAME  SCOPE  reason
+# SCOPE: image = belongs on the shipped modem image; test = test board only; i2s = only with --with-i2s.
+# Found with apt history on the board (2026-11-08): owner installed them on 2026-11-04 and 2026-11-05.
+linux-cpupower       test   governor command for the sudo line of klaus (instead of the EOL cpufrequtils; the boot-time governor comes from /etc/default/cpufrequtils)
+build-essential      test   compile spike code on the board if needed (normally cross-built in Docker on the PC)
+git                  test   owner's tooling on the test board
+python3              test   owner's tooling (python3 is in the image already; kept because it is marked manual)
+python3-dev          test   owner's tooling
+python3-numpy        test   Python receiver checks on the board
+linux-perf           test   profiling of the spike (perf stat / record)
+device-tree-compiler i2s    compiles the I2S0 overlay (already installed on the image as a dependency; listed so --with-i2s does not rely on that)
+# libeigen3-dev: not installed, not wanted yet (no decision; add here if the C++ port needs it on the board)

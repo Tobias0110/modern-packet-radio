@@ -1,0 +1,501 @@
+{
+ "channels": {
+  "64-QAM 5/6": {
+   "lossless": null,
+   "design+1dB": 21.8,
+   "10%cwPER": 17.21
+  },
+  "16-QAM 3/4": {
+   "lossless": null,
+   "design+1dB": 14.7,
+   "10%cwPER": 10.93
+  }
+ },
+ "messages_per_run": 40,
+ "rows": [
+  {
+   "mode": "64-QAM 5/6",
+   "size": 256,
+   "table_doc": 14.4,
+   "table_formula": 18.885662987836078,
+   "pack_overhead_only": 18.842683953691754,
+   "airtime_model": 18.842683953691754,
+   "emu_model": 18.842683953691754,
+   "n_user": 260,
+   "pack_overhead_pct": 1.5384615384615385,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 18.799442625900273,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 14.057387964994351
+   },
+   "design+1dB": {
+    "snr_db": 21.8,
+    "kbps": 18.799442625900273,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 17.21,
+    "kbps": 16.295108540873706,
+    "runs": 4,
+    "failed": 0,
+    "retries": 24,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size": 512,
+   "table_doc": 26.0,
+   "table_formula": 32.97859689152781,
+   "pack_overhead_only": 32.894370174039636,
+   "airtime_model": 32.894370174039636,
+   "emu_model": 32.894370174039636,
+   "n_user": 518,
+   "pack_overhead_pct": 1.1583011583011582,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 32.82845688620163,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 25.35925875448115
+   },
+   "design+1dB": {
+    "snr_db": 21.8,
+    "kbps": 32.82845688620163,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 17.21,
+    "kbps": 26.709639602155043,
+    "runs": 4,
+    "failed": 0,
+    "retries": 42,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size": 1024,
+   "table_doc": 43.4,
+   "table_formula": 52.72648291641176,
+   "pack_overhead_only": 52.58297402305785,
+   "airtime_model": 52.58297402305785,
+   "emu_model": 52.58297402305785,
+   "n_user": 1032,
+   "pack_overhead_pct": 0.7751937984496124,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 52.49872830610373,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 42.49161193520038
+   },
+   "design+1dB": {
+    "snr_db": 21.8,
+    "kbps": 52.49872830610373,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 17.21,
+    "kbps": 41.7583893643298,
+    "runs": 4,
+    "failed": 0,
+    "retries": 55,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size": 2048,
+   "table_doc": 65.2,
+   "table_formula": 75.25953146531924,
+   "pack_overhead_only": 75.01600896955303,
+   "airtime_model": 75.01600896955303,
+   "emu_model": 75.01600896955303,
+   "n_user": 2060,
+   "pack_overhead_pct": 0.5825242718446602,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 74.930235966902,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 64.1488851502499
+   },
+   "design+1dB": {
+    "snr_db": 21.8,
+    "kbps": 74.930235966902,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 17.21,
+    "kbps": 58.40178262487778,
+    "runs": 4,
+    "failed": 0,
+    "retries": 80,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size": 4096,
+   "table_doc": 87.2,
+   "table_formula": 95.69115800270563,
+   "pack_overhead_only": 95.36641124815019,
+   "airtime_model": 95.36641124815019,
+   "emu_model": 95.36641124815019,
+   "n_user": 4116,
+   "pack_overhead_pct": 0.4859086491739553,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 95.29707703379123,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 86.09560077720339
+   },
+   "design+1dB": {
+    "snr_db": 21.8,
+    "kbps": 95.29707703379123,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 17.21,
+    "kbps": 75.48603987706672,
+    "runs": 4,
+    "failed": 0,
+    "retries": 109,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "size": 7902,
+   "table_doc": 104.1,
+   "table_formula": 110.15471423707169,
+   "pack_overhead_only": 109.68197359926576,
+   "airtime_model": 109.68197359926576,
+   "emu_model": 109.68197359926576,
+   "n_user": 7936,
+   "pack_overhead_pct": 0.4284274193548387,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 109.63441753463904,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 103.06569466234149
+   },
+   "design+1dB": {
+    "snr_db": 21.8,
+    "kbps": 109.63441753463904,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 17.21,
+    "kbps": 87.88097278613219,
+    "runs": 4,
+    "failed": 0,
+    "retries": 156,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size": 256,
+   "table_doc": 13.4,
+   "table_formula": 17.21923640263703,
+   "pack_overhead_only": 17.16314618985996,
+   "airtime_model": 17.16314618985996,
+   "emu_model": 17.16314618985996,
+   "n_user": 260,
+   "pack_overhead_pct": 1.5384615384615385,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 17.127261490548438,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 13.100947883249436
+   },
+   "design+1dB": {
+    "snr_db": 14.7,
+    "kbps": 17.127261490548438,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 10.93,
+    "kbps": 14.852024806470203,
+    "runs": 4,
+    "failed": 0,
+    "retries": 24,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size": 512,
+   "table_doc": 22.9,
+   "table_formula": 28.217950247206005,
+   "pack_overhead_only": 28.101655551272632,
+   "airtime_model": 28.101655551272632,
+   "emu_model": 28.101655551272632,
+   "n_user": 518,
+   "pack_overhead_pct": 1.1583011583011582,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 28.053540757853117,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 22.4124408087535
+   },
+   "design+1dB": {
+    "snr_db": 14.7,
+    "kbps": 28.053540757853117,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 10.93,
+    "kbps": 23.069652100363818,
+    "runs": 4,
+    "failed": 0,
+    "retries": 42,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size": 1024,
+   "table_doc": 35.5,
+   "table_formula": 41.570260233713654,
+   "pack_overhead_only": 41.40691670342978,
+   "airtime_model": 41.40691670342978,
+   "emu_model": 41.40691670342978,
+   "n_user": 1032,
+   "pack_overhead_pct": 0.7751937984496124,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 41.354657838416465,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 34.883255506735665
+   },
+   "design+1dB": {
+    "snr_db": 14.7,
+    "kbps": 41.354657838416465,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 10.93,
+    "kbps": 33.81981087593269,
+    "runs": 4,
+    "failed": 0,
+    "retries": 53,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size": 2048,
+   "table_doc": 49.0,
+   "table_formula": 54.43438589982754,
+   "pack_overhead_only": 54.20529325185792,
+   "airtime_model": 54.20529325185792,
+   "emu_model": 54.205293251857924,
+   "n_user": 2060,
+   "pack_overhead_pct": 0.5825242718446602,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 54.16049741445111,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 48.2937120839485
+   },
+   "design+1dB": {
+    "snr_db": 14.7,
+    "kbps": 54.16049741445111,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 10.93,
+    "kbps": 43.70339273315676,
+    "runs": 4,
+    "failed": 0,
+    "retries": 80,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size": 4096,
+   "table_doc": 60.4,
+   "table_formula": 64.41651830276794,
+   "pack_overhead_only": 64.14471695542132,
+   "airtime_model": 64.14471695542132,
+   "emu_model": 64.14471695542132,
+   "n_user": 4116,
+   "pack_overhead_pct": 0.4859086491739553,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 64.11334099172878,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 59.812648312222585
+   },
+   "design+1dB": {
+    "snr_db": 14.7,
+    "kbps": 64.11334099172878,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 10.93,
+    "kbps": 52.889051221054416,
+    "runs": 4,
+    "failed": 0,
+    "retries": 109,
+    "messages": 160
+   }
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "size": 7902,
+   "table_doc": 68.1,
+   "table_formula": 70.66194642448764,
+   "pack_overhead_only": 70.36456766218642,
+   "airtime_model": 70.36456766218642,
+   "emu_model": 70.36456766218642,
+   "n_user": 7936,
+   "pack_overhead_pct": 0.4284274193548387,
+   "lossless": {
+    "snr_db": null,
+    "kbps": 70.34499185437019,
+    "runs": 1,
+    "failed": 0,
+    "retries": 0,
+    "messages": 40,
+    "kbps_table_convention": 67.58136114624263
+   },
+   "design+1dB": {
+    "snr_db": 14.7,
+    "kbps": 70.34499185437019,
+    "runs": 4,
+    "failed": 0,
+    "retries": 0,
+    "messages": 160
+   },
+   "10%cwPER": {
+    "snr_db": 10.93,
+    "kbps": 58.771637573581216,
+    "runs": 4,
+    "failed": 0,
+    "retries": 156,
+    "messages": 160
+   }
+  }
+ ],
+ "aggregated_default_flags": [
+  {
+   "mode": 10,
+   "size": 256,
+   "snr": null,
+   "seed": 1,
+   "aggregate": true,
+   "n": 109,
+   "delivered": 109,
+   "failed": 0,
+   "retries": 0,
+   "span_s": 2.101683,
+   "kbps": 106.21582798166993,
+   "exchanges": 4
+  },
+  {
+   "mode": 10,
+   "size": 512,
+   "snr": null,
+   "seed": 1,
+   "aggregate": true,
+   "n": 54,
+   "delivered": 54,
+   "failed": 0,
+   "retries": 0,
+   "span_s": 2.078433,
+   "kbps": 106.41863365333403,
+   "exchanges": 4
+  },
+  {
+   "mode": 10,
+   "size": 1024,
+   "snr": null,
+   "seed": 1,
+   "aggregate": true,
+   "n": 27,
+   "delivered": 27,
+   "failed": 0,
+   "retries": 0,
+   "span_s": 2.076524,
+   "kbps": 106.51646694187016,
+   "exchanges": 4
+  }
+ ],
+ "seconds": 5.954957485198975,
+ "hw_profile": "protocol",
+ "constants": {
+  "ta_s": 0.014201766784452292,
+  "ack_s": 0.03901060070671378,
+  "header_s": 0.03674911660777385,
+  "exchange_overhead_s": 0.05321236749116607
+ }
+}

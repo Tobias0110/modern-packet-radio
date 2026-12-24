@@ -1,0 +1,128 @@
+{
+ "task": "0091 L.2",
+ "label": "CAL92g30",
+ "cabling": "Lime TX (minimum gain unless --lime-gain) -> 40 dB pads -> J1; J2 -> 20 dB / 1 W pads -> FSU (50 ohm input; task 0092 H.1 + H.3 cabling, owner 2026-12-13); HAT RX (1, 15), RX LO = TX LO = 430.000 MHz, Lime LO 430.000 MHz never moved",
+ "start": "2026-12-13T10:58:04.903467+00:00",
+ "plan": {
+  "task": "0091 L.2",
+  "cabling": "Lime TX (minimum gain unless --lime-gain) -> 40 dB pads -> J1; J2 -> 20 dB / 1 W pads -> FSU (50 ohm input; task 0092 H.1 + H.3 cabling, owner 2026-12-13); HAT RX (1, 15), RX LO = TX LO = 430.000 MHz, Lime LO 430.000 MHz never moved",
+  "freq_mhz": 430.0,
+  "rx_gain": [
+   1,
+   15
+  ],
+  "rx_lo_offset_hz": 0,
+  "lime_lo_mhz": 430.0,
+  "lime_gain": 30.0,
+  "lime_min_gain_assumed": 0.0,
+  "pads_db": 40.0,
+  "bursts_per_level": 20,
+  "rounds": 1,
+  "reps": 4,
+  "states": [
+   {
+    "state": "A",
+    "kind": "floor",
+    "what": "chip TX bits 0, VBAT3 off",
+    "pred_j2_dbm": null,
+    "file": null
+   }
+  ],
+  "modes": {
+   "qam64": {
+    "cycle_s": 0.709,
+    "bursts_per_cycle": 8,
+    "levels_dbfs": [
+     -20.0,
+     -26.0
+    ],
+    "levels_rel_db": [
+     0.0,
+     -6.0
+    ],
+    "peak_fs": 0.18,
+    "pred_j1_peak_dbm": -76.68,
+    "windows_per_state": 1,
+    "sent_per_level_per_window": 55.85,
+    "expected_snr_db": [
+     48.7,
+     42.7
+    ],
+    "time_min": 0.5
+   }
+  },
+  "limits": {
+   "j1_limit_dbm": -30.0,
+   "tool_cap_j1_dbm": -60.0,
+   "peak_allow_db": 3.0,
+   "j2_target_dbm": 9.5,
+   "clip_fs": 0.98,
+   "temp_stop_mc": 75000,
+   "ref_j1_dbm_at_minus12_dbfs": -101.68,
+   "lime_gain_db_per_unit": 1.0
+  },
+  "time_estimate_min": 1.0
+ },
+ "runs": [
+  {
+   "mode": "qam64",
+   "state": "A",
+   "round": 0,
+   "dir": "qam64/A_r0_c0",
+   "n": 1,
+   "t0": "2026-12-13T10:58:16.566410+00:00",
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "captures": 1,
+   "board_s": 14.9,
+   "peak_fs_max": 0.03216361999511719
+  }
+ ],
+ "setups": [
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "0",
+    "--rx-lna",
+    "1",
+    "--rx-pga",
+    "15"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741867 delta 0",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 430.000000 MHz (word 11741867): offset 0 words = 0.0 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 15, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 430.000000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (10 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  }
+ ],
+ "lime_gain": 30.0,
+ "pads_db": 40.0,
+ "lime_min_gain": -12.0,
+ "board_id": "hat-4206e123",
+ "hat_uuid": null,
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true,
+ "stop_time": "2026-12-13T10:58:36.004818+00:00"
+}

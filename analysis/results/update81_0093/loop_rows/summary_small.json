@@ -1,0 +1,42 @@
+{
+"groups": {
+"auto, scan/block X, short (1 B .. 10 kB)": {
+"rows": 18,
+"min": 0.0,
+"median": 0.0,
+"max": 0.0
+},
+"auto, scan/block X, long (100 kB, 1 MB)": {
+"rows": 12,
+"min": -0.0004999999999988347,
+"median": 0.0,
+"max": 0.0
+},
+"fixed, scan/block X, short (1 B .. 10 kB)": {
+"rows": 18,
+"min": 0.0,
+"median": 0.0,
+"max": 0.0
+},
+"fixed, scan/block X, long (100 kB, 1 MB)": {
+"rows": 12,
+"min": -0.0990000000000002,
+"median": 0.0,
+"max": 0.0
+}
+},
+"n_rows": 60,
+"min": -0.0990000000000002,
+"median": 0.0,
+"max": 0.0,
+"changed": [
+{
+"key": "STRESS|35|fixed|1000000|X",
+"diff": -0.0990000000000002,
+"lo": -0.5949999999999989,
+"hi": 0.0,
+"ref_range": 3.8699999999999974,
+"beyond_range": false
+}
+]
+}

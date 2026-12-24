@@ -1,0 +1,20 @@
+# Candidate / decode trace of a scratch build of cpp/tools/rx_chain.h with fprintf lines (not in the repository; core-rate sample indices)
+# block 1024, short burst, 2 events, trial 10.0 1024 short 0 11 first 1621344 end 1627500
+NEWCAND edge=2444616 n0=2446684 y_count=2463012 z_count=615738 scan_a=610148 rho=0.619322
+DEMOD status=1 stage=0 need=2457752 y_count=2463012 start=2446657 n0=2446684
+NEWCAND edge=2444676 n0=2446848 y_count=2466108 z_count=616512 scan_a=610714 rho=0.622944
+MERGE n=1 n0=2447456
+DEMOD status=6 stage=0 need=2458524 y_count=2466108 start=2447424 n0=2447456
+
+# block 4096, short burst, 2 events, trial 10.0 4096 short 0 1 first 204928 end 211084
+NEWCAND edge=307392 n0=309548 y_count=327060 z_count=81750 scan_a=75844 rho=0.882228
+DEMOD status=1 stage=0 need=320616 y_count=327060 start=309547 n0=309548
+NEWCAND edge=307536 n0=309612 y_count=333234 z_count=83293 scan_a=76410 rho=0.939876
+MERGE n=1 n0=309612
+MERGE n=1 n0=309612
+DEMOD status=6 stage=0 need=320680 y_count=333234 start=309579 n0=309612
+
+# block 4096, short burst, 1 events, trial 10.0 4096 short 0 2 first 348416 end 354572
+NEWCAND edge=526064 n0=526184 y_count=549612 z_count=137388 scan_a=130746 rho=0.950342
+MERGE n=1 n0=526184
+DEMOD status=6 stage=0 need=537252 y_count=549612 start=526151 n0=526184

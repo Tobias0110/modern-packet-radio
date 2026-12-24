@@ -1,0 +1,5769 @@
+{
+ "step": "rfloop",
+ "start": "2026-12-07T21:49:54.484806+00:00",
+ "cabling": "j2-pads-fsu, J1 50 ohm",
+ "pads_db": 20.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "5583db3",
+ "freq_mhz": 430.0,
+ "limits": {
+  "j2_limit_dbm": 10.0,
+  "jump_margin_db": 2.0,
+  "fs_tone_dbm_lowest": -0.34,
+  "leak_dbm_lowest": -2.8,
+  "dac_step_db": 3.0,
+  "mixer_step_db": 2.0,
+  "max_dc_fs": 0.9,
+  "clip_fs": 0.98
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "rows": [
+  {
+   "tone_dbm": -12.63557434,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -58.34412384,
+   "lo_dbm": -3.092000961,
+   "floor_dbm": -65.23179245,
+   "max_dbm": -3.092000961,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0006227493286132812,
+    "dc_dbfs": -71.86354797642137,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -77.50707427127767,
+    "leak_minus_dbfs": -129.08608757309548,
+    "bin_noise_dbfs": -142.87385122803997,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -89.10690909356063,
+     "image_db": 37.51932363910511,
+     "floor_dbfs_hz": -139.6476812883054,
+     "spurs": [
+      [
+       19995,
+       -77.5
+      ],
+      [
+       -1913,
+       -107.6
+      ],
+      [
+       -1925,
+       -107.2
+      ],
+      [
+       -1950,
+       -106.9
+      ],
+      [
+       -4390,
+       -106.6
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -12.66521454,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -56.83318329,
+   "lo_dbm": -3.049186707,
+   "floor_dbm": -66.201034545,
+   "max_dbm": -3.049186707,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 36998,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0015506744384765625,
+    "dc_dbfs": -65.31783857554521,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -62.645581741959575,
+    "leak_minus_dbfs": -114.45373264362811,
+    "bin_noise_dbfs": -142.93737983538188,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -74.21868697926925,
+     "image_db": 50.63375035608502,
+     "floor_dbfs_hz": -139.1971394834075,
+     "spurs": [
+      [
+       19995,
+       -62.6
+      ],
+      [
+       -59985,
+       -106.6
+      ],
+      [
+       4983,
+       -109.0
+      ],
+      [
+       -4983,
+       -109.1
+      ],
+      [
+       -4996,
+       -109.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -12.66175079,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -56.75647736,
+   "lo_dbm": -3.162008286,
+   "floor_dbm": -65.731227875,
+   "max_dbm": -3.162008286,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0058689117431640625,
+    "dc_dbfs": -55.25122756255152,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.56774889733175,
+    "leak_minus_dbfs": -105.73271587549553,
+    "bin_noise_dbfs": -138.6365686478626,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -61.1476842598028,
+     "image_db": 54.809119964717794,
+     "floor_dbfs_hz": -135.41016269031147,
+     "spurs": [
+      [
+       19995,
+       -49.5
+      ],
+      [
+       -59985,
+       -93.4
+      ],
+      [
+       20009,
+       -96.1
+      ],
+      [
+       -49986,
+       -99.5
+      ],
+      [
+       19979,
+       -99.3
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -12.65628433,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -59.16329193,
+   "lo_dbm": -3.369260788,
+   "floor_dbm": -65.46411133,
+   "max_dbm": -3.369260788,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.005873680114746094,
+    "dc_dbfs": -55.218100524939956,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.602265949846156,
+    "leak_minus_dbfs": -106.24150304286239,
+    "bin_noise_dbfs": -139.19960147979026,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -61.14997513406526,
+     "image_db": 52.68744924179971,
+     "floor_dbfs_hz": -135.4947469069779,
+     "spurs": [
+      [
+       19995,
+       -49.7
+      ],
+      [
+       -59985,
+       -93.5
+      ],
+      [
+       -49986,
+       -99.7
+      ],
+      [
+       19949,
+       -102.3
+      ],
+      [
+       9995,
+       -104.3
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -9.761695862,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -54.11222076,
+   "lo_dbm": -3.297166824,
+   "floor_dbm": -66.0532074,
+   "max_dbm": -3.297166824,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -0.3692607880000002,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.000598907470703125,
+    "dc_dbfs": -71.74848212424693,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -77.5393076952672,
+    "leak_minus_dbfs": -128.0578041464414,
+    "bin_noise_dbfs": -146.8759390714987,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -86.18044922806826,
+     "image_db": 37.79812653240967,
+     "floor_dbfs_hz": -139.57140735387375,
+     "spurs": [
+      [
+       19995,
+       -77.7
+      ],
+      [
+       -2055,
+       -105.9
+      ],
+      [
+       2076,
+       -105.4
+      ],
+      [
+       -2076,
+       -106.1
+      ],
+      [
+       2055,
+       -107.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -9.743015289,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -57.28682709,
+   "lo_dbm": -3.211645126,
+   "floor_dbm": -65.46411133,
+   "max_dbm": -3.211645126,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -0.3692607880000002,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0016260147094726562,
+    "dc_dbfs": -65.29608047190634,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -62.68990330164691,
+    "leak_minus_dbfs": -114.92749500482603,
+    "bin_noise_dbfs": -143.4120409818305,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -71.31979086995968,
+     "image_db": 52.52644128902085,
+     "floor_dbfs_hz": -139.21771514794878,
+     "spurs": [
+      [
+       19995,
+       -62.7
+      ],
+      [
+       -59985,
+       -106.7
+      ],
+      [
+       -49986,
+       -109.5
+      ],
+      [
+       4987,
+       -108.4
+      ],
+      [
+       -4946,
+       -110.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -9.749237061,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -57.227211,
+   "lo_dbm": -3.254138947,
+   "floor_dbm": -66.082611085,
+   "max_dbm": -3.254138947,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -0.3692607880000002,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.006228446960449219,
+    "dc_dbfs": -55.280525279875945,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.53649765924651,
+    "leak_minus_dbfs": -106.05563174378945,
+    "bin_noise_dbfs": -136.17514856135955,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -58.22819687817125,
+     "image_db": 56.7827803702539,
+     "floor_dbfs_hz": -135.33882865250067,
+     "spurs": [
+      [
+       19995,
+       -49.6
+      ],
+      [
+       -59985,
+       -93.3
+      ],
+      [
+       -49986,
+       -96.7
+      ],
+      [
+       19975,
+       -99.1
+      ],
+      [
+       19986,
+       -56.3
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -9.748735428,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -57.74742889,
+   "lo_dbm": -3.267662048,
+   "floor_dbm": -65.54669189500001,
+   "max_dbm": -3.267662048,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -0.3692607880000002,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0062236785888671875,
+    "dc_dbfs": -55.25766739907401,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.56690123996218,
+    "leak_minus_dbfs": -105.86078343337178,
+    "bin_noise_dbfs": -137.6232112364391,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -58.2321182183596,
+     "image_db": 56.11827601481268,
+     "floor_dbfs_hz": -135.45116478167066,
+     "spurs": [
+      [
+       19995,
+       -49.5
+      ],
+      [
+       -59985,
+       -93.3
+      ],
+      [
+       -49986,
+       -96.6
+      ],
+      [
+       19970,
+       -98.3
+      ],
+      [
+       19977,
+       -98.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -6.652233124,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -55.07691956,
+   "lo_dbm": -3.194395065,
+   "floor_dbm": -66.84427643000001,
+   "max_dbm": -3.194395065,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -0.2676620480000004,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0006237030029296875,
+    "dc_dbfs": -71.79449897110743,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -77.68831060721797,
+    "leak_minus_dbfs": -130.17054905713087,
+    "bin_noise_dbfs": -140.8986081304603,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -83.09322403309102,
+     "image_db": 39.63566893292145,
+     "floor_dbfs_hz": -139.606852687962,
+     "spurs": [
+      [
+       19995,
+       -77.5
+      ],
+      [
+       2135,
+       -106.8
+      ],
+      [
+       -4527,
+       -106.4
+      ],
+      [
+       -2135,
+       -107.8
+      ],
+      [
+       2174,
+       -107.1
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -6.666210175,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -52.95386505,
+   "lo_dbm": -3.013641357,
+   "floor_dbm": -66.603687285,
+   "max_dbm": -3.013641357,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -0.2676620480000004,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017566680908203125,
+    "dc_dbfs": -65.39598110023556,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -62.67242984442413,
+    "leak_minus_dbfs": -114.06860173249083,
+    "bin_noise_dbfs": -142.69256091765814,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -68.23597848943291,
+     "image_db": 48.05796760528993,
+     "floor_dbfs_hz": -139.11347221334003,
+     "spurs": [
+      [
+       19995,
+       -62.5
+      ],
+      [
+       -59985,
+       -106.3
+      ],
+      [
+       -49986,
+       -106.7
+      ],
+      [
+       -9029,
+       -107.5
+      ],
+      [
+       9029,
+       -107.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -6.648416519,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -55.25428772,
+   "lo_dbm": -3.346355438,
+   "floor_dbm": -65.86196518,
+   "max_dbm": -3.346355438,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -0.2676620480000004,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.006741523742675781,
+    "dc_dbfs": -55.19500567598097,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.58320369030315,
+    "leak_minus_dbfs": -106.36583192823588,
+    "bin_noise_dbfs": -136.62673889407034,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -55.14145192265591,
+     "image_db": 56.56217462294787,
+     "floor_dbfs_hz": -135.46662100759696,
+     "spurs": [
+      [
+       19995,
+       -49.6
+      ],
+      [
+       -59985,
+       -93.4
+      ],
+      [
+       -49986,
+       -93.7
+      ],
+      [
+       9995,
+       -99.7
+      ],
+      [
+       19956,
+       -101.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -6.663404465,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -52.44989777,
+   "lo_dbm": -3.209396362,
+   "floor_dbm": -66.27882385,
+   "max_dbm": -3.209396362,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -0.2676620480000004,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.006717681884765625,
+    "dc_dbfs": -55.140501492134916,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.607934918700096,
+    "leak_minus_dbfs": -105.99637144564419,
+    "bin_noise_dbfs": -137.89658394172062,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -55.145966654156524,
+     "image_db": 56.57976952530446,
+     "floor_dbfs_hz": -135.40304845111362,
+     "spurs": [
+      [
+       19995,
+       -49.6
+      ],
+      [
+       -59985,
+       -93.1
+      ],
+      [
+       -49986,
+       -93.2
+      ],
+      [
+       9995,
+       -100.1
+      ],
+      [
+       20007,
+       -72.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -3.741508484,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -51.46282959,
+   "lo_dbm": -3.173671722,
+   "floor_dbm": -66.46118164,
+   "max_dbm": -3.173671722,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -0.20939636200000042,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.000675201416015625,
+    "dc_dbfs": -71.57809092137134,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -77.44007615633174,
+    "leak_minus_dbfs": -128.7114703293979,
+    "bin_noise_dbfs": -145.09269472769287,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -80.20013036505182,
+     "image_db": 43.72430803042208,
+     "floor_dbfs_hz": -139.6130132837354,
+     "spurs": [
+      [
+       19995,
+       -77.5
+      ],
+      [
+       4548,
+       -107.6
+      ],
+      [
+       -2229,
+       -107.6
+      ],
+      [
+       2229,
+       -107.4
+      ],
+      [
+       -4548,
+       -108.9
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -3.733966827,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -51.49347687,
+   "lo_dbm": -3.302759171,
+   "floor_dbm": -66.96709442,
+   "max_dbm": -3.302759171,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -0.20939636200000042,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0018825531005859375,
+    "dc_dbfs": -65.31250405248414,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -62.72053046038279,
+    "leak_minus_dbfs": -114.71137302674799,
+    "bin_noise_dbfs": -142.92641289277472,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -65.29653714202252,
+     "image_db": 52.83437018418178,
+     "floor_dbfs_hz": -139.12954601085866,
+     "spurs": [
+      [
+       19995,
+       -62.8
+      ],
+      [
+       -49986,
+       -103.8
+      ],
+      [
+       -59985,
+       -106.5
+      ],
+      [
+       19984,
+       -85.9
+      ],
+      [
+       5120,
+       -108.8
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -3.732297897,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -51.26622772,
+   "lo_dbm": -3.263051987,
+   "floor_dbm": -65.759376525,
+   "max_dbm": -3.263051987,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -0.20939636200000042,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.007433891296386719,
+    "dc_dbfs": -55.17523005527078,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.6450266059233,
+    "leak_minus_dbfs": -105.88164717663518,
+    "bin_noise_dbfs": -139.2143849144427,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -52.22744222162926,
+     "image_db": 55.65332095506322,
+     "floor_dbfs_hz": -135.39905973352657,
+     "spurs": [
+      [
+       19995,
+       -49.7
+      ],
+      [
+       -49986,
+       -90.6
+      ],
+      [
+       -59985,
+       -93.4
+      ],
+      [
+       9995,
+       -97.2
+      ],
+      [
+       19984,
+       -72.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -3.737071991,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -53.43386841,
+   "lo_dbm": -3.275140762,
+   "floor_dbm": -66.27882385,
+   "max_dbm": -3.275140762,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -0.20939636200000042,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.007428169250488281,
+    "dc_dbfs": -55.19613351135447,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -49.625850009036576,
+    "leak_minus_dbfs": -105.68716828789147,
+    "bin_noise_dbfs": -136.81842178257477,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 29994.964599609375,
+     "tone_dbfs": -52.22950140590807,
+     "image_db": 54.179294455508284,
+     "floor_dbfs_hz": -135.3465773291384,
+     "spurs": [
+      [
+       19995,
+       -49.6
+      ],
+      [
+       -49986,
+       -90.7
+      ],
+      [
+       -59985,
+       -93.5
+      ],
+      [
+       9995,
+       -97.1
+      ],
+      [
+       19984,
+       -72.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -80.97254181,
+   "tone_off_hz": -8150.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -73.15861511,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.15861511,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00047779083251953125,
+    "dc_dbfs": -71.90458087144626,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -150.83326340210414,
+    "leak_minus_dbfs": -142.4185922874415,
+    "bin_noise_dbfs": -143.4034088190204,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": -27861.785888671875,
+     "tone_dbfs": -119.4337235981758,
+     "image_db": 7.135036146825783,
+     "floor_dbfs_hz": -139.8645114888263,
+     "spurs": [
+      [
+       -2151,
+       -107.0
+      ],
+      [
+       -4390,
+       -107.9
+      ],
+      [
+       2151,
+       -107.3
+      ],
+      [
+       2186,
+       -108.0
+      ],
+      [
+       4390,
+       -108.4
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -83.53686523,
+   "tone_off_hz": -11350.0,
+   "image_dbm": -83.89509583,
+   "lo_dbm": -72.29943085,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -72.29943085,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0007238388061523438,
+    "dc_dbfs": -65.42032045799125,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -129.82188676739187,
+    "leak_minus_dbfs": -145.75558251916985,
+    "bin_noise_dbfs": -145.64379947800458,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": -28546.142578125,
+     "tone_dbfs": -119.0684172725667,
+     "image_db": 4.633359025130403,
+     "floor_dbfs_hz": -139.5718321194881,
+     "spurs": [
+      [
+       8965,
+       -106.2
+      ],
+      [
+       5047,
+       -106.1
+      ],
+      [
+       -8965,
+       -106.4
+      ],
+      [
+       -5109,
+       -105.5
+      ],
+      [
+       -5047,
+       -106.4
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -80.97254181,
+   "tone_off_hz": -7900.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -73.40103149,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.40103149,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017480850219726562,
+    "dc_dbfs": -55.27193872343159,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -116.71578080684989,
+    "leak_minus_dbfs": -138.18450606160195,
+    "bin_noise_dbfs": -139.13428268325012,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27928.16162109375,
+     "tone_dbfs": -113.28370282157638,
+     "image_db": 1.3057217711059366,
+     "floor_dbfs_hz": -136.30184576083045,
+     "spurs": [
+      [
+       -17631,
+       -110.1
+      ],
+      [
+       -17610,
+       -111.7
+      ],
+      [
+       17759,
+       -111.2
+      ],
+      [
+       18008,
+       -111.9
+      ],
+      [
+       17889,
+       -112.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -82.01193237,
+   "tone_off_hz": 7500.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -73.53868103,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -73.53868103,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017271041870117188,
+    "dc_dbfs": -55.292614647443834,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -116.657184219957,
+    "leak_minus_dbfs": -142.27271724070783,
+    "bin_noise_dbfs": -142.0607175871252,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": -27678.680419921875,
+     "tone_dbfs": -111.83423573288965,
+     "image_db": 3.2616685588178598,
+     "floor_dbfs_hz": -136.42197735917486,
+     "spurs": [
+      [
+       -17846,
+       -108.8
+      ],
+      [
+       -17828,
+       -108.2
+      ],
+      [
+       17832,
+       -109.5
+      ],
+      [
+       17972,
+       -110.8
+      ],
+      [
+       -17704,
+       -109.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -82.01193237,
+   "tone_off_hz": 9800.0,
+   "image_dbm": -82.01193237,
+   "lo_dbm": -73.40103149,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.40103149,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0005121231079101562,
+    "dc_dbfs": -71.9862631259657,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -141.5085956181552,
+    "leak_minus_dbfs": -142.17502834205482,
+    "bin_noise_dbfs": -143.57359317748774,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27191.162109375,
+     "tone_dbfs": -119.50749057636196,
+     "image_db": 5.735229266700401,
+     "floor_dbfs_hz": -139.86498924771305,
+     "spurs": [
+      [
+       -2092,
+       -106.5
+      ],
+      [
+       2092,
+       -106.6
+      ],
+      [
+       -2147,
+       -106.3
+      ],
+      [
+       2147,
+       -106.6
+      ],
+      [
+       4440,
+       -105.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": 10400.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -74.23161316,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -74.23161316,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0007009506225585938,
+    "dc_dbfs": -65.53278224975251,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -128.4571889162576,
+    "leak_minus_dbfs": -139.97779215713194,
+    "bin_noise_dbfs": -144.00612443538617,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": -32361.602783203125,
+     "tone_dbfs": -118.8666629092073,
+     "image_db": 3.254563773344614,
+     "floor_dbfs_hz": -139.58837170805518,
+     "spurs": [
+      [
+       4861,
+       -105.6
+      ],
+      [
+       -4861,
+       -105.4
+      ],
+      [
+       8915,
+       -107.3
+      ],
+      [
+       -4802,
+       -107.7
+      ],
+      [
+       -4857,
+       -106.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -80.40380096,
+   "tone_off_hz": -12200.0,
+   "image_dbm": -83.89509583,
+   "lo_dbm": -73.67855835,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.67855835,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017528533935546875,
+    "dc_dbfs": -55.27174213483701,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -116.48480262153737,
+    "leak_minus_dbfs": -158.2095936260372,
+    "bin_noise_dbfs": -141.05614187918005,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27793.121337890625,
+     "tone_dbfs": -112.13986590393476,
+     "image_db": 0.5488908865285822,
+     "floor_dbfs_hz": -136.31824156972687,
+     "spurs": [
+      [
+       17477,
+       -110.0
+      ],
+      [
+       -17331,
+       -109.1
+      ],
+      [
+       -17477,
+       -111.2
+      ],
+      [
+       17329,
+       -110.8
+      ],
+      [
+       -256,
+       -112.8
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": 10950.0,
+   "image_dbm": -82.01193237,
+   "lo_dbm": -75.28477478,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -75.28477478,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017309188842773438,
+    "dc_dbfs": -55.252408909891116,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -116.83562274339957,
+    "leak_minus_dbfs": -136.53644933512467,
+    "bin_noise_dbfs": -139.701196718468,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 28106.689453125,
+     "tone_dbfs": -111.93305759464147,
+     "image_db": -0.11472118700228862,
+     "floor_dbfs_hz": -136.41895728208826,
+     "spurs": [
+      [
+       -17880,
+       -109.8
+      ],
+      [
+       17988,
+       -110.0
+      ],
+      [
+       18029,
+       -110.1
+      ],
+      [
+       -18029,
+       -111.7
+      ],
+      [
+       17807,
+       -109.8
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -80.71515656,
+   "tone_off_hz": -9450.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -73.15861511,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -73.15861511,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00047397613525390625,
+    "dc_dbfs": -72.04171208015606,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -150.8753329507002,
+    "leak_minus_dbfs": -148.86253766698988,
+    "bin_noise_dbfs": -146.91568341716322,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27946.47216796875,
+     "tone_dbfs": -119.90321328769164,
+     "image_db": 3.9427127842816105,
+     "floor_dbfs_hz": -139.9526555602723,
+     "spurs": [
+      [
+       -1959,
+       -106.5
+      ],
+      [
+       4507,
+       -107.7
+      ],
+      [
+       1959,
+       -107.0
+      ],
+      [
+       -1918,
+       -107.0
+      ],
+      [
+       1918,
+       -107.9
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": -7500.0,
+   "image_dbm": -83.10890198,
+   "lo_dbm": -73.26551819,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.26551819,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0006961822509765625,
+    "dc_dbfs": -65.48534843919244,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -130.50344251209066,
+    "leak_minus_dbfs": -143.55035173397312,
+    "bin_noise_dbfs": -144.375446424479,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27674.102783203125,
+     "tone_dbfs": -117.41464002930385,
+     "image_db": 10.553675823238365,
+     "floor_dbfs_hz": -139.6613256859271,
+     "spurs": [
+      [
+       4928,
+       -105.7
+      ],
+      [
+       -4928,
+       -105.9
+      ],
+      [
+       8929,
+       -106.6
+      ],
+      [
+       4974,
+       -107.2
+      ],
+      [
+       8954,
+       -107.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -79.58708191,
+   "tone_off_hz": 12250.0,
+   "image_dbm": -82.70104218,
+   "lo_dbm": -74.66291809,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -74.66291809,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017538070678710938,
+    "dc_dbfs": -55.30894881959999,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -116.7900041453326,
+    "leak_minus_dbfs": -142.86128919398027,
+    "bin_noise_dbfs": -141.13038960678338,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27873.22998046875,
+     "tone_dbfs": -113.37348121437509,
+     "image_db": 1.2485090718267884,
+     "floor_dbfs_hz": -136.49046538688012,
+     "spurs": [
+      [
+       -17686,
+       -109.7
+      ],
+      [
+       -17647,
+       -110.5
+      ],
+      [
+       -17752,
+       -110.2
+      ],
+      [
+       -17825,
+       -110.7
+      ],
+      [
+       -17725,
+       -109.6
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -82.70104218,
+   "tone_off_hz": 10750.0,
+   "image_dbm": -83.53686523,
+   "lo_dbm": -74.66291809,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -74.66291809,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017242431640625,
+    "dc_dbfs": -55.2669808764984,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -116.71993699698824,
+    "leak_minus_dbfs": -152.55232538955445,
+    "bin_noise_dbfs": -139.76315378481348,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27619.171142578125,
+     "tone_dbfs": -111.56629129815946,
+     "image_db": 2.452871814373367,
+     "floor_dbfs_hz": -136.36995143653598,
+     "spurs": [
+      [
+       1392,
+       -110.3
+      ],
+      [
+       18027,
+       -109.0
+      ],
+      [
+       18187,
+       -108.2
+      ],
+      [
+       -18189,
+       -108.3
+      ],
+      [
+       -17997,
+       -112.1
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -82.31147766,
+   "tone_off_hz": 10950.0,
+   "image_dbm": -83.10890198,
+   "lo_dbm": -73.53868103,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.53868103,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00048542022705078125,
+    "dc_dbfs": -72.07949866980604,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -142.38740814516362,
+    "leak_minus_dbfs": -148.5560220528833,
+    "bin_noise_dbfs": -143.36773510038458,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": -30759.429931640625,
+     "tone_dbfs": -120.59398296237305,
+     "image_db": 4.752608547151766,
+     "floor_dbfs_hz": -139.92846695036042,
+     "spurs": [
+      [
+       -4333,
+       -104.0
+      ],
+      [
+       -2071,
+       -105.1
+      ],
+      [
+       2087,
+       -106.0
+      ],
+      [
+       2071,
+       -105.4
+      ],
+      [
+       -2087,
+       -106.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -83.10890198,
+   "tone_off_hz": -10650.0,
+   "image_dbm": -83.53686523,
+   "lo_dbm": -74.95194244,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -74.95194244,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0006866455078125,
+    "dc_dbfs": -65.53090985168127,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -130.01716876266767,
+    "leak_minus_dbfs": -147.6109850046487,
+    "bin_noise_dbfs": -143.55534536455278,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": -30525.970458984375,
+     "tone_dbfs": -120.82320600637352,
+     "image_db": -0.9083156470993146,
+     "floor_dbfs_hz": -139.565048278899,
+     "spurs": [
+      [
+       5102,
+       -104.3
+      ],
+      [
+       -5102,
+       -104.2
+      ],
+      [
+       5111,
+       -105.4
+      ],
+      [
+       8821,
+       -106.9
+      ],
+      [
+       -5111,
+       -105.6
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": -9050.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -74.23161316,
+   "floor_dbm": -87.74297333,
+   "max_dbm": -74.23161316,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017557144165039062,
+    "dc_dbfs": -55.27303958150461,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -116.27294110248513,
+    "leak_minus_dbfs": -138.5372898624952,
+    "bin_noise_dbfs": -138.6433054894865,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27346.8017578125,
+     "tone_dbfs": -111.76988003665983,
+     "image_db": 3.579760509938822,
+     "floor_dbfs_hz": -136.34985906813006,
+     "spurs": [
+      [
+       18173,
+       -109.3
+      ],
+      [
+       18205,
+       -110.6
+      ],
+      [
+       18260,
+       -110.5
+      ],
+      [
+       554,
+       -110.9
+      ],
+      [
+       -18068,
+       -111.3
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -80.97254181,
+   "tone_off_hz": 11250.0,
+   "image_dbm": -80.97254181,
+   "lo_dbm": -73.792099,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -73.792099,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017042160034179688,
+    "dc_dbfs": -55.335158028787575,
+    "offset_hz": 19995.1171875,
+    "clipped": false,
+    "leak_plus_dbfs": -117.47175937386969,
+    "leak_minus_dbfs": -137.3357093959883,
+    "bin_noise_dbfs": -141.59233902411222,
+    "bin_n": 1273976,
+    "tone": {
+     "tone_hz": 27541.351318359375,
+     "tone_dbfs": -111.59869769617104,
+     "image_db": 0.18092505664257885,
+     "floor_dbfs_hz": -136.40615559949052,
+     "spurs": [
+      [
+       18040,
+       -109.8
+      ],
+      [
+       -18040,
+       -111.0
+      ],
+      [
+       1877,
+       -111.8
+      ],
+      [
+       17802,
+       -110.8
+      ],
+      [
+       17924,
+       -110.8
+      ]
+     ]
+    }
+   },
+   "offset_hz": 20000.0
+  },
+  {
+   "tone_dbm": -12.64093018,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -56.34820557,
+   "lo_dbm": -3.158370972,
+   "floor_dbm": -65.59657669,
+   "max_dbm": -3.158370972,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38946,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0005245208740234375,
+    "dc_dbfs": -68.83388053804023,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -85.84028463090844,
+     "image_db": 37.58495942615235,
+     "floor_dbfs_hz": -140.10374835806894,
+     "spurs": [
+      [
+       -5095,
+       -106.2
+      ],
+      [
+       5088,
+       -106.6
+      ],
+      [
+       4685,
+       -106.4
+      ],
+      [
+       5095,
+       -106.2
+      ],
+      [
+       -4685,
+       -107.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -12.65555573,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -58.09674835,
+   "lo_dbm": -3.038707733,
+   "floor_dbm": -66.74845123,
+   "max_dbm": -3.038707733,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38946,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0011119842529296875,
+    "dc_dbfs": -61.93985802383604,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -71.03384170865904,
+     "image_db": 36.60445169435293,
+     "floor_dbfs_hz": -139.7932485479135,
+     "spurs": [
+      [
+       -12096,
+       -107.1
+      ],
+      [
+       12096,
+       -107.9
+      ],
+      [
+       -12115,
+       -109.5
+      ],
+      [
+       -12163,
+       -109.8
+      ],
+      [
+       12177,
+       -112.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -12.66807556,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -59.59822083,
+   "lo_dbm": -3.194759369,
+   "floor_dbm": -65.40951538,
+   "max_dbm": -3.194759369,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.004267692565917969,
+    "dc_dbfs": -51.446420747127775,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -57.76438207596958,
+     "image_db": 46.723215610848555,
+     "floor_dbfs_hz": -136.06568786882892,
+     "spurs": [
+      [
+       252,
+       -103.6
+      ],
+      [
+       -243,
+       -105.6
+      ],
+      [
+       378,
+       -106.1
+      ],
+      [
+       529,
+       -106.1
+      ],
+      [
+       346,
+       -106.8
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -12.65603256,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -55.90345001,
+   "lo_dbm": -3.187828064,
+   "floor_dbm": -65.57433319,
+   "max_dbm": -3.187828064,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0046291351318359375,
+    "dc_dbfs": -50.07428950583824,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -57.88069000010884,
+     "image_db": 45.49805011978688,
+     "floor_dbfs_hz": -136.108620182034,
+     "spurs": [
+      [
+       462,
+       -105.4
+      ],
+      [
+       -220,
+       -103.1
+      ],
+      [
+       -249,
+       -107.1
+      ],
+      [
+       -385,
+       -108.3
+      ],
+      [
+       231,
+       -107.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -9.736886978,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -56.34820557,
+   "lo_dbm": -3.182107925,
+   "floor_dbm": -66.02982712,
+   "max_dbm": -3.182107925,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -0.18782806399999963,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38946,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0007171630859375,
+    "dc_dbfs": -68.79037650076756,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -82.8132680789944,
+     "image_db": 35.002994157893795,
+     "floor_dbfs_hz": -140.2096053449964,
+     "spurs": [
+      [
+       7001,
+       -107.0
+      ],
+      [
+       -6983,
+       -109.5
+      ],
+      [
+       7086,
+       -109.1
+      ],
+      [
+       7052,
+       -107.0
+      ],
+      [
+       -7054,
+       -108.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -9.751623154,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -59.57595062,
+   "lo_dbm": -3.331203461,
+   "floor_dbm": -65.89063263,
+   "max_dbm": -3.331203461,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -0.18782806399999963,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017881393432617188,
+    "dc_dbfs": -58.280902969813056,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -67.90261129193846,
+     "image_db": 43.51799184764164,
+     "floor_dbfs_hz": -139.59825844021472,
+     "spurs": [
+      [
+       4200,
+       -109.7
+      ],
+      [
+       -4312,
+       -110.9
+      ],
+      [
+       4232,
+       -109.6
+      ],
+      [
+       -4253,
+       -110.1
+      ],
+      [
+       4239,
+       -109.3
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -9.762037277,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -57.87449646,
+   "lo_dbm": -3.17486763,
+   "floor_dbm": -66.02982712,
+   "max_dbm": -3.17486763,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -0.18782806399999963,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 36998,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.004982948303222656,
+    "dc_dbfs": -50.83568612092939,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -54.889020601643935,
+     "image_db": 46.40760683682619,
+     "floor_dbfs_hz": -136.19754193695107,
+     "spurs": [
+      [
+       -563,
+       -106.1
+      ],
+      [
+       465,
+       -106.1
+      ],
+      [
+       -346,
+       -107.1
+      ],
+      [
+       570,
+       -107.7
+      ],
+      [
+       211,
+       -107.6
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -9.760671616,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -53.02680969,
+   "lo_dbm": -3.249538422,
+   "floor_dbm": -65.8105011,
+   "max_dbm": -3.249538422,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -0.18782806399999963,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.005093574523925781,
+    "dc_dbfs": -49.88543224865161,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -54.97715748395172,
+     "image_db": 46.324824612003205,
+     "floor_dbfs_hz": -136.13578987024104,
+     "spurs": [
+      [
+       284,
+       -105.1
+      ],
+      [
+       -204,
+       -103.6
+      ],
+      [
+       -1682,
+       -106.0
+      ],
+      [
+       -348,
+       -107.3
+      ],
+      [
+       204,
+       -105.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -6.661972046,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -52.87895203,
+   "lo_dbm": -3.360393524,
+   "floor_dbm": -65.20513153,
+   "max_dbm": -3.360393524,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -0.2495384220000001,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.000736236572265625,
+    "dc_dbfs": -67.7608067618709,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -79.87785532118865,
+     "image_db": 40.3745903993527,
+     "floor_dbfs_hz": -140.08043234501199,
+     "spurs": [
+      [
+       2364,
+       -106.2
+      ],
+      [
+       -2364,
+       -105.6
+      ],
+      [
+       2374,
+       -104.9
+      ],
+      [
+       -2376,
+       -105.6
+      ],
+      [
+       -2325,
+       -108.9
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -6.664411545,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -56.13232422,
+   "lo_dbm": -3.230968475,
+   "floor_dbm": -66.225025175,
+   "max_dbm": -3.230968475,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -0.2495384220000001,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0014972686767578125,
+    "dc_dbfs": -60.61935529053598,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -64.93602228202423,
+     "image_db": 47.40843249650868,
+     "floor_dbfs_hz": -139.65035803547775,
+     "spurs": [
+      [
+       -10771,
+       -111.8
+      ],
+      [
+       10771,
+       -110.5
+      ],
+      [
+       -10810,
+       -112.0
+      ],
+      [
+       10812,
+       -112.3
+      ],
+      [
+       769,
+       -112.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -6.673496246,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -55.74817657,
+   "lo_dbm": -3.346399307,
+   "floor_dbm": -66.11201477,
+   "max_dbm": -3.346399307,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -0.2495384220000001,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 36511,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.007974624633789062,
+    "dc_dbfs": -45.80069121210598,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -51.774404293010946,
+     "image_db": 52.101507334040704,
+     "floor_dbfs_hz": -136.21255518644008,
+     "spurs": [
+      [
+       204,
+       -101.7
+      ],
+      [
+       -220,
+       -103.3
+      ],
+      [
+       215,
+       -104.1
+      ],
+      [
+       -245,
+       -107.0
+      ],
+      [
+       243,
+       -104.9
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -6.669555664,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -56.1848526,
+   "lo_dbm": -3.263019562,
+   "floor_dbm": -66.23084259,
+   "max_dbm": -3.263019562,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -0.2495384220000001,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.007404327392578125,
+    "dc_dbfs": -45.05139242601662,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -51.763454822764636,
+     "image_db": 45.69180878895748,
+     "floor_dbfs_hz": -136.14001534796378,
+     "spurs": [
+      [
+       -236,
+       -104.9
+      ],
+      [
+       295,
+       -105.7
+      ],
+      [
+       -318,
+       -106.1
+      ],
+      [
+       334,
+       -107.1
+      ],
+      [
+       215,
+       -105.1
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -3.736650467,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -50.9474411,
+   "lo_dbm": -3.223611832,
+   "floor_dbm": -65.57433319,
+   "max_dbm": -3.223611832,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -0.263019562,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.000732421875,
+    "dc_dbfs": -68.02630345893154,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -76.92128305929735,
+     "image_db": 37.026742483570004,
+     "floor_dbfs_hz": -140.02090123638604,
+     "spurs": [
+      [
+       -7496,
+       -106.5
+      ],
+      [
+       1790,
+       -108.2
+      ],
+      [
+       7496,
+       -106.3
+      ],
+      [
+       -1790,
+       -108.9
+      ],
+      [
+       1847,
+       -106.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -3.74253273,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -51.80148315,
+   "lo_dbm": -3.213251114,
+   "floor_dbm": -65.1627121,
+   "max_dbm": -3.213251114,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -0.263019562,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0021371841430664062,
+    "dc_dbfs": -58.28330556159533,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -62.06087605053735,
+     "image_db": 60.742799325460375,
+     "floor_dbfs_hz": -139.6036997220626,
+     "spurs": [
+      [
+       11964,
+       -112.0
+      ],
+      [
+       11938,
+       -112.6
+      ],
+      [
+       12035,
+       -114.5
+      ],
+      [
+       2788,
+       -113.8
+      ],
+      [
+       -11977,
+       -111.1
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -3.740791321,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -52.52118683,
+   "lo_dbm": -3.146728516,
+   "floor_dbm": -65.5190506,
+   "max_dbm": -3.146728516,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -0.263019562,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00688934326171875,
+    "dc_dbfs": -49.683458371131024,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -48.97611524330473,
+     "image_db": 45.73928702545706,
+     "floor_dbfs_hz": -136.17457999578212,
+     "spurs": [
+      [
+       -243,
+       -104.7
+      ],
+      [
+       421,
+       -105.3
+      ],
+      [
+       -497,
+       -105.7
+      ],
+      [
+       657,
+       -107.1
+      ],
+      [
+       -217,
+       -105.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -3.737926483,
+   "tone_off_hz": 10250.0,
+   "image_dbm": -49.86464691,
+   "lo_dbm": -3.153669357,
+   "floor_dbm": -66.14162063500001,
+   "max_dbm": -3.153669357,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-driver",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -0.263019562,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.008477210998535156,
+    "dc_dbfs": -46.36921424806342,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 9999.847412109375,
+     "tone_dbfs": -48.821581520656,
+     "image_db": 51.69287082854227,
+     "floor_dbfs_hz": -136.1451232044062,
+     "spurs": [
+      [
+       320,
+       -104.8
+      ],
+      [
+       -350,
+       -105.3
+      ],
+      [
+       -307,
+       -106.8
+      ],
+      [
+       366,
+       -106.6
+      ],
+      [
+       -320,
+       -104.8
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": 10100.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -72.7690506,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -72.7690506,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0005321502685546875,
+    "dc_dbfs": -71.90768790076888,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 8095.550537109375,
+     "tone_dbfs": -116.77690046908225,
+     "image_db": 2.4927103754482687,
+     "floor_dbfs_hz": -140.32347845296653,
+     "spurs": [
+      [
+       -2131,
+       -104.4
+      ],
+      [
+       2131,
+       -104.6
+      ],
+      [
+       2138,
+       -104.2
+      ],
+      [
+       -4459,
+       -105.6
+      ],
+      [
+       4507,
+       -108.9
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -80.97254181,
+   "tone_off_hz": 9300.0,
+   "image_dbm": -82.70104218,
+   "lo_dbm": -73.02680969,
+   "floor_dbm": -90.00761414,
+   "max_dbm": -73.02680969,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0006923675537109375,
+    "dc_dbfs": -65.40047607210191,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 8976.74560546875,
+     "tone_dbfs": -107.71500007542612,
+     "image_db": 0.6321335615254071,
+     "floor_dbfs_hz": -139.98877010274305,
+     "spurs": [
+      [
+       -5097,
+       -106.2
+      ],
+      [
+       5152,
+       -107.4
+      ],
+      [
+       -5051,
+       -109.2
+      ],
+      [
+       5065,
+       -108.1
+      ],
+      [
+       -5081,
+       -108.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -80.97254181,
+   "tone_off_hz": 8900.0,
+   "image_dbm": -83.10890198,
+   "lo_dbm": -73.53868103,
+   "floor_dbm": -90.00761414,
+   "max_dbm": -73.53868103,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38946,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017070770263671875,
+    "dc_dbfs": -55.274692894497946,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -9182.7392578125,
+     "tone_dbfs": -111.58428972028966,
+     "image_db": 8.522040958908448,
+     "floor_dbfs_hz": -136.7733609825751,
+     "spurs": [
+      [
+       17878,
+       -109.4
+      ],
+      [
+       18015,
+       -111.2
+      ],
+      [
+       -17928,
+       -109.8
+      ],
+      [
+       17919,
+       -111.1
+      ],
+      [
+       17979,
+       -109.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": -10150.0,
+   "image_dbm": -83.53686523,
+   "lo_dbm": -74.08262634,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -74.08262634,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    0,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -2.8,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017137527465820312,
+    "dc_dbfs": -55.20250075974582,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -9205.62744140625,
+     "tone_dbfs": -113.49382804564904,
+     "image_db": 8.838493136347253,
+     "floor_dbfs_hz": -136.7065905375899,
+     "spurs": [
+      [
+       18523,
+       -109.5
+      ],
+      [
+       -18501,
+       -110.0
+      ],
+      [
+       18494,
+       -109.4
+      ],
+      [
+       18501,
+       -109.6
+      ],
+      [
+       -18526,
+       -110.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -82.31147766,
+   "tone_off_hz": 7750.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -73.792099,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -73.792099,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 38459,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00048065185546875,
+    "dc_dbfs": -72.09517983642017,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -9924.31640625,
+     "tone_dbfs": -117.46139199949128,
+     "image_db": 3.312622253106497,
+     "floor_dbfs_hz": -140.34670028977504,
+     "spurs": [
+      [
+       -2055,
+       -105.2
+      ],
+      [
+       2055,
+       -105.0
+      ],
+      [
+       2133,
+       -106.3
+      ],
+      [
+       4314,
+       -106.0
+      ],
+      [
+       -4289,
+       -106.8
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": 8700.0,
+   "image_dbm": -83.10890198,
+   "lo_dbm": -72.42057037,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -72.42057037,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0007162094116210938,
+    "dc_dbfs": -65.51548174754049,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -8708.953857421875,
+     "tone_dbfs": -107.52160128954793,
+     "image_db": 1.103820892041341,
+     "floor_dbfs_hz": -140.0109470773365,
+     "spurs": [
+      [
+       5031,
+       -104.0
+      ],
+      [
+       -5031,
+       -104.6
+      ],
+      [
+       -5104,
+       -109.0
+      ],
+      [
+       -5127,
+       -109.7
+      ],
+      [
+       5038,
+       -104.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -82.31147766,
+   "tone_off_hz": -9000.0,
+   "image_dbm": -82.70104218,
+   "lo_dbm": -74.08262634,
+   "floor_dbm": -88.73078918499999,
+   "max_dbm": -74.08262634,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017156600952148438,
+    "dc_dbfs": -55.28322630221437,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 8157.3486328125,
+     "tone_dbfs": -114.0949866492133,
+     "image_db": 3.469528325638663,
+     "floor_dbfs_hz": -136.73083981496444,
+     "spurs": [
+      [
+       18235,
+       -109.6
+      ],
+      [
+       18404,
+       -109.0
+      ],
+      [
+       -18288,
+       -109.9
+      ],
+      [
+       18347,
+       -110.8
+      ],
+      [
+       18173,
+       -109.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": 11000.0,
+   "image_dbm": -84.8611908,
+   "lo_dbm": -72.29943085,
+   "floor_dbm": -87.74297333,
+   "max_dbm": -72.29943085,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    1,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -9.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00171661376953125,
+    "dc_dbfs": -55.24936292399709,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 7369.9951171875,
+     "tone_dbfs": -112.23750402728852,
+     "image_db": 8.459117261063014,
+     "floor_dbfs_hz": -136.7376085940551,
+     "spurs": [
+      [
+       -17942,
+       -107.7
+      ],
+      [
+       17942,
+       -108.1
+      ],
+      [
+       -18045,
+       -110.0
+      ],
+      [
+       -18036,
+       -109.5
+      ],
+      [
+       18011,
+       -110.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -80.10322571,
+   "tone_off_hz": -12500.0,
+   "image_dbm": -82.31147766,
+   "lo_dbm": -74.23161316,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -74.23161316,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 36998,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00046634674072265625,
+    "dc_dbfs": -71.93095016111498,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 10082.244873046875,
+     "tone_dbfs": -115.63875392202263,
+     "image_db": 4.597395638291147,
+     "floor_dbfs_hz": -140.39480586511775,
+     "spurs": [
+      [
+       2227,
+       -105.7
+      ],
+      [
+       -2227,
+       -105.4
+      ],
+      [
+       4379,
+       -105.4
+      ],
+      [
+       -2243,
+       -106.7
+      ],
+      [
+       -4447,
+       -108.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -81.65146637,
+   "tone_off_hz": -9200.0,
+   "image_dbm": -83.89509583,
+   "lo_dbm": -73.792099,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.792099,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0006837844848632812,
+    "dc_dbfs": -65.53633014644402,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 8763.885498046875,
+     "tone_dbfs": -109.06025295586298,
+     "image_db": 0.3011478501443321,
+     "floor_dbfs_hz": -140.0524177990873,
+     "spurs": [
+      [
+       -5118,
+       -106.0
+      ],
+      [
+       5118,
+       -106.0
+      ],
+      [
+       5129,
+       -107.3
+      ],
+      [
+       5095,
+       -107.8
+      ],
+      [
+       5106,
+       -108.7
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -82.01193237,
+   "tone_off_hz": 7750.0,
+   "image_dbm": -83.10890198,
+   "lo_dbm": -72.7690506,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -72.7690506,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017347335815429688,
+    "dc_dbfs": -55.22395617178837,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 7903.289794921875,
+     "tone_dbfs": -111.79185778242015,
+     "image_db": 5.764862588169308,
+     "floor_dbfs_hz": -136.79834484978153,
+     "spurs": [
+      [
+       17899,
+       -108.8
+      ],
+      [
+       18148,
+       -110.6
+      ],
+      [
+       18109,
+       -110.9
+      ],
+      [
+       -17901,
+       -108.3
+      ],
+      [
+       18169,
+       -111.1
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -82.01193237,
+   "tone_off_hz": -12150.0,
+   "image_dbm": -83.10890198,
+   "lo_dbm": -76.13980865,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -76.13980865,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    2,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -6.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017108917236328125,
+    "dc_dbfs": -55.281980062993924,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -8063.507080078125,
+     "tone_dbfs": -112.51429780250413,
+     "image_db": 1.3330714100573715,
+     "floor_dbfs_hz": -136.83726789129338,
+     "spurs": [
+      [
+       17983,
+       -109.4
+      ],
+      [
+       18077,
+       -109.5
+      ],
+      [
+       18173,
+       -109.9
+      ],
+      [
+       -18173,
+       -109.3
+      ],
+      [
+       -17983,
+       -110.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -80.10322571,
+   "tone_off_hz": -11400.0,
+   "image_dbm": -81.65146637,
+   "lo_dbm": -74.66291809,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -74.66291809,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    0
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 36998,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.00047969818115234375,
+    "dc_dbfs": -71.84307928416959,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -8850.860595703125,
+     "tone_dbfs": -114.1370571905901,
+     "image_db": 7.221654131846066,
+     "floor_dbfs_hz": -140.27865903354416,
+     "spurs": [
+      [
+       -2131,
+       -103.6
+      ],
+      [
+       2113,
+       -103.8
+      ],
+      [
+       -2113,
+       -103.4
+      ],
+      [
+       2131,
+       -104.5
+      ],
+      [
+       4390,
+       -106.0
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -80.71515656,
+   "tone_off_hz": 9600.0,
+   "image_dbm": -82.01193237,
+   "lo_dbm": -74.08262634,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -74.08262634,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    8
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37485,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0007143020629882812,
+    "dc_dbfs": -65.32741558543836,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": 8937.835693359375,
+     "tone_dbfs": -108.80171958217092,
+     "image_db": 2.1819448946121156,
+     "floor_dbfs_hz": -140.09797274895433,
+     "spurs": [
+      [
+       -5168,
+       -105.9
+      ],
+      [
+       5168,
+       -106.1
+      ],
+      [
+       -5154,
+       -107.4
+      ],
+      [
+       5154,
+       -107.0
+      ],
+      [
+       5198,
+       -108.9
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -81.30537415,
+   "tone_off_hz": -8150.0,
+   "image_dbm": -83.53686523,
+   "lo_dbm": -73.26551819,
+   "floor_dbm": -89.12950134,
+   "max_dbm": -73.26551819,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    6,
+    15
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017833709716796875,
+    "dc_dbfs": -55.167086740095385,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -7470.703125,
+     "tone_dbfs": -112.05273826438926,
+     "image_db": 9.607694318369212,
+     "floor_dbfs_hz": -136.78208717493962,
+     "spurs": [
+      [
+       -18143,
+       -109.2
+      ],
+      [
+       17942,
+       -111.5
+      ],
+      [
+       17992,
+       -109.8
+      ],
+      [
+       18095,
+       -112.7
+      ],
+      [
+       -17880,
+       -111.2
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  },
+  {
+   "tone_dbm": -82.01193237,
+   "tone_off_hz": -9100.0,
+   "image_dbm": -83.89509583,
+   "lo_dbm": -74.23161316,
+   "floor_dbm": -88.33207703,
+   "max_dbm": -74.23161316,
+   "c": [
+    0.0,
+    0.0
+   ],
+   "dbfs": -12.0,
+   "gain": [
+    3,
+    0
+   ],
+   "rfloop": true,
+   "mode_bits": "tx-only",
+   "rx": [
+    1,
+    15
+   ],
+   "predicted_dbm": -3.34,
+   "overload": 0,
+   "freq_mhz": 430.0,
+   "stop": null,
+   "rc": 0,
+   "temp_end_mc": 37972,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "loop": {
+    "frames": 1273976,
+    "peak_fs": 0.0017566680908203125,
+    "dc_dbfs": -55.16801932138246,
+    "offset_hz": 0.0,
+    "clipped": false,
+    "tone": {
+     "tone_hz": -12348.175048828125,
+     "tone_dbfs": -112.7699738054339,
+     "image_db": 7.128873690181052,
+     "floor_dbfs_hz": -136.7725517491393,
+     "spurs": [
+      [
+       -18235,
+       -108.0
+      ],
+      [
+       -18370,
+       -109.1
+      ],
+      [
+       27773,
+       -109.3
+      ],
+      [
+       18375,
+       -109.8
+      ],
+      [
+       -18382,
+       -109.5
+      ]
+     ]
+    }
+   },
+   "offset_hz": 0.0
+  }
+ ],
+ "plan": {
+  "offsets_hz": [
+   20000.0,
+   0.0
+  ],
+  "modes": [
+   "tx-driver",
+   "tx-only"
+  ],
+  "gains": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "rx_gains": [
+   [
+    6,
+    0
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "dbfs": -12.0
+ },
+ "setups": [
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "20000"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741321 delta 546",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 429.980000 MHz (word 11741321): offset 546 words = 19995.1 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 0, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 429.980000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (9 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  },
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "0"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741867 delta 0",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 430.000000 MHz (word 11741867): offset 0 words = 0.0 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 0, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 430.000000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (9 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  }
+ ],
+ "board_id": "hat-4206e123",
+ "hat_uuid": null,
+ "table": [
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.092000961,
+   "j2_tone_dbm": -12.63557434,
+   "rx_leak_dbfs": -77.50707427127767,
+   "rx_leak_mirror_dbfs": -129.08608757309548,
+   "rx_bin_noise_dbfs": -142.87385122803997,
+   "rx_tone_dbfs": -89.10690909356063,
+   "rx_peak_fs": 0.0006227493286132812,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.049186707,
+   "j2_tone_dbm": -12.66521454,
+   "rx_leak_dbfs": -62.645581741959575,
+   "rx_leak_mirror_dbfs": -114.45373264362811,
+   "rx_bin_noise_dbfs": -142.93737983538188,
+   "rx_tone_dbfs": -74.21868697926925,
+   "rx_peak_fs": 0.0015506744384765625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.162008286,
+   "j2_tone_dbm": -12.66175079,
+   "rx_leak_dbfs": -49.56774889733175,
+   "rx_leak_mirror_dbfs": -105.73271587549553,
+   "rx_bin_noise_dbfs": -138.6365686478626,
+   "rx_tone_dbfs": -61.1476842598028,
+   "rx_peak_fs": 0.0058689117431640625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.369260788,
+   "j2_tone_dbm": -12.65628433,
+   "rx_leak_dbfs": -49.602265949846156,
+   "rx_leak_mirror_dbfs": -106.24150304286239,
+   "rx_bin_noise_dbfs": -139.19960147979026,
+   "rx_tone_dbfs": -61.14997513406526,
+   "rx_peak_fs": 0.005873680114746094,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.297166824,
+   "j2_tone_dbm": -9.761695862,
+   "rx_leak_dbfs": -77.5393076952672,
+   "rx_leak_mirror_dbfs": -128.0578041464414,
+   "rx_bin_noise_dbfs": -146.8759390714987,
+   "rx_tone_dbfs": -86.18044922806826,
+   "rx_peak_fs": 0.000598907470703125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.211645126,
+   "j2_tone_dbm": -9.743015289,
+   "rx_leak_dbfs": -62.68990330164691,
+   "rx_leak_mirror_dbfs": -114.92749500482603,
+   "rx_bin_noise_dbfs": -143.4120409818305,
+   "rx_tone_dbfs": -71.31979086995968,
+   "rx_peak_fs": 0.0016260147094726562,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.254138947,
+   "j2_tone_dbm": -9.749237061,
+   "rx_leak_dbfs": -49.53649765924651,
+   "rx_leak_mirror_dbfs": -106.05563174378945,
+   "rx_bin_noise_dbfs": -136.17514856135955,
+   "rx_tone_dbfs": -58.22819687817125,
+   "rx_peak_fs": 0.006228446960449219,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.267662048,
+   "j2_tone_dbm": -9.748735428,
+   "rx_leak_dbfs": -49.56690123996218,
+   "rx_leak_mirror_dbfs": -105.86078343337178,
+   "rx_bin_noise_dbfs": -137.6232112364391,
+   "rx_tone_dbfs": -58.2321182183596,
+   "rx_peak_fs": 0.0062236785888671875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.194395065,
+   "j2_tone_dbm": -6.652233124,
+   "rx_leak_dbfs": -77.68831060721797,
+   "rx_leak_mirror_dbfs": -130.17054905713087,
+   "rx_bin_noise_dbfs": -140.8986081304603,
+   "rx_tone_dbfs": -83.09322403309102,
+   "rx_peak_fs": 0.0006237030029296875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.013641357,
+   "j2_tone_dbm": -6.666210175,
+   "rx_leak_dbfs": -62.67242984442413,
+   "rx_leak_mirror_dbfs": -114.06860173249083,
+   "rx_bin_noise_dbfs": -142.69256091765814,
+   "rx_tone_dbfs": -68.23597848943291,
+   "rx_peak_fs": 0.0017566680908203125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.346355438,
+   "j2_tone_dbm": -6.648416519,
+   "rx_leak_dbfs": -49.58320369030315,
+   "rx_leak_mirror_dbfs": -106.36583192823588,
+   "rx_bin_noise_dbfs": -136.62673889407034,
+   "rx_tone_dbfs": -55.14145192265591,
+   "rx_peak_fs": 0.006741523742675781,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.209396362,
+   "j2_tone_dbm": -6.663404465,
+   "rx_leak_dbfs": -49.607934918700096,
+   "rx_leak_mirror_dbfs": -105.99637144564419,
+   "rx_bin_noise_dbfs": -137.89658394172062,
+   "rx_tone_dbfs": -55.145966654156524,
+   "rx_peak_fs": 0.006717681884765625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.173671722,
+   "j2_tone_dbm": -3.741508484,
+   "rx_leak_dbfs": -77.44007615633174,
+   "rx_leak_mirror_dbfs": -128.7114703293979,
+   "rx_bin_noise_dbfs": -145.09269472769287,
+   "rx_tone_dbfs": -80.20013036505182,
+   "rx_peak_fs": 0.000675201416015625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.302759171,
+   "j2_tone_dbm": -3.733966827,
+   "rx_leak_dbfs": -62.72053046038279,
+   "rx_leak_mirror_dbfs": -114.71137302674799,
+   "rx_bin_noise_dbfs": -142.92641289277472,
+   "rx_tone_dbfs": -65.29653714202252,
+   "rx_peak_fs": 0.0018825531005859375,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.263051987,
+   "j2_tone_dbm": -3.732297897,
+   "rx_leak_dbfs": -49.6450266059233,
+   "rx_leak_mirror_dbfs": -105.88164717663518,
+   "rx_bin_noise_dbfs": -139.2143849144427,
+   "rx_tone_dbfs": -52.22744222162926,
+   "rx_peak_fs": 0.007433891296386719,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.275140762,
+   "j2_tone_dbm": -3.737071991,
+   "rx_leak_dbfs": -49.625850009036576,
+   "rx_leak_mirror_dbfs": -105.68716828789147,
+   "rx_bin_noise_dbfs": -136.81842178257477,
+   "rx_tone_dbfs": -52.22950140590807,
+   "rx_peak_fs": 0.007428169250488281,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -73.15861511,
+   "j2_tone_dbm": -80.97254181,
+   "rx_leak_dbfs": -150.83326340210414,
+   "rx_leak_mirror_dbfs": -142.4185922874415,
+   "rx_bin_noise_dbfs": -143.4034088190204,
+   "rx_tone_dbfs": -119.4337235981758,
+   "rx_peak_fs": 0.00047779083251953125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -72.29943085,
+   "j2_tone_dbm": -83.53686523,
+   "rx_leak_dbfs": -129.82188676739187,
+   "rx_leak_mirror_dbfs": -145.75558251916985,
+   "rx_bin_noise_dbfs": -145.64379947800458,
+   "rx_tone_dbfs": -119.0684172725667,
+   "rx_peak_fs": 0.0007238388061523438,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -73.40103149,
+   "j2_tone_dbm": -80.97254181,
+   "rx_leak_dbfs": -116.71578080684989,
+   "rx_leak_mirror_dbfs": -138.18450606160195,
+   "rx_bin_noise_dbfs": -139.13428268325012,
+   "rx_tone_dbfs": -113.28370282157638,
+   "rx_peak_fs": 0.0017480850219726562,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -73.53868103,
+   "j2_tone_dbm": -82.01193237,
+   "rx_leak_dbfs": -116.657184219957,
+   "rx_leak_mirror_dbfs": -142.27271724070783,
+   "rx_bin_noise_dbfs": -142.0607175871252,
+   "rx_tone_dbfs": -111.83423573288965,
+   "rx_peak_fs": 0.0017271041870117188,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -73.40103149,
+   "j2_tone_dbm": -82.01193237,
+   "rx_leak_dbfs": -141.5085956181552,
+   "rx_leak_mirror_dbfs": -142.17502834205482,
+   "rx_bin_noise_dbfs": -143.57359317748774,
+   "rx_tone_dbfs": -119.50749057636196,
+   "rx_peak_fs": 0.0005121231079101562,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -74.23161316,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -128.4571889162576,
+   "rx_leak_mirror_dbfs": -139.97779215713194,
+   "rx_bin_noise_dbfs": -144.00612443538617,
+   "rx_tone_dbfs": -118.8666629092073,
+   "rx_peak_fs": 0.0007009506225585938,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -73.67855835,
+   "j2_tone_dbm": -80.40380096,
+   "rx_leak_dbfs": -116.48480262153737,
+   "rx_leak_mirror_dbfs": -158.2095936260372,
+   "rx_bin_noise_dbfs": -141.05614187918005,
+   "rx_tone_dbfs": -112.13986590393476,
+   "rx_peak_fs": 0.0017528533935546875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -75.28477478,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -116.83562274339957,
+   "rx_leak_mirror_dbfs": -136.53644933512467,
+   "rx_bin_noise_dbfs": -139.701196718468,
+   "rx_tone_dbfs": -111.93305759464147,
+   "rx_peak_fs": 0.0017309188842773438,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -73.15861511,
+   "j2_tone_dbm": -80.71515656,
+   "rx_leak_dbfs": -150.8753329507002,
+   "rx_leak_mirror_dbfs": -148.86253766698988,
+   "rx_bin_noise_dbfs": -146.91568341716322,
+   "rx_tone_dbfs": -119.90321328769164,
+   "rx_peak_fs": 0.00047397613525390625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -73.26551819,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -130.50344251209066,
+   "rx_leak_mirror_dbfs": -143.55035173397312,
+   "rx_bin_noise_dbfs": -144.375446424479,
+   "rx_tone_dbfs": -117.41464002930385,
+   "rx_peak_fs": 0.0006961822509765625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -74.66291809,
+   "j2_tone_dbm": -79.58708191,
+   "rx_leak_dbfs": -116.7900041453326,
+   "rx_leak_mirror_dbfs": -142.86128919398027,
+   "rx_bin_noise_dbfs": -141.13038960678338,
+   "rx_tone_dbfs": -113.37348121437509,
+   "rx_peak_fs": 0.0017538070678710938,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -74.66291809,
+   "j2_tone_dbm": -82.70104218,
+   "rx_leak_dbfs": -116.71993699698824,
+   "rx_leak_mirror_dbfs": -152.55232538955445,
+   "rx_bin_noise_dbfs": -139.76315378481348,
+   "rx_tone_dbfs": -111.56629129815946,
+   "rx_peak_fs": 0.0017242431640625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -73.53868103,
+   "j2_tone_dbm": -82.31147766,
+   "rx_leak_dbfs": -142.38740814516362,
+   "rx_leak_mirror_dbfs": -148.5560220528833,
+   "rx_bin_noise_dbfs": -143.36773510038458,
+   "rx_tone_dbfs": -120.59398296237305,
+   "rx_peak_fs": 0.00048542022705078125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -74.95194244,
+   "j2_tone_dbm": -83.10890198,
+   "rx_leak_dbfs": -130.01716876266767,
+   "rx_leak_mirror_dbfs": -147.6109850046487,
+   "rx_bin_noise_dbfs": -143.55534536455278,
+   "rx_tone_dbfs": -120.82320600637352,
+   "rx_peak_fs": 0.0006866455078125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -74.23161316,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -116.27294110248513,
+   "rx_leak_mirror_dbfs": -138.5372898624952,
+   "rx_bin_noise_dbfs": -138.6433054894865,
+   "rx_tone_dbfs": -111.76988003665983,
+   "rx_peak_fs": 0.0017557144165039062,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 20000.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -73.792099,
+   "j2_tone_dbm": -80.97254181,
+   "rx_leak_dbfs": -117.47175937386969,
+   "rx_leak_mirror_dbfs": -137.3357093959883,
+   "rx_bin_noise_dbfs": -141.59233902411222,
+   "rx_tone_dbfs": -111.59869769617104,
+   "rx_peak_fs": 0.0017042160034179688,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.158370972,
+   "j2_tone_dbm": -12.64093018,
+   "rx_leak_dbfs": -68.83388053804023,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -85.84028463090844,
+   "rx_peak_fs": 0.0005245208740234375,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.038707733,
+   "j2_tone_dbm": -12.65555573,
+   "rx_leak_dbfs": -61.93985802383604,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -71.03384170865904,
+   "rx_peak_fs": 0.0011119842529296875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.194759369,
+   "j2_tone_dbm": -12.66807556,
+   "rx_leak_dbfs": -51.446420747127775,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -57.76438207596958,
+   "rx_peak_fs": 0.004267692565917969,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.187828064,
+   "j2_tone_dbm": -12.65603256,
+   "rx_leak_dbfs": -50.07428950583824,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -57.88069000010884,
+   "rx_peak_fs": 0.0046291351318359375,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.182107925,
+   "j2_tone_dbm": -9.736886978,
+   "rx_leak_dbfs": -68.79037650076756,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -82.8132680789944,
+   "rx_peak_fs": 0.0007171630859375,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.331203461,
+   "j2_tone_dbm": -9.751623154,
+   "rx_leak_dbfs": -58.280902969813056,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -67.90261129193846,
+   "rx_peak_fs": 0.0017881393432617188,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.17486763,
+   "j2_tone_dbm": -9.762037277,
+   "rx_leak_dbfs": -50.83568612092939,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -54.889020601643935,
+   "rx_peak_fs": 0.004982948303222656,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.249538422,
+   "j2_tone_dbm": -9.760671616,
+   "rx_leak_dbfs": -49.88543224865161,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -54.97715748395172,
+   "rx_peak_fs": 0.005093574523925781,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.360393524,
+   "j2_tone_dbm": -6.661972046,
+   "rx_leak_dbfs": -67.7608067618709,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -79.87785532118865,
+   "rx_peak_fs": 0.000736236572265625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.230968475,
+   "j2_tone_dbm": -6.664411545,
+   "rx_leak_dbfs": -60.61935529053598,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -64.93602228202423,
+   "rx_peak_fs": 0.0014972686767578125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.346399307,
+   "j2_tone_dbm": -6.673496246,
+   "rx_leak_dbfs": -45.80069121210598,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -51.774404293010946,
+   "rx_peak_fs": 0.007974624633789062,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.263019562,
+   "j2_tone_dbm": -6.669555664,
+   "rx_leak_dbfs": -45.05139242601662,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -51.763454822764636,
+   "rx_peak_fs": 0.007404327392578125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -3.223611832,
+   "j2_tone_dbm": -3.736650467,
+   "rx_leak_dbfs": -68.02630345893154,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -76.92128305929735,
+   "rx_peak_fs": 0.000732421875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -3.213251114,
+   "j2_tone_dbm": -3.74253273,
+   "rx_leak_dbfs": -58.28330556159533,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -62.06087605053735,
+   "rx_peak_fs": 0.0021371841430664062,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -3.146728516,
+   "j2_tone_dbm": -3.740791321,
+   "rx_leak_dbfs": -49.683458371131024,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -48.97611524330473,
+   "rx_peak_fs": 0.00688934326171875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-driver",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -3.153669357,
+   "j2_tone_dbm": -3.737926483,
+   "rx_leak_dbfs": -46.36921424806342,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -48.821581520656,
+   "rx_peak_fs": 0.008477210998535156,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -72.7690506,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -71.90768790076888,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -116.77690046908225,
+   "rx_peak_fs": 0.0005321502685546875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -73.02680969,
+   "j2_tone_dbm": -80.97254181,
+   "rx_leak_dbfs": -65.40047607210191,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -107.71500007542612,
+   "rx_peak_fs": 0.0006923675537109375,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -73.53868103,
+   "j2_tone_dbm": -80.97254181,
+   "rx_leak_dbfs": -55.274692894497946,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -111.58428972028966,
+   "rx_peak_fs": 0.0017070770263671875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    0,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -74.08262634,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -55.20250075974582,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -113.49382804564904,
+   "rx_peak_fs": 0.0017137527465820312,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -73.792099,
+   "j2_tone_dbm": -82.31147766,
+   "rx_leak_dbfs": -72.09517983642017,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -117.46139199949128,
+   "rx_peak_fs": 0.00048065185546875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -72.42057037,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -65.51548174754049,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -107.52160128954793,
+   "rx_peak_fs": 0.0007162094116210938,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -74.08262634,
+   "j2_tone_dbm": -82.31147766,
+   "rx_leak_dbfs": -55.28322630221437,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -114.0949866492133,
+   "rx_peak_fs": 0.0017156600952148438,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    1,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -72.29943085,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -55.24936292399709,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -112.23750402728852,
+   "rx_peak_fs": 0.00171661376953125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -74.23161316,
+   "j2_tone_dbm": -80.10322571,
+   "rx_leak_dbfs": -71.93095016111498,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -115.63875392202263,
+   "rx_peak_fs": 0.00046634674072265625,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -73.792099,
+   "j2_tone_dbm": -81.65146637,
+   "rx_leak_dbfs": -65.53633014644402,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -109.06025295586298,
+   "rx_peak_fs": 0.0006837844848632812,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -72.7690506,
+   "j2_tone_dbm": -82.01193237,
+   "rx_leak_dbfs": -55.22395617178837,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -111.79185778242015,
+   "rx_peak_fs": 0.0017347335815429688,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    2,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -76.13980865,
+   "j2_tone_dbm": -82.01193237,
+   "rx_leak_dbfs": -55.281980062993924,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -112.51429780250413,
+   "rx_peak_fs": 0.0017108917236328125,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    0
+   ],
+   "j2_lo_dbm": -74.66291809,
+   "j2_tone_dbm": -80.10322571,
+   "rx_leak_dbfs": -71.84307928416959,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -114.1370571905901,
+   "rx_peak_fs": 0.00047969818115234375,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    8
+   ],
+   "j2_lo_dbm": -74.08262634,
+   "j2_tone_dbm": -80.71515656,
+   "rx_leak_dbfs": -65.32741558543836,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -108.80171958217092,
+   "rx_peak_fs": 0.0007143020629882812,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    6,
+    15
+   ],
+   "j2_lo_dbm": -73.26551819,
+   "j2_tone_dbm": -81.30537415,
+   "rx_leak_dbfs": -55.167086740095385,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -112.05273826438926,
+   "rx_peak_fs": 0.0017833709716796875,
+   "rx_clipped": false
+  },
+  {
+   "offset_hz": 0.0,
+   "mode": "tx-only",
+   "gain": [
+    3,
+    0
+   ],
+   "rx": [
+    1,
+    15
+   ],
+   "j2_lo_dbm": -74.23161316,
+   "j2_tone_dbm": -82.01193237,
+   "rx_leak_dbfs": -55.16801932138246,
+   "rx_leak_mirror_dbfs": null,
+   "rx_bin_noise_dbfs": null,
+   "rx_tone_dbfs": -112.7699738054339,
+   "rx_peak_fs": 0.0017566680908203125,
+   "rx_clipped": false
+  }
+ ],
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (5 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

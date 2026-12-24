@@ -1,0 +1,208 @@
+{
+ "p_tx_dbm": 22.8,
+ "freq_hz": 144850000.0,
+ "antenna_gains_db": 11.0,
+ "clip64_dbm": -68.39999999999999,
+ "rows": [
+  {
+   "recording": "rec_rtlsdr_20261107T131010Z",
+   "site": "next room",
+   "los_nlos": "",
+   "notes": "22.8dBm, no antenna on rtl-sdr; field_check: v1, hdr 100 %, best 64-QAM 5/6 @28.3k; blanker 0.0 imp/s 0.00 % blanked, best without 64-QAM 5/6 @28.3k; channel filter on, payload OK 1174 (without 1174),",
+   "gps": null,
+   "rx_dbm": -84.91727530730873,
+   "noise_dbm": -116.47834316660385,
+   "snr_db": 31.558035157269988,
+   "header_rate": 1.0,
+   "fspl_db": null,
+   "excess_0dbi_db": null,
+   "excess_with_antennas_db": null,
+   "burst_dbm_p50_p90_p99_max": [
+    -84.9142108890848,
+    -83.6942108890848,
+    -79.24531088908479,
+    -78.0842108890848
+   ],
+   "margin_to_clip64_db_at_max": 9.68421088908481,
+   "bursts_with_clipped_samples": 0,
+   "bursts": 1174,
+   "overload_events": 0,
+   "overload_s": 0.0,
+   "overloaded_bursts": 0
+  },
+  {
+   "recording": "rec_rtlsdr_20261107T134912Z",
+   "site": "Site G to Site B",
+   "los_nlos": "partially LOS but mostly NLOS",
+   "notes": "22.8dBm; field_check: v1, hdr 100 %, best 16-QAM 2/3 @28.3k; blanker 9.2 imp/s 0.14 % blanked, best without 16-QAM 1/2 @28.3k; channel filter on, payload OK 1500 (without 1500), best without 16-QAM 2/",
+   "gps": {
+    "median_m": 3247.583904792511,
+    "min_m": 1015.3796232999895,
+    "max_m": 3670.235989164636,
+    "speed_median_kmh": 44.946,
+    "speed_max_kmh": 104.55120000000001
+   },
+   "rx_dbm": -94.38378758831092,
+   "noise_dbm": -114.30611364399228,
+   "snr_db": 19.877885496359397,
+   "header_rate": 0.995280545359203,
+   "burst_dbm_p50_p90_p99_max": [
+    -94.38421088908478,
+    -68.92121088908479,
+    -64.02331088908478,
+    -63.29421088908479
+   ],
+   "margin_to_clip64_db_at_max": -5.105789110915204,
+   "bursts_with_clipped_samples": 213,
+   "bursts": 1907,
+   "overload_events": 59,
+   "overload_s": 27.13599999999996,
+   "overloaded_bursts": 157
+  },
+  {
+   "recording": "rec_rtlsdr_20261107T140214Z",
+   "site": "Site B to Site E",
+   "los_nlos": "partially LOS but mostly NLOS",
+   "notes": "22.8dBm, includes highway, town and country road; field_check: v1, hdr 90 %, best QPSK 1/2 @14.15k; blanker 4.6 imp/s 0.07 % blanked, best without QPSK 1/2 @14.15k; channel filter on, payload OK 2195 ",
+   "gps": {
+    "median_m": 4858.118284269229,
+    "min_m": 1613.7440841929033,
+    "max_m": 7733.054090645179,
+    "speed_median_kmh": 83.034,
+    "speed_max_kmh": 105.99480000000001
+   },
+   "rx_dbm": -100.71119115937059,
+   "noise_dbm": -113.05198830857773,
+   "snr_db": 12.158450734725221,
+   "header_rate": 0.8979542133463224,
+   "burst_dbm_p50_p90_p99_max": [
+    -100.7142108890848,
+    -79.7802108890848,
+    -69.8886108890848,
+    -65.1042108890848
+   ],
+   "margin_to_clip64_db_at_max": -3.2957891109151944,
+   "bursts_with_clipped_samples": 31,
+   "bursts": 4106,
+   "overload_events": 27,
+   "overload_s": 1.9629999999998091,
+   "overloaded_bursts": 5
+  },
+  {
+   "recording": "rec_rtlsdr_20261107T144947Z",
+   "site": "Site F",
+   "los_nlos": "NLOS",
+   "notes": "22.8dBm; field_check: v1, hdr 24 %, best none; blanker 0.0 imp/s 0.00 % blanked, best without none; channel filter on, payload OK 0 (without 0), best without none; gps: stationary",
+   "gps": {
+    "median_m": 8763.054609689174,
+    "min_m": 8762.268494150383,
+    "max_m": 8763.60179766716,
+    "speed_median_kmh": 0.1872,
+    "speed_max_kmh": 1.1196
+   },
+   "rx_dbm": -107.88579021881287,
+   "noise_dbm": -109.40896698237013,
+   "snr_db": -3.751392028943015,
+   "header_rate": 0.23822714681440443,
+   "burst_dbm_p50_p90_p99_max": [
+    -107.88421088908478,
+    -106.56821088908478,
+    -105.66091088908479,
+    -104.63421088908478
+   ],
+   "margin_to_clip64_db_at_max": 36.23421088908479,
+   "bursts_with_clipped_samples": 0,
+   "bursts": 1083,
+   "overload_events": 0,
+   "overload_s": 0.0,
+   "overloaded_bursts": 0
+  },
+  {
+   "recording": "rec_rtlsdr_20261107T150357Z",
+   "site": "Site E",
+   "los_nlos": "NLOS",
+   "notes": "22.8dBm direct path is blocked by terrain -> this reception is via reflection; field_check: v1, hdr 100 %, best 16-QAM 1/2 @28.3k; ",
+   "gps": {
+    "median_m": 8616.301803818764,
+    "min_m": 8615.715439578942,
+    "max_m": 8616.754707107717,
+    "speed_median_kmh": 0.15839999999999999,
+    "speed_max_kmh": 0.6876
+   },
+   "rx_dbm": -102.77435693887323,
+   "noise_dbm": -112.87472254047594,
+   "snr_db": 9.65380058882332,
+   "header_rate": 0.9983361064891847,
+   "burst_dbm_p50_p90_p99_max": [
+    -102.7742108890848,
+    -101.76321088908479,
+    -99.0837108890848,
+    -98.0842108890848
+   ],
+   "margin_to_clip64_db_at_max": 29.68421088908481,
+   "bursts_with_clipped_samples": 1,
+   "bursts": 1202,
+   "overload_events": 2,
+   "overload_s": 0.0030000000000098836,
+   "overloaded_bursts": 0
+  },
+  {
+   "recording": "rec_rtlsdr_20261107T151937Z",
+   "site": "Site D",
+   "los_nlos": "NLOS",
+   "notes": "22.8dBm no.1; field_check: v1, hdr 100 %, best 64-QAM 5/6 @28.3k; blanker 0.0 imp/s 0.00 % blanked, best without 64-QAM 5/6 @28.3k; channel filter on, payload OK 1158 (without 1158), best without 64-Q",
+   "gps": {
+    "median_m": 4750.149191366641,
+    "min_m": 4748.7415881412835,
+    "max_m": 4751.902220161024,
+    "speed_median_kmh": 0.1656,
+    "speed_max_kmh": 0.7200000000000001
+   },
+   "rx_dbm": -91.01520291624409,
+   "noise_dbm": -112.00765736793022,
+   "snr_db": 20.957759004970175,
+   "header_rate": 1.0,
+   "burst_dbm_p50_p90_p99_max": [
+    -91.0142108890848,
+    -89.7022108890848,
+    -87.33961088908478,
+    -85.5742108890848
+   ],
+   "margin_to_clip64_db_at_max": 17.174210889084804,
+   "bursts_with_clipped_samples": 0,
+   "bursts": 1159,
+   "overload_events": 0,
+   "overload_s": 0.0,
+   "overloaded_bursts": 0
+  },
+  {
+   "recording": "rec_rtlsdr_20261107T152340Z",
+   "site": "Site D",
+   "los_nlos": "NLOS",
+   "notes": "22.8dBm no.2; field_check: v1, hdr 100 %, best 64-QAM 3/4 @28.3k; blanker 0.0 imp/s 0.00 % blanked, best without 64-QAM 3/4 @28.3k; channel filter on, payload OK 1131 (without 1131), best without 64-Q",
+   "gps": {
+    "median_m": 4749.9478249570575,
+    "min_m": 4747.899414941689,
+    "max_m": 4752.188823359463,
+    "speed_median_kmh": 0.1656,
+    "speed_max_kmh": 0.6012000000000001
+   },
+   "rx_dbm": -91.53581562024408,
+   "noise_dbm": -113.7477530825526,
+   "snr_db": 22.185761629700558,
+   "header_rate": 1.0,
+   "burst_dbm_p50_p90_p99_max": [
+    -91.53421088908479,
+    -90.63921088908478,
+    -87.41121088908478,
+    -86.35421088908478
+   ],
+   "margin_to_clip64_db_at_max": 17.95421088908479,
+   "bursts_with_clipped_samples": 0,
+   "bursts": 1136,
+   "overload_events": 0,
+   "overload_s": 0.0,
+   "overloaded_bursts": 0
+  }
+ ]
+}

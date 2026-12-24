@@ -1,0 +1,110 @@
+{
+ "params": {
+  "cases": 3000000,
+  "chunk": 50,
+  "seed": 72005,
+  "jobs": 54,
+  "binary": "work"
+ },
+ "wall_seconds": 1550.1,
+ "cases_per_second": 1935.33,
+ "cpu_seconds_python": 62223.7,
+ "cpu_seconds_cpp": 20273.5,
+ "totals": {
+  "cases": 3000000,
+  "payload_cases": 2820130,
+  "header_only_cases": 179870,
+  "bad_cases": 0,
+  "header_bits": 1092000000,
+  "payload_bits": 32808181257,
+  "samples": 238989623448
+ },
+ "mismatch_categories": {
+  "cpp_error": 0,
+  "header_bits": 0,
+  "payload_bits": 0,
+  "base_symbols": 0,
+  "payload_symbols": 0,
+  "pilot_stage": 0,
+  "samples": 0,
+  "info": 0
+ },
+ "largest_relative_errors": {
+  "max_rel_base_symbols": 5.96e-08,
+  "max_rel_payload_symbols": 9.014e-08,
+  "max_rel_pilot_stage": 4.581e-08,
+  "max_rel_samples": 6.779e-07
+ },
+ "worst_samples_case": {
+  "id": 2925808,
+  "kind": "data",
+  "has_payload": true,
+  "mode": 7,
+  "rate": 1,
+  "n_user": 7935,
+  "spacing": 72,
+  "type": 0,
+  "version": 5,
+  "source": "L3A664",
+  "dest": 45755,
+  "seq": 1721,
+  "ack": 0,
+  "sinr": 17,
+  "flags": 53,
+  "user_seed": 2526217756
+ },
+ "coverage": {
+  "mode_rate": {
+   "9/1": 85480,
+   "10/2": 85497,
+   "4/1": 85463,
+   "1/0": 85327,
+   "5/0": 85331,
+   "4/0": 85392,
+   "9/2": 85977,
+   "10/0": 85630,
+   "7/0": 85349,
+   "7/2": 85305,
+   "2/0": 85219,
+   "5/2": 85834,
+   "3/0": 85936,
+   "1/2": 84844,
+   "0/2": 85259,
+   "6/2": 85614,
+   "3/2": 85475,
+   "0/1": 85556,
+   "3/1": 85716,
+   "6/1": 85319,
+   "8/1": 85574,
+   "8/0": 85562,
+   "9/0": 85380,
+   "6/0": 85435,
+   "1/1": 85426,
+   "8/2": 85235,
+   "5/1": 84793,
+   "2/1": 85422,
+   "4/2": 85925,
+   "10/1": 85262,
+   "2/2": 85668,
+   "7/1": 85258,
+   "0/0": 85667
+  },
+  "pilot_spacing": {
+   "72": 749408,
+   "16": 750572,
+   "8": 749577,
+   "32": 750443
+  },
+  "kinds": {
+   "data": 2699974,
+   "data_only_header": 44973,
+   "ack_payload": 120156,
+   "ack_only": 134897
+  },
+  "payload_bytes_min": 1,
+  "payload_bytes_max": 7936
+ },
+ "checker_failures": [],
+ "first_mismatches": [],
+ "pass": true
+}

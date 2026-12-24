@@ -1,0 +1,561 @@
+{
+ "channel_filter/input": {
+  "stage": "channel_filter",
+  "n_samples": 20000,
+  "naive": [
+   32.79601982641649,
+   32.792441475690026,
+   32.87440996570752,
+   32.808211671119736
+  ],
+  "streaming": [
+   6.501621510991303e-14,
+   6.501621510991303e-14,
+   6.501621510991303e-14,
+   6.501621510991303e-14
+  ],
+  "tiny_block_streaming": {
+   "1": 6.501621510991303e-14,
+   "7": 6.501621510991303e-14
+  },
+  "verdict_naive": "differs",
+  "verdict_streaming": "identical"
+ },
+ "blanker/input": {
+  "stage": "blanker",
+  "n_samples": 100000,
+  "events_whole": 6,
+  "naive": [
+   {
+    "events": 5,
+    "identical": false,
+    "blanked_samples_diff": 45,
+    "samples_in_symmetric_difference": 57
+   },
+   {
+    "events": 6,
+    "identical": false,
+    "blanked_samples_diff": 18,
+    "samples_in_symmetric_difference": 24
+   },
+   {
+    "events": 6,
+    "identical": false,
+    "blanked_samples_diff": 9,
+    "samples_in_symmetric_difference": 21
+   },
+   {
+    "events": 6,
+    "identical": false,
+    "blanked_samples_diff": 9,
+    "samples_in_symmetric_difference": 31
+   }
+  ],
+  "streaming": [
+   {
+    "events": 6,
+    "identical": true,
+    "blanked_samples_diff": 0,
+    "samples_in_symmetric_difference": 0
+   },
+   {
+    "events": 6,
+    "identical": true,
+    "blanked_samples_diff": 0,
+    "samples_in_symmetric_difference": 0
+   },
+   {
+    "events": 6,
+    "identical": true,
+    "blanked_samples_diff": 0,
+    "samples_in_symmetric_difference": 0
+   },
+   {
+    "events": 6,
+    "identical": true,
+    "blanked_samples_diff": 0,
+    "samples_in_symmetric_difference": 0
+   }
+  ],
+  "streaming_unaligned": [
+   {
+    "events": 6,
+    "identical": false,
+    "blanked_samples_diff": 0,
+    "samples_in_symmetric_difference": 10
+   },
+   {
+    "events": 6,
+    "identical": false,
+    "blanked_samples_diff": 18,
+    "samples_in_symmetric_difference": 22
+   },
+   {
+    "events": 6,
+    "identical": false,
+    "blanked_samples_diff": 9,
+    "samples_in_symmetric_difference": 15
+   },
+   {
+    "events": 6,
+    "identical": false,
+    "blanked_samples_diff": 9,
+    "samples_in_symmetric_difference": 17
+   }
+  ],
+  "verdict_naive": "differs",
+  "verdict_streaming": "identical",
+  "verdict_streaming_unaligned": "differs",
+  "context_samples": 4096
+ },
+ "search/clean": {
+  "stage": "receiver",
+  "n_samples": 18000,
+  "bursts_whole": 1,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "4096": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "8192": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "12000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 12000,
+  "verdict_streaming": "identical"
+ },
+ "search/two_bursts": {
+  "stage": "receiver",
+  "n_samples": 27000,
+  "bursts_whole": 1,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "4096": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "8192": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "12000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 12000,
+  "verdict_streaming": "identical"
+ },
+ "search/cfo_pos13k": {
+  "stage": "receiver",
+  "n_samples": 18000,
+  "bursts_whole": 1,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "4096": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "8192": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "12000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 12000,
+  "verdict_streaming": "identical"
+ },
+ "search/low_snr": {
+  "stage": "receiver",
+  "n_samples": 18000,
+  "bursts_whole": 1,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "4096": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "8192": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "12000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 12000,
+  "verdict_streaming": "identical"
+ },
+ "search/noise_only": {
+  "stage": "receiver",
+  "n_samples": 12000,
+  "bursts_whole": 0,
+  "naive": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "streaming": {
+   "4096": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "8192": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "12000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "identical",
+  "min_lookahead_identical": 4096,
+  "verdict_streaming": "identical"
+ },
+ "stages/burst_rx_ack_cfo3k": {
+  "stage": "receiver",
+  "n_samples": 14832,
+  "bursts_whole": 1,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "4096": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "8192": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "12000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 12000,
+  "verdict_streaming": "identical"
+ },
+ "stages/burst_rx_d16qam56_300B_cfo-4k2_sfo35": {
+  "stage": "receiver",
+  "n_samples": 21182,
+  "bursts_whole": 1,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "4096": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "8192": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "12000": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 16384,
+  "verdict_streaming": "identical"
+ },
+ "stages/burst_rx_d64qam34_40B_14k_cfo1k5": {
+  "stage": "receiver",
+  "n_samples": 16669,
+  "bursts_whole": 1,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "4096": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "8192": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "12000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "16384": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "24000": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 12000,
+  "verdict_streaming": "identical"
+ },
+ "blanker/input_baseband": {
+  "stage": "receiver",
+  "n_samples": 100000,
+  "bursts_whole": 2,
+  "naive": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "streaming": {
+   "12000": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "24000": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "40000": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "verdict_naive": "differs",
+  "min_lookahead_identical": 40000,
+  "verdict_streaming": "identical"
+ }
+}

@@ -1,0 +1,3409 @@
+{
+"note": "task 0029 item 3: selectivity (interferer level re wanted, dB, at 10 % PER) with the wanted signal at the real AWGN threshold + 3 dB (sim/acs_sim.py --part real, 24 bursts per cell); change against task 0027 (abstraction threshold + 3 dB)",
+"thresholds_db": {
+"QPSK 1/2@28.3k": 2.548827310249455,
+"16-QAM 3/4@28.3k": 11.286677991233805,
+"64-QAM 3/4@28.3k": 17.022895934778926,
+"QPSK 1/2@7.08k": -3.386452887508541,
+"16-QAM 3/4@7.08k": 5.70358485528714,
+"64-QAM 3/4@7.08k": 11.29710858734112
+},
+"rows": [
+{
+"variant": "fir",
+"kind": "afsk",
+"offset_khz": 25,
+"acs_min_db": 27.927451938550316,
+"acs_median_db": 28.48289827881752,
+"above_grid": 0,
+"change_median_db": -0.020009195965590365,
+"change_min_db": -0.6978523933947791
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset_khz": 30,
+"acs_min_db": 56.707995534284606,
+"acs_median_db": 59.53784372048929,
+"above_grid": 1,
+"change_median_db": -0.570578840894342,
+"change_min_db": -14.676888199508774
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset_khz": 40,
+"acs_min_db": 62.79212359221167,
+"acs_median_db": 76.66666666666667,
+"above_grid": 2,
+"change_median_db": -0.8250332368819215,
+"change_min_db": -3.959588907421704
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset_khz": 60,
+"acs_min_db": 76.7079955342846,
+"acs_median_db": 77.31772373641746,
+"above_grid": 8,
+"change_median_db": -0.13939955756644906,
+"change_min_db": -0.37620848635694415
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset_khz": 25,
+"acs_min_db": null,
+"acs_median_db": null,
+"above_grid": 12,
+"change_median_db": null,
+"change_min_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset_khz": 30,
+"acs_min_db": null,
+"acs_median_db": null,
+"above_grid": 12,
+"change_median_db": null,
+"change_min_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset_khz": 40,
+"acs_min_db": null,
+"acs_median_db": null,
+"above_grid": 12,
+"change_median_db": null,
+"change_min_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset_khz": 60,
+"acs_min_db": null,
+"acs_median_db": null,
+"above_grid": 12,
+"change_median_db": null,
+"change_min_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset_khz": 25,
+"acs_min_db": 29.53784372048929,
+"acs_median_db": 47.14201594670942,
+"above_grid": 0,
+"change_median_db": -0.7542766931922067,
+"change_min_db": -8.096359585683668
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset_khz": 30,
+"acs_min_db": 43.802112417116064,
+"acs_median_db": 59.359632199513285,
+"above_grid": 0,
+"change_median_db": -0.683654756064545,
+"change_min_db": -5.947655585904869
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset_khz": 40,
+"acs_min_db": 58.625304331945095,
+"acs_median_db": 68.11396288615454,
+"above_grid": 2,
+"change_median_db": -0.9000446603458521,
+"change_min_db": -7.3095513713617635
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset_khz": 60,
+"acs_min_db": 69.53784372048929,
+"acs_median_db": 74.43525699371554,
+"above_grid": 6,
+"change_median_db": 0.09325547380210963,
+"change_min_db": -3.64977337404801
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset_khz": 25,
+"acs_min_db": -1.8860371138454592,
+"acs_median_db": 24.001512818302047,
+"above_grid": 0,
+"change_median_db": -0.17560951498013022,
+"change_min_db": -11.935434639844807
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset_khz": 30,
+"acs_min_db": 18.11396288615454,
+"acs_median_db": 47.9481559014001,
+"above_grid": 0,
+"change_median_db": -1.4002916448729295,
+"change_min_db": -4.6517596651831425
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset_khz": 40,
+"acs_min_db": 40.936947458146854,
+"acs_median_db": 55.26232281658653,
+"above_grid": 0,
+"change_median_db": -0.3373594235751014,
+"change_min_db": -2.9638025349131283
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset_khz": 60,
+"acs_min_db": 48.34049222568994,
+"acs_median_db": 58.98229571337366,
+"above_grid": 0,
+"change_median_db": -0.1481487562334891,
+"change_min_db": -4.12942791643237
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset_khz": 25,
+"acs_min_db": 6.751712499633372,
+"acs_median_db": 6.928196709805368,
+"above_grid": 0,
+"change_median_db": -0.02631241101634485,
+"change_min_db": -0.14849366161394073
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset_khz": 30,
+"acs_min_db": 16.900019913883742,
+"acs_median_db": 17.049670258081115,
+"above_grid": 0,
+"change_median_db": -0.17517047796518703,
+"change_min_db": -0.6778298004459629
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset_khz": 40,
+"acs_min_db": 47.51545898880802,
+"acs_median_db": 60.13509561859274,
+"above_grid": 0,
+"change_median_db": -2.619636629784722,
+"change_min_db": -8.739214728116345
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset_khz": 60,
+"acs_min_db": 46.666666666666664,
+"acs_median_db": 64.71069945752207,
+"above_grid": 0,
+"change_median_db": -1.2264537843232688,
+"change_min_db": -7.128822946177372
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset_khz": 25,
+"acs_min_db": 6.666666666666667,
+"acs_median_db": 6.666666666666667,
+"above_grid": 0,
+"change_median_db": 0.0,
+"change_min_db": 0.0
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset_khz": 30,
+"acs_min_db": 20.73371591970873,
+"acs_median_db": 26.666666666666668,
+"above_grid": 0,
+"change_median_db": 0.0,
+"change_min_db": -2.021016328668736
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset_khz": 40,
+"acs_min_db": 56.666666666666664,
+"acs_median_db": 76.66666666666667,
+"above_grid": 0,
+"change_median_db": 0.0,
+"change_min_db": -7.1288229461773795
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset_khz": 60,
+"acs_min_db": 46.666666666666664,
+"acs_median_db": 73.10225519357797,
+"above_grid": 0,
+"change_median_db": 0.0,
+"change_min_db": -12.196297790118493
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset_khz": 25,
+"acs_min_db": 6.666666666666667,
+"acs_median_db": 6.666666666666667,
+"above_grid": 0,
+"change_median_db": 0.0,
+"change_min_db": -0.04132886761793664
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset_khz": 30,
+"acs_min_db": 21.017555982960726,
+"acs_median_db": 23.726550314337345,
+"above_grid": 0,
+"change_median_db": -0.08451607644167325,
+"change_min_db": -6.298449825540125
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset_khz": 40,
+"acs_min_db": 48.625304331945095,
+"acs_median_db": 60.13577982009901,
+"above_grid": 0,
+"change_median_db": -4.565035685539055,
+"change_min_db": -8.408721444349666
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset_khz": 60,
+"acs_min_db": 46.666666666666664,
+"acs_median_db": 66.92819670980536,
+"above_grid": 0,
+"change_median_db": -0.6301541987467871,
+"change_min_db": -7.665153848364625
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset_khz": 25,
+"acs_min_db": -5.789885313887352,
+"acs_median_db": 7.927451938550316,
+"above_grid": 0,
+"change_median_db": -0.34015667922821313,
+"change_min_db": -4.791398132189396
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset_khz": 30,
+"acs_min_db": 13.984429932124941,
+"acs_median_db": 19.53784372048929,
+"above_grid": 0,
+"change_median_db": -1.6113358456601574,
+"change_min_db": -23.628831240035886
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset_khz": 40,
+"acs_min_db": 38.625304331945095,
+"acs_median_db": 54.94625612181373,
+"above_grid": 0,
+"change_median_db": -0.0837875536215762,
+"change_min_db": -6.017996579924642
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset_khz": 60,
+"acs_min_db": 46.666666666666664,
+"acs_median_db": 57.41373592621703,
+"above_grid": 0,
+"change_median_db": -1.2172762808183641,
+"change_min_db": -4.12942791643237
+}
+],
+"change_all_median_db": -0.09008239057153844,
+"change_all_mean_db": -1.1034111598838074,
+"curves": [
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 7.082381845424642
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 6.798077924856147
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 20.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 20.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 26.666666666666668
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 66.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 56.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 56.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 69.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 56.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 76.79807792485614
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 76.7079955342846
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 64.88608405530614
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 49.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 77.92745193855032
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 76.7079955342846
+},
+{
+"variant": "rx_v1",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 6.707995534284604
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 6.798077924856147
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.707995534284604
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 6.9000199138837415
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.666666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 27.082381845424642
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 27.769913384795604
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 27.634203306172957
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 23.23283791784057
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 21.069492657736642
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 27.230875507038583
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 23.802112417116064
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 21.017555982960726
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 23.650988211558627
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 23.23283791784057
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 23.650988211558627
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 27.634203306172957
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 68.6253043319451
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 48.625304331945095
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 70.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 60.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 52.754732248377465
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 69.00151281830205
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 57.51545898880802
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 49.00151281830205
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 70.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 60.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 56.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 66.90001991388374
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 50.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 76.90001991388374
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 69.00151281830205
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 66.75171249963337
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 67.23087550703858
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 50.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 77.23087550703858
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 68.34049222568994
+},
+{
+"variant": "rx_v1",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 66.95637350572699
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 7.016958670737585
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.9000199138837415
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.9000199138837415
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 7.082381845424642
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.956373505726994
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.798077924856147
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 7.153382790366966
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.847395091851052
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 6.847395091851052
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 7.316005808500852
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 7.082381845424642
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 6.751712499633372
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 16.900019913883742
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 16.956373505726994
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 17.153382790366965
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 17.016958670737587
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 17.016958670737587
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 17.153382790366965
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 17.016958670737587
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 17.082381845424642
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 17.153382790366965
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 17.082381845424642
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 16.956373505726994
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 17.31600580850085
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 70.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 53.802112417116064
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 47.92745193855032
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 70.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 66.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 56.847395091851055
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 70.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 57.51545898880802
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 47.51545898880802
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 68.6253043319451
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 62.754732248377465
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 56.956373505726994
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 60.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 49.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 76.79807792485614
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 67.01695867073758
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 66.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 62.754732248377465
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 50.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 76.84739509185106
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 67.08238184542464
+},
+{
+"variant": "rx_v1",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 66.66666666666667
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 7.927451938550316
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 4.210114686112648
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": -5.789885313887352
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 7.634203306172956
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 9.001512818302045
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 8.11396288615454
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 8.11396288615454
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": -1.6595077743100575
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": -5.500980670772919
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 8.340492225689943
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 10.876781352779311
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 7.927451938550316
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 26.315172029168973
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 22.630344058337936
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 14.886084055306146
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 18.340492225689943
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 22.630344058337936
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 28.625304331945095
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 19.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 19.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 13.984429932124941
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 42.63034405833793
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 19.001512818302047
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 19.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 57.316005808500854
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 47.08238184542464
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 40.73371591970873
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 66.7079955342846
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 57.15338279036697
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 52.875553572889885
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 57.15338279036697
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 47.15338279036697
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 38.625304331945095
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 66.7079955342846
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 57.01695867073759
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 49.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 57.92745193855032
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 48.34049222568994
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.666666666666664
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 67.92745193855032
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 58.34049222568994
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 56.90001991388374
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 58.625304331945095
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 49.00151281830205
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 46.75171249963337
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 67.41023426265171
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "rx_v1",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 52.97329557022011
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "cw",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 49.00151281830205
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 34.49901932922708
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 34.49901932922708
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 51.6595623285353
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 51.01755598296073
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 46.31517202916897
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 47.96885986424988
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 38.34049222568994
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 29.53784372048929
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 55.43959310632771
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 58.34049222568994
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 45.43959310632771
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 63.23283791784057
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 51.212182013935774
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 43.802112417116064
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 72.83227665282543
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 67.31600580850085
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 57.92745193855032
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 60.791812460476244
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 51.06949265773664
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 47.63420330617296
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 70.76033994837974
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 67.15338279036696
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 57.92745193855032
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 77.08238184542464
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 63.52314537622003
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 58.625304331945095
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 69.53784372048929
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 68.11396288615454
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 76.90001991388374
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 72.97329557022012
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 68.11396288615454
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 78.11396288615454
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 69.53784372048929
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 78.34049222568994
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 74.88608405530614
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 71.13282752559378
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "fm",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 73.98442993212494
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 27.927451938550316
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 28.11396288615454
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 28.625304331945095
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 29.001512818302047
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 28.340492225689943
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 28.625304331945095
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 28.340492225689943
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 28.11396288615454
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 28.625304331945095
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 27.927451938550316
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 29.001512818302047
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 28.625304331945095
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 61.9897784671579
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 57.7699133847956
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 56.707995534284606
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 72.63034405833794
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 65.43959310632772
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 57.41023426265171
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 56.75171249963337
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 60.809853067056025
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 78.11396288615454
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 67.63420330617295
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 66.7079955342846
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 78.34049222568994
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 78.11396288615454
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 67.51545898880802
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 62.79212359221167
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 79.00151281830205
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 76.66666666666667
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 78.6253043319451
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 76.7079955342846
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 77.92745193855032
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 76.7079955342846
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "afsk",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": null
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 19.001512818302047
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": -1.8860371138454592
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": -0.4621562795107117
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 44.49660286786791
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 43.52314537622003
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 29.001512818302047
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 18.625304331945095
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": -0.4621562795107117
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": -1.6595077743100575
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 49.00151281830205
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 37.96885986424988
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -25000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 39.53784372048929
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 48.625304331945095
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 28.340492225689943
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 18.11396288615454
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 50.936947458146854
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 47.92745193855032
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 47.96885986424988
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 24.886084055306146
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 18.340492225689943
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 57.7699133847956
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 49.53784372048929
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -30000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 47.7699133847956
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 57.7699133847956
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 49.53784372048929
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 47.08238184542464
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 66.84739509185106
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 57.7699133847956
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 52.754732248377465
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 58.11396288615454
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 47.92745193855032
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 40.936947458146854
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 66.75171249963337
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 59.53784372048929
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -40000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 49.53784372048929
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 66.7079955342846
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 53.028913962234164
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 48.625304331945095
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 68.34049222568994
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 60.73371591970873
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": 60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 57.23087550703858
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "28.3k",
+"acs_db": 66.66666666666667
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 56.90001991388374
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "28.3k",
+"acs_db": 48.34049222568994
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "QPSK 1/2",
+"rate": "7.08k",
+"acs_db": 67.63420330617295
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "16-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 60.73371591970873
+},
+{
+"variant": "fir",
+"kind": "v1",
+"offset": -60000.0,
+"mode": "64-QAM 3/4",
+"rate": "7.08k",
+"acs_db": 57.01695867073759
+}
+]
+}

@@ -1,0 +1,138 @@
+{
+ "global": {
+  "core:datatype": "ci16_le",
+  "core:sample_rate": 226400.0,
+  "core:version": "1.0.0",
+  "core:description": "test excerpt (ladder_hackrf): QPSK 1/2 28.3k, gain step 0: low mode, decoded; own transmission and noise only",
+  "core:dataset": "ladder_hackrf_g00_qpsk1-2_28.3k_00001.cs16",
+  "core:recorder": "tools/make_excerpts.py",
+  "excerpt:format_version": 1,
+  "excerpt:category": "ladder_hackrf",
+  "excerpt:tag": "QPSK 1/2 28.3k, gain step 0: low mode, decoded",
+  "excerpt:scale": 2.1806187482284306e-06,
+  "excerpt:offset": 0.0,
+  "excerpt:samples": 61712,
+  "excerpt:signal_offset_hz": -75000.0,
+  "excerpt:centre_frequency_hz": 145000000.0,
+  "excerpt:source_recording": "latency_20261104/ladder_g0_hackrf.cf32 (device rate, decimated after recording, no sample loss)",
+  "excerpt:source_start_sample": 657272,
+  "excerpt:source_datetime_utc": "2026-11-04T21:38:30.732Z",
+  "excerpt:site": "bench, conducted (Lime TX -> attenuators -> HackRF)",
+  "excerpt:site_state": null,
+  "excerpt:engine": null,
+  "excerpt:receiver": {
+   "device": "hackrf",
+   "gain": {
+    "LNA": 40.0,
+    "AMP": 0.0,
+    "VGA": 30.0,
+    "label": "40/30"
+   },
+   "ppm_setting": 0.0,
+   "sample_rate": 226400.0,
+   "hardware": "hackrf (HackRF One)",
+   "note": "HackRF One clone with TCXO; recorded at the device rate 2.0376 MS/s and decimated afterwards (task 0054 item 9)"
+  },
+  "excerpt:clock_offset_ppm": {
+   "value": -0.25,
+   "source": "docs/test-plan.md tasks 0008 / 0014 (HackRF TCXO clock, -0.2 .. -0.3 ppm)"
+  },
+  "excerpt:noise_power_run": 5.273342633644442e-06,
+  "excerpt:tolerance_db": 0.05,
+  "excerpt:impulses_per_s": 0.0,
+  "excerpt:target": {
+   "seq": 1,
+   "length": 254,
+   "mode": "QPSK 1/2",
+   "rate": "28.3k",
+   "payload_sha256": "2efb1bcf858f834058170f7887d898d1630542268ef6737e229b11fa504aa941",
+   "payload_bytes": 250,
+   "payload_source": "sounder.frame_v1.test_payload(seq, payload_bytes)",
+   "snr_db": 15.2571,
+   "sinr_db": 15.3139
+  },
+  "excerpt:expected": [
+   {
+    "start": 2424,
+    "t_s": 0.010707,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 1,
+    "length": 254,
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "2efb1bcf858f834058170f7887d898d1630542268ef6737e229b11fa504aa941",
+    "sinr_pay_db": 15.3139,
+    "sinr_pay_pilot_db": 15.3083,
+    "sinr_hdr_db": 20.8195,
+    "cfo_hz": -113.201,
+    "snr_db": 15.2571
+   },
+   {
+    "start": 33280,
+    "t_s": 0.146996,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 2,
+    "length": 254,
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "b3fe2380024114032e5a7e56e1c9c6263e12340ceb094d2b1fda65fc16cb88fa",
+    "sinr_pay_db": 15.1775,
+    "sinr_pay_pilot_db": 15.4466,
+    "sinr_hdr_db": 21.4735,
+    "cfo_hz": -113.2797,
+    "snr_db": 15.2347
+   }
+  ],
+  "excerpt:bursts": 2,
+  "excerpt:clock_grid": "full",
+  "excerpt:known_level": {
+   "gain_step": 0,
+   "lime_tx_dbm": -58.83,
+   "at_input_dbm": -91.55,
+   "hackrf_rx_gain": {
+    "LNA": 40.0,
+    "AMP": 0.0,
+    "VGA": 30.0,
+    "label": "40/30"
+   },
+   "expected_snr_34k_db": 14.3,
+   "measured_snr_34k_db": 16.3,
+   "level_dbfs_median": -35.7,
+   "lime_tx_gain_db": 0.0,
+   "source": "bench/results/latency_ladder_20261104/results.json"
+  }
+ },
+ "captures": [
+  {
+   "core:sample_start": 0,
+   "core:frequency": 145000000.0,
+   "core:datetime": "2026-11-04T21:38:30.732Z"
+  }
+ ],
+ "annotations": [
+  {
+   "core:sample_start": 2424,
+   "core:sample_count": 0,
+   "core:label": "QPSK 1/2 28.3k seq 1"
+  },
+  {
+   "core:sample_start": 33280,
+   "core:sample_count": 0,
+   "core:label": "QPSK 1/2 28.3k seq 2"
+  }
+ ]
+}

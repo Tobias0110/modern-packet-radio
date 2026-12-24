@@ -1,0 +1,47 @@
+{
+ "fs": 226400.0,
+ "n_samples": 18000,
+ "format": "interleaved float32 I/Q, little endian, <name>.cf32",
+ "seed": 20261101,
+ "noise": "complex Gaussian, unit power per sample",
+ "bursts": [
+  {
+   "start_sample": 6000,
+   "cfo_hz": 800.0,
+   "snr_db": 20.0,
+   "seq": 11,
+   "length": 8832,
+   "true_n0": 6256
+  }
+ ],
+ "shaping": "F.Shaping(): RRC alpha 0.2 span 16, Kaiser window beta 6, unit energy",
+ "burst": "frame v1 ACK burst at the base rate (build_burst(header, None, None, BASE_RATE, None, 4, shaping=<shaping>)), scaled to unit RMS then sqrt(10^(snr/10) * 34e3 / 226400); n0 of preamble symbol 0 = start + 256",
+ "options": "default (ratio 1.15, win_ms 8, coh_threshold 0.3, top_k 2, nfft 128, n_fine 3, rank_after 2048, rank_before 1024, no progressive)",
+ "decimated_length": 4500,
+ "edges": [
+  6212
+ ],
+ "candidates": [
+  {
+   "edge": 6212,
+   "stage": 2,
+   "cells": [
+    {
+     "n0": 6256,
+     "cfo_hz": 801.46484375,
+     "rho": 0.9819848226287745
+    },
+    {
+     "n0": 6288,
+     "cfo_hz": 912.01171875,
+     "rho": 0.9321094307782168
+    },
+    {
+     "n0": 6224,
+     "cfo_hz": 690.91796875,
+     "rho": 0.9238254414656828
+    }
+   ]
+  }
+ ]
+}

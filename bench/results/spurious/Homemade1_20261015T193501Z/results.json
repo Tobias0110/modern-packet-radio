@@ -1,0 +1,1025 @@
+{
+ "start": "2026-10-15T19:35:01.386Z",
+ "filter": "Homemade1",
+ "gain": 64.0,
+ "software": {
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-4build1",
+  "git": "45ffa62-dirty"
+ },
+ "exclusion_hz": 42500.0,
+ "uncertainty_db": 4.0,
+ "segments": [
+  [
+   150000.0,
+   30000000.0,
+   10000.0
+  ],
+  [
+   30000000.0,
+   515000000.0,
+   100000.0
+  ],
+  [
+   515000000.0,
+   1000000000.0,
+   100000.0
+  ],
+  [
+   1000000000.0,
+   4000000000.0,
+   1000000.0
+  ]
+ ],
+ "modes": {
+  "transmit": {
+   "segments": [
+    {
+     "start_hz": 150000.0,
+     "stop_hz": 30000000.0,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.2111969,
+     "max_dbm": -68.01067352,
+     "level_offset_db": 1.32,
+     "overload": 0
+    },
+    {
+     "start_hz": 30000000.0,
+     "stop_hz": 515000000.0,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "max_dbm": 1.260314822,
+     "level_offset_db": 1.51,
+     "overload": 0
+    },
+    {
+     "start_hz": 515000000.0,
+     "stop_hz": 1000000000.0,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -76.90208435,
+     "max_dbm": -26.01861191,
+     "level_offset_db": 2.59,
+     "overload": 0
+    },
+    {
+     "start_hz": 1000000000.0,
+     "stop_hz": 4000000000.0,
+     "rbw_hz": 1000000.0,
+     "floor_dbm": -68.48664093,
+     "max_dbm": -39.79385376,
+     "level_offset_db": 2.59,
+     "overload": 0
+    }
+   ],
+   "targeted": {
+    "2f_lo": {
+     "freq_hz": 289850000.0,
+     "dbm": -64.06928253,
+     "floor_dbm": -77.08041763,
+     "limit_dbm": -13.0,
+     "margin_db": 51.069282529999995
+    },
+    "3f_lo": {
+     "freq_hz": 434775000.0,
+     "dbm": -56.23359299,
+     "floor_dbm": -77.22265625,
+     "limit_dbm": -13.0,
+     "margin_db": 43.23359299
+    },
+    "4f_lo": {
+     "freq_hz": 579700000.0,
+     "dbm": -72.37220001,
+     "floor_dbm": -77.15171814,
+     "limit_dbm": -13.0,
+     "margin_db": 59.37220001
+    },
+    "5f_lo": {
+     "freq_hz": 724625000.0,
+     "dbm": -26.14940453,
+     "floor_dbm": -76.70537186,
+     "limit_dbm": -13.0,
+     "margin_db": 13.149404530000002
+    },
+    "6f_lo": {
+     "freq_hz": 869550000.0,
+     "dbm": -73.92922211,
+     "floor_dbm": -76.71551894999999,
+     "limit_dbm": -13.0,
+     "margin_db": 60.92922211
+    },
+    "7f_lo": {
+     "freq_hz": 1014475000.0,
+     "dbm": -69.80229187,
+     "floor_dbm": -76.135009765,
+     "limit_dbm": -13.0,
+     "margin_db": 56.802291870000005
+    },
+    "fc+1fs": {
+     "freq_hz": 145151400.0,
+     "dbm": -62.88116052367312,
+     "floor_dbm": -61.81220932624253,
+     "limit_dbm": -13.0,
+     "margin_db": 49.88116052367312
+    },
+    "fc-1fs": {
+     "freq_hz": 144698600.0,
+     "dbm": -61.89349724171571,
+     "floor_dbm": -60.72296707776103,
+     "limit_dbm": -13.0,
+     "margin_db": 48.89349724171571
+    },
+    "fc+2fs": {
+     "freq_hz": 145377800.0,
+     "dbm": -62.04720885727869,
+     "floor_dbm": -61.783741477433054,
+     "limit_dbm": -13.0,
+     "margin_db": 49.04720885727869
+    },
+    "fc-2fs": {
+     "freq_hz": 144472200.0,
+     "dbm": -61.83621004468822,
+     "floor_dbm": -60.982253519242,
+     "limit_dbm": -13.0,
+     "margin_db": 48.83621004468822
+    }
+   },
+   "spurs": [
+    {
+     "mode": "transmit",
+     "freq_hz": 1811650.0,
+     "dbm": -74.30384827,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.2111969,
+     "limit_dbm": -13.0,
+     "margin_db": 61.30384827,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 12677050.0,
+     "dbm": -73.83304596,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.2111969,
+     "limit_dbm": -13.0,
+     "margin_db": 60.83304596000001,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 15071683.333333332,
+     "dbm": -68.01067352,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.2111969,
+     "limit_dbm": -13.0,
+     "margin_db": 55.01067352,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 24922183.333333332,
+     "dbm": -71.58733368,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.2111969,
+     "limit_dbm": -13.0,
+     "margin_db": 58.58733368,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 141334444.44444445,
+     "dbm": -67.18567657,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 54.18567657,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 141657777.7777778,
+     "dbm": -67.01177979,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 54.011779790000006,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 141981111.1111111,
+     "dbm": -64.04740906,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 51.04740906000001,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 142196666.6666667,
+     "dbm": -61.65036011,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 48.65036011,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 142412222.2222222,
+     "dbm": -62.22621536,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 49.22621536,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 142627777.7777778,
+     "dbm": -57.32585526,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 44.32585526,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 142843333.33333334,
+     "dbm": -56.72638702,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 43.72638702,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 143166666.6666667,
+     "dbm": -58.17329407,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 45.17329407,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 143436111.1111111,
+     "dbm": -55.26399231,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 42.26399231,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 143651666.6666667,
+     "dbm": -57.72096634,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 44.72096634,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 143975000.0,
+     "dbm": -57.52848816,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 44.52848816,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 144190555.55555555,
+     "dbm": -55.37553787,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 42.37553787,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 144406111.1111111,
+     "dbm": -52.97388458,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 39.97388458,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 145430000.0,
+     "dbm": -56.86108017,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 43.86108017,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 145807222.2222222,
+     "dbm": -57.48588943,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 44.48588943,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 146076666.6666667,
+     "dbm": -56.04990005,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 43.04990005,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 146292222.2222222,
+     "dbm": -57.17045975,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 44.17045975,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 146615555.55555555,
+     "dbm": -60.63238144,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 47.63238144,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 146938888.8888889,
+     "dbm": -62.30036926,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 49.30036926,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 147208333.33333334,
+     "dbm": -61.93562698,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 48.93562698,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 147585555.55555555,
+     "dbm": -64.3392868,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 51.339286799999996,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 148016666.6666667,
+     "dbm": -66.09490967,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 53.09490967000001,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 434813333.3333334,
+     "dbm": -61.3456192,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.21377563,
+     "limit_dbm": -13.0,
+     "margin_db": 48.3456192,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 724627777.7777778,
+     "dbm": -26.01861191,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -76.90208435,
+     "limit_dbm": -13.0,
+     "margin_db": 13.01861191,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 1304333333.3333333,
+     "dbm": -39.79385376,
+     "rbw_hz": 1000000.0,
+     "floor_dbm": -68.48664093,
+     "limit_dbm": -13.0,
+     "margin_db": 26.793853759999998,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 1594333333.3333333,
+     "dbm": -52.42538452,
+     "rbw_hz": 1000000.0,
+     "floor_dbm": -68.48664093,
+     "limit_dbm": -13.0,
+     "margin_db": 39.42538452,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 2754000000.0,
+     "dbm": -57.09518051,
+     "rbw_hz": 1000000.0,
+     "floor_dbm": -68.48664093,
+     "limit_dbm": -13.0,
+     "margin_db": 44.09518051,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "transmit",
+     "freq_hz": 3043666666.6666665,
+     "dbm": -58.03168488,
+     "rbw_hz": 1000000.0,
+     "floor_dbm": -68.48664093,
+     "limit_dbm": -13.0,
+     "margin_db": 45.03168488,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    }
+   ],
+   "worst_margin_db": 13.01861191,
+   "antenna": "BAND2",
+   "gain": 64.04119982655925
+  },
+  "standby": {
+   "segments": [
+    {
+     "start_hz": 150000.0,
+     "stop_hz": 30000000.0,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.13134766,
+     "max_dbm": -70.77850342,
+     "level_offset_db": 1.32,
+     "overload": 0
+    },
+    {
+     "start_hz": 30000000.0,
+     "stop_hz": 515000000.0,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "max_dbm": -40.39131927,
+     "level_offset_db": 1.51,
+     "overload": 0
+    },
+    {
+     "start_hz": 515000000.0,
+     "stop_hz": 1000000000.0,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -76.79815674,
+     "max_dbm": -64.96039581,
+     "level_offset_db": 2.59,
+     "overload": 0
+    },
+    {
+     "start_hz": 1000000000.0,
+     "stop_hz": 4000000000.0,
+     "rbw_hz": 1000000.0,
+     "floor_dbm": -68.51998901,
+     "max_dbm": -64.18717194,
+     "level_offset_db": 2.59,
+     "overload": 0
+    }
+   ],
+   "targeted": {
+    "2f_lo": {
+     "freq_hz": 289850000.0,
+     "dbm": -73.39186859,
+     "floor_dbm": -76.81707382,
+     "limit_dbm": -57.0,
+     "margin_db": 16.39186859
+    },
+    "3f_lo": {
+     "freq_hz": 434775000.0,
+     "dbm": -73.130867,
+     "floor_dbm": -77.18055724999999,
+     "limit_dbm": -57.0,
+     "margin_db": 16.130866999999995
+    },
+    "4f_lo": {
+     "freq_hz": 579700000.0,
+     "dbm": -72.96086884,
+     "floor_dbm": -76.99565505999999,
+     "limit_dbm": -57.0,
+     "margin_db": 15.960868840000003
+    },
+    "5f_lo": {
+     "freq_hz": 724625000.0,
+     "dbm": -64.12178802,
+     "floor_dbm": -76.538520815,
+     "limit_dbm": -57.0,
+     "margin_db": 7.121788019999997
+    },
+    "6f_lo": {
+     "freq_hz": 869550000.0,
+     "dbm": -74.04773712,
+     "floor_dbm": -76.80207825,
+     "limit_dbm": -57.0,
+     "margin_db": 17.047737119999994
+    },
+    "7f_lo": {
+     "freq_hz": 1014475000.0,
+     "dbm": -73.50653839,
+     "floor_dbm": -76.195484165,
+     "limit_dbm": -47.0,
+     "margin_db": 26.506538390000003
+    },
+    "fc+1fs": {
+     "freq_hz": 145151400.0,
+     "dbm": -70.73721032538317,
+     "floor_dbm": -70.04818362042954,
+     "limit_dbm": -57.0,
+     "margin_db": 13.737210325383174
+    },
+    "fc-1fs": {
+     "freq_hz": 144698600.0,
+     "dbm": -70.29854407367576,
+     "floor_dbm": -70.28601144809008,
+     "limit_dbm": -57.0,
+     "margin_db": 13.298544073675757
+    },
+    "fc+2fs": {
+     "freq_hz": 145377800.0,
+     "dbm": -70.72479213946524,
+     "floor_dbm": -70.4101318388512,
+     "limit_dbm": -57.0,
+     "margin_db": 13.724792139465237
+    },
+    "fc-2fs": {
+     "freq_hz": 144472200.0,
+     "dbm": -70.76803991833498,
+     "floor_dbm": -70.37606630844363,
+     "limit_dbm": -57.0,
+     "margin_db": 13.768039918334978
+    }
+   },
+   "spurs": [
+    {
+     "mode": "standby",
+     "freq_hz": 2010650.0,
+     "dbm": -74.83648682,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.13134766,
+     "limit_dbm": -57.0,
+     "margin_db": 17.836486820000005,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 10866150.0,
+     "dbm": -72.92621613,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.13134766,
+     "limit_dbm": -57.0,
+     "margin_db": 15.92621613,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 15075000.0,
+     "dbm": -70.77850342,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -85.13134766,
+     "limit_dbm": -57.0,
+     "margin_db": 13.778503420000007,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 142573888.8888889,
+     "dbm": -62.17068481,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 5.170684809999997,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 142951111.1111111,
+     "dbm": -63.36889648,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.3688964799999965,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 143274444.44444445,
+     "dbm": -63.21032715,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.210327149999998,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 143490000.0,
+     "dbm": -64.42090607,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 7.420906070000001,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 143759444.44444445,
+     "dbm": -63.02947998,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.029479979999998,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 144028888.8888889,
+     "dbm": -62.63553619,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 5.635536190000003,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 144244444.44444445,
+     "dbm": -62.54347992,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 5.543479920000003,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 144567777.7777778,
+     "dbm": -63.6746521,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.674652100000003,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 144945000.0,
+     "dbm": -40.39131927,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": -16.608680730000003,
+     "pass_with_uncertainty": false,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 145483888.8888889,
+     "dbm": -63.45693207,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.456932070000001,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 145699444.44444445,
+     "dbm": -65.47148895,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 8.471488949999994,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 145915000.0,
+     "dbm": -63.50765991,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.507659910000001,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 146292222.2222222,
+     "dbm": -63.40713501,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.4071350099999975,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 146507777.7777778,
+     "dbm": -62.95235443,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 5.95235443,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 146831111.1111111,
+     "dbm": -63.48512268,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 6.4851226800000035,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 147316111.1111111,
+     "dbm": -65.54883575,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 8.548835749999995,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 147693333.33333334,
+     "dbm": -66.69996643,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.27835846,
+     "limit_dbm": -57.0,
+     "margin_db": 9.699966430000003,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    },
+    {
+     "mode": "standby",
+     "freq_hz": 724627777.7777778,
+     "dbm": -64.96039581,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -76.79815674,
+     "limit_dbm": -57.0,
+     "margin_db": 7.960395809999994,
+     "pass_with_uncertainty": true,
+     "carrier_skirt": false
+    }
+   ],
+   "worst_margin_db": -16.608680730000003,
+   "antenna": "BAND2",
+   "gain": 64.04119982655925
+  },
+  "standby_none": {
+   "segments": [
+    {
+     "start_hz": 150000.0,
+     "stop_hz": 30000000.0,
+     "rbw_hz": 10000.0,
+     "floor_dbm": -87.97589111,
+     "max_dbm": -79.42045593,
+     "level_offset_db": 1.32,
+     "overload": 0
+    },
+    {
+     "start_hz": 30000000.0,
+     "stop_hz": 515000000.0,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -77.46395111,
+     "max_dbm": -69.97312164,
+     "level_offset_db": 1.51,
+     "overload": 0
+    },
+    {
+     "start_hz": 515000000.0,
+     "stop_hz": 1000000000.0,
+     "rbw_hz": 100000.0,
+     "floor_dbm": -76.86231995,
+     "max_dbm": -69.73454285,
+     "level_offset_db": 2.59,
+     "overload": 0
+    },
+    {
+     "start_hz": 1000000000.0,
+     "stop_hz": 4000000000.0,
+     "rbw_hz": 1000000.0,
+     "floor_dbm": -68.52033234,
+     "max_dbm": -63.73258209,
+     "level_offset_db": 2.59,
+     "overload": 0
+    }
+   ],
+   "targeted": {
+    "2f_lo": {
+     "freq_hz": 289850000.0,
+     "dbm": -73.27576447,
+     "floor_dbm": -77.534637455,
+     "limit_dbm": -57.0,
+     "margin_db": 16.27576447
+    },
+    "3f_lo": {
+     "freq_hz": 434775000.0,
+     "dbm": -73.16703796,
+     "floor_dbm": -77.09135437,
+     "limit_dbm": -57.0,
+     "margin_db": 16.167037960000002
+    },
+    "4f_lo": {
+     "freq_hz": 579700000.0,
+     "dbm": -72.73534393,
+     "floor_dbm": -77.2304306,
+     "limit_dbm": -57.0,
+     "margin_db": 15.735343929999999
+    },
+    "5f_lo": {
+     "freq_hz": 724625000.0,
+     "dbm": -74.34295654,
+     "floor_dbm": -76.476776125,
+     "limit_dbm": -57.0,
+     "margin_db": 17.342956540000003
+    },
+    "6f_lo": {
+     "freq_hz": 869550000.0,
+     "dbm": -73.6729126,
+     "floor_dbm": -76.60840225000001,
+     "limit_dbm": -57.0,
+     "margin_db": 16.672912600000004
+    },
+    "7f_lo": {
+     "freq_hz": 1014475000.0,
+     "dbm": -74.49195862,
+     "floor_dbm": -76.60271835500001,
+     "limit_dbm": -47.0,
+     "margin_db": 27.491958620000005
+    },
+    "fc+1fs": {
+     "freq_hz": 145151400.0,
+     "dbm": -82.25118452028624,
+     "floor_dbm": -82.10807867920771,
+     "limit_dbm": -57.0,
+     "margin_db": 25.251184520286245
+    },
+    "fc-1fs": {
+     "freq_hz": 144698600.0,
+     "dbm": -82.22765466313251,
+     "floor_dbm": -82.67028540245724,
+     "limit_dbm": -57.0,
+     "margin_db": 25.227654663132512
+    },
+    "fc+2fs": {
+     "freq_hz": 145377800.0,
+     "dbm": -82.35662226518832,
+     "floor_dbm": -81.91188602057932,
+     "limit_dbm": -57.0,
+     "margin_db": 25.35662226518832
+    },
+    "fc-2fs": {
+     "freq_hz": 144472200.0,
+     "dbm": -82.32067024576443,
+     "floor_dbm": -82.4738325510581,
+     "limit_dbm": -57.0,
+     "margin_db": 25.320670245764433
+    }
+   },
+   "spurs": [],
+   "worst_margin_db": 15.735343929999999,
+   "antenna": "NONE",
+   "gain": -6.020599913279624
+  }
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "path": {
+  "byte": 2,
+  "port": "fsu (RF2)",
+  "path": "fsu"
+ },
+ "radio": {
+  "driver": "FT601",
+  "hardware": "LimeSDR-Mini_v2",
+  "hardware_info": {
+   "boardSerialNumber": "0x1dbb79bb097f95",
+   "firmwareVersion": "10",
+   "gatewareVersion": "2.6",
+   "hardwareVersion": "7",
+   "protocolVersion": "1"
+  },
+  "sample_rate": 226399.99787012738,
+  "frequency": 144924999.47547913,
+  "frequency_components": {
+   "RF": 144924999.47547913,
+   "BB": 0.0
+  },
+  "antenna": "BAND2",
+  "bandwidth": -1.0,
+  "gain": 64.04119982655925,
+  "gain_elements": {
+   "PAD": 52.0,
+   "IAMP": 12.041199826559248
+  },
+  "clock_source": "internal",
+  "lo_locked": "true",
+  "calibration_mode": "stored",
+  "calibration": "stored DC offset -0.1242+0.1355j",
+  "calibration_log": [],
+  "dc_offset": "(-0.12598425196850394+0.13385826771653545j)",
+  "iq_balance": "(1+0j)"
+ },
+ "fsu_settings_last": {
+  "center": "144472200",
+  "span": "150000",
+  "rbw": "3000",
+  "vbw": "10000",
+  "points": "1001",
+  "sweep_time": "0.02",
+  "att": "20",
+  "ref": "10",
+  "level_offset": "1.3",
+  "detector": "RMS",
+  "trace_mode": "AVER",
+  "count": "5",
+  "ref_osc": "INT"
+ },
+ "stop": "2026-10-15T19:35:57.442Z"
+}

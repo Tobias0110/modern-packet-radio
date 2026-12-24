@@ -1,0 +1,2783 @@
+{
+ "params": {
+  "codewords_per_cell": 182000,
+  "chunk": 5000,
+  "seed": 70005,
+  "jobs": 54,
+  "init_pen": 4096
+ },
+ "wall_seconds": 1634.4,
+ "total_codewords": 20020000,
+ "production_kernel": "vext",
+ "mismatches_total": {
+  "scalar": {
+   "decisions": 0,
+   "bits": 0,
+   "metrics": 0
+  },
+  "vext": {
+   "decisions": 0,
+   "bits": 0,
+   "metrics": 0
+  },
+  "decode_codeword": {
+   "decisions": 0,
+   "bits": 0,
+   "metrics": 0
+  }
+ },
+ "codewords_with_any_mismatch": 0,
+ "pass": true,
+ "cells": [
+  {
+   "mode": "QPSK 1/2",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5022,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 73757,
+   "max_compare_operand": 5090,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5120,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4350,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4824,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 70403,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4864,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4800,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 74508,
+   "max_compare_operand": 4772,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 3/4",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4862,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4350,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4756,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 73762,
+   "max_compare_operand": 4788,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4864,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5040,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5112,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 71782,
+   "max_compare_operand": 5034,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 5120,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4350,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4830,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 73178,
+   "max_compare_operand": 4736,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4864,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4780,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 74382,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4862,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4350,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4766,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 71013,
+   "max_compare_operand": 4650,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4864,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4350,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4828,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 72373,
+   "max_compare_operand": 4800,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4864,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4758,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 73234,
+   "max_compare_operand": 4618,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4862,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "alt",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4350,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "zero",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4096,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "wrong",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4604,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "right",
+   "codewords": 182000,
+   "ref_decode_errors": 0,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "erase",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "segment",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "uniform",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4772,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "randsign",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4858,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "noise",
+   "codewords": 182000,
+   "ref_decode_errors": 72030,
+   "max_compare_operand": 4500,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "class": "extra",
+   "codewords": 182000,
+   "ref_decode_errors": 182000,
+   "max_compare_operand": 4864,
+   "mismatches": {
+    "scalar": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "vext": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    },
+    "decode_codeword": {
+     "decisions": 0,
+     "bits": 0,
+     "metrics": 0
+    }
+   },
+   "codewords_with_any_mismatch": 0
+  }
+ ]
+}

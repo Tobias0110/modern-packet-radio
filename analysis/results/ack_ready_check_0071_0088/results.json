@@ -1,0 +1,274 @@
+{
+ "clean": [
+  {
+   "label": "64-QAM 5/6, 7936 B",
+   "which": "tnc",
+   "kbps_prot": 95.47601712885724,
+   "kbps_cons": 95.47601712885724,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "64-QAM 5/6, 7936 B",
+   "which": "sim",
+   "kbps_prot": 95.47601712885724,
+   "kbps_cons": 95.47601712885724,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "64-QAM 5/6, 2048 B",
+   "which": "tnc",
+   "kbps_prot": 66.9017864209585,
+   "kbps_cons": 66.9017864209585,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "64-QAM 5/6, 2048 B",
+   "which": "sim",
+   "kbps_prot": 66.9017864209585,
+   "kbps_cons": 66.9017864209585,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "64-QAM 5/6, 250 B",
+   "which": "tnc",
+   "kbps_prot": 18.254139022738816,
+   "kbps_cons": 18.254139022738816,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "64-QAM 5/6, 250 B",
+   "which": "sim",
+   "kbps_prot": 18.254139022738816,
+   "kbps_cons": 18.254139022738816,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "QPSK 1/2, 7936 B",
+   "which": "tnc",
+   "kbps_prot": 22.413268311053383,
+   "kbps_cons": 22.413268311053383,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "QPSK 1/2, 7936 B",
+   "which": "sim",
+   "kbps_prot": 22.413268311053383,
+   "kbps_cons": 22.413268311053383,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "scalar 64-QAM 5/6, 7936 B",
+   "which": "tnc",
+   "kbps_prot": 86.67406091501691,
+   "kbps_cons": 86.67406091501691,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "scalar 64-QAM 5/6, 7936 B",
+   "which": "sim",
+   "kbps_prot": 86.6740609150169,
+   "kbps_cons": 86.6740609150169,
+   "spurious_per_ex": 0.0
+  },
+  {
+   "label": "64-QAM 5/6, 7936 B, spread 0.25",
+   "which": "tnc",
+   "kbps_prot": 95.4205684424878,
+   "kbps_cons": 95.4205684424878,
+   "spurious_per_ex": 0.00075
+  },
+  {
+   "label": "64-QAM 5/6, 7936 B, spread 0.25",
+   "which": "sim",
+   "kbps_prot": 95.42056841989732,
+   "kbps_cons": 95.42056841989732,
+   "spurious_per_ex": 0.00075
+  },
+  {
+   "label": "64-QAM 5/6, 7936 B, spread 0.25, k 0.25 m 5",
+   "which": "tnc",
+   "kbps_prot": 85.77359943263659,
+   "kbps_cons": 85.77359943263659,
+   "spurious_per_ex": 0.117
+  },
+  {
+   "label": "64-QAM 5/6, 7936 B, spread 0.25, k 0.25 m 5",
+   "which": "sim",
+   "kbps_prot": 85.77359765290979,
+   "kbps_cons": 85.77359765290979,
+   "spurious_per_ex": 0.117
+  },
+  {
+   "label": "64-QAM 5/6, 7936 B, spread 0.10, k 0.25 m 5, no chip",
+   "which": "tnc",
+   "kbps_prot": 96.46775846267482,
+   "kbps_cons": 96.46775846267482,
+   "spurious_per_ex": 0.00025
+  },
+  {
+   "label": "64-QAM 5/6, 7936 B, spread 0.10, k 0.25 m 5, no chip",
+   "which": "sim",
+   "kbps_prot": 96.4677584578646,
+   "kbps_cons": 96.4677584578646,
+   "spurious_per_ex": 0.00025
+  },
+  {
+   "label": "16-QAM 3/4, 7936 B, k 0.25 m 5, no chip",
+   "which": "tnc",
+   "kbps_prot": 62.229261297380376,
+   "kbps_cons": 62.229261297380376,
+   "spurious_per_ex": 0.001
+  },
+  {
+   "label": "16-QAM 3/4, 7936 B, k 0.25 m 5, no chip",
+   "which": "sim",
+   "kbps_prot": 62.22926126803508,
+   "kbps_cons": 62.22926126803508,
+   "spurious_per_ex": 0.001
+  }
+ ],
+ "fading": [
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "which": "tnc",
+   "kbps_prot": 55.83453962184937,
+   "kbps_cons": 55.83453962184937,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2119,
+   "per_seed_cons": [
+    55.72937917885671,
+    56.56041525536106,
+    54.97118580079901,
+    56.07879198759209
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "which": "tnc-start",
+   "kbps_prot": 53.68550865386367,
+   "kbps_cons": 53.68550865386367,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2038,
+   "per_seed_cons": [
+    52.78232791911268,
+    55.15552447342218,
+    53.04543508837304,
+    53.75876196867093
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 18.0,
+   "which": "sim",
+   "kbps_prot": 53.23675361537827,
+   "kbps_cons": 53.23675361537827,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2020,
+   "per_seed_cons": [
+    52.64627581133509,
+    52.96200857245651,
+    53.407080839092565,
+    53.931332291881
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "which": "tnc",
+   "kbps_prot": 91.47569261123942,
+   "kbps_cons": 91.47569261123942,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3463,
+   "per_seed_cons": [
+    91.46879430777444,
+    91.38258021432479,
+    91.3326640026598,
+    91.71869613482056
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "which": "tnc-start",
+   "kbps_prot": 91.39421019944112,
+   "kbps_cons": 91.39421019944112,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3459,
+   "per_seed_cons": [
+    91.51719922617688,
+    91.33350750203093,
+    90.95598594423299,
+    91.77045681913542
+   ]
+  },
+  {
+   "scenario": "ALPINE",
+   "snr34_db": 26.0,
+   "which": "sim",
+   "kbps_prot": 91.40135625153827,
+   "kbps_cons": 91.40135625153827,
+   "spurious_per_ex": 0.0,
+   "exchanges": 3461,
+   "per_seed_cons": [
+    91.66177283404068,
+    91.27448307222,
+    91.11795489084265,
+    91.55087557255146
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "which": "tnc",
+   "kbps_prot": 60.6384197017625,
+   "kbps_cons": 60.6384197017625,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2299,
+   "per_seed_cons": [
+    60.988724466556626,
+    60.3181457006966,
+    60.56449314417366,
+    60.68259658551063
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "which": "tnc-start",
+   "kbps_prot": 59.06160210917927,
+   "kbps_cons": 59.06160210917927,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2243,
+   "per_seed_cons": [
+    58.7838855810913,
+    59.40015158652965,
+    58.38522479543979,
+    59.67776295978105
+   ]
+  },
+  {
+   "scenario": "STRESS",
+   "snr34_db": 18.0,
+   "which": "sim",
+   "kbps_prot": 58.20226573371269,
+   "kbps_cons": 58.20226573371269,
+   "spurious_per_ex": 0.0,
+   "exchanges": 2208,
+   "per_seed_cons": [
+    58.95582122965176,
+    57.888650947680425,
+    57.070625554182996,
+    58.894781579015614
+   ]
+  }
+ ],
+ "seconds": 600.0,
+ "seeds": [
+  1,
+  2,
+  3,
+  4
+ ]
+}

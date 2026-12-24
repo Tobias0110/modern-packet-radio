@@ -1,0 +1,3702 @@
+{
+ "channels": {
+  "static": {
+   "k_db": 24.0,
+   "fd": 0.5
+  },
+  "moving": {
+   "k_db": 12.5,
+   "fd": 6.7,
+   "shadow_db": 4.2
+  },
+  "hill": {
+   "k_db": 5.8,
+   "fd": 6.7,
+   "shadow_db": 7.5
+  },
+  "highway": {
+   "k_db": 4.3,
+   "fd": 13.4,
+   "shadow_db": 3.9,
+   "dropouts": true
+  },
+  "rayleigh0.5": {
+   "k_db": null,
+   "fd": 0.5
+  },
+  "rayleigh5": {
+   "k_db": null,
+   "fd": 5.0
+  },
+  "rayleigh13": {
+   "k_db": null,
+   "fd": 13.4
+  },
+  "impulses": {
+   "k_db": 24.0,
+   "fd": 0.5,
+   "extra_loss": 0.05
+  }
+ },
+ "duration_s": 300.0,
+ "seeds": 3,
+ "real_rx": true,
+ "strategies": [
+  "olla0",
+  "olla0.5",
+  "olla1",
+  "olla2",
+  "genie",
+  "base"
+ ],
+ "cells": {
+  "static_10_512": {
+   "olla0": {
+    "goodput_kbps": 20.91857858583148,
+    "cw_per": 0.09644319236334646,
+    "mode_changes_per_min": 183.11301184082117,
+    "rung_low_frac": 0.2289265947693705
+   },
+   "olla0.5": {
+    "goodput_kbps": 20.808118939954444,
+    "cw_per": 0.09786906921424278,
+    "mode_changes_per_min": 185.1468276149748,
+    "rung_low_frac": 0.2336280843135705
+   },
+   "olla1": {
+    "goodput_kbps": 20.84405603497601,
+    "cw_per": 0.09812455831328167,
+    "mode_changes_per_min": 183.99423654188845,
+    "rung_low_frac": 0.2234865745080256
+   },
+   "olla2": {
+    "goodput_kbps": 20.83131697170904,
+    "cw_per": 0.09889319805916814,
+    "mode_changes_per_min": 184.73437083156125,
+    "rung_low_frac": 0.21815911148548825
+   },
+   "genie": {
+    "goodput_kbps": 24.431401938513915,
+    "cw_per": 0.013728933449928251,
+    "mode_changes_per_min": 65.02533501545123,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_10_2048": {
+   "olla0": {
+    "goodput_kbps": 28.12069588279553,
+    "cw_per": 0.09694445670200451,
+    "mode_changes_per_min": 65.65789054897749,
+    "rung_low_frac": 0.34339335283284145
+   },
+   "olla0.5": {
+    "goodput_kbps": 28.24870592909133,
+    "cw_per": 0.09793378718941942,
+    "mode_changes_per_min": 62.06736149998513,
+    "rung_low_frac": 0.3421200656141207
+   },
+   "olla1": {
+    "goodput_kbps": 28.322838869392054,
+    "cw_per": 0.09828099597040652,
+    "mode_changes_per_min": 67.55127443616612,
+    "rung_low_frac": 0.33168724165004054
+   },
+   "olla2": {
+    "goodput_kbps": 28.29578040580249,
+    "cw_per": 0.0990834152325132,
+    "mode_changes_per_min": 64.62189314131116,
+    "rung_low_frac": 0.332807302150902
+   },
+   "genie": {
+    "goodput_kbps": 32.235432948422776,
+    "cw_per": 0.02848655067902314,
+    "mode_changes_per_min": 50.18048717654557,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_15_512": {
+   "olla0": {
+    "goodput_kbps": 28.52484733071715,
+    "cw_per": 0.0487421275999149,
+    "mode_changes_per_min": 87.32074288277234,
+    "rung_low_frac": 0.08563565512835503
+   },
+   "olla0.5": {
+    "goodput_kbps": 27.17281350016718,
+    "cw_per": 0.08226264376112795,
+    "mode_changes_per_min": 115.38936585706018,
+    "rung_low_frac": 0.05245288080757308
+   },
+   "olla1": {
+    "goodput_kbps": 26.459621052838827,
+    "cw_per": 0.09697752234249353,
+    "mode_changes_per_min": 131.08481281140106,
+    "rung_low_frac": 0.045266588507968795
+   },
+   "olla2": {
+    "goodput_kbps": 26.376105320247905,
+    "cw_per": 0.09821038393717475,
+    "mode_changes_per_min": 126.71198980066826,
+    "rung_low_frac": 0.04237702698513258
+   },
+   "genie": {
+    "goodput_kbps": 29.89619186200495,
+    "cw_per": 0.021018557183401593,
+    "mode_changes_per_min": 28.004010686689313,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_15_2048": {
+   "olla0": {
+    "goodput_kbps": 41.069021496832235,
+    "cw_per": 0.06548401262918087,
+    "mode_changes_per_min": 35.40381251347501,
+    "rung_low_frac": 0.13436634660337324
+   },
+   "olla0.5": {
+    "goodput_kbps": 40.271166655087846,
+    "cw_per": 0.08785657977562462,
+    "mode_changes_per_min": 43.01399168458983,
+    "rung_low_frac": 0.12472118634756958
+   },
+   "olla1": {
+    "goodput_kbps": 39.946699133777756,
+    "cw_per": 0.09664277270323783,
+    "mode_changes_per_min": 46.84466459986962,
+    "rung_low_frac": 0.12711769079083843
+   },
+   "olla2": {
+    "goodput_kbps": 39.936400142241666,
+    "cw_per": 0.09828369863099622,
+    "mode_changes_per_min": 46.635904547985206,
+    "rung_low_frac": 0.12257864242615708
+   },
+   "genie": {
+    "goodput_kbps": 42.788533526160734,
+    "cw_per": 0.04319488805843511,
+    "mode_changes_per_min": 9.558375605973312,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_20_512": {
+   "olla0": {
+    "goodput_kbps": 40.5999753246396,
+    "cw_per": 0.008855816572596903,
+    "mode_changes_per_min": 12.858375757155137,
+    "rung_low_frac": 0.009803177110226893
+   },
+   "olla0.5": {
+    "goodput_kbps": 39.61863595723935,
+    "cw_per": 0.02622528535792633,
+    "mode_changes_per_min": 35.61510190037147,
+    "rung_low_frac": 0.0034453345196060587
+   },
+   "olla1": {
+    "goodput_kbps": 37.66544669818127,
+    "cw_per": 0.06057011129218683,
+    "mode_changes_per_min": 86.45130945462506,
+    "rung_low_frac": 0.0024339712106532037
+   },
+   "olla2": {
+    "goodput_kbps": 35.590742389887886,
+    "cw_per": 0.09767646734941086,
+    "mode_changes_per_min": 126.31142461843386,
+    "rung_low_frac": 0.0007708402158352604
+   },
+   "genie": {
+    "goodput_kbps": 40.891869595105305,
+    "cw_per": 0.0047338248545477175,
+    "mode_changes_per_min": 5.386335818768784,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_20_2048": {
+   "olla0": {
+    "goodput_kbps": 67.57986412779512,
+    "cw_per": 0.013018892289414894,
+    "mode_changes_per_min": 6.1259933603684305,
+    "rung_low_frac": 0.012590770369796443
+   },
+   "olla0.5": {
+    "goodput_kbps": 66.71446474139765,
+    "cw_per": 0.027516595384478305,
+    "mode_changes_per_min": 12.658600254157763,
+    "rung_low_frac": 0.0058771393224079675
+   },
+   "olla1": {
+    "goodput_kbps": 64.6000353319228,
+    "cw_per": 0.060429923051017624,
+    "mode_changes_per_min": 30.89409238367804,
+    "rung_low_frac": 0.004783841772728332
+   },
+   "olla2": {
+    "goodput_kbps": 62.2647095990669,
+    "cw_per": 0.09722442505947661,
+    "mode_changes_per_min": 49.67739076625051,
+    "rung_low_frac": 0.003172085646312451
+   },
+   "genie": {
+    "goodput_kbps": 68.15325122300662,
+    "cw_per": 0.008646917534027222,
+    "mode_changes_per_min": 1.6155999215989842,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_25_512": {
+   "olla0": {
+    "goodput_kbps": 43.75944594381925,
+    "cw_per": 0.049112151037609825,
+    "mode_changes_per_min": 137.15523222339675,
+    "rung_low_frac": 0.10848445101887073
+   },
+   "olla0.5": {
+    "goodput_kbps": 43.17214349968456,
+    "cw_per": 0.05732177050571711,
+    "mode_changes_per_min": 79.1832242206313,
+    "rung_low_frac": 0.048621480408759576
+   },
+   "olla1": {
+    "goodput_kbps": 42.65641471083507,
+    "cw_per": 0.06363310767720849,
+    "mode_changes_per_min": 52.450249665232626,
+    "rung_low_frac": 0.028795944792107227
+   },
+   "olla2": {
+    "goodput_kbps": 41.98147711798135,
+    "cw_per": 0.0713547642174856,
+    "mode_changes_per_min": 25.990183100067355,
+    "rung_low_frac": 0.012913689284837849
+   },
+   "genie": {
+    "goodput_kbps": 46.8836411942542,
+    "cw_per": 0.005432915658558017,
+    "mode_changes_per_min": 42.01222625097547,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_25_2048": {
+   "olla0": {
+    "goodput_kbps": 82.8547970036504,
+    "cw_per": 0.06850000969641278,
+    "mode_changes_per_min": 85.50222243207322,
+    "rung_low_frac": 0.13106218483550655
+   },
+   "olla0.5": {
+    "goodput_kbps": 82.15253475176102,
+    "cw_per": 0.07909628454267942,
+    "mode_changes_per_min": 66.32007682797973,
+    "rung_low_frac": 0.09190354836744537
+   },
+   "olla1": {
+    "goodput_kbps": 81.83135180187743,
+    "cw_per": 0.08389289441189351,
+    "mode_changes_per_min": 56.75316198139751,
+    "rung_low_frac": 0.07974015216166208
+   },
+   "olla2": {
+    "goodput_kbps": 81.21489125116287,
+    "cw_per": 0.09238454801848313,
+    "mode_changes_per_min": 46.182326329683946,
+    "rung_low_frac": 0.06433848530992096
+   },
+   "genie": {
+    "goodput_kbps": 86.76775275401347,
+    "cw_per": 0.020369241541877123,
+    "mode_changes_per_min": 54.043148075488205,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_30_512": {
+   "olla0": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla0.5": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla1": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla2": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "genie": {
+    "goodput_kbps": 48.89070251746396,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_30_2048": {
+   "olla0": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla0.5": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla1": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla2": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "genie": {
+    "goodput_kbps": 92.9588652482259,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_35_512": {
+   "olla0": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla0.5": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla1": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla2": {
+    "goodput_kbps": 48.844828665338035,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "genie": {
+    "goodput_kbps": 48.89070251746396,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "static_35_2048": {
+   "olla0": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla0.5": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla1": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla2": {
+    "goodput_kbps": 92.61140144984545,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "genie": {
+    "goodput_kbps": 92.9588652482259,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_10_512": {
+   "olla0": {
+    "goodput_kbps": 8.84557375078203,
+    "cw_per": 0.18743552774989447,
+    "mode_changes_per_min": 11.577273397063072,
+    "rung_low_frac": 0.6024416180404492
+   },
+   "olla0.5": {
+    "goodput_kbps": 8.77120726822831,
+    "cw_per": 0.18606558120991434,
+    "mode_changes_per_min": 15.006773497353535,
+    "rung_low_frac": 0.5934511269899811
+   },
+   "olla1": {
+    "goodput_kbps": 8.723866927790581,
+    "cw_per": 0.19272486681025128,
+    "mode_changes_per_min": 15.141740567128773,
+    "rung_low_frac": 0.596229340667756
+   },
+   "olla2": {
+    "goodput_kbps": 8.429128191907813,
+    "cw_per": 0.19527361599379275,
+    "mode_changes_per_min": 23.556131906444737,
+    "rung_low_frac": 0.593305022408888
+   },
+   "genie": {
+    "goodput_kbps": 15.990600887257772,
+    "cw_per": 0.08525984322054808,
+    "mode_changes_per_min": 174.9630391623067,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.041795877736599,
+    "cw_per": 0.18028455284552847,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_10_2048": {
+   "olla0": {
+    "goodput_kbps": 10.02154351211765,
+    "cw_per": 0.1618729479839904,
+    "mode_changes_per_min": 6.975609275714921,
+    "rung_low_frac": 0.5429566978246491
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.51858105475243,
+    "cw_per": 0.16613565034617667,
+    "mode_changes_per_min": 9.724235894587984,
+    "rung_low_frac": 0.5441675441675441
+   },
+   "olla1": {
+    "goodput_kbps": 9.399731906877891,
+    "cw_per": 0.16457247836725872,
+    "mode_changes_per_min": 11.627654219569564,
+    "rung_low_frac": 0.5828528201684305
+   },
+   "olla2": {
+    "goodput_kbps": 8.997843385602296,
+    "cw_per": 0.15152021392757825,
+    "mode_changes_per_min": 15.233019837914803,
+    "rung_low_frac": 0.5776958766107069
+   },
+   "genie": {
+    "goodput_kbps": 18.76801795490184,
+    "cw_per": 0.1533165976043569,
+    "mode_changes_per_min": 61.10555467141524,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.526795540895543,
+    "cw_per": 0.1725829725829726,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_15_512": {
+   "olla0": {
+    "goodput_kbps": 21.264028487717525,
+    "cw_per": 0.09511524343380744,
+    "mode_changes_per_min": 165.60921668250822,
+    "rung_low_frac": 0.5544718595368854
+   },
+   "olla0.5": {
+    "goodput_kbps": 21.24045072011114,
+    "cw_per": 0.09515747391376723,
+    "mode_changes_per_min": 168.03073392039335,
+    "rung_low_frac": 0.5438789500411852
+   },
+   "olla1": {
+    "goodput_kbps": 21.23556359925951,
+    "cw_per": 0.09595192463300183,
+    "mode_changes_per_min": 167.72154956618866,
+    "rung_low_frac": 0.550727823331759
+   },
+   "olla2": {
+    "goodput_kbps": 21.0683286217409,
+    "cw_per": 0.09672967717681143,
+    "mode_changes_per_min": 164.39473797061947,
+    "rung_low_frac": 0.5457936890342951
+   },
+   "genie": {
+    "goodput_kbps": 27.04575631533267,
+    "cw_per": 0.02320592736957398,
+    "mode_changes_per_min": 267.75815488650545,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.158382353174389,
+    "cw_per": 0.011382113821138212,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_15_2048": {
+   "olla0": {
+    "goodput_kbps": 21.849411210548578,
+    "cw_per": 0.1020296621704944,
+    "mode_changes_per_min": 51.661147443476096,
+    "rung_low_frac": 0.609935498866406
+   },
+   "olla0.5": {
+    "goodput_kbps": 21.456203822845307,
+    "cw_per": 0.10176043915436529,
+    "mode_changes_per_min": 51.734901395247675,
+    "rung_low_frac": 0.612534181301904
+   },
+   "olla1": {
+    "goodput_kbps": 21.495308085590327,
+    "cw_per": 0.10405661550529231,
+    "mode_changes_per_min": 50.23467211354464,
+    "rung_low_frac": 0.6283836018946768
+   },
+   "olla2": {
+    "goodput_kbps": 21.723388679431263,
+    "cw_per": 0.10402406864190666,
+    "mode_changes_per_min": 49.50164237431553,
+    "rung_low_frac": 0.6236462812531185
+   },
+   "genie": {
+    "goodput_kbps": 33.977282268393594,
+    "cw_per": 0.06972620907047136,
+    "mode_changes_per_min": 99.41529608237262,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.502963284063933,
+    "cw_per": 0.017027417027417027,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_20_512": {
+   "olla0": {
+    "goodput_kbps": 29.504355860818933,
+    "cw_per": 0.09772645254046397,
+    "mode_changes_per_min": 221.91381764487423,
+    "rung_low_frac": 0.49190671266212477
+   },
+   "olla0.5": {
+    "goodput_kbps": 29.582743469760654,
+    "cw_per": 0.09855791064945578,
+    "mode_changes_per_min": 221.1675345117982,
+    "rung_low_frac": 0.49206068298237576
+   },
+   "olla1": {
+    "goodput_kbps": 29.435227426095107,
+    "cw_per": 0.09867338397854153,
+    "mode_changes_per_min": 221.0851871215651,
+    "rung_low_frac": 0.49393662957824386
+   },
+   "olla2": {
+    "goodput_kbps": 29.46177435642244,
+    "cw_per": 0.09920995308826304,
+    "mode_changes_per_min": 226.02439856745013,
+    "rung_low_frac": 0.4957650901845925
+   },
+   "genie": {
+    "goodput_kbps": 35.36210867059996,
+    "cw_per": 0.015198428868034353,
+    "mode_changes_per_min": 345.601662441813,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.295542927431724,
+    "cw_per": 0.0004065040650406504,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_20_2048": {
+   "olla0": {
+    "goodput_kbps": 40.243571776339024,
+    "cw_per": 0.09950939308911448,
+    "mode_changes_per_min": 80.93424592489048,
+    "rung_low_frac": 0.5531136580235312
+   },
+   "olla0.5": {
+    "goodput_kbps": 40.37527970147675,
+    "cw_per": 0.09975807202542246,
+    "mode_changes_per_min": 82.07812344187874,
+    "rung_low_frac": 0.5550105036355187
+   },
+   "olla1": {
+    "goodput_kbps": 40.274493121012085,
+    "cw_per": 0.10008189679318531,
+    "mode_changes_per_min": 79.67521319342539,
+    "rung_low_frac": 0.5510598693822879
+   },
+   "olla2": {
+    "goodput_kbps": 40.138944543386195,
+    "cw_per": 0.10101962061104819,
+    "mode_changes_per_min": 81.40352876395053,
+    "rung_low_frac": 0.5537038537907565
+   },
+   "genie": {
+    "goodput_kbps": 51.591266364925836,
+    "cw_per": 0.043670271805244874,
+    "mode_changes_per_min": 138.00484127659183,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_25_512": {
+   "olla0": {
+    "goodput_kbps": 36.503056351594324,
+    "cw_per": 0.0949182981324722,
+    "mode_changes_per_min": 230.7919422408172,
+    "rung_low_frac": 0.3834629354610592
+   },
+   "olla0.5": {
+    "goodput_kbps": 36.40914765469669,
+    "cw_per": 0.09727319512869337,
+    "mode_changes_per_min": 231.46693012586434,
+    "rung_low_frac": 0.37805144106618105
+   },
+   "olla1": {
+    "goodput_kbps": 36.43247329293414,
+    "cw_per": 0.09812029718129041,
+    "mode_changes_per_min": 232.30109131577117,
+    "rung_low_frac": 0.36537901121651295
+   },
+   "olla2": {
+    "goodput_kbps": 36.36630835379329,
+    "cw_per": 0.09886433479760337,
+    "mode_changes_per_min": 234.24985414579385,
+    "rung_low_frac": 0.3745779983201576
+   },
+   "genie": {
+    "goodput_kbps": 42.61197092800463,
+    "cw_per": 0.008032684819139808,
+    "mode_changes_per_min": 332.0785106298208,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_25_2048": {
+   "olla0": {
+    "goodput_kbps": 59.02933471474925,
+    "cw_per": 0.09829313703638393,
+    "mode_changes_per_min": 109.02829435994174,
+    "rung_low_frac": 0.4596083655373875
+   },
+   "olla0.5": {
+    "goodput_kbps": 58.903003873649936,
+    "cw_per": 0.09883180884889625,
+    "mode_changes_per_min": 105.08040425323208,
+    "rung_low_frac": 0.45052212071879993
+   },
+   "olla1": {
+    "goodput_kbps": 59.27933770268498,
+    "cw_per": 0.09914550391313598,
+    "mode_changes_per_min": 106.10118490537904,
+    "rung_low_frac": 0.44983967900577665
+   },
+   "olla2": {
+    "goodput_kbps": 58.88294521799096,
+    "cw_per": 0.1005858462363819,
+    "mode_changes_per_min": 110.09904404474305,
+    "rung_low_frac": 0.45718760713402623
+   },
+   "genie": {
+    "goodput_kbps": 70.67965008196553,
+    "cw_per": 0.02578594176671681,
+    "mode_changes_per_min": 162.01710885654674,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_30_512": {
+   "olla0": {
+    "goodput_kbps": 42.693751067109986,
+    "cw_per": 0.06099605800449598,
+    "mode_changes_per_min": 118.57776138184026,
+    "rung_low_frac": 0.15025089767938862
+   },
+   "olla0.5": {
+    "goodput_kbps": 42.527696725583354,
+    "cw_per": 0.0660418693915865,
+    "mode_changes_per_min": 113.52467720161393,
+    "rung_low_frac": 0.1381330747036573
+   },
+   "olla1": {
+    "goodput_kbps": 42.234189264241316,
+    "cw_per": 0.0710328904342431,
+    "mode_changes_per_min": 110.81994370277893,
+    "rung_low_frac": 0.13027835167003296
+   },
+   "olla2": {
+    "goodput_kbps": 41.86316845581619,
+    "cw_per": 0.07778987199310801,
+    "mode_changes_per_min": 105.03934313730282,
+    "rung_low_frac": 0.11913017709054226
+   },
+   "genie": {
+    "goodput_kbps": 46.63865870791293,
+    "cw_per": 0.004934398924436545,
+    "mode_changes_per_min": 202.05801704612017,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_30_2048": {
+   "olla0": {
+    "goodput_kbps": 79.0189767307417,
+    "cw_per": 0.07451228192869226,
+    "mode_changes_per_min": 65.04322226205623,
+    "rung_low_frac": 0.17493912159931613
+   },
+   "olla0.5": {
+    "goodput_kbps": 79.07959632938491,
+    "cw_per": 0.07773713406033811,
+    "mode_changes_per_min": 66.17319185949702,
+    "rung_low_frac": 0.17101743413921988
+   },
+   "olla1": {
+    "goodput_kbps": 79.01026162107156,
+    "cw_per": 0.08122047039384363,
+    "mode_changes_per_min": 62.056468395146254,
+    "rung_low_frac": 0.15361743435595615
+   },
+   "olla2": {
+    "goodput_kbps": 78.7070201363489,
+    "cw_per": 0.08624261639705162,
+    "mode_changes_per_min": 59.64252274209361,
+    "rung_low_frac": 0.15476423456002267
+   },
+   "genie": {
+    "goodput_kbps": 86.14552284273968,
+    "cw_per": 0.011091000558082572,
+    "mode_changes_per_min": 105.94185499729606,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_35_512": {
+   "olla0": {
+    "goodput_kbps": 48.076826653452315,
+    "cw_per": 0.009184890309612543,
+    "mode_changes_per_min": 10.705462801415527,
+    "rung_low_frac": 0.010928563637851845
+   },
+   "olla0.5": {
+    "goodput_kbps": 48.06148905218836,
+    "cw_per": 0.009983070004454003,
+    "mode_changes_per_min": 9.089148825982285,
+    "rung_low_frac": 0.0092297876393738
+   },
+   "olla1": {
+    "goodput_kbps": 48.06829400409777,
+    "cw_per": 0.01021649324743702,
+    "mode_changes_per_min": 6.800384394212433,
+    "rung_low_frac": 0.006591497026978686
+   },
+   "olla2": {
+    "goodput_kbps": 47.97601897357557,
+    "cw_per": 0.011295167634570653,
+    "mode_changes_per_min": 4.308982823072092,
+    "rung_low_frac": 0.0030121456947580735
+   },
+   "genie": {
+    "goodput_kbps": 48.714406641229594,
+    "cw_per": 0.0005655708815789643,
+    "mode_changes_per_min": 34.944623098154885,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "moving_35_2048": {
+   "olla0": {
+    "goodput_kbps": 90.25561382710235,
+    "cw_per": 0.01836753844959844,
+    "mode_changes_per_min": 10.031094563375667,
+    "rung_low_frac": 0.021165815195243604
+   },
+   "olla0.5": {
+    "goodput_kbps": 90.30594398224152,
+    "cw_per": 0.018827996870389947,
+    "mode_changes_per_min": 8.61749454851915,
+    "rung_low_frac": 0.016762645356650122
+   },
+   "olla1": {
+    "goodput_kbps": 90.33322715343986,
+    "cw_per": 0.019014988244505735,
+    "mode_changes_per_min": 7.741952441258839,
+    "rung_low_frac": 0.014756204155757785
+   },
+   "olla2": {
+    "goodput_kbps": 90.29950070355875,
+    "cw_per": 0.020399212580322207,
+    "mode_changes_per_min": 6.598430382888002,
+    "rung_low_frac": 0.012357050635682897
+   },
+   "genie": {
+    "goodput_kbps": 92.0240435599156,
+    "cw_per": 0.0015953534703981775,
+    "mode_changes_per_min": 26.99788892345396,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_10_512": {
+   "olla0": {
+    "goodput_kbps": 3.859268011232448,
+    "cw_per": 0.6395474764391204,
+    "mode_changes_per_min": 3.768520491607417,
+    "rung_low_frac": 0.2482093257407536
+   },
+   "olla0.5": {
+    "goodput_kbps": 3.763861379296836,
+    "cw_per": 0.6544012217594021,
+    "mode_changes_per_min": 4.845995792056026,
+    "rung_low_frac": 0.2535585467179335
+   },
+   "olla1": {
+    "goodput_kbps": 3.7647767582762843,
+    "cw_per": 0.6421793188976492,
+    "mode_changes_per_min": 5.787661430521496,
+    "rung_low_frac": 0.24130850310667587
+   },
+   "olla2": {
+    "goodput_kbps": 3.757988728584447,
+    "cw_per": 0.6517981948713679,
+    "mode_changes_per_min": 8.00757282983507,
+    "rung_low_frac": 0.2429717346644098
+   },
+   "genie": {
+    "goodput_kbps": 6.713363794917465,
+    "cw_per": 0.42216725854823206,
+    "mode_changes_per_min": 124.63135678994945,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 3.928706621205458,
+    "cw_per": 0.641869918699187,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_10_2048": {
+   "olla0": {
+    "goodput_kbps": 3.7056780947396617,
+    "cw_per": 0.7105546555631993,
+    "mode_changes_per_min": 0.4707677800319959,
+    "rung_low_frac": 0.13205586473101186
+   },
+   "olla0.5": {
+    "goodput_kbps": 3.5837530158117237,
+    "cw_per": 0.7205493323207391,
+    "mode_changes_per_min": 0.6051810401241594,
+    "rung_low_frac": 0.12508069109550027
+   },
+   "olla1": {
+    "goodput_kbps": 3.541551280285779,
+    "cw_per": 0.7184618785834921,
+    "mode_changes_per_min": 1.075214919701747,
+    "rung_low_frac": 0.1207856799663301
+   },
+   "olla2": {
+    "goodput_kbps": 3.4671719399383374,
+    "cw_per": 0.7150218541522889,
+    "mode_changes_per_min": 1.412820649476405,
+    "rung_low_frac": 0.14519898780768348
+   },
+   "genie": {
+    "goodput_kbps": 5.729976967996367,
+    "cw_per": 0.573205765528429,
+    "mode_changes_per_min": 40.12786703464713,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 3.684362287700879,
+    "cw_per": 0.7108225108225108,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_15_512": {
+   "olla0": {
+    "goodput_kbps": 6.904334980576877,
+    "cw_per": 0.36528974568767986,
+    "mode_changes_per_min": 16.08081958302449,
+    "rung_low_frac": 0.5232127935716768
+   },
+   "olla0.5": {
+    "goodput_kbps": 6.785222432705879,
+    "cw_per": 0.3719742091887454,
+    "mode_changes_per_min": 18.841363435644354,
+    "rung_low_frac": 0.514636927343259
+   },
+   "olla1": {
+    "goodput_kbps": 6.633614735553375,
+    "cw_per": 0.3718155001340842,
+    "mode_changes_per_min": 22.28180725984032,
+    "rung_low_frac": 0.512760985327357
+   },
+   "olla2": {
+    "goodput_kbps": 6.613070498245993,
+    "cw_per": 0.364967320309243,
+    "mode_changes_per_min": 28.87333364847717,
+    "rung_low_frac": 0.5243248126381844
+   },
+   "genie": {
+    "goodput_kbps": 14.209907351728502,
+    "cw_per": 0.19082399576115794,
+    "mode_changes_per_min": 204.27440032367846,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 7.036064717285961,
+    "cw_per": 0.37134146341463414,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_15_2048": {
+   "olla0": {
+    "goodput_kbps": 7.276475508982007,
+    "cw_per": 0.41874608951031095,
+    "mode_changes_per_min": 3.4953534648204148,
+    "rung_low_frac": 0.35966289982761923
+   },
+   "olla0.5": {
+    "goodput_kbps": 7.084126760850375,
+    "cw_per": 0.4316287729787848,
+    "mode_changes_per_min": 3.8312843274472503,
+    "rung_low_frac": 0.3702042850024913
+   },
+   "olla1": {
+    "goodput_kbps": 7.291122423480641,
+    "cw_per": 0.4092518166541772,
+    "mode_changes_per_min": 4.765555661742357,
+    "rung_low_frac": 0.3495610509344415
+   },
+   "olla2": {
+    "goodput_kbps": 6.7453058408281485,
+    "cw_per": 0.42086249911492635,
+    "mode_changes_per_min": 6.5823257557592045,
+    "rung_low_frac": 0.3676762754432657
+   },
+   "genie": {
+    "goodput_kbps": 14.998723519584468,
+    "cw_per": 0.32089193887565587,
+    "mode_changes_per_min": 68.2071330977559,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 7.271491867779921,
+    "cw_per": 0.42972582972582973,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_20_512": {
+   "olla0": {
+    "goodput_kbps": 9.196821653081612,
+    "cw_per": 0.1352215981463523,
+    "mode_changes_per_min": 59.696524409961064,
+    "rung_low_frac": 0.7896261461534544
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.107439660208035,
+    "cw_per": 0.1352872462133493,
+    "mode_changes_per_min": 63.58763312934463,
+    "rung_low_frac": 0.7895216167915372
+   },
+   "olla1": {
+    "goodput_kbps": 9.05518208643832,
+    "cw_per": 0.1340691198588768,
+    "mode_changes_per_min": 63.91400253429517,
+    "rung_low_frac": 0.809178611750931
+   },
+   "olla2": {
+    "goodput_kbps": 9.37786449992461,
+    "cw_per": 0.13228379768758894,
+    "mode_changes_per_min": 79.0450975522309,
+    "rung_low_frac": 0.8019072240628925
+   },
+   "genie": {
+    "goodput_kbps": 24.574349763338258,
+    "cw_per": 0.06711615974049208,
+    "mode_changes_per_min": 311.8840816295591,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.82668308851162,
+    "cw_per": 0.12845528455284552,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_20_2048": {
+   "olla0": {
+    "goodput_kbps": 9.708893830804378,
+    "cw_per": 0.1766355140186916,
+    "mode_changes_per_min": 12.35790273303722,
+    "rung_low_frac": 0.6666666666666666
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.283120091523159,
+    "cw_per": 0.17142090859332237,
+    "mode_changes_per_min": 16.92562320077187,
+    "rung_low_frac": 0.6562835249042145
+   },
+   "olla1": {
+    "goodput_kbps": 9.295778439290103,
+    "cw_per": 0.1958863726572705,
+    "mode_changes_per_min": 15.868274451539165,
+    "rung_low_frac": 0.6538976090988475
+   },
+   "olla2": {
+    "goodput_kbps": 8.776066764050006,
+    "cw_per": 0.19039094266036014,
+    "mode_changes_per_min": 16.097464985541936,
+    "rung_low_frac": 0.6596703593062817
+   },
+   "genie": {
+    "goodput_kbps": 28.540196238182034,
+    "cw_per": 0.18100445833473355,
+    "mode_changes_per_min": 109.90977484309019,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.478914982767996,
+    "cw_per": 0.17748917748917747,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_25_512": {
+   "olla0": {
+    "goodput_kbps": 19.96386417504512,
+    "cw_per": 0.0895722366679555,
+    "mode_changes_per_min": 199.34383436691317,
+    "rung_low_frac": 0.7470246267764126
+   },
+   "olla0.5": {
+    "goodput_kbps": 20.686941125039635,
+    "cw_per": 0.08803627995197683,
+    "mode_changes_per_min": 198.42322546333102,
+    "rung_low_frac": 0.7419000024514971
+   },
+   "olla1": {
+    "goodput_kbps": 20.36400890870787,
+    "cw_per": 0.08929172032128974,
+    "mode_changes_per_min": 199.37200224005218,
+    "rung_low_frac": 0.7506237911011246
+   },
+   "olla2": {
+    "goodput_kbps": 20.451373116489215,
+    "cw_per": 0.08931369595653459,
+    "mode_changes_per_min": 197.58975448258718,
+    "rung_low_frac": 0.7559327404655948
+   },
+   "genie": {
+    "goodput_kbps": 32.54452652469865,
+    "cw_per": 0.03421329586342995,
+    "mode_changes_per_min": 359.6975895428847,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.826247053658006,
+    "cw_per": 0.04329268292682927,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_25_2048": {
+   "olla0": {
+    "goodput_kbps": 21.24287702096226,
+    "cw_per": 0.1056190500705733,
+    "mode_changes_per_min": 53.83031908849483,
+    "rung_low_frac": 0.7185427579786435
+   },
+   "olla0.5": {
+    "goodput_kbps": 21.046415985636155,
+    "cw_per": 0.1093526603162129,
+    "mode_changes_per_min": 53.96900029797123,
+    "rung_low_frac": 0.692798988871433
+   },
+   "olla1": {
+    "goodput_kbps": 21.548433008786628,
+    "cw_per": 0.1098937843120239,
+    "mode_changes_per_min": 55.66254388494454,
+    "rung_low_frac": 0.6847029501129152
+   },
+   "olla2": {
+    "goodput_kbps": 22.241075795466216,
+    "cw_per": 0.10575537351192088,
+    "mode_changes_per_min": 57.02938023098312,
+    "rung_low_frac": 0.6944796063207436
+   },
+   "genie": {
+    "goodput_kbps": 45.383583042213736,
+    "cw_per": 0.1109337461752092,
+    "mode_changes_per_min": 146.39392319473265,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.151217054941005,
+    "cw_per": 0.046176046176046176,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_30_512": {
+   "olla0": {
+    "goodput_kbps": 29.869664349659114,
+    "cw_per": 0.09461368276831321,
+    "mode_changes_per_min": 238.90688095695737,
+    "rung_low_frac": 0.5509239769338771
+   },
+   "olla0.5": {
+    "goodput_kbps": 29.59742430172747,
+    "cw_per": 0.09561079599505205,
+    "mode_changes_per_min": 241.23219522550093,
+    "rung_low_frac": 0.5623755415999809
+   },
+   "olla1": {
+    "goodput_kbps": 29.767301151410987,
+    "cw_per": 0.09632364973670167,
+    "mode_changes_per_min": 242.0813589202833,
+    "rung_low_frac": 0.5447028295579582
+   },
+   "olla2": {
+    "goodput_kbps": 29.781656402199943,
+    "cw_per": 0.09565973008268043,
+    "mode_changes_per_min": 245.261738923387,
+    "rung_low_frac": 0.5544667938546163
+   },
+   "genie": {
+    "goodput_kbps": 38.72477240805462,
+    "cw_per": 0.021457778123364236,
+    "mode_changes_per_min": 342.48579529695917,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.157521062284234,
+    "cw_per": 0.013008130081300813,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_30_2048": {
+   "olla0": {
+    "goodput_kbps": 35.803652338683,
+    "cw_per": 0.10209762124894865,
+    "mode_changes_per_min": 79.28172427085397,
+    "rung_low_frac": 0.6218997461279799
+   },
+   "olla0.5": {
+    "goodput_kbps": 36.38527037844633,
+    "cw_per": 0.10095036436787014,
+    "mode_changes_per_min": 83.25084224937922,
+    "rung_low_frac": 0.6066284908250895
+   },
+   "olla1": {
+    "goodput_kbps": 36.17950521733175,
+    "cw_per": 0.10155720828106639,
+    "mode_changes_per_min": 81.96572786838863,
+    "rung_low_frac": 0.6129219873955907
+   },
+   "olla2": {
+    "goodput_kbps": 35.92124761334721,
+    "cw_per": 0.10258894392396099,
+    "mode_changes_per_min": 82.1073325562418,
+    "rung_low_frac": 0.6235539023418984
+   },
+   "genie": {
+    "goodput_kbps": 59.11177179501215,
+    "cw_per": 0.07449418673365116,
+    "mode_changes_per_min": 159.8999517354052,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.50443487543067,
+    "cw_per": 0.01875901875901876,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_35_512": {
+   "olla0": {
+    "goodput_kbps": 36.92444827418862,
+    "cw_per": 0.09326522344776844,
+    "mode_changes_per_min": 203.3838944259413,
+    "rung_low_frac": 0.3347684293549962
+   },
+   "olla0.5": {
+    "goodput_kbps": 36.98250395416781,
+    "cw_per": 0.09492074075534705,
+    "mode_changes_per_min": 200.7506605417352,
+    "rung_low_frac": 0.32802399970855683
+   },
+   "olla1": {
+    "goodput_kbps": 36.77019587597792,
+    "cw_per": 0.09593522882016721,
+    "mode_changes_per_min": 203.8805536744309,
+    "rung_low_frac": 0.3248239786045067
+   },
+   "olla2": {
+    "goodput_kbps": 36.79941774486816,
+    "cw_per": 0.0981234290447679,
+    "mode_changes_per_min": 204.47685947664672,
+    "rung_low_frac": 0.32457707389869733
+   },
+   "genie": {
+    "goodput_kbps": 43.5267318801772,
+    "cw_per": 0.011710721040653524,
+    "mode_changes_per_min": 272.9441721863336,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.267981618946733,
+    "cw_per": 0.002845528455284553,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "hill_35_2048": {
+   "olla0": {
+    "goodput_kbps": 58.8728438288814,
+    "cw_per": 0.09599618266364175,
+    "mode_changes_per_min": 98.45537980921817,
+    "rung_low_frac": 0.39728489699574365
+   },
+   "olla0.5": {
+    "goodput_kbps": 58.18340461936216,
+    "cw_per": 0.09786748384509254,
+    "mode_changes_per_min": 97.37490636281365,
+    "rung_low_frac": 0.4076829880628708
+   },
+   "olla1": {
+    "goodput_kbps": 58.99572924597468,
+    "cw_per": 0.09885500283305981,
+    "mode_changes_per_min": 94.75161250098135,
+    "rung_low_frac": 0.38947791276392313
+   },
+   "olla2": {
+    "goodput_kbps": 58.288196555315466,
+    "cw_per": 0.09981107839458118,
+    "mode_changes_per_min": 98.80091959868012,
+    "rung_low_frac": 0.4062197905320773
+   },
+   "genie": {
+    "goodput_kbps": 74.62702378712102,
+    "cw_per": 0.04010955865444383,
+    "mode_changes_per_min": 148.85215257579503,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.711498548472527,
+    "cw_per": 0.002308802308802309,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_10_512": {
+   "olla0": {
+    "goodput_kbps": 6.389559433574878,
+    "cw_per": 0.4293556923537099,
+    "mode_changes_per_min": 2.692292966774114,
+    "rung_low_frac": 0.3964300442673889
+   },
+   "olla0.5": {
+    "goodput_kbps": 6.25824858281431,
+    "cw_per": 0.4326380598117762,
+    "mode_changes_per_min": 3.903749654704619,
+    "rung_low_frac": 0.3940981359971983
+   },
+   "olla1": {
+    "goodput_kbps": 6.300338148245419,
+    "cw_per": 0.4345907804159035,
+    "mode_changes_per_min": 3.4987881041536433,
+    "rung_low_frac": 0.39300678899960967
+   },
+   "olla2": {
+    "goodput_kbps": 6.212480397836171,
+    "cw_per": 0.440814743651353,
+    "mode_changes_per_min": 6.661362675790762,
+    "rung_low_frac": 0.38787348272995564
+   },
+   "genie": {
+    "goodput_kbps": 10.034480893941728,
+    "cw_per": 0.38117080060654557,
+    "mode_changes_per_min": 138.10409299744558,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 6.2689416311204065,
+    "cw_per": 0.4392276422764228,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_10_2048": {
+   "olla0": {
+    "goodput_kbps": 6.9394280120425025,
+    "cw_per": 0.4448861070830352,
+    "mode_changes_per_min": 2.6883148500201806,
+    "rung_low_frac": 0.2353171049110233
+   },
+   "olla0.5": {
+    "goodput_kbps": 7.44091345557884,
+    "cw_per": 0.4048938043996651,
+    "mode_changes_per_min": 2.5535517013982187,
+    "rung_low_frac": 0.2534102132470324
+   },
+   "olla1": {
+    "goodput_kbps": 7.204052161711258,
+    "cw_per": 0.4170454288875341,
+    "mode_changes_per_min": 2.821014064395039,
+    "rung_low_frac": 0.24205714172819434
+   },
+   "olla2": {
+    "goodput_kbps": 7.375910075173223,
+    "cw_per": 0.407639980362915,
+    "mode_changes_per_min": 3.2231303598812864,
+    "rung_low_frac": 0.2352315333473729
+   },
+   "genie": {
+    "goodput_kbps": 10.777451274781434,
+    "cw_per": 0.4356133911236894,
+    "mode_changes_per_min": 39.23316811710843,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 7.7523074275075485,
+    "cw_per": 0.3901875901875902,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_15_512": {
+   "olla0": {
+    "goodput_kbps": 8.814573562981264,
+    "cw_per": 0.19019782882491332,
+    "mode_changes_per_min": 30.489982989599383,
+    "rung_low_frac": 0.741061258882084
+   },
+   "olla0.5": {
+    "goodput_kbps": 8.452087072927647,
+    "cw_per": 0.19468094321481247,
+    "mode_changes_per_min": 37.36558863939404,
+    "rung_low_frac": 0.7300896196191399
+   },
+   "olla1": {
+    "goodput_kbps": 8.374512768927964,
+    "cw_per": 0.1854449204210331,
+    "mode_changes_per_min": 39.488099881110344,
+    "rung_low_frac": 0.7385690144050717
+   },
+   "olla2": {
+    "goodput_kbps": 8.179010837460178,
+    "cw_per": 0.1889183121206711,
+    "mode_changes_per_min": 54.374376661098786,
+    "rung_low_frac": 0.7451276767853434
+   },
+   "genie": {
+    "goodput_kbps": 19.789127851173813,
+    "cw_per": 0.16462165249879504,
+    "mode_changes_per_min": 246.0608436822906,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.303520646982735,
+    "cw_per": 0.1821138211382114,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_15_2048": {
+   "olla0": {
+    "goodput_kbps": 8.509304922997515,
+    "cw_per": 0.28167942404888435,
+    "mode_changes_per_min": 9.054770598599893,
+    "rung_low_frac": 0.5989570636894025
+   },
+   "olla0.5": {
+    "goodput_kbps": 8.285921396595015,
+    "cw_per": 0.2978569764733287,
+    "mode_changes_per_min": 8.531701659717251,
+    "rung_low_frac": 0.5811786629396692
+   },
+   "olla1": {
+    "goodput_kbps": 7.9963114732132725,
+    "cw_per": 0.2863082827504255,
+    "mode_changes_per_min": 11.164018023270318,
+    "rung_low_frac": 0.5867222275749109
+   },
+   "olla2": {
+    "goodput_kbps": 7.4725158540462004,
+    "cw_per": 0.3040367156597523,
+    "mode_changes_per_min": 12.535149878194057,
+    "rung_low_frac": 0.577787947945016
+   },
+   "genie": {
+    "goodput_kbps": 21.35186649813561,
+    "cw_per": 0.2561665220963946,
+    "mode_changes_per_min": 71.65553447318497,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.287787395046209,
+    "cw_per": 0.27445887445887446,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_20_512": {
+   "olla0": {
+    "goodput_kbps": 9.36016321571926,
+    "cw_per": 0.19213332860683474,
+    "mode_changes_per_min": 74.0221398327619,
+    "rung_low_frac": 0.7787196959387709
+   },
+   "olla0.5": {
+    "goodput_kbps": 10.249001233739655,
+    "cw_per": 0.1921563497027073,
+    "mode_changes_per_min": 83.84919081811525,
+    "rung_low_frac": 0.7735237311379093
+   },
+   "olla1": {
+    "goodput_kbps": 10.441601333998408,
+    "cw_per": 0.18537405708644492,
+    "mode_changes_per_min": 91.5363676676488,
+    "rung_low_frac": 0.7765467454209324
+   },
+   "olla2": {
+    "goodput_kbps": 11.410833456300162,
+    "cw_per": 0.19190743130565766,
+    "mode_changes_per_min": 102.81237969123738,
+    "rung_low_frac": 0.7626152094071069
+   },
+   "genie": {
+    "goodput_kbps": 25.80258469905229,
+    "cw_per": 0.11671534494480083,
+    "mode_changes_per_min": 323.2276950230121,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 8.978132126105907,
+    "cw_per": 0.2095528455284553,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_20_2048": {
+   "olla0": {
+    "goodput_kbps": 10.642019046248308,
+    "cw_per": 0.1973338817860805,
+    "mode_changes_per_min": 20.10769485815521,
+    "rung_low_frac": 0.7689626174389437
+   },
+   "olla0.5": {
+    "goodput_kbps": 11.27755382663622,
+    "cw_per": 0.19322434875066455,
+    "mode_changes_per_min": 24.285173063591042,
+    "rung_low_frac": 0.7418298481894974
+   },
+   "olla1": {
+    "goodput_kbps": 10.706523677277056,
+    "cw_per": 0.20233812949640287,
+    "mode_changes_per_min": 22.665088061914094,
+    "rung_low_frac": 0.740986202634531
+   },
+   "olla2": {
+    "goodput_kbps": 12.084984431065868,
+    "cw_per": 0.18945265790099422,
+    "mode_changes_per_min": 27.039638930920987,
+    "rung_low_frac": 0.7261587785300705
+   },
+   "genie": {
+    "goodput_kbps": 34.97563443084841,
+    "cw_per": 0.14711487754642763,
+    "mode_changes_per_min": 110.30194359255813,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.525252164584089,
+    "cw_per": 0.17633477633477634,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_25_512": {
+   "olla0": {
+    "goodput_kbps": 17.227509301832736,
+    "cw_per": 0.16370875778732388,
+    "mode_changes_per_min": 147.8249142506459,
+    "rung_low_frac": 0.714256414421878
+   },
+   "olla0.5": {
+    "goodput_kbps": 18.053009424650494,
+    "cw_per": 0.16318482139222093,
+    "mode_changes_per_min": 160.1672581049545,
+    "rung_low_frac": 0.7242524258933613
+   },
+   "olla1": {
+    "goodput_kbps": 19.573819851034475,
+    "cw_per": 0.15798621685454936,
+    "mode_changes_per_min": 170.13986147946824,
+    "rung_low_frac": 0.7049674652566019
+   },
+   "olla2": {
+    "goodput_kbps": 21.30708798197615,
+    "cw_per": 0.1697930745233367,
+    "mode_changes_per_min": 184.53802521127668,
+    "rung_low_frac": 0.6859547852146043
+   },
+   "genie": {
+    "goodput_kbps": 33.22890343257802,
+    "cw_per": 0.06166542473611475,
+    "mode_changes_per_min": 379.43901281247355,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.53065023214094,
+    "cw_per": 0.15833333333333333,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_25_2048": {
+   "olla0": {
+    "goodput_kbps": 13.86505794571839,
+    "cw_per": 0.19900899316468088,
+    "mode_changes_per_min": 28.478712020066865,
+    "rung_low_frac": 0.7123828573745999
+   },
+   "olla0.5": {
+    "goodput_kbps": 15.169544564078818,
+    "cw_per": 0.20473140005663595,
+    "mode_changes_per_min": 30.33446247386691,
+    "rung_low_frac": 0.6803766547527023
+   },
+   "olla1": {
+    "goodput_kbps": 17.29793458781778,
+    "cw_per": 0.19729254090244708,
+    "mode_changes_per_min": 36.30001651137002,
+    "rung_low_frac": 0.6659090283998931
+   },
+   "olla2": {
+    "goodput_kbps": 20.404491957324172,
+    "cw_per": 0.18819966996613244,
+    "mode_changes_per_min": 43.98446831641696,
+    "rung_low_frac": 0.6717972582258375
+   },
+   "genie": {
+    "goodput_kbps": 48.828643543936096,
+    "cw_per": 0.11125010688693926,
+    "mode_changes_per_min": 152.3903729863646,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.36434621099653,
+    "cw_per": 0.18903318903318903,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_30_512": {
+   "olla0": {
+    "goodput_kbps": 29.690308317300985,
+    "cw_per": 0.12419006903268015,
+    "mode_changes_per_min": 217.34878249472692,
+    "rung_low_frac": 0.5435629623307725
+   },
+   "olla0.5": {
+    "goodput_kbps": 30.21873246130559,
+    "cw_per": 0.12233058432084432,
+    "mode_changes_per_min": 227.60769641062484,
+    "rung_low_frac": 0.5255196233368824
+   },
+   "olla1": {
+    "goodput_kbps": 30.863465925755595,
+    "cw_per": 0.12817033893608443,
+    "mode_changes_per_min": 219.36289639258882,
+    "rung_low_frac": 0.5043639916249641
+   },
+   "olla2": {
+    "goodput_kbps": 31.8037662727655,
+    "cw_per": 0.13242917537238785,
+    "mode_changes_per_min": 227.09218681661903,
+    "rung_low_frac": 0.5001171190662932
+   },
+   "genie": {
+    "goodput_kbps": 40.1096772262847,
+    "cw_per": 0.03206221546363277,
+    "mode_changes_per_min": 331.24060953216525,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.12045505629564,
+    "cw_per": 0.10284552845528455,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_30_2048": {
+   "olla0": {
+    "goodput_kbps": 24.827681597222377,
+    "cw_per": 0.16901565330553567,
+    "mode_changes_per_min": 47.84743660523758,
+    "rung_low_frac": 0.6113565471954758
+   },
+   "olla0.5": {
+    "goodput_kbps": 26.885371632617108,
+    "cw_per": 0.17023520553035063,
+    "mode_changes_per_min": 52.57295664184006,
+    "rung_low_frac": 0.6121327309938152
+   },
+   "olla1": {
+    "goodput_kbps": 31.362824163649538,
+    "cw_per": 0.16527354780947232,
+    "mode_changes_per_min": 64.40131902297271,
+    "rung_low_frac": 0.5762219120680423
+   },
+   "olla2": {
+    "goodput_kbps": 33.89009189388913,
+    "cw_per": 0.16160268128327315,
+    "mode_changes_per_min": 67.07368456815205,
+    "rung_low_frac": 0.5764182920965268
+   },
+   "genie": {
+    "goodput_kbps": 63.49268964150437,
+    "cw_per": 0.06413921230977593,
+    "mode_changes_per_min": 159.29457562584966,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.554325067195268,
+    "cw_per": 0.17316017316017315,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_35_512": {
+   "olla0": {
+    "goodput_kbps": 30.46331860375858,
+    "cw_per": 0.09908337467232219,
+    "mode_changes_per_min": 134.3890880844784,
+    "rung_low_frac": 0.33684447533312073
+   },
+   "olla0.5": {
+    "goodput_kbps": 30.9628580624385,
+    "cw_per": 0.09912288937458287,
+    "mode_changes_per_min": 138.49667809007997,
+    "rung_low_frac": 0.3350030558973402
+   },
+   "olla1": {
+    "goodput_kbps": 31.43236304055122,
+    "cw_per": 0.10472995165293753,
+    "mode_changes_per_min": 133.5823529781311,
+    "rung_low_frac": 0.3148116624695997
+   },
+   "olla2": {
+    "goodput_kbps": 32.415555537882526,
+    "cw_per": 0.10577549895255844,
+    "mode_changes_per_min": 125.4358772925924,
+    "rung_low_frac": 0.2822298432016927
+   },
+   "genie": {
+    "goodput_kbps": 39.317712538199004,
+    "cw_per": 0.028977315311277563,
+    "mode_changes_per_min": 170.7550787586848,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.714751159911769,
+    "cw_per": 0.13313008130081302,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "highway_35_2048": {
+   "olla0": {
+    "goodput_kbps": 41.94446471068061,
+    "cw_per": 0.11960732857533844,
+    "mode_changes_per_min": 44.14242893467264,
+    "rung_low_frac": 0.3083631848389791
+   },
+   "olla0.5": {
+    "goodput_kbps": 46.4295752265833,
+    "cw_per": 0.11164167470593454,
+    "mode_changes_per_min": 51.761843093727315,
+    "rung_low_frac": 0.3061168655764874
+   },
+   "olla1": {
+    "goodput_kbps": 46.33062610359499,
+    "cw_per": 0.1250184000358863,
+    "mode_changes_per_min": 47.05795214432305,
+    "rung_low_frac": 0.27629638965930153
+   },
+   "olla2": {
+    "goodput_kbps": 50.00705956143067,
+    "cw_per": 0.12250292633889208,
+    "mode_changes_per_min": 49.72670066529259,
+    "rung_low_frac": 0.26579548561702354
+   },
+   "genie": {
+    "goodput_kbps": 71.34890485515653,
+    "cw_per": 0.03815266286634581,
+    "mode_changes_per_min": 119.8572637525286,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.084492776417186,
+    "cw_per": 0.13044733044733045,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_10_512": {
+   "olla0": {
+    "goodput_kbps": 8.62044034660169,
+    "cw_per": 0.21184900134474274,
+    "mode_changes_per_min": 12.58443113801213,
+    "rung_low_frac": 0.7012196663702835
+   },
+   "olla0.5": {
+    "goodput_kbps": 8.41231960786658,
+    "cw_per": 0.21192311122835583,
+    "mode_changes_per_min": 17.7602814727417,
+    "rung_low_frac": 0.7008608384658231
+   },
+   "olla1": {
+    "goodput_kbps": 8.392021361108398,
+    "cw_per": 0.21087438476419504,
+    "mode_changes_per_min": 22.064807651484156,
+    "rung_low_frac": 0.7054319680665891
+   },
+   "olla2": {
+    "goodput_kbps": 7.986090832753546,
+    "cw_per": 0.20280636305057154,
+    "mode_changes_per_min": 29.885454005394266,
+    "rung_low_frac": 0.7121289965847271
+   },
+   "genie": {
+    "goodput_kbps": 17.113941039458506,
+    "cw_per": 0.0744781547556946,
+    "mode_changes_per_min": 164.46641902471532,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 8.932447821807218,
+    "cw_per": 0.2048780487804878,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_10_2048": {
+   "olla0": {
+    "goodput_kbps": 8.740678911678714,
+    "cw_per": 0.28393207869377335,
+    "mode_changes_per_min": 1.4777166387420255,
+    "rung_low_frac": 0.4766785854338944
+   },
+   "olla0.5": {
+    "goodput_kbps": 8.733230231938746,
+    "cw_per": 0.28010875059138723,
+    "mode_changes_per_min": 2.55114684971109,
+    "rung_low_frac": 0.45550935819800126
+   },
+   "olla1": {
+    "goodput_kbps": 8.56556552176094,
+    "cw_per": 0.2995753943732695,
+    "mode_changes_per_min": 2.8226461824237017,
+    "rung_low_frac": 0.4777898960329641
+   },
+   "olla2": {
+    "goodput_kbps": 8.775677000738055,
+    "cw_per": 0.28265671918197816,
+    "mode_changes_per_min": 3.5650548212938205,
+    "rung_low_frac": 0.4941002949852507
+   },
+   "genie": {
+    "goodput_kbps": 16.00667541818397,
+    "cw_per": 0.2850807553352357,
+    "mode_changes_per_min": 70.60713134780445,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 8.984244756302067,
+    "cw_per": 0.29033189033189033,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_15_512": {
+   "olla0": {
+    "goodput_kbps": 9.561024496107846,
+    "cw_per": 0.09149852104633077,
+    "mode_changes_per_min": 79.06401093182085,
+    "rung_low_frac": 0.8704363429421557
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.620524339281488,
+    "cw_per": 0.08680233356568863,
+    "mode_changes_per_min": 86.58504018646072,
+    "rung_low_frac": 0.8648991614163511
+   },
+   "olla1": {
+    "goodput_kbps": 9.48236567547519,
+    "cw_per": 0.09276100655411,
+    "mode_changes_per_min": 87.2923238799812,
+    "rung_low_frac": 0.8524658610865506
+   },
+   "olla2": {
+    "goodput_kbps": 9.79765192426078,
+    "cw_per": 0.09239792443340429,
+    "mode_changes_per_min": 95.28952533139005,
+    "rung_low_frac": 0.857582032688646
+   },
+   "genie": {
+    "goodput_kbps": 25.42362149005608,
+    "cw_per": 0.030406656168369555,
+    "mode_changes_per_min": 222.81657334993392,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.33348100312754,
+    "cw_per": 0.08089430894308942,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_15_2048": {
+   "olla0": {
+    "goodput_kbps": 10.971869050552604,
+    "cw_per": 0.11198033331924545,
+    "mode_changes_per_min": 24.78920150517659,
+    "rung_low_frac": 0.7784275812518491
+   },
+   "olla0.5": {
+    "goodput_kbps": 11.874502228509884,
+    "cw_per": 0.11044094587198035,
+    "mode_changes_per_min": 30.908626403860108,
+    "rung_low_frac": 0.7537848193020608
+   },
+   "olla1": {
+    "goodput_kbps": 11.297062684661475,
+    "cw_per": 0.11232326334241809,
+    "mode_changes_per_min": 30.06876062712298,
+    "rung_low_frac": 0.7637454736222539
+   },
+   "olla2": {
+    "goodput_kbps": 11.224715887048712,
+    "cw_per": 0.11729078669484373,
+    "mode_changes_per_min": 27.894763510542134,
+    "rung_low_frac": 0.7521055828171409
+   },
+   "genie": {
+    "goodput_kbps": 34.22085220608313,
+    "cw_per": 0.11348683899918433,
+    "mode_changes_per_min": 110.78441451811882,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.344784985968152,
+    "cw_per": 0.10822510822510822,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_20_512": {
+   "olla0": {
+    "goodput_kbps": 25.402608256328808,
+    "cw_per": 0.08919076599160099,
+    "mode_changes_per_min": 220.26346546998687,
+    "rung_low_frac": 0.712397330445952
+   },
+   "olla0.5": {
+    "goodput_kbps": 25.857818316293702,
+    "cw_per": 0.0897444301369576,
+    "mode_changes_per_min": 224.85829767471841,
+    "rung_low_frac": 0.7088269173619297
+   },
+   "olla1": {
+    "goodput_kbps": 25.413409787433693,
+    "cw_per": 0.0909086903106554,
+    "mode_changes_per_min": 222.70496084240463,
+    "rung_low_frac": 0.7117485537547606
+   },
+   "olla2": {
+    "goodput_kbps": 25.685456545451387,
+    "cw_per": 0.09023601164256716,
+    "mode_changes_per_min": 227.60386194625985,
+    "rung_low_frac": 0.7131230260479698
+   },
+   "genie": {
+    "goodput_kbps": 34.14057558903427,
+    "cw_per": 0.017230556204227764,
+    "mode_changes_per_min": 264.1857449020724,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.978157234409261,
+    "cw_per": 0.029268292682926828,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_20_2048": {
+   "olla0": {
+    "goodput_kbps": 28.25368308761237,
+    "cw_per": 0.10352900904857554,
+    "mode_changes_per_min": 73.47767550259765,
+    "rung_low_frac": 0.7325924204565312
+   },
+   "olla0.5": {
+    "goodput_kbps": 27.486750037246043,
+    "cw_per": 0.10610389952256871,
+    "mode_changes_per_min": 70.72948920016704,
+    "rung_low_frac": 0.715205877524847
+   },
+   "olla1": {
+    "goodput_kbps": 26.969997702001525,
+    "cw_per": 0.10391823233911941,
+    "mode_changes_per_min": 70.67813725710313,
+    "rung_low_frac": 0.7430462218917708
+   },
+   "olla2": {
+    "goodput_kbps": 24.66733889965937,
+    "cw_per": 0.10605294471818412,
+    "mode_changes_per_min": 63.5603204452681,
+    "rung_low_frac": 0.7541897590643937
+   },
+   "genie": {
+    "goodput_kbps": 52.28688460306381,
+    "cw_per": 0.07131649760864761,
+    "mode_changes_per_min": 151.2505328961729,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.427732661998457,
+    "cw_per": 0.023953823953823953,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_25_512": {
+   "olla0": {
+    "goodput_kbps": 34.94297062257745,
+    "cw_per": 0.09506575317531434,
+    "mode_changes_per_min": 271.02418491575787,
+    "rung_low_frac": 0.5116870712292055
+   },
+   "olla0.5": {
+    "goodput_kbps": 34.80591075956204,
+    "cw_per": 0.09574836880130833,
+    "mode_changes_per_min": 271.50404411584503,
+    "rung_low_frac": 0.508410286243104
+   },
+   "olla1": {
+    "goodput_kbps": 34.838521918625524,
+    "cw_per": 0.09551290289558866,
+    "mode_changes_per_min": 271.0061065734999,
+    "rung_low_frac": 0.5162302007879553
+   },
+   "olla2": {
+    "goodput_kbps": 34.80615875844009,
+    "cw_per": 0.09728389434610897,
+    "mode_changes_per_min": 274.09597827085355,
+    "rung_low_frac": 0.5092703570958533
+   },
+   "genie": {
+    "goodput_kbps": 41.52347822866812,
+    "cw_per": 0.010730426432194873,
+    "mode_changes_per_min": 256.3150695467002,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.234965468157421,
+    "cw_per": 0.007317073170731707,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_25_2048": {
+   "olla0": {
+    "goodput_kbps": 47.280705098504534,
+    "cw_per": 0.10200746844107123,
+    "mode_changes_per_min": 119.37676090520519,
+    "rung_low_frac": 0.704995855679452
+   },
+   "olla0.5": {
+    "goodput_kbps": 48.26343594160491,
+    "cw_per": 0.10254487558699853,
+    "mode_changes_per_min": 119.39914611194429,
+    "rung_low_frac": 0.6924213284653201
+   },
+   "olla1": {
+    "goodput_kbps": 47.40868379253052,
+    "cw_per": 0.10278236098421077,
+    "mode_changes_per_min": 117.39731451198175,
+    "rung_low_frac": 0.695304023410802
+   },
+   "olla2": {
+    "goodput_kbps": 47.52742858862547,
+    "cw_per": 0.10358513288160805,
+    "mode_changes_per_min": 118.17091982891628,
+    "rung_low_frac": 0.6913548702230395
+   },
+   "genie": {
+    "goodput_kbps": 71.21762434773531,
+    "cw_per": 0.03631746861527031,
+    "mode_changes_per_min": 152.40099691333344,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.684148484534601,
+    "cw_per": 0.004329004329004329,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_30_512": {
+   "olla0": {
+    "goodput_kbps": 40.530823632640235,
+    "cw_per": 0.08692330745769734,
+    "mode_changes_per_min": 176.214166607446,
+    "rung_low_frac": 0.22088124655240637
+   },
+   "olla0.5": {
+    "goodput_kbps": 40.41410893958663,
+    "cw_per": 0.09050213060428397,
+    "mode_changes_per_min": 174.24853426715154,
+    "rung_low_frac": 0.21059220163925918
+   },
+   "olla1": {
+    "goodput_kbps": 40.39389851129538,
+    "cw_per": 0.09202621131835266,
+    "mode_changes_per_min": 168.18751602921492,
+    "rung_low_frac": 0.19917218784393473
+   },
+   "olla2": {
+    "goodput_kbps": 40.30925293370313,
+    "cw_per": 0.09624065845168013,
+    "mode_changes_per_min": 168.0535474187711,
+    "rung_low_frac": 0.19692859539215668
+   },
+   "genie": {
+    "goodput_kbps": 45.60801936943644,
+    "cw_per": 0.00520364254978485,
+    "mode_changes_per_min": 167.17497780328793,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.267981618946733,
+    "cw_per": 0.0028455284552845526,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_30_2048": {
+   "olla0": {
+    "goodput_kbps": 67.92182789544306,
+    "cw_per": 0.09749143590306537,
+    "mode_changes_per_min": 121.24273787891299,
+    "rung_low_frac": 0.39751013378084066
+   },
+   "olla0.5": {
+    "goodput_kbps": 67.65517143269584,
+    "cw_per": 0.0984505602925287,
+    "mode_changes_per_min": 120.43041196220234,
+    "rung_low_frac": 0.39803889189282354
+   },
+   "olla1": {
+    "goodput_kbps": 67.9371976699322,
+    "cw_per": 0.09852997484400013,
+    "mode_changes_per_min": 119.57150390219886,
+    "rung_low_frac": 0.3938279124253838
+   },
+   "olla2": {
+    "goodput_kbps": 67.9931840324182,
+    "cw_per": 0.09964519053550593,
+    "mode_changes_per_min": 118.94268599781617,
+    "rung_low_frac": 0.3930436334868386
+   },
+   "genie": {
+    "goodput_kbps": 83.24208834339592,
+    "cw_per": 0.01749523314506927,
+    "mode_changes_per_min": 92.09732095811471,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.71684652685409,
+    "cw_per": 0.001443001443001443,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_35_512": {
+   "olla0": {
+    "goodput_kbps": 45.57916057163292,
+    "cw_per": 0.04566680460281778,
+    "mode_changes_per_min": 59.587899663615524,
+    "rung_low_frac": 0.05762894537770294
+   },
+   "olla0.5": {
+    "goodput_kbps": 45.59819600527022,
+    "cw_per": 0.04697983556378688,
+    "mode_changes_per_min": 54.67381080337665,
+    "rung_low_frac": 0.05078884077476966
+   },
+   "olla1": {
+    "goodput_kbps": 45.6346685934154,
+    "cw_per": 0.047571548291153704,
+    "mode_changes_per_min": 48.81561418363819,
+    "rung_low_frac": 0.043110987909733604
+   },
+   "olla2": {
+    "goodput_kbps": 45.572644064761114,
+    "cw_per": 0.04993031977450485,
+    "mode_changes_per_min": 40.668302995011324,
+    "rung_low_frac": 0.03316155096731068
+   },
+   "genie": {
+    "goodput_kbps": 47.9671084463051,
+    "cw_per": 0.0016268143737170327,
+    "mode_changes_per_min": 68.13695755545274,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.281762273189228,
+    "cw_per": 0.0016260162601626016,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh0.5_35_2048": {
+   "olla0": {
+    "goodput_kbps": 83.8895625271153,
+    "cw_per": 0.06390048099907099,
+    "mode_changes_per_min": 39.182427402119856,
+    "rung_low_frac": 0.08132049440667141
+   },
+   "olla0.5": {
+    "goodput_kbps": 84.12573425845824,
+    "cw_per": 0.06365778390882469,
+    "mode_changes_per_min": 36.081667394919,
+    "rung_low_frac": 0.06903968693826835
+   },
+   "olla1": {
+    "goodput_kbps": 84.1258408828484,
+    "cw_per": 0.06604078315492762,
+    "mode_changes_per_min": 34.20500435753286,
+    "rung_low_frac": 0.06668387354009638
+   },
+   "olla2": {
+    "goodput_kbps": 84.20982332391598,
+    "cw_per": 0.0681405082125861,
+    "mode_changes_per_min": 30.49828739338419,
+    "rung_low_frac": 0.056713256598440426
+   },
+   "genie": {
+    "goodput_kbps": 88.56057863827459,
+    "cw_per": 0.010682299321795333,
+    "mode_changes_per_min": 48.27116860605056,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_10_512": {
+   "olla0": {
+    "goodput_kbps": 8.537885920831165,
+    "cw_per": 0.24107393611694142,
+    "mode_changes_per_min": 2.4891547660657203,
+    "rung_low_frac": 0.5536171091245891
+   },
+   "olla0.5": {
+    "goodput_kbps": 8.48416868139349,
+    "cw_per": 0.2503504050042184,
+    "mode_changes_per_min": 2.893586808173946,
+    "rung_low_frac": 0.5497411919050249
+   },
+   "olla1": {
+    "goodput_kbps": 8.594663033984785,
+    "cw_per": 0.24397154671649438,
+    "mode_changes_per_min": 2.1533442747649647,
+    "rung_low_frac": 0.5496887848611053
+   },
+   "olla2": {
+    "goodput_kbps": 8.576983153429774,
+    "cw_per": 0.23353957489315183,
+    "mode_changes_per_min": 4.172939290926263,
+    "rung_low_frac": 0.5548076299491637
+   },
+   "genie": {
+    "goodput_kbps": 11.950968997105008,
+    "cw_per": 0.24550352160649255,
+    "mode_changes_per_min": 175.39899817230207,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 8.76937674660436,
+    "cw_per": 0.23170731707317072,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_10_2048": {
+   "olla0": {
+    "goodput_kbps": 9.335805996834903,
+    "cw_per": 0.24838093280127369,
+    "mode_changes_per_min": 2.421041223901509,
+    "rung_low_frac": 0.15753821557455872
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.486296376895174,
+    "cw_per": 0.2240964112843702,
+    "mode_changes_per_min": 2.014921699623269,
+    "rung_low_frac": 0.1500502101640134
+   },
+   "olla1": {
+    "goodput_kbps": 9.661232002299641,
+    "cw_per": 0.2318946333385085,
+    "mode_changes_per_min": 1.6122672996066356,
+    "rung_low_frac": 0.1407648915799824
+   },
+   "olla2": {
+    "goodput_kbps": 9.289642141718778,
+    "cw_per": 0.23290123456790124,
+    "mode_changes_per_min": 2.6853404112275463,
+    "rung_low_frac": 0.16265432098765434
+   },
+   "genie": {
+    "goodput_kbps": 12.489537162853418,
+    "cw_per": 0.41556753659425955,
+    "mode_changes_per_min": 51.13116024013681,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.636267409184425,
+    "cw_per": 0.2502164502164502,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_15_512": {
+   "olla0": {
+    "goodput_kbps": 10.094016210026,
+    "cw_per": 0.07392923746546144,
+    "mode_changes_per_min": 16.61780935482858,
+    "rung_low_frac": 0.9337398989604567
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.890780513865678,
+    "cw_per": 0.07581110423227728,
+    "mode_changes_per_min": 26.918193196606854,
+    "rung_low_frac": 0.9198485011619247
+   },
+   "olla1": {
+    "goodput_kbps": 9.378395704092602,
+    "cw_per": 0.07881037107501761,
+    "mode_changes_per_min": 35.323686088150616,
+    "rung_low_frac": 0.9271582038785461
+   },
+   "olla2": {
+    "goodput_kbps": 8.367375414092631,
+    "cw_per": 0.07496656051107632,
+    "mode_changes_per_min": 47.990690511835396,
+    "rung_low_frac": 0.9308764309189099
+   },
+   "genie": {
+    "goodput_kbps": 22.285375306311142,
+    "cw_per": 0.10687974832169787,
+    "mode_changes_per_min": 305.8855969146758,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.711767139508112,
+    "cw_per": 0.0693089430894309,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_15_2048": {
+   "olla0": {
+    "goodput_kbps": 12.120268235320998,
+    "cw_per": 0.10068779112091075,
+    "mode_changes_per_min": 24.652257548882563,
+    "rung_low_frac": 0.7249616606275223
+   },
+   "olla0.5": {
+    "goodput_kbps": 10.614965269283436,
+    "cw_per": 0.09985021258923303,
+    "mode_changes_per_min": 21.272030031395925,
+    "rung_low_frac": 0.8164888969923498
+   },
+   "olla1": {
+    "goodput_kbps": 12.785594698923378,
+    "cw_per": 0.09777480544747082,
+    "mode_changes_per_min": 28.171354055303635,
+    "rung_low_frac": 0.7555528534370947
+   },
+   "olla2": {
+    "goodput_kbps": 12.46355721883505,
+    "cw_per": 0.10159579199541702,
+    "mode_changes_per_min": 27.014754404721007,
+    "rung_low_frac": 0.7287055698773534
+   },
+   "genie": {
+    "goodput_kbps": 25.373386953889163,
+    "cw_per": 0.24259693435481836,
+    "mode_changes_per_min": 98.88867968207796,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.152868108669542,
+    "cw_per": 0.050505050505050504,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_20_512": {
+   "olla0": {
+    "goodput_kbps": 19.644302542528866,
+    "cw_per": 0.08091922329816952,
+    "mode_changes_per_min": 189.74718776948725,
+    "rung_low_frac": 0.847940112176849
+   },
+   "olla0.5": {
+    "goodput_kbps": 19.400605483193043,
+    "cw_per": 0.08225934041658738,
+    "mode_changes_per_min": 194.70600346668743,
+    "rung_low_frac": 0.8551128788473723
+   },
+   "olla1": {
+    "goodput_kbps": 20.08443297511373,
+    "cw_per": 0.08357204534631453,
+    "mode_changes_per_min": 196.57789666240478,
+    "rung_low_frac": 0.833508034362231
+   },
+   "olla2": {
+    "goodput_kbps": 19.812113589588193,
+    "cw_per": 0.08572563830526812,
+    "mode_changes_per_min": 192.32341995652516,
+    "rung_low_frac": 0.8359830033465213
+   },
+   "genie": {
+    "goodput_kbps": 31.688176585902482,
+    "cw_per": 0.044878140764067265,
+    "mode_changes_per_min": 410.4910774665163,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.149051701864366,
+    "cw_per": 0.020731707317073172,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_20_2048": {
+   "olla0": {
+    "goodput_kbps": 27.435815136106616,
+    "cw_per": 0.09501123145451883,
+    "mode_changes_per_min": 63.45766067412389,
+    "rung_low_frac": 0.6446240784408372
+   },
+   "olla0.5": {
+    "goodput_kbps": 27.365094893015442,
+    "cw_per": 0.09676205479484168,
+    "mode_changes_per_min": 67.38344050944865,
+    "rung_low_frac": 0.6496352617254257
+   },
+   "olla1": {
+    "goodput_kbps": 27.8147346032015,
+    "cw_per": 0.10165650851094386,
+    "mode_changes_per_min": 67.05728492818582,
+    "rung_low_frac": 0.6448606026885598
+   },
+   "olla2": {
+    "goodput_kbps": 26.8771110615377,
+    "cw_per": 0.09926758474096214,
+    "mode_changes_per_min": 62.77433150326857,
+    "rung_low_frac": 0.6451511328124976
+   },
+   "genie": {
+    "goodput_kbps": 40.94306435763803,
+    "cw_per": 0.1854056740278719,
+    "mode_changes_per_min": 147.4900832843272,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.715123688180833,
+    "cw_per": 0.0025974025974025974,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_25_512": {
+   "olla0": {
+    "goodput_kbps": 28.7432176356786,
+    "cw_per": 0.09843590656371985,
+    "mode_changes_per_min": 302.25673070032815,
+    "rung_low_frac": 0.7638369704158693
+   },
+   "olla0.5": {
+    "goodput_kbps": 28.723002488927932,
+    "cw_per": 0.09824614995012794,
+    "mode_changes_per_min": 299.65048112405015,
+    "rung_low_frac": 0.7763460726352053
+   },
+   "olla1": {
+    "goodput_kbps": 28.86409795282529,
+    "cw_per": 0.09831285091317349,
+    "mode_changes_per_min": 299.10788157552315,
+    "rung_low_frac": 0.7646824357841316
+   },
+   "olla2": {
+    "goodput_kbps": 29.105499058069608,
+    "cw_per": 0.09886668101439906,
+    "mode_changes_per_min": 304.3171487949997,
+    "rung_low_frac": 0.7575311553628158
+   },
+   "genie": {
+    "goodput_kbps": 39.71247253900868,
+    "cw_per": 0.027856941918678685,
+    "mode_changes_per_min": 491.53495966425953,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.289980423766131,
+    "cw_per": 0.0026422764227642275,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_25_2048": {
+   "olla0": {
+    "goodput_kbps": 40.95377926878184,
+    "cw_per": 0.1003601269903736,
+    "mode_changes_per_min": 74.29520242883486,
+    "rung_low_frac": 0.6401833227015022
+   },
+   "olla0.5": {
+    "goodput_kbps": 41.68741489952212,
+    "cw_per": 0.09989326717015505,
+    "mode_changes_per_min": 80.41269408343852,
+    "rung_low_frac": 0.6110317804302304
+   },
+   "olla1": {
+    "goodput_kbps": 41.686232652937086,
+    "cw_per": 0.09982859962674523,
+    "mode_changes_per_min": 76.84769291217042,
+    "rung_low_frac": 0.6118348263112048
+   },
+   "olla2": {
+    "goodput_kbps": 41.825228366715706,
+    "cw_per": 0.10074154698831427,
+    "mode_changes_per_min": 77.70951806411962,
+    "rung_low_frac": 0.6123604685723962
+   },
+   "genie": {
+    "goodput_kbps": 59.071499538704565,
+    "cw_per": 0.14011833133838716,
+    "mode_changes_per_min": 213.93084275125773,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.69803887133772,
+    "cw_per": 0.003174603174603175,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_30_512": {
+   "olla0": {
+    "goodput_kbps": 36.43850841160517,
+    "cw_per": 0.09982540433547003,
+    "mode_changes_per_min": 389.1434292941492,
+    "rung_low_frac": 0.6571314674875749
+   },
+   "olla0.5": {
+    "goodput_kbps": 35.92463131590995,
+    "cw_per": 0.09996833882836498,
+    "mode_changes_per_min": 387.9470006897507,
+    "rung_low_frac": 0.6871400113996465
+   },
+   "olla1": {
+    "goodput_kbps": 36.08147830758819,
+    "cw_per": 0.10080547610797062,
+    "mode_changes_per_min": 388.0920536737499,
+    "rung_low_frac": 0.6784315362968184
+   },
+   "olla2": {
+    "goodput_kbps": 36.1734436153121,
+    "cw_per": 0.100922175332112,
+    "mode_changes_per_min": 384.47631372540496,
+    "rung_low_frac": 0.6586022361831484
+   },
+   "genie": {
+    "goodput_kbps": 44.85560761466963,
+    "cw_per": 0.018445639107284074,
+    "mode_changes_per_min": 366.7867217720771,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300028817484618,
+    "cw_per": 0.0002032520325203252,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_30_2048": {
+   "olla0": {
+    "goodput_kbps": 59.74858440952275,
+    "cw_per": 0.09967238759808421,
+    "mode_changes_per_min": 125.85934633267725,
+    "rung_low_frac": 0.5720623019384629
+   },
+   "olla0.5": {
+    "goodput_kbps": 59.788726860288484,
+    "cw_per": 0.09965322549376872,
+    "mode_changes_per_min": 130.84380697699882,
+    "rung_low_frac": 0.5746700859860415
+   },
+   "olla1": {
+    "goodput_kbps": 60.05300216885735,
+    "cw_per": 0.09997748322307191,
+    "mode_changes_per_min": 131.7887297713456,
+    "rung_low_frac": 0.5582831488581325
+   },
+   "olla2": {
+    "goodput_kbps": 59.67037982885347,
+    "cw_per": 0.10079706985931285,
+    "mode_changes_per_min": 131.64126500391365,
+    "rung_low_frac": 0.5652290310542899
+   },
+   "genie": {
+    "goodput_kbps": 75.10887906178111,
+    "cw_per": 0.08208008138209721,
+    "mode_changes_per_min": 212.5610401001605,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_35_512": {
+   "olla0": {
+    "goodput_kbps": 43.080799745049575,
+    "cw_per": 0.08349492794660611,
+    "mode_changes_per_min": 40.667686840480044,
+    "rung_low_frac": 0.03295031613912234
+   },
+   "olla0.5": {
+    "goodput_kbps": 43.1466327601353,
+    "cw_per": 0.08338848994415175,
+    "mode_changes_per_min": 28.14562671814726,
+    "rung_low_frac": 0.021778820461493546
+   },
+   "olla1": {
+    "goodput_kbps": 43.089313396346405,
+    "cw_per": 0.08528131759726547,
+    "mode_changes_per_min": 18.78543001071382,
+    "rung_low_frac": 0.014418280901089401
+   },
+   "olla2": {
+    "goodput_kbps": 43.29026747822715,
+    "cw_per": 0.08520891403420039,
+    "mode_changes_per_min": 9.358600753471942,
+    "rung_low_frac": 0.007155750421082918
+   },
+   "genie": {
+    "goodput_kbps": 47.49665256750203,
+    "cw_per": 0.0071350985909483565,
+    "mode_changes_per_min": 187.85646650524703,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh5_35_2048": {
+   "olla0": {
+    "goodput_kbps": 80.86880962608411,
+    "cw_per": 0.09540743065344685,
+    "mode_changes_per_min": 58.23122612701897,
+    "rung_low_frac": 0.1126152225243961
+   },
+   "olla0.5": {
+    "goodput_kbps": 80.72242285430916,
+    "cw_per": 0.09761927455627654,
+    "mode_changes_per_min": 61.871330355116726,
+    "rung_low_frac": 0.11786561365995285
+   },
+   "olla1": {
+    "goodput_kbps": 81.09688784255044,
+    "cw_per": 0.09723200543748788,
+    "mode_changes_per_min": 49.26907063195853,
+    "rung_low_frac": 0.09441498154306231
+   },
+   "olla2": {
+    "goodput_kbps": 81.51715217110234,
+    "cw_per": 0.09752049728269736,
+    "mode_changes_per_min": 38.2422217946545,
+    "rung_low_frac": 0.07436543069053211
+   },
+   "genie": {
+    "goodput_kbps": 85.15775227793341,
+    "cw_per": 0.037212145876280064,
+    "mode_changes_per_min": 155.2773290096621,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_10_512": {
+   "olla0": {
+    "goodput_kbps": 9.20335553222548,
+    "cw_per": 0.20311177624234578,
+    "mode_changes_per_min": 2.22155643163889,
+    "rung_low_frac": 0.45324886316749935
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.18309202794135,
+    "cw_per": 0.20135152749742524,
+    "mode_changes_per_min": 3.0282965440220324,
+    "rung_low_frac": 0.45368600159827815
+   },
+   "olla1": {
+    "goodput_kbps": 9.252885444524956,
+    "cw_per": 0.202659866032353,
+    "mode_changes_per_min": 1.816660695709811,
+    "rung_low_frac": 0.44378832808806257
+   },
+   "olla2": {
+    "goodput_kbps": 9.378065877094684,
+    "cw_per": 0.19960255125284962,
+    "mode_changes_per_min": 3.1617879964038065,
+    "rung_low_frac": 0.43794986594222474
+   },
+   "genie": {
+    "goodput_kbps": 11.970880204105578,
+    "cw_per": 0.238351467001333,
+    "mode_changes_per_min": 134.62041817258486,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 9.253852872317074,
+    "cw_per": 0.2097560975609756,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_10_2048": {
+   "olla0": {
+    "goodput_kbps": 9.993687839726848,
+    "cw_per": 0.19550767611005468,
+    "mode_changes_per_min": 1.8827027114455273,
+    "rung_low_frac": 0.11395827290209602
+   },
+   "olla0.5": {
+    "goodput_kbps": 9.691274287776558,
+    "cw_per": 0.18020541549953314,
+    "mode_changes_per_min": 3.6965792251596965,
+    "rung_low_frac": 0.14524886877828053
+   },
+   "olla1": {
+    "goodput_kbps": 10.084169725611984,
+    "cw_per": 0.18805577691525063,
+    "mode_changes_per_min": 2.0165643825967314,
+    "rung_low_frac": 0.10467909049446862
+   },
+   "olla2": {
+    "goodput_kbps": 9.651674496665052,
+    "cw_per": 0.21528328192771115,
+    "mode_changes_per_min": 2.486375271259632,
+    "rung_low_frac": 0.11865546115937137
+   },
+   "genie": {
+    "goodput_kbps": 12.973956434040948,
+    "cw_per": 0.35606232069646704,
+    "mode_changes_per_min": 33.28422606371651,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.414487994882725,
+    "cw_per": 0.19076479076479078,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_15_512": {
+   "olla0": {
+    "goodput_kbps": 9.681785606686562,
+    "cw_per": 0.05259084565952616,
+    "mode_changes_per_min": 59.55217191670621,
+    "rung_low_frac": 0.9511831866957521
+   },
+   "olla0.5": {
+    "goodput_kbps": 8.848974672782491,
+    "cw_per": 0.060849514694477504,
+    "mode_changes_per_min": 67.56316389027359,
+    "rung_low_frac": 0.9380852655217483
+   },
+   "olla1": {
+    "goodput_kbps": 10.725281204907821,
+    "cw_per": 0.06199076619225052,
+    "mode_changes_per_min": 83.32671302718121,
+    "rung_low_frac": 0.914182497505752
+   },
+   "olla2": {
+    "goodput_kbps": 10.149697601519815,
+    "cw_per": 0.07323302998985001,
+    "mode_changes_per_min": 74.17345893557622,
+    "rung_low_frac": 0.913185945525667
+   },
+   "genie": {
+    "goodput_kbps": 22.63375583989108,
+    "cw_per": 0.09916167691141671,
+    "mode_changes_per_min": 282.9391533867538,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.982679011582578,
+    "cw_per": 0.04552845528455285,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_15_2048": {
+   "olla0": {
+    "goodput_kbps": 16.0007160083581,
+    "cw_per": 0.10034385814097306,
+    "mode_changes_per_min": 32.474401657490624,
+    "rung_low_frac": 0.6344138435390229
+   },
+   "olla0.5": {
+    "goodput_kbps": 17.54357390929845,
+    "cw_per": 0.09083264244705395,
+    "mode_changes_per_min": 33.431895953025794,
+    "rung_low_frac": 0.5778266514357463
+   },
+   "olla1": {
+    "goodput_kbps": 17.2600924946224,
+    "cw_per": 0.09282084409991387,
+    "mode_changes_per_min": 34.42683286752216,
+    "rung_low_frac": 0.5861757105943153
+   },
+   "olla2": {
+    "goodput_kbps": 16.866110783814705,
+    "cw_per": 0.09696067311893002,
+    "mode_changes_per_min": 35.20349934241898,
+    "rung_low_frac": 0.5869448435102105
+   },
+   "genie": {
+    "goodput_kbps": 25.30236692794865,
+    "cw_per": 0.1808749020659484,
+    "mode_changes_per_min": 79.70390740146297,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.262088902059446,
+    "cw_per": 0.03982683982683983,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_20_512": {
+   "olla0": {
+    "goodput_kbps": 21.901364649057143,
+    "cw_per": 0.0929773413256576,
+    "mode_changes_per_min": 199.88613478862018,
+    "rung_low_frac": 0.8419520850803252
+   },
+   "olla0.5": {
+    "goodput_kbps": 22.020639659037005,
+    "cw_per": 0.09582670144166335,
+    "mode_changes_per_min": 197.0272809680836,
+    "rung_low_frac": 0.8314637154668443
+   },
+   "olla1": {
+    "goodput_kbps": 21.85078072503482,
+    "cw_per": 0.09549305168002785,
+    "mode_changes_per_min": 195.85741369369498,
+    "rung_low_frac": 0.8326122583038923
+   },
+   "olla2": {
+    "goodput_kbps": 21.890756427094846,
+    "cw_per": 0.09604599032482038,
+    "mode_changes_per_min": 200.40189518017118,
+    "rung_low_frac": 0.8312407931614417
+   },
+   "genie": {
+    "goodput_kbps": 31.554647923993446,
+    "cw_per": 0.06285080970099909,
+    "mode_changes_per_min": 367.5614965950183,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.26977597496789,
+    "cw_per": 0.007723577235772356,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_20_2048": {
+   "olla0": {
+    "goodput_kbps": 29.597258582219297,
+    "cw_per": 0.0992194441034656,
+    "mode_changes_per_min": 71.64795222173022,
+    "rung_low_frac": 0.6672197067258487
+   },
+   "olla0.5": {
+    "goodput_kbps": 29.623110109786765,
+    "cw_per": 0.10037771699020115,
+    "mode_changes_per_min": 71.23590962626577,
+    "rung_low_frac": 0.6626347180096652
+   },
+   "olla1": {
+    "goodput_kbps": 29.544604404562133,
+    "cw_per": 0.10000036914297,
+    "mode_changes_per_min": 69.12679647041081,
+    "rung_low_frac": 0.6590638962263796
+   },
+   "olla2": {
+    "goodput_kbps": 29.437831467900754,
+    "cw_per": 0.09960500104358357,
+    "mode_changes_per_min": 68.75945413688078,
+    "rung_low_frac": 0.6671665811405975
+   },
+   "genie": {
+    "goodput_kbps": 41.01853438734199,
+    "cw_per": 0.13022439715260617,
+    "mode_changes_per_min": 89.77398595289026,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.661284979641612,
+    "cw_per": 0.006060606060606061,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_25_512": {
+   "olla0": {
+    "goodput_kbps": 29.408384700038017,
+    "cw_per": 0.09891902455229466,
+    "mode_changes_per_min": 256.52728755649804,
+    "rung_low_frac": 0.7296149346605754
+   },
+   "olla0.5": {
+    "goodput_kbps": 29.43866798060924,
+    "cw_per": 0.09944100516109043,
+    "mode_changes_per_min": 258.28426477454354,
+    "rung_low_frac": 0.7365134386594437
+   },
+   "olla1": {
+    "goodput_kbps": 29.404924433064917,
+    "cw_per": 0.09976490061574529,
+    "mode_changes_per_min": 255.44582238850157,
+    "rung_low_frac": 0.7349257099255736
+   },
+   "olla2": {
+    "goodput_kbps": 29.5441157085701,
+    "cw_per": 0.10035182956168683,
+    "mode_changes_per_min": 254.2999587578796,
+    "rung_low_frac": 0.7339557664269325
+   },
+   "genie": {
+    "goodput_kbps": 38.98947339916494,
+    "cw_per": 0.043162269732203905,
+    "mode_changes_per_min": 494.8965074381569,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.295004620625376,
+    "cw_per": 0.0014227642276422765,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_25_2048": {
+   "olla0": {
+    "goodput_kbps": 44.409219410022075,
+    "cw_per": 0.09862974040838002,
+    "mode_changes_per_min": 79.28294626525569,
+    "rung_low_frac": 0.5235218832136459
+   },
+   "olla0.5": {
+    "goodput_kbps": 44.14625899280364,
+    "cw_per": 0.09884496470366495,
+    "mode_changes_per_min": 79.02258667088411,
+    "rung_low_frac": 0.5454561225136884
+   },
+   "olla1": {
+    "goodput_kbps": 44.89329482825084,
+    "cw_per": 0.09938694465602836,
+    "mode_changes_per_min": 82.28194360263178,
+    "rung_low_frac": 0.5114449777634879
+   },
+   "olla2": {
+    "goodput_kbps": 44.442000334672976,
+    "cw_per": 0.09981682930532017,
+    "mode_changes_per_min": 77.92017256560011,
+    "rung_low_frac": 0.5262197634641396
+   },
+   "genie": {
+    "goodput_kbps": 56.0447748330159,
+    "cw_per": 0.11591684894298444,
+    "mode_changes_per_min": 179.3321987422644,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_30_512": {
+   "olla0": {
+    "goodput_kbps": 35.57547272230631,
+    "cw_per": 0.09968740154446744,
+    "mode_changes_per_min": 323.69580784841133,
+    "rung_low_frac": 0.7356152169961389
+   },
+   "olla0.5": {
+    "goodput_kbps": 35.588743772453455,
+    "cw_per": 0.09992209611332394,
+    "mode_changes_per_min": 325.38560940199324,
+    "rung_low_frac": 0.7336506297676982
+   },
+   "olla1": {
+    "goodput_kbps": 35.831830187848546,
+    "cw_per": 0.1000216314796515,
+    "mode_changes_per_min": 330.95847032120224,
+    "rung_low_frac": 0.7181431235370005
+   },
+   "olla2": {
+    "goodput_kbps": 35.59853922062697,
+    "cw_per": 0.10056610364161607,
+    "mode_changes_per_min": 326.4350088643368,
+    "rung_low_frac": 0.7325516618100197
+   },
+   "genie": {
+    "goodput_kbps": 44.75087761948319,
+    "cw_per": 0.025558113595183608,
+    "mode_changes_per_min": 439.037728871635,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_30_2048": {
+   "olla0": {
+    "goodput_kbps": 58.28863027145039,
+    "cw_per": 0.09924465013062622,
+    "mode_changes_per_min": 103.1416863871624,
+    "rung_low_frac": 0.635681763277303
+   },
+   "olla0.5": {
+    "goodput_kbps": 58.36877929529879,
+    "cw_per": 0.09952297177838271,
+    "mode_changes_per_min": 104.8563659368096,
+    "rung_low_frac": 0.6412952213552804
+   },
+   "olla1": {
+    "goodput_kbps": 58.78028570635812,
+    "cw_per": 0.09963699972012315,
+    "mode_changes_per_min": 101.6271332191288,
+    "rung_low_frac": 0.6257514693534845
+   },
+   "olla2": {
+    "goodput_kbps": 58.286221641009455,
+    "cw_per": 0.10022404319314691,
+    "mode_changes_per_min": 105.72752193064373,
+    "rung_low_frac": 0.6316663115910445
+   },
+   "genie": {
+    "goodput_kbps": 73.37673103735031,
+    "cw_per": 0.08372197361554712,
+    "mode_changes_per_min": 213.65528805603196,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_35_512": {
+   "olla0": {
+    "goodput_kbps": 41.487819002568465,
+    "cw_per": 0.09579613298846655,
+    "mode_changes_per_min": 120.65123361504885,
+    "rung_low_frac": 0.12808732272640563
+   },
+   "olla0.5": {
+    "goodput_kbps": 41.31460804170627,
+    "cw_per": 0.09731877927378028,
+    "mode_changes_per_min": 113.11677107861907,
+    "rung_low_frac": 0.12138385605809861
+   },
+   "olla1": {
+    "goodput_kbps": 41.478324314102785,
+    "cw_per": 0.0981362665923327,
+    "mode_changes_per_min": 116.82267282743976,
+    "rung_low_frac": 0.11987738587267516
+   },
+   "olla2": {
+    "goodput_kbps": 41.373276362527655,
+    "cw_per": 0.09873896685541277,
+    "mode_changes_per_min": 105.44015610750641,
+    "rung_low_frac": 0.10906935500114885
+   },
+   "genie": {
+    "goodput_kbps": 47.51175891024126,
+    "cw_per": 0.012402054442599812,
+    "mode_changes_per_min": 269.7894959812334,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 11.300136478845888,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "rayleigh13_35_2048": {
+   "olla0": {
+    "goodput_kbps": 76.62554339022488,
+    "cw_per": 0.09940134557984553,
+    "mode_changes_per_min": 119.01248448553743,
+    "rung_low_frac": 0.29545554382493194
+   },
+   "olla0.5": {
+    "goodput_kbps": 76.96235408720462,
+    "cw_per": 0.09963823897689766,
+    "mode_changes_per_min": 123.94316307460083,
+    "rung_low_frac": 0.2898483869223771
+   },
+   "olla1": {
+    "goodput_kbps": 76.79309581739365,
+    "cw_per": 0.09959575024691054,
+    "mode_changes_per_min": 121.84252843808115,
+    "rung_low_frac": 0.29306621423026374
+   },
+   "olla2": {
+    "goodput_kbps": 76.51717377524083,
+    "cw_per": 0.10017067878300605,
+    "mode_changes_per_min": 117.87056069187268,
+    "rung_low_frac": 0.30129320153711125
+   },
+   "genie": {
+    "goodput_kbps": 84.76256876302472,
+    "cw_per": 0.032058446465180225,
+    "mode_changes_per_min": 203.57408577189787,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.735223472702145,
+    "cw_per": 0.0,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_10_512": {
+   "olla0": {
+    "goodput_kbps": 20.82609810165618,
+    "cw_per": 0.09745256383581118,
+    "mode_changes_per_min": 172.61081013358375,
+    "rung_low_frac": 0.37583668545293064
+   },
+   "olla0.5": {
+    "goodput_kbps": 20.96049612553692,
+    "cw_per": 0.09824675397309111,
+    "mode_changes_per_min": 177.05277940001008,
+    "rung_low_frac": 0.3497196923717671
+   },
+   "olla1": {
+    "goodput_kbps": 21.01098521957151,
+    "cw_per": 0.0985315092202025,
+    "mode_changes_per_min": 178.5384534843222,
+    "rung_low_frac": 0.34428554916526855
+   },
+   "olla2": {
+    "goodput_kbps": 20.976093754748806,
+    "cw_per": 0.09953007982767782,
+    "mode_changes_per_min": 178.40354206011202,
+    "rung_low_frac": 0.3434285868301366
+   },
+   "genie": {
+    "goodput_kbps": 23.20985695443589,
+    "cw_per": 0.06701319496547234,
+    "mode_changes_per_min": 65.10316111600316,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.750812326528516,
+    "cw_per": 0.05345528455284553,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_10_2048": {
+   "olla0": {
+    "goodput_kbps": 26.598291666762748,
+    "cw_per": 0.0978529392385256,
+    "mode_changes_per_min": 55.85316863563745,
+    "rung_low_frac": 0.40399476618217783
+   },
+   "olla0.5": {
+    "goodput_kbps": 26.94087978812909,
+    "cw_per": 0.09763635336414005,
+    "mode_changes_per_min": 55.928538980077214,
+    "rung_low_frac": 0.3663979502063559
+   },
+   "olla1": {
+    "goodput_kbps": 26.762859716877074,
+    "cw_per": 0.09946840225477997,
+    "mode_changes_per_min": 55.426908138481764,
+    "rung_low_frac": 0.3902402207355768
+   },
+   "olla2": {
+    "goodput_kbps": 26.76321054070441,
+    "cw_per": 0.09951719895147916,
+    "mode_changes_per_min": 55.91257059622057,
+    "rung_low_frac": 0.38600632859178846
+   },
+   "genie": {
+    "goodput_kbps": 30.550472292036417,
+    "cw_per": 0.07703519022932959,
+    "mode_changes_per_min": 38.15860296540601,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.053625422595573,
+    "cw_per": 0.049062049062049064,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_15_512": {
+   "olla0": {
+    "goodput_kbps": 27.41078109226019,
+    "cw_per": 0.08262319815013182,
+    "mode_changes_per_min": 102.99611709601027,
+    "rung_low_frac": 0.17989871989411219
+   },
+   "olla0.5": {
+    "goodput_kbps": 26.982075784926437,
+    "cw_per": 0.093949367667302,
+    "mode_changes_per_min": 111.35478100090525,
+    "rung_low_frac": 0.15423967555201176
+   },
+   "olla1": {
+    "goodput_kbps": 26.883642401164696,
+    "cw_per": 0.09782591419149562,
+    "mode_changes_per_min": 107.46710462317988,
+    "rung_low_frac": 0.14197666152699343
+   },
+   "olla2": {
+    "goodput_kbps": 26.871441918778746,
+    "cw_per": 0.09856644157967087,
+    "mode_changes_per_min": 106.83059555842965,
+    "rung_low_frac": 0.13448114490855426
+   },
+   "genie": {
+    "goodput_kbps": 28.570128587401374,
+    "cw_per": 0.06761405662754634,
+    "mode_changes_per_min": 25.115128853501222,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.814260755436669,
+    "cw_per": 0.049390243902439034,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_15_2048": {
+   "olla0": {
+    "goodput_kbps": 38.92917937269528,
+    "cw_per": 0.08662439433005165,
+    "mode_changes_per_min": 42.88680193138597,
+    "rung_low_frac": 0.21078813140156336
+   },
+   "olla0.5": {
+    "goodput_kbps": 38.80421295160736,
+    "cw_per": 0.0954204807717242,
+    "mode_changes_per_min": 42.738285113524746,
+    "rung_low_frac": 0.1912735869443076
+   },
+   "olla1": {
+    "goodput_kbps": 38.711814987069374,
+    "cw_per": 0.09821828776658094,
+    "mode_changes_per_min": 40.06179196004667,
+    "rung_low_frac": 0.18151587789019089
+   },
+   "olla2": {
+    "goodput_kbps": 38.69352368386372,
+    "cw_per": 0.09906786703004783,
+    "mode_changes_per_min": 45.70118288779903,
+    "rung_low_frac": 0.18797333195558483
+   },
+   "genie": {
+    "goodput_kbps": 41.00098879725573,
+    "cw_per": 0.08273932292649239,
+    "mode_changes_per_min": 11.709560757291422,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.127743378017902,
+    "cw_per": 0.045598845598845604,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_20_512": {
+   "olla0": {
+    "goodput_kbps": 38.579327351564984,
+    "cw_per": 0.058408846368037746,
+    "mode_changes_per_min": 27.33681564947723,
+    "rung_low_frac": 0.03336945567174985
+   },
+   "olla0.5": {
+    "goodput_kbps": 38.03092759635702,
+    "cw_per": 0.0681074024329066,
+    "mode_changes_per_min": 32.72293311790006,
+    "rung_low_frac": 0.013917846792159008
+   },
+   "olla1": {
+    "goodput_kbps": 37.06156570713235,
+    "cw_per": 0.08628388359420082,
+    "mode_changes_per_min": 59.38320212959885,
+    "rung_low_frac": 0.009656789798136146
+   },
+   "olla2": {
+    "goodput_kbps": 36.39444897020688,
+    "cw_per": 0.09852682631323452,
+    "mode_changes_per_min": 71.43014568072773,
+    "rung_low_frac": 0.004098630649211465
+   },
+   "genie": {
+    "goodput_kbps": 38.77785088054796,
+    "cw_per": 0.05525236246428833,
+    "mode_changes_per_min": 7.541314963850495,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.75788208925188,
+    "cw_per": 0.0483739837398374,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_20_2048": {
+   "olla0": {
+    "goodput_kbps": 64.07674166440972,
+    "cw_per": 0.062079618413870184,
+    "mode_changes_per_min": 12.65893736437625,
+    "rung_low_frac": 0.03654960879623612
+   },
+   "olla0.5": {
+    "goodput_kbps": 63.4479874100879,
+    "cw_per": 0.07274221053820368,
+    "mode_changes_per_min": 16.09022117142171,
+    "rung_low_frac": 0.027082448916885785
+   },
+   "olla1": {
+    "goodput_kbps": 62.6469644925023,
+    "cw_per": 0.08685897435897434,
+    "mode_changes_per_min": 21.471830415767087,
+    "rung_low_frac": 0.019764957264957268
+   },
+   "olla2": {
+    "goodput_kbps": 61.97194030941669,
+    "cw_per": 0.0981605748227679,
+    "mode_changes_per_min": 28.34457530027412,
+    "rung_low_frac": 0.016798944084657545
+   },
+   "genie": {
+    "goodput_kbps": 64.74459040684155,
+    "cw_per": 0.058126501200960766,
+    "mode_changes_per_min": 1.4806740732546977,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.101434195778403,
+    "cw_per": 0.04963924963924964,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_25_512": {
+   "olla0": {
+    "goodput_kbps": 42.47586258811638,
+    "cw_per": 0.0828534878846937,
+    "mode_changes_per_min": 186.22873159176712,
+    "rung_low_frac": 0.1656227472390003
+   },
+   "olla0.5": {
+    "goodput_kbps": 41.99593066723215,
+    "cw_per": 0.08953775936066409,
+    "mode_changes_per_min": 158.9661377814322,
+    "rung_low_frac": 0.1274602155333226
+   },
+   "olla1": {
+    "goodput_kbps": 41.86182413298568,
+    "cw_per": 0.09229856665477006,
+    "mode_changes_per_min": 133.57632955743736,
+    "rung_low_frac": 0.09617835789135165
+   },
+   "olla2": {
+    "goodput_kbps": 41.642035412642414,
+    "cw_per": 0.09563982657583216,
+    "mode_changes_per_min": 108.73723770871025,
+    "rung_low_frac": 0.07143533093337283
+   },
+   "genie": {
+    "goodput_kbps": 44.536753992146714,
+    "cw_per": 0.055907256373176006,
+    "mode_changes_per_min": 43.2267516333256,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.766315562551322,
+    "cw_per": 0.04898373983739838,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_25_2048": {
+   "olla0": {
+    "goodput_kbps": 79.27713076640102,
+    "cw_per": 0.09218725932227717,
+    "mode_changes_per_min": 107.97455428000539,
+    "rung_low_frac": 0.21945666331191083
+   },
+   "olla0.5": {
+    "goodput_kbps": 79.24502669810538,
+    "cw_per": 0.09552087443151176,
+    "mode_changes_per_min": 98.88477991974482,
+    "rung_low_frac": 0.19360837849816992
+   },
+   "olla1": {
+    "goodput_kbps": 78.97968415394844,
+    "cw_per": 0.09732269780240417,
+    "mode_changes_per_min": 101.73070980046923,
+    "rung_low_frac": 0.20799784284439915
+   },
+   "olla2": {
+    "goodput_kbps": 79.07157698237616,
+    "cw_per": 0.09882001813780433,
+    "mode_changes_per_min": 96.26235960514965,
+    "rung_low_frac": 0.1858343014731203
+   },
+   "genie": {
+    "goodput_kbps": 82.65531158246431,
+    "cw_per": 0.06797153192458096,
+    "mode_changes_per_min": 49.07433505498432,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.147161205564382,
+    "cw_per": 0.046176046176046176,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_30_512": {
+   "olla0": {
+    "goodput_kbps": 46.41459677489303,
+    "cw_per": 0.04907773386034255,
+    "mode_changes_per_min": 0.26933796533464155,
+    "rung_low_frac": 0.0003764351590438547
+   },
+   "olla0.5": {
+    "goodput_kbps": 46.41477574289439,
+    "cw_per": 0.04907773386034255,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla1": {
+    "goodput_kbps": 46.41477574289439,
+    "cw_per": 0.04907773386034255,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla2": {
+    "goodput_kbps": 46.41477574289439,
+    "cw_per": 0.04907773386034255,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "genie": {
+    "goodput_kbps": 46.428042489536494,
+    "cw_per": 0.051983455536755034,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.74280949867415,
+    "cw_per": 0.05203252032520325,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_30_2048": {
+   "olla0": {
+    "goodput_kbps": 87.98697927041646,
+    "cw_per": 0.05070478459400437,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla0.5": {
+    "goodput_kbps": 87.98697927041646,
+    "cw_per": 0.05070478459400437,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla1": {
+    "goodput_kbps": 87.98697927041646,
+    "cw_per": 0.05070478459400437,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla2": {
+    "goodput_kbps": 87.98697927041646,
+    "cw_per": 0.05070478459400437,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "genie": {
+    "goodput_kbps": 88.31159682435423,
+    "cw_per": 0.05053380782918149,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.095655507728525,
+    "cw_per": 0.05079365079365079,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_35_512": {
+   "olla0": {
+    "goodput_kbps": 46.49938426233928,
+    "cw_per": 0.050395256916996055,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla0.5": {
+    "goodput_kbps": 46.49938426233928,
+    "cw_per": 0.050395256916996055,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla1": {
+    "goodput_kbps": 46.49938426233928,
+    "cw_per": 0.050395256916996055,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "olla2": {
+    "goodput_kbps": 46.49938426233928,
+    "cw_per": 0.050395256916996055,
+    "mode_changes_per_min": 0.20200463577143213,
+    "rung_low_frac": 0.000282326369282891
+   },
+   "genie": {
+    "goodput_kbps": 46.40032374075304,
+    "cw_per": 0.04878736604624929,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 10.718262708304705,
+    "cw_per": 0.04878048780487806,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  },
+  "impulses_35_2048": {
+   "olla0": {
+    "goodput_kbps": 87.80387117035973,
+    "cw_per": 0.05149890808020647,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla0.5": {
+    "goodput_kbps": 87.80387117035973,
+    "cw_per": 0.05149890808020647,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla1": {
+    "goodput_kbps": 87.80387117035973,
+    "cw_per": 0.05149890808020647,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "olla2": {
+    "goodput_kbps": 87.80387117035973,
+    "cw_per": 0.05149890808020647,
+    "mode_changes_per_min": 0.20199707056662752,
+    "rung_low_frac": 0.0005955926146515784
+   },
+   "genie": {
+    "goodput_kbps": 88.02475454935416,
+    "cw_per": 0.05191775405298537,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   },
+   "base": {
+    "goodput_kbps": 12.080724239226981,
+    "cw_per": 0.04992784992784993,
+    "mode_changes_per_min": 0.0,
+    "rung_low_frac": null
+   }
+  }
+ }
+}

@@ -1,0 +1,43 @@
+#info host nanopineo
+#info date_start 2026-11-17T00:43:34+01:00
+#info governor performance
+#info freq_start_kHz 1296000
+#info temp_start_mC 35472
+#info load_start 0.48 0.12 0.04
+viterbi_bench: variants scalar vext neon; production kernel neon
+speed scalar              0.721 M steps/s  (1808 codewords of 4006 steps in 10.04 s)
+RESULT {"speed": "scalar", "production": "neon", "msteps_per_s": 0.7214, "codewords": 1808, "seconds": 10.039}
+speed vext                2.459 M steps/s  (6144 codewords of 4006 steps in 10.01 s)
+RESULT {"speed": "vext", "production": "neon", "msteps_per_s": 2.4587, "codewords": 6144, "seconds": 10.011}
+speed neon                3.095 M steps/s  (7728 codewords of 4006 steps in 10.00 s)
+RESULT {"speed": "neon", "production": "neon", "msteps_per_s": 3.0949, "codewords": 7728, "seconds": 10.003}
+speed decode_codeword     2.841 M steps/s  (7104 codewords of 4006 steps in 10.02 s)
+RESULT {"speed": "decode_codeword", "production": "neon", "msteps_per_s": 2.8408, "codewords": 7104, "seconds": 10.018}
+checksum 12816
+#info temp_after_speed1_mC 41284
+#info freq_after_speed1_kHz 1296000
+check part 0/4: 500000 codewords, 215901603 steps, 1084.4 s; mismatches against scalar: vext 0 neon 0 decode_codeword(neon) 0
+RESULT {"check_part": 0, "parts": 4, "codewords": 500000, "steps": 215901603, "mismatches": 0}
+check part 1/4: 500000 codewords, 215680991 steps, 1084.7 s; mismatches against scalar: vext 0 neon 0 decode_codeword(neon) 0
+RESULT {"check_part": 1, "parts": 4, "codewords": 500000, "steps": 215680991, "mismatches": 0}
+check part 2/4: 500000 codewords, 215828686 steps, 1085.0 s; mismatches against scalar: vext 0 neon 0 decode_codeword(neon) 0
+RESULT {"check_part": 2, "parts": 4, "codewords": 500000, "steps": 215828686, "mismatches": 0}
+check part 3/4: 500000 codewords, 217166290 steps, 1087.5 s; mismatches against scalar: vext 0 neon 0 decode_codeword(neon) 0
+RESULT {"check_part": 3, "parts": 4, "codewords": 500000, "steps": 217166290, "mismatches": 0}
+#info temp_after_check_mC 55090
+#info freq_after_check_kHz 1296000
+viterbi_bench: variants scalar vext neon; production kernel neon
+speed scalar              0.752 M steps/s  (1888 codewords of 4006 steps in 10.06 s)
+RESULT {"speed": "scalar", "production": "neon", "msteps_per_s": 0.7518, "codewords": 1888, "seconds": 10.061}
+speed vext                2.416 M steps/s  (6032 codewords of 4006 steps in 10.00 s)
+RESULT {"speed": "vext", "production": "neon", "msteps_per_s": 2.4158, "codewords": 6032, "seconds": 10.002}
+speed neon                3.096 M steps/s  (7744 codewords of 4006 steps in 10.02 s)
+RESULT {"speed": "neon", "production": "neon", "msteps_per_s": 3.0963, "codewords": 7744, "seconds": 10.019}
+speed decode_codeword     2.908 M steps/s  (7264 codewords of 4006 steps in 10.01 s)
+RESULT {"speed": "decode_codeword", "production": "neon", "msteps_per_s": 2.9076, "codewords": 7264, "seconds": 10.008}
+checksum 12897
+#info temp_end_mC 52183
+#info freq_end_kHz 1296000
+#info date_end 2026-11-17T01:03:02+01:00
+#check_exit 0
+

@@ -1,0 +1,56 @@
+{
+ "criterion": "identical burst counts, header / payload results, payload hashes and SNR (SINR and SNR in 34 kHz) within 0.05 dB",
+ "excerpts": 81,
+ "formats": {
+  "cf32": {
+   "bytes": 48179592,
+   "mb": 48.18,
+   "excerpts_with_problems": 0,
+   "max_snr_deviation_db": 0.0,
+   "ok": true,
+   "problems": []
+  },
+  "cs16": {
+   "bytes": 24089796,
+   "mb": 24.09,
+   "excerpts_with_problems": 0,
+   "max_snr_deviation_db": 0.0003,
+   "ok": true,
+   "problems": [],
+   "quantiser": "lattice (lossless) for 71 of 81 excerpts"
+  },
+  "ci8": {
+   "bytes": 12044898,
+   "mb": 12.04,
+   "excerpts_with_problems": 2,
+   "max_snr_deviation_db": 0.0904,
+   "ok": false,
+   "problems": [
+    {
+     "excerpt": "hdrfail_hackrf_261024_2018_00220",
+     "device": "hackrf",
+     "problems": [
+      "burst count 1 != 2"
+     ]
+    },
+    {
+     "excerpt": "hackrf_hackrf_261024_2018_00172",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 3.3441 vs 3.4345 (> 0.05 dB)"
+     ]
+    }
+   ],
+   "quantiser": "lattice (lossless) for 71 of 81 excerpts"
+  }
+ },
+ "winner": "cs16",
+ "note": "the 8-bit format was tested last and not below (a smaller format is not tried)",
+ "dropped_for_budget": [],
+ "final": {
+  "format": "cs16",
+  "excerpts": 81,
+  "bytes": 24089796,
+  "mb": 24.09
+ }
+}

@@ -1,0 +1,28 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later; Copyright (C) Tobias Ecker and Matthias Preymann -->
+# Task 0097 part A.1 - A.3: housekeeping
+
+## A.1 Strict table published
+- Premise correction: the table quoted in `docs/competition-vara-fm.md` and `docs/tnc-design.md` (section 3) was NOT the 0095 table but the task 0091 H.4 table (scan 10 ms / 4096-sample blocks, margin 5 ms). Neither the 1024-sample default of task 0092 nor the 12.5 ms margin of task 0094 had been published in the documents. The published table is therefore replaced by the strict table of task 0096 (10 / 1024, margin 12.5 ms, strict harness): 6 channels x 4 auto sizes, median of 8 seeds with the 2.5-97.5 % range (computed from `loop_rows_strict/table/table.json`; the same script reproduces the old documented values exactly).
+- Changed: both documents (table rows, header paragraph, VARA comparison sentence), `docs/goodput-figures-status.md` (new row, the 0091 addendum row marked superseded), `analysis/results/update83_0095/loop_rows/SUPERSEDED.md` (the 0095 table is kept). `tools/loop_table.py` defaults untouched (strict stays default). Not edited: ROADMAP, review packages, task files and reports are records (they quote 33.289 / the 0095 comparison as history).
+- Goodput effect: strict against phantom (0095): 3 of 60 row medians up (all fixed rows: ALPINE 20 dB fixed 1 kB +0.18, 100 kB +1.475; STRESS 25 dB fixed 1 MB +0.015 kbit/s), mean over 480 transfers 33.289 -> 33.322 kbit/s, no row lower. None of the 24 auto cells shown in the documents changes through the strict rule. Replacing the 0091 table by this table (the table that the documents lacked): paired median per auto row +0.95 kbit/s (range -0.24 .. +4.03); **2 of 30 auto rows are lower: ALPINE 20 dB 1 MB -0.13 and STRESS 25 dB 100 kB -0.24 kbit/s** (12.5 ms margin / 1024-sample blocks; inside the 8-seed scatter). Goodput rule: reported here and in the documents.
+- Untraceable / left: none found. No test pins published numbers (grep over tests/, tools/ for the old values: no hits).
+
+## A.2 tools/remote-sim tracked
+- Removed the ignore of `tools/remote-sim` (it covered the whole folder, so client/ and its edited sim-start / sim-sync-up too); added ignores for the local files of a server setup: `tools/remote-sim/.env`, `tools/remote-sim/authorized_keys`, `tools/remote-sim/client/local.env`. 14 files added; SPDX headers added to the two .sh files (`tools/spdx_headers.py`); `bash -n` clean.
+- Secret check (all 14 files read): no keys, passwords, tokens, host names or user names of the owner. Found only: a placeholder LAN address in `.env.example` (`192.168.x.y`), a fixed private Docker subnet (172.28.50.0/24, not a secret), the key comment "sim-box (claude code)", container user `sim` and port 2222 (generic). The real `.env` and `authorized_keys` are not in the folder. Nothing had to be moved to a local file; the `local.env` ignore line is a precaution only (no `local.env.example`, no script reads such a file).
+
+## A.3 The GNOME memory notice
+Journal since 2026-12-15 (user and system), `oomctl`, dmesg. `coredumpctl` not installed. systemd-oomd killed nothing (no oomd kill lines; its only entries are start-up). Kernel OOM kills in the period:
+
+| when | process | mechanism | cause |
+|---|---|---|---|
+| 2026-12-18 11:30:33 (task 0095, before 0096) | `before` (5.8 GB RSS, a C++ test binary run in docker, cpuset docker scope; trigger `qemu-aarch64`) | kernel global OOM killer (`CONSTRAINT_NONE`), real memory pressure on the 7.1 GB PC (swap 3.9 GB in use); it also took the VS Code scope (`snap.code`, 5.8 GB peak, 2.9 GB swap, scope 'Failed with result oom-kill', processes SIGKILLed 11:32:03) | not our `memlimit`; no limit was set then (memlimit is task 0096 F2) |
+| 2026-12-19 10:13:33 | python3 `bytearray(200<<20)` | memlimit scope (cgroup `MemoryMax`, 128 MiB) killed a planted allocation | development of `tests/test_memory_limit_0096.py` |
+| 2026-12-19 10:14:14 and 10:15:42 | python3 `bytearray(384<<20)` | same: the planted over-limit test, cgroup kill | test run |
+| 2026-12-19 14:42:21 | same planted test | same | pytest run of the file |
+
+Everything else in the scopes (`modem_tests`, `framework_selftest` under the 4 GiB limit, peak 799 MB) finished without a kill. The real-pressure event is the 18 December one; it predates the layer task and had no limit. Which of the four events the desktop notice belongs to cannot be read from the journal (no gnome-shell notification lines); the planted test is the only recurring one.
+
+Change: `tests/test_memory_limit_0096.py`. The default run no longer provokes a kernel OOM kill: (1) `test_scope_carries_the_limit` runs a program in the scope and reads its own `memory.max` / `memory.swap.max` (proves limit = 128 MiB, no swap); (2) `test_killed_program_is_reported_cleanly` checks the "exceeded the memory limit ... (killed)" message with a SIGKILLed program (exit -9, as a cgroup kill gives it); (3) the real kill of the planted 384 MiB allocation is kept as an opt-in test (`MODEM_TEST_PLANT_OOM=1`), run once here and green (7 passed; it makes the one oom-kill journal line). The default run: 6 passed, 1 skipped, 0 oom-kill lines in the journal. This replaces the real kill in the default run by an equivalent check of the limit and the message; the owner may decide to run the opt-in test in the release suite.
+
+Parallelism note for the 18 December kind of event: a 5.8 GB test binary plus VS Code on a 7 GB machine; the documented rule (one large test program at a time, `--jobs 2` for C++ agents) is the remedy; with the 4 GiB memlimit such a program would now be killed on its own instead of pushing the desktop into swap.

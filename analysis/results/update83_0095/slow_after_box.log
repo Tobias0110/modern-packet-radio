@@ -1,0 +1,8 @@
+    random set: 3000 cases, 0 failures; intact bursts checked: 613 payloads decoded as sent, 124 header only, 151 header failed, 339 other statuses as expected
+    statuses: NO_HEADER 326 HEADER_FAILED 567 HEADER_ONLY 227 PAYLOAD_TRUNCATED 102 PAYLOAD_TOO_LONG 49 PAYLOAD_BAD_FIELDS 606 PAYLOAD_DECODED 1079 HEADER_EQ_NOT_TRAINABLE 35 HEADER_POSITIONS_OUTSIDE 0 PAYLOAD_EQ_NOT_TRAINABLE 2 PAYLOAD_CLOCK_NOT_ESTIMABLE 7 PAYLOAD_POSITIONS_OUTSIDE 0
+    header rounds not trainable 69, header rounds with positions outside 0, bursts with both causes 0
+PASS HeaderSweep/a larger seeded random set of hostile bursts gives a status for every case, never an abort or an error (23675 checks)
+    exhaustive: 87956 cases (7996 lengths x 11 modes), 747956 codewords decoded (149592 erased), 0 failures
+PASS LayoutSweep/every payload length 5 .. 8000 in every mode: demodulate()'s slices and the real decode and re-encode run without an abort or an error (26 checks)
+
+2 passed, 0 failed, 383 skipped, 23701 checks

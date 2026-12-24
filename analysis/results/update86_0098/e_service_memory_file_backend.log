@@ -1,0 +1,25 @@
+#info date 2026-12-20T17:45:58+01:00
+#info cmdline coherent_pool=1M 8250.nr_uarts=0 snd_bcm2835.enable_headphones=0 cgroup_disable=memory numa_policy=interleave nvme.max_host_mem_size_mb=32 snd_bcm2835.enable_headphones=1 snd_bcm2835.enable_hdmi=1 snd_bcm2835.enable_hdmi=0  numa=fake=2 system_heap.max_order=0 iommu_dma_numa_policy=interleave smsc95xx.macaddr=DC:A6:32:2C:E7:33 vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000  console=ttyS0,115200 console=tty1 root=PARTUUID=dd4af09b-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=AT ds=nocloud;i=rpi-imager-1795690442076 isolcpus=2-3 irqaffinity=0-1
+#info memlock_soft_kB 524288
+#info governor performance
+#info link layer not importable on this board: No module named 'scipy'
+modem-service: worker started, profile pi4_hat150, tx off, {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+#proc5s VmSize:	  195640 kB
+#proc5s VmLck:	  195612 kB
+#proc5s VmHWM:	  193996 kB
+#proc5s VmRSS:	  193996 kB
+#proc5s Threads:	5
+#limit Max locked memory         536870912            536870912            bytes     
+modem-service: 60 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 120 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 181 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 241 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 302 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 362 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 423 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 483 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 543 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: 604 s events 1 rx_overflows 0 xruns 0/0 {'VmSize': '195640', 'VmLck': '195612', 'VmHWM': '193996', 'VmRSS': '193996'}
+modem-service: stopped, {'VmSize': '195640', 'VmLck': '0', 'VmHWM': '193996', 'VmRSS': '193996'}
+#exit 0
+#info temp 37972 throttled throttled=0x0

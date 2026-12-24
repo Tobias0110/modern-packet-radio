@@ -1,0 +1,166 @@
+{
+ "paths": {
+  "w1_common_to_output1": {
+   "loss_db": 2.5,
+   "date": "2026-10-30T23:08:02.480Z",
+   "method": "W1: Wilkinson common (HackRF) -> output 1 -> pad A -> FSU; output 2 -> pad B -> 50 ohm",
+   "results": "bench/results/wilkinson_w1_20261031",
+   "loss_vs_freq_db": {
+    "144.0100": 2.38,
+    "144.5100": 2.47,
+    "144.9350": 2.5,
+    "145.5100": 2.6,
+    "146.0100": 2.64
+   },
+   "vga10_check_db": 2.56,
+   "near_floor": false,
+   "remark": "first W1 run without the pads (owner confirmed 2026-10-31): splitter common -> output 1 alone, 2.5 dB (absolute uncertainty about 0.5 dB); flat within 0.3 dB over 144-146 MHz"
+  },
+  "hackrf_to_lime_tx": {
+   "loss_db": 32.72,
+   "date": "2026-10-30T23:10:56.744Z",
+   "method": "W1: Wilkinson common (HackRF) -> output 1 -> pad A -> FSU; output 2 -> pad B -> 50 ohm",
+   "results": "bench/results/wilkinson_w1b_20261031",
+   "loss_vs_freq_db": {
+    "144.0100": 32.64,
+    "144.5100": 32.7,
+    "144.9350": 32.72,
+    "145.5100": 32.8,
+    "146.0100": 32.84
+   },
+   "vga10_check_db": 32.74,
+   "near_floor": false,
+   "remark": "pad A = 32.72 - 2.50 (W1 without pad) = 30.2 dB; flat within 0.2 dB over 144-146 MHz; linear (VGA 10: 32.74 dB)"
+  },
+  "hackrf_to_lime_rx": {
+   "loss_db": 32.8,
+   "date": "2026-10-30T23:13:16.296Z",
+   "method": "W2: Wilkinson common (HackRF) -> output 2 -> pad B -> FSU; output 1 -> pad A -> 50 ohm",
+   "results": "bench/results/wilkinson_w2_20261031",
+   "loss_vs_freq_db": {
+    "144.0100": 32.72,
+    "144.5100": 32.79,
+    "144.9350": 32.8,
+    "145.5100": 32.9,
+    "146.0100": 32.93
+   },
+   "vga10_check_db": 32.78,
+   "near_floor": false,
+   "remark": "symmetric with W1 within 0.1 dB; flat within 0.2 dB over 144-146 MHz; linear (VGA 10: 32.78 dB); splitter output 2 + pad B not separated (pad B about 30.3 dB if the split is equal)"
+  },
+  "w3_output1_to_output2_padB": {
+   "loss_db": 55.7,
+   "date": "2026-10-30T23:15:18.046Z",
+   "method": "W3: HackRF -> output 1 (no pad) -> isolation -> output 2 -> pad B -> FSU; common -> 50 ohm",
+   "results": "bench/results/wilkinson_w3_20261031",
+   "loss_vs_freq_db": {
+    "144.0100": 54.96,
+    "144.5100": 55.56,
+    "144.9350": 55.7,
+    "145.5100": 56.43,
+    "146.0100": 57.1
+   },
+   "vga10_check_db": 54.65,
+   "near_floor": true,
+   "remark": "isolation output 1 -> output 2 = W3 - pad B (30.3) = 25.4 dB at 144.935 MHz (24.7 at 144.0, 26.8 at 146.0); the VGA 10 point is within 10 dB of the floor and not used"
+  },
+  "lime_tx_to_lime_rx": {
+   "loss_db": 85.9,
+   "date": "2026-10-30T23:15:18.046Z",
+   "method": "computed: W3 (isolation + pad B) + pad A (30.2 dB from W1)",
+   "remark": "85.9 dB at 144.935 MHz (85.2-87.3 over 144-146 MHz); to be cross-checked with the Lime loopback in C4"
+  }
+ },
+ "floors": {
+  "lime": {
+   "30": {
+    "cw_dbfs_4k": -86.33743228971072,
+    "noise_dbfs_34k": -77.03173579017226,
+    "noise_dbfs_4k": -86.3259250473152,
+    "peak_dbfs": -57.1954345703125
+   },
+   "50": {
+    "cw_dbfs_4k": -78.85819800313703,
+    "noise_dbfs_34k": -69.55164663213932,
+    "noise_dbfs_4k": -78.84583588928226,
+    "peak_dbfs": -49.06629943847656
+   }
+  },
+  "hackrf": {
+   "16/16": {
+    "cw_dbfs_4k": -73.80023656638012,
+    "noise_dbfs_34k": -64.87466855760745,
+    "noise_dbfs_4k": -74.16885781475037,
+    "peak_dbfs": -25.80926513671875
+   },
+   "32/20": {
+    "cw_dbfs_4k": -73.08697774675133,
+    "noise_dbfs_34k": -64.1304454499845,
+    "noise_dbfs_4k": -73.42463470712742,
+    "peak_dbfs": -25.7816219329834
+   }
+  }
+ },
+ "hackrf_to_lime": {
+  "cw_at_lime_rx_dbm": -87.65,
+  "30": {
+   "cw_dbfs_4k": -55.76555060390063,
+   "noise_dbfs_34k": -77.43085675912958,
+   "noise_dbfs_4k": -86.72504601627251,
+   "peak_dbfs": -50.20573425292969,
+   "k_db": -31.884449396099377,
+   "floor_dbm_34k": -108.91618518627163
+  },
+  "50": {
+   "cw_dbfs_4k": -36.283120597391644,
+   "noise_dbfs_34k": -69.145841169988,
+   "noise_dbfs_4k": -78.44003042713094,
+   "peak_dbfs": -34.41647720336914,
+   "k_db": -51.36687940260836,
+   "floor_dbm_34k": -120.91852603474769
+  }
+ },
+ "lime_to_hackrf": {
+  "lime_tx_gain": 20.0,
+  "lime_dbm_table": -40.67322895158284,
+  "cw_at_hackrf_dbm": -73.39322895158284,
+  "16/16": {
+   "cw_dbfs_4k": -54.077578510281526,
+   "noise_dbfs_34k": -65.32573667473503,
+   "noise_dbfs_4k": -74.61992593187796,
+   "peak_dbfs": -25.59562873840332,
+   "k_db": -19.315650441301315,
+   "floor_dbm_34k": -84.19031899890877
+  },
+  "32/20": {
+   "cw_dbfs_4k": -37.862625114037144,
+   "noise_dbfs_34k": -64.32064720348768,
+   "noise_dbfs_4k": -73.61483646063061,
+   "peak_dbfs": -23.721187591552734,
+   "k_db": -35.5306038375457,
+   "floor_dbm_34k": -99.6610492875302
+  }
+ },
+ "loopback": {
+  "lime_tx_gain": 50.0,
+  "lime_dbm_table": -10.079500743727861,
+  "computed_loss_db": 85.9,
+  "30": {
+   "cw_dbfs_4k": -44.35695703878933,
+   "noise_dbfs_34k": -77.20986040709774,
+   "noise_dbfs_4k": -86.50404966424068,
+   "peak_dbfs": -42.40616226196289,
+   "loss_db": 66.16190569116085,
+   "cw_minus_noise_4k_db": 42.14709262545135
+  },
+  "50": {
+   "cw_dbfs_4k": -25.031122058055,
+   "noise_dbfs_34k": -69.56533947305726,
+   "noise_dbfs_4k": -78.85952873020018,
+   "peak_dbfs": -24.442319869995117,
+   "loss_db": 66.3185007169355,
+   "cw_minus_noise_4k_db": 53.82840667214518
+  }
+ },
+ "note": "dBFS re-analysed 2026-10-31 after a PSD scaling fix (the first pass was 42.1 dB too high; k, losses and dBm floors unchanged). The Lime loopback (66 dB) is set by coupling inside the Lime (TX to RX of the same board), not by the Wilkinson path (85.9 dB computed)."
+}

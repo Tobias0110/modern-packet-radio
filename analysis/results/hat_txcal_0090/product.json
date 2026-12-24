@@ -1,0 +1,204 @@
+{
+ "step": "product",
+ "start": "2026-12-09T21:51:59.714395+00:00",
+ "cabling": "j2-pads-fsu, J1 50 ohm",
+ "pads_db": 20.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "06dad0f",
+ "freq_mhz": 430.0,
+ "limits": {
+  "j2_limit_play_dbm": 22.0,
+  "j2_limit_burst_dbm": 10.0,
+  "fsu_mixer_limit_dbm": -10.0,
+  "jump_margin_db": 2.0,
+  "shortfall_db": 3.0,
+  "lo_target_n_db": 35.0
+ },
+ "board_id": "hat-4206e123",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "tool_argv": [
+  "--allow-tx",
+  "--j2-pads-db",
+  "20",
+  "--board-id",
+  "hat-4206e123",
+  "--freq-mhz",
+  "430",
+  "--dac-gain",
+  "3",
+  "--mixer-gain",
+  "4",
+  "--rx-lna",
+  "6",
+  "--rx-pga",
+  "0",
+  "--max-dc",
+  "0.2",
+  "--start-i",
+  "0.08193",
+  "--start-q",
+  "0.07408",
+  "--d",
+  "0.02",
+  "--target-readings",
+  "5",
+  "--leak-model",
+  "0089",
+  "--out",
+  "hat0090/txcal_product.json"
+ ],
+ "setups": [
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "0"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741867 delta 0",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 430.000000 MHz (word 11741867): offset 0 words = 0.0 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 0, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 430.000000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (10 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  }
+ ],
+ "hat_uuid": null,
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "j2_watch": {
+  "sweeps": 29,
+  "max_dbm": -3.236408234
+ },
+ "tool_rc": 0,
+ "tool_tail": "\": 20000.0, \"expect_sign\": 1, \"dac_gain\": 3, \"mixer_gain\": 4, \"rx_lna\": 6, \"rx_pga\": 0, \"mode_bits\": \"tx-driver\", \"d\": 0.02, \"iterations\": 3, \"tol\": 0.002, \"max_dc\": 0.2, \"j2_pads_db\": 20.0, \"words\": {\"word_tx\": 11741867, \"word_rx\": 11741321, \"delta_words\": 546, \"offset_hz\": 19995.1171875, \"f_cyc\": 0.13330078125, \"rx_mhz\": 429.98, \"tx_mhz\": 430.0}}, \"setup\": {\"freq\": {\"rx\": {\"requested_mhz\": 429.98, \"freq_rf\": 11741321, \"regs\": [179, 40, 137], \"actual_hz\": 429980017.08984375}, \"tx\": {\"requested_mhz\": 430.0, \"freq_rf\": 11741867, \"regs\": [179, 42, 171], \"actual_hz\": 430000012.20703125}}, \"rxfe1\": 192}, \"child_rc\": 0, \"converged\": true, \"feasible\": true, \"stop_reason\": \"converged\", \"sign\": {\"plus_dbfs\": -100.46548090799533, \"minus_dbfs\": -133.4864950134773, \"noise_dbfs\": -133.31839748972533, \"sign\": 1}, \"suppression_readings_db\": [40.78, 38.23, 34.53, 38.22, 36.42], \"correction\": [0.08158440896691742, 0.07432691716585567], \"uncorrected_level\": -77.5472112022574, \"residual_level\": -118.3272156815817, \"suppression_db\": 40.780004479324305, \"floor_level\": -131.36338123808895, \"level_unit\": \"dBFS at the RX (line at +offset, loopback)\", \"steps\": [{\"iteration\": 1, \"c\": [0.08193, 0.07408], \"d\": 0.02, \"r_dbfs\": [-125.62634893661978, -92.20325194302495, -92.50295818530827], \"stderr_dbfs\": -129.94551434374185, \"gI_dbfs_per_fs\": -58.378533190703365, \"gQ_dbfs_per_fs\": -58.409376676914356, \"gQ_over_gI_deg\": 92.86156231120546, \"delta\": [-0.0003455910330825914, 0.0002469171658556755], \"c_new\": [0.08158440896691742, 0.07432691716585567], \"drift_db_rel\": 8.266050467596145, \"periods\": 3, \"peak_fs\": 0.00047016143798828125}], \"n_readings\": 2, \"seconds\": 12.76, \"temp_end_mc\": 37972, \"tx_off_child\": {\"MODE\": 3, \"CK_SEL\": 2, \"TXFE1\": 0, \"TXFE2\": 31, \"tx_off\": true}, \"tx_off_parent\": {\"MODE\": 3, \"CK_SEL\": 2, \"TXFE1\": 0, \"TXFE2\": 31, \"tx_off\": true}, \"pa_safe_rc\": 0, \"pa_status\": \"{\\\"gpio22_allow_tx\\\": 0, \\\"gpio23_allow_rx\\\": 0, \\\"row\\\": 1, \\\"tx_supply\\\": \\\"off\\\"}\", \"end_ok\": true, \"lo_target\": {\"n_db\": 35.0, \"readings\": 5, \"min_readings\": 5, \"tx_dac_gain\": 3, \"tx_mixer_gain\": 4, \"peak_limit_fs\": 0.8984, \"mean64_dbfs\": -8.23, \"uncorrected_lo_dbfs\": -19.06, \"m_db\": 10.83, \"required_suppression_db\": 24.17, \"median_suppression_db\": 38.22, \"spread_db\": 2.33, \"ratio_db\": 49.05, \"margin_db\": 14.05, \"met\": true, \"verdict\": \"MET: residual LO 49.0 dB below the mean 64-QAM signal (target 35 dB, margin +14.0 dB)\"}}}\nSUMMARY txcal: OK (end state TX off, PA row 1)\nConnection to 10.66.1.113 closed.",
+ "entry": {
+  "method": "loopback",
+  "board_id": "hat-4206e123",
+  "date": "2026-12-09T21:52:46+00:00",
+  "commit": null,
+  "freq_hz": 430000000.0,
+  "tx_dac_gain": 3,
+  "tx_mixer_gain": 4,
+  "txfe1": 52,
+  "correction": [
+   0.08158440896691742,
+   0.07432691716585567
+  ],
+  "uncorrected_level": -77.5472112022574,
+  "residual_level": -118.3272156815817,
+  "suppression_db": 40.780004479324305,
+  "floor_level": -131.36338123808895,
+  "level_unit": "dBFS at the RX (line at +offset, loopback)",
+  "n_readings": 2,
+  "seconds": 12.76,
+  "converged": true,
+  "feasible": true,
+  "stop_reason": "converged",
+  "lo_target": {
+   "n_db": 35.0,
+   "readings": 5,
+   "min_readings": 5,
+   "tx_dac_gain": 3,
+   "tx_mixer_gain": 4,
+   "peak_limit_fs": 0.8984,
+   "mean64_dbfs": -8.23,
+   "uncorrected_lo_dbfs": -19.06,
+   "m_db": 10.83,
+   "required_suppression_db": 24.17,
+   "median_suppression_db": 38.22,
+   "spread_db": 2.33,
+   "ratio_db": 49.05,
+   "margin_db": 14.05,
+   "met": true,
+   "verdict": "MET: residual LO 49.0 dB below the mean 64-QAM signal (target 35 dB, margin +14.0 dB)"
+  },
+  "tx_offset_hz": 19995.1171875,
+  "rx_lna_gain": 6,
+  "rx_pga_gain": 0,
+  "mode_bits": "tx-driver",
+  "steps": [
+   {
+    "iteration": 1,
+    "c": [
+     0.08193,
+     0.07408
+    ],
+    "d": 0.02,
+    "r_dbfs": [
+     -125.62634893661978,
+     -92.20325194302495,
+     -92.50295818530827
+    ],
+    "stderr_dbfs": -129.94551434374185,
+    "gI_dbfs_per_fs": -58.378533190703365,
+    "gQ_dbfs_per_fs": -58.409376676914356,
+    "gQ_over_gI_deg": 92.86156231120546,
+    "delta": [
+     -0.0003455910330825914,
+     0.0002469171658556755
+    ],
+    "c_new": [
+     0.08158440896691742,
+     0.07432691716585567
+    ],
+    "drift_db_rel": 8.266050467596145,
+    "periods": 3,
+    "peak_fs": 0.00047016143798828125
+   }
+  ],
+  "sign": {
+   "plus_dbfs": -100.46548090799533,
+   "minus_dbfs": -133.4864950134773,
+   "noise_dbfs": -133.31839748972533,
+   "sign": 1
+  },
+  "end_ok": true,
+  "error": null,
+  "fake": false
+ },
+ "tool_verdict": {
+  "n_db": 35.0,
+  "readings": 5,
+  "min_readings": 5,
+  "tx_dac_gain": 3,
+  "tx_mixer_gain": 4,
+  "peak_limit_fs": 0.8984,
+  "mean64_dbfs": -8.23,
+  "uncorrected_lo_dbfs": -19.06,
+  "m_db": 10.83,
+  "required_suppression_db": 24.17,
+  "median_suppression_db": 38.22,
+  "spread_db": 2.33,
+  "ratio_db": 49.05,
+  "margin_db": 14.05,
+  "met": true,
+  "verdict": "MET: residual LO 49.0 dB below the mean 64-QAM signal (target 35 dB, margin +14.0 dB)"
+ },
+ "compare_0089": {
+  "loop_suppression_db": 33.9,
+  "loop_margin_db": 9.7,
+  "source": "analysis/results/hat_txcal_0089/report.md (loop-baseband view, constant c(g))"
+ },
+ "stop": null,
+ "end_ok": true
+}

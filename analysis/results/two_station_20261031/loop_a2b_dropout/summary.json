@@ -1,0 +1,349 @@
+{
+ "created": "20261031T002611Z",
+ "args": {
+  "fake": "False",
+  "smoke": "False",
+  "turnaround": "False",
+  "loop": "True",
+  "exchanges": "30",
+  "directions": "a2b",
+  "snr": "30",
+  "dropout": "3,20,40,8",
+  "rules": "none,c",
+  "burst": "2048",
+  "payload_bytes": "60",
+  "protocol_s": "40.0",
+  "max_exchanges": "None",
+  "max_wall": "240.0",
+  "session_max": "600.0",
+  "lime_dbm": "-20.0",
+  "hackrf_dbm": "-35.0",
+  "hackrf_max_vga": "30.0",
+  "hackrf_amp": "False",
+  "lime_rx_gain": "50.0",
+  "hackrf_rx": "32/20",
+  "hackrf_tx_interp": "13",
+  "hackrf_rx_factor": "9",
+  "callsign": "OE3TEC",
+  "seed": "1",
+  "fake_native_snr": "100.0",
+  "fake_hackrf_tx_ms": "20.0",
+  "fake_tail_ms": "50.0",
+  "fake_restart_ms": "5.6",
+  "fake_chunk_ms": "64.3",
+  "verbose": "False",
+  "out": "analysis/results/two_station_20261031/loop_a2b_dropout"
+ },
+ "setup": {
+  "lime_tx": {
+   "gain": 40.0,
+   "rms_dbfs": -11.99,
+   "antenna_dbm": -21.49,
+   "lime_dbm": -20.0,
+   "table_row": null,
+   "table_measured": "2026-10-15T21:04:42.301Z",
+   "antenna_path_loss_db": 1.49
+  },
+  "hackrf_tx": {
+   "vga": 26,
+   "amp": false,
+   "rms_dbfs": -12.2,
+   "antenna_dbm": -35.0,
+   "connector_dbm": -35.0,
+   "table_row": null,
+   "table_created": "2026-10-30T15:28:19.024Z",
+   "antenna_path_loss_db": 0.0
+  },
+  "lime_rx_gain": 50.0,
+  "hackrf_rx": "32/20",
+  "hackrf_tx_interp": 13,
+  "hackrf_rx_factor": 9
+ },
+ "turnaround": [],
+ "cells": [
+  {
+   "exchanges": 131,
+   "protocol_s": 40.03037102473498,
+   "wall_s": 198.96692040085327,
+   "goodput_protocol_kbps": 51.16115458271745,
+   "goodput_wall_kbps": 10.293168310963198,
+   "codeword_per": 0.04580152671755722,
+   "header_loss": 0.04580152671755722,
+   "ack_loss": 0.0,
+   "no_feedback_fraction": 0.04580152671755722,
+   "modes": {
+    "64-QAM 5/6 @ 28.30 k": 126,
+    "QPSK 1/2 @ 7.08 k": 5
+   },
+   "overhead_proto_ms": 89.91597658673427,
+   "overhead_wall_ms": 1303.172078694507,
+   "t_ack_ms": 36.74911660777386,
+   "latency_ms": 232.25191844066953,
+   "decode_data_ms": 357.3375735280836,
+   "decode_ack_ms": 108.0656497660093,
+   "wall_per_exchange_ms": 1518.8314534416281,
+   "turnaround_ms": 5.0,
+   "assumed_overhead_ms": 45.0,
+   "cell": "a2b_snr30_drop_none",
+   "direction": "a2b",
+   "snr_target": "30",
+   "dropout": {
+    "duration_s": 3.0,
+    "period_s": 20.0,
+    "depth_db": 40.0,
+    "start_s": 8.0,
+    "ramp_s": 0.0
+   },
+   "dropout_rule": "none",
+   "burst_bytes": 2048,
+   "probe_latency_ms": 242.77409280577817,
+   "controller": {
+    "snr34_db": 28.39177260561778,
+    "margin_db": -2.0,
+    "lost_acks": 0
+   },
+   "exchange_per": 0.04580152671755725,
+   "native_snr_db": {
+    "n": 256,
+    "median": 45.208655627372394,
+    "p90": 53.185508466250006,
+    "min": 44.77251352225531,
+    "max": 53.22667536665891
+   },
+   "eff_snr_db": {
+    "n": 250,
+    "median": 30.0,
+    "p90": 30.0,
+    "min": 30.0,
+    "max": 30.0
+   },
+   "bursts_in_dropout": 6,
+   "burst_latency_ms": {
+    "data": {
+     "n": 125,
+     "median": 234.15432750816743,
+     "p90": 257.5238006862926,
+     "min": 187.44851512051198,
+     "max": 266.4460161350529
+    },
+    "ack": {
+     "n": 125,
+     "median": 191.21942935282755,
+     "p90": 194.91343491774072,
+     "min": 185.68843558736725,
+     "max": 198.63653643081432
+    }
+   },
+   "wait_receiver_ready_ms": {
+    "lime": {
+     "n": 125,
+     "median": 0.0011699739843606949,
+     "p90": 0.001402979250997305,
+     "min": 0.0006110058166086674,
+     "max": 0.00908499350771308
+    },
+    "hackrf": {
+     "n": 131,
+     "median": 0.003975001163780689,
+     "p90": 0.0050810049287974834,
+     "min": 0.002949964255094528,
+     "max": 0.007287017069756985
+    }
+   },
+   "goodput_in_dropout_kbps": 3.034143564340239,
+   "goodput_outside_dropout_kbps": 68.94250317174316,
+   "exchanges_in_dropout": 6
+  },
+  {
+   "exchanges": 131,
+   "protocol_s": 40.03037102473498,
+   "wall_s": 198.60273985221284,
+   "goodput_protocol_kbps": 51.16115458271745,
+   "goodput_wall_kbps": 10.312043033867447,
+   "codeword_per": 0.04580152671755722,
+   "header_loss": 0.04580152671755722,
+   "ack_loss": 0.0,
+   "no_feedback_fraction": 0.04580152671755722,
+   "modes": {
+    "64-QAM 5/6 @ 28.30 k": 126,
+    "QPSK 1/2 @ 7.08 k": 5
+   },
+   "overhead_proto_ms": 89.91597658673427,
+   "overhead_wall_ms": 1300.3920745064124,
+   "t_ack_ms": 36.74911660777386,
+   "latency_ms": 232.70460326355126,
+   "decode_data_ms": 357.4585827433625,
+   "decode_ack_ms": 107.63009718293324,
+   "wall_per_exchange_ms": 1516.051449253533,
+   "turnaround_ms": 5.0,
+   "assumed_overhead_ms": 45.0,
+   "cell": "a2b_snr30_drop_c",
+   "direction": "a2b",
+   "snr_target": "30",
+   "dropout": {
+    "duration_s": 3.0,
+    "period_s": 20.0,
+    "depth_db": 40.0,
+    "start_s": 8.0,
+    "ramp_s": 0.0
+   },
+   "dropout_rule": "c",
+   "burst_bytes": 2048,
+   "probe_latency_ms": 231.4643294353683,
+   "controller": {
+    "snr34_db": 28.395597930673677,
+    "margin_db": -2.0,
+    "lost_acks": 0
+   },
+   "exchange_per": 0.04580152671755725,
+   "native_snr_db": {
+    "n": 256,
+    "median": 45.19351027070212,
+    "p90": 53.16416544277995,
+    "min": 44.76182457124768,
+    "max": 53.1774153850536
+   },
+   "eff_snr_db": {
+    "n": 250,
+    "median": 30.0,
+    "p90": 30.0,
+    "min": 30.0,
+    "max": 30.0
+   },
+   "bursts_in_dropout": 6,
+   "burst_latency_ms": {
+    "data": {
+     "n": 125,
+     "median": 237.15917795340368,
+     "p90": 257.07150720379093,
+     "min": 188.39536045987305,
+     "max": 269.4026145356454
+    },
+    "ack": {
+     "n": 125,
+     "median": 191.64006261632187,
+     "p90": 194.6448830156439,
+     "min": 185.3879340302344,
+     "max": 200.45897538112246
+    }
+   },
+   "wait_receiver_ready_ms": {
+    "lime": {
+     "n": 125,
+     "median": 0.0008589704521000385,
+     "p90": 0.0013160170055925846,
+     "min": 0.0005909823812544346,
+     "max": 0.0015030382201075554
+    },
+    "hackrf": {
+     "n": 131,
+     "median": 0.0040790182538330555,
+     "p90": 0.005151960067451,
+     "min": 0.002997985575348139,
+     "max": 0.006411981303244829
+    }
+   },
+   "goodput_in_dropout_kbps": 3.034143564340239,
+   "goodput_outside_dropout_kbps": 68.94250317174316,
+   "exchanges_in_dropout": 6
+  }
+ ],
+ "noise": {
+  "a": {
+   "sigma2_inband_dbfs": -61.569720928245445,
+   "floor_fullband_dbfs": -61.2811126096668
+  },
+  "b": {
+   "sigma2_inband_dbfs": -53.490718647523025,
+   "floor_fullband_dbfs": -55.91399023629934
+  }
+ },
+ "info": {
+  "pair": {
+   "a": {
+    "radio": "lime",
+    "path": {
+     "path": "combiner bench (no switch)"
+    },
+    "tx_gain": 40.0,
+    "rx_gain": 50.0,
+    "rms_dbfs": -11.99,
+    "rx_peak_dbfs": -11.196807848446898,
+    "rx_overflows": 0,
+    "tx_stats": {},
+    "rx": {
+     "frequency": 144974999.4277954,
+     "gain": 50.0
+    },
+    "tx": {
+     "driver": "FT601",
+     "hardware": "LimeSDR-Mini_v2",
+     "hardware_info": {
+      "boardSerialNumber": "0x1dbb79bb097f95",
+      "firmwareVersion": "10",
+      "gatewareVersion": "2.6",
+      "hardwareVersion": "7",
+      "protocolVersion": "1"
+     },
+     "sample_rate": 226399.99787012738,
+     "frequency": 144924999.47547913,
+     "frequency_components": {
+      "RF": 144924999.47547913,
+      "BB": 0.0
+     },
+     "antenna": "BAND2",
+     "bandwidth": -1.0,
+     "gain": 40.0,
+     "gain_elements": {
+      "PAD": 40.0,
+      "IAMP": 0.0
+     },
+     "clock_source": "internal",
+     "lo_locked": "true",
+     "calibration_mode": "stored",
+     "calibration": "stored DC offset -0.6711-0.2435j",
+     "calibration_log": [],
+     "dc_offset": "(-0.6692913385826772-0.2440944881889764j)",
+     "iq_balance": "(1+0j)"
+    }
+   },
+   "b": {
+    "radio": "hackrf",
+    "tx_vga": 26,
+    "tx_amp": false,
+    "tx_rms_dbfs": -12.2,
+    "rx_gains": {
+     "LNA": 32.0,
+     "VGA": 20.0,
+     "AMP": 0.0
+    },
+    "rx_device_rate": 2037600.0,
+    "rx_offset": 75000.0,
+    "rx_peak_raw": 0.42526975274086,
+    "rx_overflows": 0,
+    "tx_bursts": 251,
+    "tail_s": 0.2081353628703452,
+    "tx": {
+     "driver": "HackRF",
+     "hardware": "HackRF One",
+     "hardware_info": {
+      "clock source": "external",
+      "part id": "a000cb3c00664757",
+      "serial": "0000000000000000088869dc3357ac1b",
+      "version": "git-6738085"
+     },
+     "device_rate": 2943200.0,
+     "block_rate": 226400.0,
+     "frequency": 144925000.0,
+     "bandwidth": 1750000.0,
+     "gain_elements": {
+      "VGA": 0.0,
+      "AMP": 0.0
+     },
+     "antenna": "TX/RX"
+    }
+   }
+  },
+  "data_from": "a"
+ }
+}

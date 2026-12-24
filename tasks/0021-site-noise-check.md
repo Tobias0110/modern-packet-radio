@@ -1,0 +1,12 @@
+# Task 0021 Site noise check (planning update 21, small, no hardware at the transmitter)
+
+Finding of the A/B of 2026-10-24 (`docs/test-plan.md`): at the 30 m site the noise in 34 kHz at the antenna was -90.4 dBm (RTL-SDR, tuner 49.6) and -93.0 dBm (HackRF, AMP on, LNA 40 / VGA 20). The receivers' own floors are -116.5 and -114.3 dBm (bench), i.e. 26 and 21 dB lower: **the site (or the laptop next to the antenna) sets the noise, not the receiver.** Two independent receivers agree within 3 dB. Range results (D2-D4) will be limited by this floor, so it has to be measured at every site and, if possible, reduced.
+
+## Part 1: `analysis.field_check --noise-only` (about 1 hour)
+Record N seconds (default 20) with the receiver, no transmitter needed, and print: noise power in 34 kHz in dBm (calibrated setting; median and 90th percentile of short windows, so that a burst of interference does not pass as noise), the receiver's own floor for that gain setting from the calibration file, the **excess over the receiver floor in dB**, and a verdict line: "receiver-limited" (excess below 3 dB), "site noise dominates (+X dB): reduce it before range tests" (above 6 dB). Also show whether the noise is white (spectrum slope and the strongest narrow spurs within +-125 kHz, with their frequencies) because a narrow spur at a laptop or USB frequency is a different cure from a broad noise rise. JSON and a row in the site card (`notes`). Test with fakes and with the D1/A-B recordings if the owner still has them (`recordings/rec_*20261024*`).
+
+## Part 2: runbook (30 minutes)
+Add to `docs/field-runbook.md` a section "Noise check at each site (2 minutes)": (1) the command above with the antenna connected, (2) with a 50 ohm load on the receiver input instead of the antenna (same gain): the difference is the external noise, (3) if the excess is above 6 dB: move the antenna 2-3 m away from the laptop on a USB extension cable with a ferrite, laptop on battery, dongle not on a USB 3 port, other electronics off, then repeat. Correct the expectation table: SNR = received power - max(site noise, receiver floor); with a site floor of -90 dBm and -10 dBm TX the signal at 1 km is about -90 dBm (free space, 0 dBi), i.e. about 0 dB SNR, not the 31 dB of the receiver-limited table.
+
+## Acceptance
+`--noise-only` works on a real recording and on fakes, tests green, runbook section written, `tools/sync-report.sh`.

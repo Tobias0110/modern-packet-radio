@@ -1,0 +1,201 @@
+{
+ "duration_s": 17993.721,
+ "events": 497,
+ "connections": 1,
+ "run_gap_s": 0.1,
+ "frames": {
+  "tx": 30,
+  "rx": 467
+ },
+ "by_type": {
+  "rx UI": 467,
+  "tx UI": 30
+ },
+ "size_bytes": {
+  "UI": {
+   "len": {
+    "n": 497,
+    "min": 36,
+    "mean": 72.4447,
+    "p50": 73,
+    "p90": 96,
+    "max": 110
+   },
+   "info_len": {
+    "n": 497,
+    "min": 20,
+    "mean": 50.0221,
+    "p50": 51,
+    "p90": 74,
+    "max": 80
+   }
+  }
+ },
+ "inter_frame_gap_s": {
+  "tx": {
+   "n": 29,
+   "min": 541.8478579999992,
+   "mean": 612.263,
+   "p50": 623.091289,
+   "p90": 652.5677749999995,
+   "max": 653.4029770000006
+  },
+  "rx": {
+   "n": 466,
+   "min": 0.13483400000041001,
+   "mean": 38.6063,
+   "p50": 27.350647999999637,
+   "p90": 84.33784800000103,
+   "max": 249.33655100000033
+  }
+ },
+ "runs": {
+  "tx": {
+   "runs": 30,
+   "length_hist": {
+    "1": 30
+   },
+   "frames_per_run": {
+    "n": 30,
+    "min": 1,
+    "mean": 1.0,
+    "p50": 1,
+    "p90": 1,
+    "max": 1
+   },
+   "bytes_per_run": {
+    "n": 30,
+    "min": 61,
+    "mean": 78.9,
+    "p50": 78,
+    "p90": 92,
+    "max": 100
+   },
+   "duration_s": {
+    "n": 0
+   },
+   "multi_frame_runs": 0,
+   "multi_same_hop_share": null,
+   "multi_with_I_share": null
+  },
+  "rx": {
+   "runs": 467,
+   "length_hist": {
+    "1": 467
+   },
+   "frames_per_run": {
+    "n": 467,
+    "min": 1,
+    "mean": 1.0,
+    "p50": 1,
+    "p90": 1,
+    "max": 1
+   },
+   "bytes_per_run": {
+    "n": 467,
+    "min": 36,
+    "mean": 72.03,
+    "p50": 72,
+    "p90": 97,
+    "max": 110
+   },
+   "duration_s": {
+    "n": 0
+   },
+   "multi_frame_runs": 0,
+   "multi_same_hop_share": null,
+   "multi_with_I_share": null
+  }
+ },
+ "ack_time_s": {
+  "rx_I_to_our_ack": {
+   "all": {
+    "n": 0
+   },
+   "pure_ack_S": {
+    "n": 0
+   },
+   "piggyback_I": {
+    "n": 0
+   }
+  },
+  "tx_I_to_peer_ack": {
+   "all": {
+    "n": 0
+   },
+   "pure_ack_S": {
+    "n": 0
+   },
+   "piggyback_I": {
+    "n": 0
+   }
+  }
+ },
+ "next_hop": {
+  "tx": {
+   "hops": 1,
+   "top": [
+    {
+     "hop": "f7807d18",
+     "frames": 30,
+     "bytes": 2367,
+     "UI": 30
+    }
+   ]
+  },
+  "rx": {
+   "hops": 5,
+   "top": [
+    {
+     "hop": "e99414ed",
+     "frames": 198,
+     "bytes": 15924,
+     "UI": 198
+    },
+    {
+     "hop": "1d74e33d",
+     "frames": 84,
+     "bytes": 5552,
+     "UI": 84
+    },
+    {
+     "hop": "5a8793d1",
+     "frames": 72,
+     "bytes": 4603,
+     "UI": 72
+    },
+    {
+     "hop": "3f747715",
+     "frames": 62,
+     "bytes": 4045,
+     "UI": 62
+    },
+    {
+     "hop": "fbf96095",
+     "frames": 51,
+     "bytes": 3514,
+     "UI": 51
+    }
+   ]
+  }
+ },
+ "digipeater_count_hist": {
+  "0": 269,
+  "2": 228
+ },
+ "paths_with_digipeaters": [
+  {
+   "dir": "rx",
+   "digis": 2,
+   "path": "f7807d18+e99414ed",
+   "frames": 198
+  },
+  {
+   "dir": "tx",
+   "digis": 2,
+   "path": "f7807d18+e99414ed",
+   "frames": 30
+  }
+ ],
+ "kiss_commands": {}
+}

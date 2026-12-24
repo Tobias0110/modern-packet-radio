@@ -1,0 +1,137 @@
+{
+ "task": "0054 item 9",
+ "method": "analysis/recording_gaps_0054.py (replay: 400 random 4096-sample blocks, rho>0.9 against the block k*buffer earlier, k=1..32; bursts: checks on bursts.csv of analysis.rx_v1 / field_check)",
+ "replay": {
+  "ladder_g0_hackrf.cf32": {
+   "blocks_tested": 400,
+   "stale_blocks": 0,
+   "stale_fraction": 0.0,
+   "matches_by_lag_buffers": {},
+   "buffer_samples": 14563.555555555555
+  },
+  "ladder_g30_hackrf.cf32": {
+   "blocks_tested": 400,
+   "stale_blocks": 0,
+   "stale_fraction": 0.0,
+   "matches_by_lag_buffers": {},
+   "buffer_samples": 14563.555555555555
+  },
+  "ladder_g50_hackrf.cf32": {
+   "blocks_tested": 400,
+   "stale_blocks": 0,
+   "stale_fraction": 0.0,
+   "matches_by_lag_buffers": {},
+   "buffer_samples": 14563.555555555555
+  },
+  "rec_hackrf_20261024T201228Z.cf32": {
+   "blocks_tested": 400,
+   "stale_blocks": 87,
+   "stale_fraction": 0.2175,
+   "matches_by_lag_buffers": {
+    "15": 87,
+    "30": 70
+   },
+   "buffer_samples": 16384.0
+  },
+  "rec_hackrf_20261024T201823Z.cf32": {
+   "blocks_tested": 400,
+   "stale_blocks": 86,
+   "stale_fraction": 0.215,
+   "matches_by_lag_buffers": {
+    "15": 86,
+    "30": 71
+   },
+   "buffer_samples": 16384.0
+  },
+  "rec_rtlsdr_20261024T200930Z.cf32": {
+   "blocks_tested": 400,
+   "stale_blocks": 0,
+   "stale_fraction": 0.0,
+   "matches_by_lag_buffers": {},
+   "buffer_samples": 131072.0
+  },
+  "rec_rtlsdr_20261101T125642Z.cf32": {
+   "blocks_tested": 400,
+   "stale_blocks": 1,
+   "stale_fraction": 0.0025,
+   "matches_by_lag_buffers": {
+    "6": 1
+   },
+   "buffer_samples": 131072.0
+  }
+ },
+ "bursts": {
+  "hackrf_20261024T201228Z": {
+   "bursts_found": 1069,
+   "hdr_ok": 20,
+   "pay_ok": 0,
+   "seq_distinct": 16,
+   "seq_repeated_at_other_times": 1,
+   "hdr_ok_repeats": 4,
+   "seq_backward_steps": 0,
+   "seq_missing_in_range": 1002,
+   "hdr_sinr_gt_25": 0,
+   "pay_fail_at_hdr_sinr_gt_25": 0,
+   "median_sinr_hdr_db": 0.493269167758197,
+   "median_sinr_pay_pilot_db": -7.532966655696706,
+   "pilot_drop_gt_15_db": 0,
+   "consecutive_pairs": 0,
+   "pairs_spacing_off_gt_0.5ms": 0,
+   "source": "analysis/results/field_rec_hackrf_20261024T201228Z/bursts.csv"
+  },
+  "hackrf_20261024T201823Z": {
+   "bursts_found": 1058,
+   "hdr_ok": 572,
+   "pay_ok": 0,
+   "seq_distinct": 487,
+   "seq_repeated_at_other_times": 34,
+   "hdr_ok_repeats": 85,
+   "seq_backward_steps": 91,
+   "seq_missing_in_range": 772,
+   "hdr_sinr_gt_25": 0,
+   "pay_fail_at_hdr_sinr_gt_25": 0,
+   "median_sinr_hdr_db": 4.030334922199241,
+   "median_sinr_pay_pilot_db": -4.762420269408963,
+   "pilot_drop_gt_15_db": 44,
+   "consecutive_pairs": 108,
+   "pairs_spacing_off_gt_0.5ms": 49,
+   "source": "analysis/results/field_rec_hackrf_20261024T201823Z/bursts.csv"
+  },
+  "ladder_g30_hackrf": {
+   "bursts_found": 127,
+   "hdr_ok": 127,
+   "pay_ok": 127,
+   "seq_distinct": 127,
+   "seq_repeated_at_other_times": 0,
+   "hdr_ok_repeats": 0,
+   "seq_backward_steps": 0,
+   "seq_missing_in_range": 0,
+   "hdr_sinr_gt_25": 127,
+   "pay_fail_at_hdr_sinr_gt_25": 0,
+   "median_sinr_hdr_db": 35.21698478230677,
+   "median_sinr_pay_pilot_db": 35.411779777016584,
+   "pilot_drop_gt_15_db": 0,
+   "consecutive_pairs": 84,
+   "pairs_spacing_off_gt_0.5ms": 0,
+   "source": "/tmp/claude-1000/-home-tobias-modern-packet-radio/7393b7d8-cfec-4fc4-aaaa-8d100458d8b1/scratchpad/ladder_g30/bursts.csv"
+  },
+  "rtlsdr_20261024T200930Z": {
+   "bursts_found": 1256,
+   "hdr_ok": 1256,
+   "pay_ok": 706,
+   "seq_distinct": 1256,
+   "seq_repeated_at_other_times": 0,
+   "hdr_ok_repeats": 0,
+   "seq_backward_steps": 0,
+   "seq_missing_in_range": 0,
+   "hdr_sinr_gt_25": 0,
+   "pay_fail_at_hdr_sinr_gt_25": 0,
+   "median_sinr_hdr_db": 19.112565635685343,
+   "median_sinr_pay_pilot_db": 13.061060351972515,
+   "pilot_drop_gt_15_db": 0,
+   "consecutive_pairs": 1130,
+   "pairs_spacing_off_gt_0.5ms": 0,
+   "source": "analysis/results/field_rec_rtlsdr_20261024T200930Z/bursts.csv"
+  }
+ }
+}

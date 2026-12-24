@@ -1,0 +1,1226 @@
+{
+ "measured": "2026-10-31T08:05:32.884Z",
+ "freq_hz": 144880000.0,
+ "filter": "Homemade1",
+ "measurement_path": {
+  "path": "direct",
+  "note": "no switch"
+ },
+ "filter_loss_db": 0.17,
+ "chain": "Lime TX -> Homemade1 -> external attenuation (ext_att_db, 0 = none) -> FSU",
+ "ext_att_db": 0.0,
+ "cable_loss_db": 0.0,
+ "antenna_cable": "not included",
+ "referred_to": "Homemade1 output",
+ "path_loss_db": {
+  "direct": 0.17
+ },
+ "antenna_path_note": "direct path: antenna_dbm is the power at the Homemade1 output; the field antenna cable is NOT included (its loss is unknown, so the power at the antenna connector is lower by that loss); lime_dbm is nominal = antenna_dbm + filter loss + cable_loss_db",
+ "waveform": "sounder, -12 dBFS RMS",
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "22b05aa-dirty"
+ },
+ "radio": {
+  "frequency": 144879999.1607666,
+  "antenna": "BAND2",
+  "calibration_mode": "stored",
+  "calibration": "stored DC offset -0.1148+0.1397j"
+ },
+ "rows": [
+  {
+   "modulation": "qpsk",
+   "gain_set": 0.0,
+   "gain": 0.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -57.27301254096041,
+   "antenna_dbm": -57.44301254096041
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 2.0,
+   "gain": 2.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -57.30787553307117,
+   "antenna_dbm": -57.47787553307117
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 4.0,
+   "gain": 4.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -54.90678290623956,
+   "antenna_dbm": -55.076782906239565
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 6.0,
+   "gain": 6.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -52.698815505109124,
+   "antenna_dbm": -52.868815505109126
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 8.0,
+   "gain": 8.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -50.24714865151636,
+   "antenna_dbm": -50.417148651516364
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 10.0,
+   "gain": 10.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -48.38033048899587,
+   "antenna_dbm": -48.55033048899587
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 12.0,
+   "gain": 12.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -46.69968941345298,
+   "antenna_dbm": -46.86968941345298
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 14.0,
+   "gain": 14.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -44.47913371848137,
+   "antenna_dbm": -44.64913371848137
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 16.0,
+   "gain": 16.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -42.67651128988334,
+   "antenna_dbm": -42.84651128988334
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 18.0,
+   "gain": 18.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -40.98153096499973,
+   "antenna_dbm": -41.15153096499973
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 20.0,
+   "gain": 20.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -38.35730966883226,
+   "antenna_dbm": -38.52730966883226
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 22.0,
+   "gain": 22.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -36.243047173674576,
+   "antenna_dbm": -36.41304717367458
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 24.0,
+   "gain": 24.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -34.846940099634494,
+   "antenna_dbm": -35.016940099634496
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 26.0,
+   "gain": 26.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -32.37153465966142,
+   "antenna_dbm": -32.54153465966142
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 28.0,
+   "gain": 28.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -30.442878584841253,
+   "antenna_dbm": -30.612878584841255
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 30.0,
+   "gain": 30.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -28.365565645946596,
+   "antenna_dbm": -28.535565645946598
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 32.0,
+   "gain": 32.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -26.0276791724515,
+   "antenna_dbm": -26.1976791724515
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 34.0,
+   "gain": 34.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -24.348007624693643,
+   "antenna_dbm": -24.518007624693645
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 36.0,
+   "gain": 36.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -21.967325852301858,
+   "antenna_dbm": -22.13732585230186
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 38.0,
+   "gain": 38.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -20.566140088095885,
+   "antenna_dbm": -20.736140088095887
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 40.0,
+   "gain": 40.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -18.61884855149558,
+   "antenna_dbm": -18.788848551495583
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 42.0,
+   "gain": 42.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -16.830618912450134,
+   "antenna_dbm": -17.000618912450136
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 44.0,
+   "gain": 44.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -14.215173976549357,
+   "antenna_dbm": -14.385173976549357
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 46.0,
+   "gain": 46.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -12.44606782401236,
+   "antenna_dbm": -12.61606782401236
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 48.0,
+   "gain": 48.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -10.385092872403078,
+   "antenna_dbm": -10.555092872403078
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 50.0,
+   "gain": 50.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -8.503325279343194,
+   "antenna_dbm": -8.673325279343194
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 52.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -6.2605874134463315,
+   "antenna_dbm": -6.4305874134463314
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 54.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -6.457915640273612,
+   "antenna_dbm": -6.627915640273612
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 56.0,
+   "gain": 55.52182518111363,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -2.8877281334148877,
+   "antenna_dbm": -3.0577281334148876
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 58.0,
+   "gain": 58.020599913279625,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 0.15872209837158627,
+   "antenna_dbm": -0.011277901628413748
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 60.0,
+   "gain": 59.95880017344075,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 1.9362568671423852,
+   "antenna_dbm": 1.7662568671423853
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 62.0,
+   "gain": 61.54242509439325,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 3.6979599794242595,
+   "antenna_dbm": 3.5279599794242595
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 64.0,
+   "gain": 64.04119982655925,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 5.75202990015978,
+   "antenna_dbm": 5.58202990015978
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 0.0,
+   "gain": 0.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -57.5161114640467,
+   "antenna_dbm": -57.686111464046704
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 2.0,
+   "gain": 2.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -57.05641344875393,
+   "antenna_dbm": -57.22641344875393
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 4.0,
+   "gain": 4.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -54.81406424903529,
+   "antenna_dbm": -54.98406424903529
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 6.0,
+   "gain": 6.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -51.89379199538925,
+   "antenna_dbm": -52.06379199538925
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 8.0,
+   "gain": 8.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -50.95084589967203,
+   "antenna_dbm": -51.120845899672034
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 10.0,
+   "gain": 10.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -48.57157097505404,
+   "antenna_dbm": -48.74157097505404
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 12.0,
+   "gain": 12.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -46.3613202472678,
+   "antenna_dbm": -46.5313202472678
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 14.0,
+   "gain": 14.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -45.0554676472998,
+   "antenna_dbm": -45.2254676472998
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 16.0,
+   "gain": 16.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -42.72978558501987,
+   "antenna_dbm": -42.89978558501987
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 18.0,
+   "gain": 18.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -40.69082200078276,
+   "antenna_dbm": -40.86082200078276
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 20.0,
+   "gain": 20.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -38.33044323528354,
+   "antenna_dbm": -38.50044323528354
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 22.0,
+   "gain": 22.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -36.7458925579013,
+   "antenna_dbm": -36.9158925579013
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 24.0,
+   "gain": 24.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -34.52796383196707,
+   "antenna_dbm": -34.69796383196707
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 26.0,
+   "gain": 26.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -32.603986442482125,
+   "antenna_dbm": -32.773986442482126
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 28.0,
+   "gain": 28.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -30.10882848416608,
+   "antenna_dbm": -30.27882848416608
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 30.0,
+   "gain": 30.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -28.40848677290495,
+   "antenna_dbm": -28.578486772904952
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 32.0,
+   "gain": 32.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -26.60948467043423,
+   "antenna_dbm": -26.779484670434233
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 34.0,
+   "gain": 34.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -24.41532974608973,
+   "antenna_dbm": -24.58532974608973
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 36.0,
+   "gain": 36.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -22.034908047576373,
+   "antenna_dbm": -22.204908047576374
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 38.0,
+   "gain": 38.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -19.929258307623694,
+   "antenna_dbm": -20.099258307623696
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 40.0,
+   "gain": 40.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -18.59306258069277,
+   "antenna_dbm": -18.76306258069277
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 42.0,
+   "gain": 42.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -16.63827412008609,
+   "antenna_dbm": -16.808274120086093
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 44.0,
+   "gain": 44.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -13.96743685454197,
+   "antenna_dbm": -14.13743685454197
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 46.0,
+   "gain": 46.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -12.076117628194682,
+   "antenna_dbm": -12.246117628194682
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 48.0,
+   "gain": 48.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -10.495760850414506,
+   "antenna_dbm": -10.665760850414506
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 50.0,
+   "gain": 50.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -8.24686344640722,
+   "antenna_dbm": -8.41686344640722
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 52.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -6.3251719791072585,
+   "antenna_dbm": -6.495171979107258
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 54.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -6.27929424204459,
+   "antenna_dbm": -6.44929424204459
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 56.0,
+   "gain": 55.52182518111363,
+   "rms_dbfs": -12.0,
+   "lime_dbm": -1.9744912904380731,
+   "antenna_dbm": -2.144491290438073
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 58.0,
+   "gain": 58.020599913279625,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 0.014563723276672824,
+   "antenna_dbm": -0.1554362767233272
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 60.0,
+   "gain": 59.95880017344075,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 2.025704841905517,
+   "antenna_dbm": 1.8557048419055169
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 62.0,
+   "gain": 61.54242509439325,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 3.243616524864879,
+   "antenna_dbm": 3.073616524864879
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 64.0,
+   "gain": 64.04119982655925,
+   "rms_dbfs": -12.0,
+   "lime_dbm": 5.179000390557725,
+   "antenna_dbm": 5.009000390557725
+  }
+ ],
+ "raw_rows": [
+  {
+   "modulation": "qpsk",
+   "gain_set": 0.0,
+   "gain": 0.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -57.44301254096041,
+   "overload": 0,
+   "antenna_dbm": -57.44301254096041,
+   "lime_dbm": -57.27301254096041
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 2.0,
+   "gain": 2.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -57.47787553307117,
+   "overload": 0,
+   "antenna_dbm": -57.47787553307117,
+   "lime_dbm": -57.30787553307117
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 4.0,
+   "gain": 4.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -55.076782906239565,
+   "overload": 0,
+   "antenna_dbm": -55.076782906239565,
+   "lime_dbm": -54.90678290623956
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 6.0,
+   "gain": 6.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -52.868815505109126,
+   "overload": 0,
+   "antenna_dbm": -52.868815505109126,
+   "lime_dbm": -52.698815505109124
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 8.0,
+   "gain": 8.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -50.417148651516364,
+   "overload": 0,
+   "antenna_dbm": -50.417148651516364,
+   "lime_dbm": -50.24714865151636
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 10.0,
+   "gain": 10.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -48.55033048899587,
+   "overload": 0,
+   "antenna_dbm": -48.55033048899587,
+   "lime_dbm": -48.38033048899587
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 12.0,
+   "gain": 12.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -46.86968941345298,
+   "overload": 0,
+   "antenna_dbm": -46.86968941345298,
+   "lime_dbm": -46.69968941345298
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 14.0,
+   "gain": 14.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -44.64913371848137,
+   "overload": 0,
+   "antenna_dbm": -44.64913371848137,
+   "lime_dbm": -44.47913371848137
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 16.0,
+   "gain": 16.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -42.84651128988334,
+   "overload": 0,
+   "antenna_dbm": -42.84651128988334,
+   "lime_dbm": -42.67651128988334
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 18.0,
+   "gain": 18.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -41.15153096499973,
+   "overload": 0,
+   "antenna_dbm": -41.15153096499973,
+   "lime_dbm": -40.98153096499973
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 20.0,
+   "gain": 20.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -38.52730966883226,
+   "overload": 0,
+   "antenna_dbm": -38.52730966883226,
+   "lime_dbm": -38.35730966883226
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 22.0,
+   "gain": 22.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -36.41304717367458,
+   "overload": 0,
+   "antenna_dbm": -36.41304717367458,
+   "lime_dbm": -36.243047173674576
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 24.0,
+   "gain": 24.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -35.016940099634496,
+   "overload": 0,
+   "antenna_dbm": -35.016940099634496,
+   "lime_dbm": -34.846940099634494
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 26.0,
+   "gain": 26.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -32.54153465966142,
+   "overload": 0,
+   "antenna_dbm": -32.54153465966142,
+   "lime_dbm": -32.37153465966142
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 28.0,
+   "gain": 28.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -30.612878584841255,
+   "overload": 0,
+   "antenna_dbm": -30.612878584841255,
+   "lime_dbm": -30.442878584841253
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 30.0,
+   "gain": 30.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -28.535565645946598,
+   "overload": 0,
+   "antenna_dbm": -28.535565645946598,
+   "lime_dbm": -28.365565645946596
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 32.0,
+   "gain": 32.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -26.1976791724515,
+   "overload": 0,
+   "antenna_dbm": -26.1976791724515,
+   "lime_dbm": -26.0276791724515
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 34.0,
+   "gain": 34.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -24.518007624693645,
+   "overload": 0,
+   "antenna_dbm": -24.518007624693645,
+   "lime_dbm": -24.348007624693643
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 36.0,
+   "gain": 36.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -22.13732585230186,
+   "overload": 0,
+   "antenna_dbm": -22.13732585230186,
+   "lime_dbm": -21.967325852301858
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 38.0,
+   "gain": 38.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -20.736140088095887,
+   "overload": 0,
+   "antenna_dbm": -20.736140088095887,
+   "lime_dbm": -20.566140088095885
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 40.0,
+   "gain": 40.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -18.788848551495583,
+   "overload": 0,
+   "antenna_dbm": -18.788848551495583,
+   "lime_dbm": -18.61884855149558
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 42.0,
+   "gain": 42.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -17.000618912450136,
+   "overload": 0,
+   "antenna_dbm": -17.000618912450136,
+   "lime_dbm": -16.830618912450134
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 44.0,
+   "gain": 44.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -14.385173976549357,
+   "overload": 0,
+   "antenna_dbm": -14.385173976549357,
+   "lime_dbm": -14.215173976549357
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 46.0,
+   "gain": 46.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -12.61606782401236,
+   "overload": 0,
+   "antenna_dbm": -12.61606782401236,
+   "lime_dbm": -12.44606782401236
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 48.0,
+   "gain": 48.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -10.555092872403078,
+   "overload": 0,
+   "antenna_dbm": -10.555092872403078,
+   "lime_dbm": -10.385092872403078
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 50.0,
+   "gain": 50.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -8.673325279343194,
+   "overload": 0,
+   "antenna_dbm": -8.673325279343194,
+   "lime_dbm": -8.503325279343194
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 52.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -6.4305874134463314,
+   "overload": 0,
+   "antenna_dbm": -6.4305874134463314,
+   "lime_dbm": -6.2605874134463315
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 54.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -6.627915640273612,
+   "overload": 0,
+   "antenna_dbm": -6.627915640273612,
+   "lime_dbm": -6.457915640273612
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 56.0,
+   "gain": 55.52182518111363,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -3.0577281334148876,
+   "overload": 0,
+   "antenna_dbm": -3.0577281334148876,
+   "lime_dbm": -2.8877281334148877
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 58.0,
+   "gain": 58.020599913279625,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -0.011277901628413748,
+   "overload": 0,
+   "antenna_dbm": -0.011277901628413748,
+   "lime_dbm": 0.15872209837158627
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 60.0,
+   "gain": 59.95880017344075,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": 1.7662568671423853,
+   "overload": 0,
+   "antenna_dbm": 1.7662568671423853,
+   "lime_dbm": 1.9362568671423852
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 62.0,
+   "gain": 61.54242509439325,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": 3.5279599794242595,
+   "overload": 0,
+   "antenna_dbm": 3.5279599794242595,
+   "lime_dbm": 3.6979599794242595
+  },
+  {
+   "modulation": "qpsk",
+   "gain_set": 64.0,
+   "gain": 64.04119982655925,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": 5.58202990015978,
+   "overload": 0,
+   "antenna_dbm": 5.58202990015978,
+   "lime_dbm": 5.75202990015978
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 0.0,
+   "gain": 0.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -57.686111464046704,
+   "overload": 0,
+   "antenna_dbm": -57.686111464046704,
+   "lime_dbm": -57.5161114640467
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 2.0,
+   "gain": 2.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -57.22641344875393,
+   "overload": 0,
+   "antenna_dbm": -57.22641344875393,
+   "lime_dbm": -57.05641344875393
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 4.0,
+   "gain": 4.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -54.98406424903529,
+   "overload": 0,
+   "antenna_dbm": -54.98406424903529,
+   "lime_dbm": -54.81406424903529
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 6.0,
+   "gain": 6.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -52.06379199538925,
+   "overload": 0,
+   "antenna_dbm": -52.06379199538925,
+   "lime_dbm": -51.89379199538925
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 8.0,
+   "gain": 8.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -51.120845899672034,
+   "overload": 0,
+   "antenna_dbm": -51.120845899672034,
+   "lime_dbm": -50.95084589967203
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 10.0,
+   "gain": 10.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -48.74157097505404,
+   "overload": 0,
+   "antenna_dbm": -48.74157097505404,
+   "lime_dbm": -48.57157097505404
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 12.0,
+   "gain": 12.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -46.5313202472678,
+   "overload": 0,
+   "antenna_dbm": -46.5313202472678,
+   "lime_dbm": -46.3613202472678
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 14.0,
+   "gain": 14.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -45.2254676472998,
+   "overload": 0,
+   "antenna_dbm": -45.2254676472998,
+   "lime_dbm": -45.0554676472998
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 16.0,
+   "gain": 16.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -42.89978558501987,
+   "overload": 0,
+   "antenna_dbm": -42.89978558501987,
+   "lime_dbm": -42.72978558501987
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 18.0,
+   "gain": 18.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -40.86082200078276,
+   "overload": 0,
+   "antenna_dbm": -40.86082200078276,
+   "lime_dbm": -40.69082200078276
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 20.0,
+   "gain": 20.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -38.50044323528354,
+   "overload": 0,
+   "antenna_dbm": -38.50044323528354,
+   "lime_dbm": -38.33044323528354
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 22.0,
+   "gain": 22.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -36.9158925579013,
+   "overload": 0,
+   "antenna_dbm": -36.9158925579013,
+   "lime_dbm": -36.7458925579013
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 24.0,
+   "gain": 24.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -34.69796383196707,
+   "overload": 0,
+   "antenna_dbm": -34.69796383196707,
+   "lime_dbm": -34.52796383196707
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 26.0,
+   "gain": 26.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -32.773986442482126,
+   "overload": 0,
+   "antenna_dbm": -32.773986442482126,
+   "lime_dbm": -32.603986442482125
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 28.0,
+   "gain": 28.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -30.27882848416608,
+   "overload": 0,
+   "antenna_dbm": -30.27882848416608,
+   "lime_dbm": -30.10882848416608
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 30.0,
+   "gain": 30.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -28.578486772904952,
+   "overload": 0,
+   "antenna_dbm": -28.578486772904952,
+   "lime_dbm": -28.40848677290495
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 32.0,
+   "gain": 32.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -26.779484670434233,
+   "overload": 0,
+   "antenna_dbm": -26.779484670434233,
+   "lime_dbm": -26.60948467043423
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 34.0,
+   "gain": 34.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -24.58532974608973,
+   "overload": 0,
+   "antenna_dbm": -24.58532974608973,
+   "lime_dbm": -24.41532974608973
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 36.0,
+   "gain": 36.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -22.204908047576374,
+   "overload": 0,
+   "antenna_dbm": -22.204908047576374,
+   "lime_dbm": -22.034908047576373
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 38.0,
+   "gain": 38.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -20.099258307623696,
+   "overload": 0,
+   "antenna_dbm": -20.099258307623696,
+   "lime_dbm": -19.929258307623694
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 40.0,
+   "gain": 40.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -18.76306258069277,
+   "overload": 0,
+   "antenna_dbm": -18.76306258069277,
+   "lime_dbm": -18.59306258069277
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 42.0,
+   "gain": 42.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -16.808274120086093,
+   "overload": 0,
+   "antenna_dbm": -16.808274120086093,
+   "lime_dbm": -16.63827412008609
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 44.0,
+   "gain": 44.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -14.13743685454197,
+   "overload": 0,
+   "antenna_dbm": -14.13743685454197,
+   "lime_dbm": -13.96743685454197
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 46.0,
+   "gain": 46.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -12.246117628194682,
+   "overload": 0,
+   "antenna_dbm": -12.246117628194682,
+   "lime_dbm": -12.076117628194682
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 48.0,
+   "gain": 48.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -10.665760850414506,
+   "overload": 0,
+   "antenna_dbm": -10.665760850414506,
+   "lime_dbm": -10.495760850414506
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 50.0,
+   "gain": 50.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -8.41686344640722,
+   "overload": 0,
+   "antenna_dbm": -8.41686344640722,
+   "lime_dbm": -8.24686344640722
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 52.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -6.495171979107258,
+   "overload": 0,
+   "antenna_dbm": -6.495171979107258,
+   "lime_dbm": -6.3251719791072585
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 54.0,
+   "gain": 52.0,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -6.44929424204459,
+   "overload": 0,
+   "antenna_dbm": -6.44929424204459,
+   "lime_dbm": -6.27929424204459
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 56.0,
+   "gain": 55.52182518111363,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -2.144491290438073,
+   "overload": 0,
+   "antenna_dbm": -2.144491290438073,
+   "lime_dbm": -1.9744912904380731
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 58.0,
+   "gain": 58.020599913279625,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": -0.1554362767233272,
+   "overload": 0,
+   "antenna_dbm": -0.1554362767233272,
+   "lime_dbm": 0.014563723276672824
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 60.0,
+   "gain": 59.95880017344075,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": 1.8557048419055169,
+   "overload": 0,
+   "antenna_dbm": 1.8557048419055169,
+   "lime_dbm": 2.025704841905517
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 62.0,
+   "gain": 61.54242509439325,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": 3.073616524864879,
+   "overload": 0,
+   "antenna_dbm": 3.073616524864879,
+   "lime_dbm": 3.243616524864879
+  },
+  {
+   "modulation": "64qam",
+   "gain_set": 64.0,
+   "gain": 64.04119982655925,
+   "rms_dbfs": -12.0,
+   "fsu_dbm": 5.009000390557725,
+   "overload": 0,
+   "antenna_dbm": 5.009000390557725,
+   "lime_dbm": 5.179000390557725
+  }
+ ]
+}

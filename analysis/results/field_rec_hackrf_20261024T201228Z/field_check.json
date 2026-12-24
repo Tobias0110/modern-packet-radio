@@ -1,0 +1,107 @@
+{
+ "kind": "v1",
+ "bursts_found": 1069,
+ "header_ok": 20,
+ "header_crc_rate": 0.018709073900841908,
+ "snr_db_34k_median": -0.4876750185224827,
+ "cfo_hz_median": -145.565770811213,
+ "callsigns": [
+  "OE3TEC"
+ ],
+ "modes": [
+  {
+   "mode": "QPSK 1/2",
+   "rate": "28.3k",
+   "bursts": 2,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -8.543177954088875,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "28.3k",
+   "bursts": 1,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -6.521961484455749,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "28.3k",
+   "bursts": 8,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -9.080517951729046,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "28.3k",
+   "bursts": 1,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -9.339779586608387,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 2,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -6.421249186601395,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 3,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -5.397276198853725,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 2,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -4.115301210576686,
+   "goodput_kbps": 0.0
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 1,
+   "payload_ok": 0,
+   "per": 1.0,
+   "sinr_db": -10.808690332839227,
+   "goodput_kbps": 0.0
+  }
+ ],
+ "best": null,
+ "decode_s": 135.88546895980835,
+ "burst_power_db": -32.87550206315076,
+ "noise_power_db": -35.6488586234533,
+ "burst_power_dbm": -90.23963935558857,
+ "noise_power_dbm": -93.0129959158911,
+ "recording": "rec_hackrf_20261024T201228Z.cf32",
+ "site": "NAME A/B hackrf",
+ "note": "",
+ "position": null,
+ "window_s": 10.0,
+ "jobs": 8,
+ "receiver": {
+  "device": "hackrf",
+  "gain_elements": {
+   "LNA": 40.0,
+   "AMP": 14.0,
+   "VGA": 20.0
+  },
+  "ppm": 0.0,
+  "rate": 250000.0
+ }
+}

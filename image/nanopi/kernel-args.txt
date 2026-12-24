@@ -1,0 +1,23 @@
+# Kernel arguments the image needs, one per line (comment lines start with #).
+# apply.sh makes sure each token is in the extraargs= line of /boot/armbianEnv.txt
+# (Armbian's boot.scr appends extraargs to the kernel command line); verify.sh checks /proc/cmdline.
+# Removing a line here does NOT remove it from the board: revert by hand as written in README.md.
+#
+# 2026-11-08 owner: lets SCHED_FIFO work for a normal user (CONFIG_RT_GROUP_SCHED=y gives
+# user cgroups no RT budget otherwise; task 0061 item 1c)
+rt_group_sched=0
+#
+# 2026-11-08 tree (task 0062 item 3, jitter matrix step 2): core 3 for the real-time thread only;
+# device interrupts default to cores 0-2 (all of them were on CPU0 before). Applied by the owner on 2026-11-10
+# as isolcpus=3 irqaffinity=0-2 (measured: max 263 us).
+# 2026-11-10 tree (task 0063 item 1b, jitter matrix step 3): two isolated cores, receive thread on core 3 and
+# the transmit proxy on core 2 (threading-model.md section 4, B concurrent); device interrupts on cores 0-1.
+# apply.sh REPLACES the old isolcpus= / irqaffinity= tokens in extraargs (same key, new value), it does not add a second.
+# Revert: put isolcpus=3 irqaffinity=0-2 back (or remove both) in extraargs, reboot.
+isolcpus=2-3
+irqaffinity=0-1
+#
+# 2026-11-12 (task 0064 item 3c): threadirqs was tried (step 5) and REMOVED from this tree: on 6.18.60-current-sunxi
+# (armhf) the early parameter enables a static key before jump_label_init() (kernel WARNING at boot, kernel/jump_label.c:199)
+# and forced threading never becomes active (no irq/N thread for the DMA controller, Ethernet or the UART). Step 5b uses
+# ksoftirqd/3 at SCHED_FIFO 75 instead (i2s-dma-irq-core3.sh). Revert on the board: remove threadirqs from extraargs, reboot.

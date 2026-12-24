@@ -1,0 +1,115 @@
+{
+ "setup": {
+  "chain_loss_db": 48.0,
+  "ch_freq": 144925000.0,
+  "rx_offset_hz": 75000.0,
+  "rx_rate": 250000.0,
+  "lime_above_hz": 50000.0,
+  "band_hz": 34000.0,
+  "tx_rms_dbfs": -12.0,
+  "fake": false,
+  "receiver": {
+   "driver_key": "RTLSDR",
+   "hardware_key": "R820T",
+   "device_rate": 250000.0,
+   "decimation": 1,
+   "frequency": 145000000.0,
+   "gain_elements": {
+    "TUNER": 38.0
+   }
+  }
+ },
+ "summary": [
+  {
+   "tuner_gain": 19.7,
+   "offset_hz": 40000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -101.6,
+   "range_bound_dbc_hz": -97.6,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -97.6 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 19.7,
+   "offset_hz": 60000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -100.9,
+   "range_bound_dbc_hz": -97.8,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -97.8 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 19.7,
+   "offset_hz": 80000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -105.1,
+   "range_bound_dbc_hz": -98.0,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -98.0 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 28.0,
+   "offset_hz": 40000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -101.6,
+   "range_bound_dbc_hz": -97.4,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -97.4 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 28.0,
+   "offset_hz": 60000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -100.9,
+   "range_bound_dbc_hz": -97.8,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -97.8 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 28.0,
+   "offset_hz": 80000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -105.1,
+   "range_bound_dbc_hz": -98.1,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -98.1 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 38.6,
+   "offset_hz": 40000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -101.6,
+   "range_bound_dbc_hz": -98.6,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -98.6 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 38.6,
+   "offset_hz": 60000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -100.9,
+   "range_bound_dbc_hz": -91.0,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -91.0 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  },
+  {
+   "tuner_gain": 38.6,
+   "offset_hz": 80000.0,
+   "slope": null,
+   "skirt_dbc_hz": null,
+   "excess_db": null,
+   "lime_fsu_dbc_hz": -105.1,
+   "range_bound_dbc_hz": -91.3,
+   "verdict": "skirt below the receiver's own floor at the highest unclipped carrier: receiver + source skirt below -91.3 dBc/Hz (bound set by the dynamic range, not a phase-noise number)"
+  }
+ ],
+ "points": 76
+}

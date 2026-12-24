@@ -1,0 +1,243 @@
+{
+ "side_band_hz": [
+  null,
+  [
+   -50000.0,
+   -37500.0
+  ]
+ ],
+ "n_blocks": 11111,
+ "median_blocks": 125,
+ "floor_p10_of_median": 0.025045696982730473,
+ "block_samples": 9,
+ "events": [
+  [
+   4977,
+   5022
+  ],
+  [
+   8982,
+   9027
+  ],
+  [
+   14976,
+   15021
+  ],
+  [
+   23976,
+   24021
+  ],
+  [
+   28980,
+   29025
+  ],
+  [
+   58977,
+   59022
+  ]
+ ],
+ "events_dropped_by_limiter": 0,
+ "occupied_fraction": [
+  null,
+  0.042300423004230044
+ ],
+ "blank_mask": {
+  "samples": 270,
+  "events": 6,
+  "fraction": 0.0027
+ },
+ "erase_mask_baseband_intervals": [
+  [
+   4977,
+   5022
+  ],
+  [
+   8982,
+   9027
+  ],
+  [
+   14976,
+   15021
+  ],
+  [
+   23976,
+   24021
+  ],
+  [
+   28980,
+   29025
+  ],
+  [
+   58977,
+   59022
+  ]
+ ],
+ "baseband_length": 100000,
+ "erased_symbols": {
+  "none": [],
+  "erase": [
+   {
+    "kind": "header",
+    "n_symbols": 182,
+    "start_pos": 22336.081499615055,
+    "erased": [
+     47,
+     48,
+     49,
+     50,
+     51
+    ]
+   },
+   {
+    "kind": "header",
+    "n_symbols": 182,
+    "start_pos": 47335.73631240359,
+    "erased": []
+   },
+   {
+    "kind": "payload",
+    "n_symbols": 1019,
+    "start_pos": 28872.09348144674,
+    "erased": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "kind": "payload",
+    "n_symbols": 2038,
+    "start_pos": 53871.726309252845,
+    "erased": [
+     598,
+     599,
+     600,
+     601,
+     602,
+     603,
+     604,
+     605
+    ]
+   }
+  ]
+ },
+ "decode_no_blanker": [
+  {
+   "start_f": 20256.081504946313,
+   "hdr_ok": true,
+   "seq": 77,
+   "pay_ok": false,
+   "cw_ok": [
+    false
+   ],
+   "bit_errors": 16,
+   "erased_symbols": 0,
+   "ic_flagged": 0,
+   "ic_retry": false
+  },
+  {
+   "start_f": 45255.73631129112,
+   "hdr_ok": true,
+   "seq": 78,
+   "pay_ok": false,
+   "cw_ok": [
+    false
+   ],
+   "bit_errors": 2,
+   "erased_symbols": 0,
+   "ic_flagged": 0,
+   "ic_retry": false
+  }
+ ],
+ "decode_blank_and_erase": [
+  {
+   "start_f": 20256.081499615055,
+   "hdr_ok": true,
+   "seq": 77,
+   "pay_ok": true,
+   "cw_ok": [
+    true
+   ],
+   "bit_errors": 0,
+   "erased_symbols": 9,
+   "ic_flagged": 0,
+   "ic_retry": false
+  },
+  {
+   "start_f": 45255.73631240359,
+   "hdr_ok": true,
+   "seq": 78,
+   "pay_ok": true,
+   "cw_ok": [
+    true
+   ],
+   "bit_errors": 0,
+   "erased_symbols": 8,
+   "ic_flagged": 0,
+   "ic_retry": false
+  }
+ ],
+ "inchannel_retry_without_blanker": {
+  "result": [
+   {
+    "start_f": 20256.081504946313,
+    "hdr_ok": true,
+    "seq": 77,
+    "pay_ok": true,
+    "cw_ok": [
+     true
+    ],
+    "bit_errors": 0,
+    "erased_symbols": 0,
+    "ic_flagged": 2,
+    "ic_retry": true
+   },
+   {
+    "start_f": 45255.73631129112,
+    "hdr_ok": true,
+    "seq": 78,
+    "pay_ok": true,
+    "cw_ok": [
+     true
+    ],
+    "bit_errors": 0,
+    "erased_symbols": 0,
+    "ic_flagged": 11,
+    "ic_retry": true
+   }
+  ],
+  "outlier_data_symbols_per_call": [
+   [
+    15,
+    16
+   ],
+   [
+    564,
+    565,
+    566,
+    583,
+    584,
+    600,
+    601,
+    602,
+    603,
+    1588,
+    1589
+   ]
+  ]
+ },
+ "constants": {
+  "ERASE_NV": 1000000.0,
+  "ERASE_SPAN": 2,
+  "IC_THR": 10.0,
+  "IC_DILATE": 1,
+  "IC_RUN_MAX": 6,
+  "IC_MAX_FRAC": 0.05
+ }
+}

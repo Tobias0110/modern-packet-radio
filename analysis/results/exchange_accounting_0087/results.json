@@ -1,0 +1,984 @@
+{
+ "cases": [
+  {
+   "label": "QPSK 1/2, 1000 B",
+   "mode": 0,
+   "n_user": 1000,
+   "terms_ms": {
+    "run_exchange": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 305.86572438162545,
+     "tail": 2.3,
+     "ack": 39.049116607773854,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 399.4378091872792
+    },
+    "linkrate": {
+     "preamble": 9.045936395759718,
+     "header": 25.865724381625444,
+     "training": 1.2720848056537104,
+     "payload": 305.86572438162545,
+     "tail": 0.0,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 432.04946996466435
+    },
+    "hwprofile": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 305.86572438162545,
+     "tail": 2.3,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 436.186925795053
+    },
+    "corrected": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 305.86572438162545,
+     "tail": 1.4134275618374559,
+     "ack": 39.010600706713774,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 398.5127208480565
+    }
+   },
+   "exchange_s": {
+    "run_exchange": 0.3994378091872792,
+    "linkrate": 0.4320494699646643,
+    "hwprofile": 0.436186925795053,
+    "corrected": 0.39851272084805656
+   },
+   "loop": {
+    "exchange_s": 0.3994378091872792,
+    "burst_model_s": 0.34618692579505306,
+    "burst_real_s": 0.34530035335689047,
+    "ack_real_s": 0.039010600706713784,
+    "gap_data_to_ack_s": 0.007979646643109517,
+    "gap_ack_to_next_s": 0.007147208480565458,
+    "i2s_period_s": 0.0008533333333333333,
+    "physical_s": 0.39851272084805656
+   },
+   "goodput_kbps": {
+    "run_exchange": 20.02814910355455,
+    "linkrate": 18.516398135274393,
+    "hwprofile": 18.340760639301884,
+    "corrected": 20.074641489424902,
+    "loop": 20.02814910355455
+   }
+  },
+  {
+   "label": "16-QAM 3/4, 1000 B",
+   "mode": 6,
+   "n_user": 1000,
+   "terms_ms": {
+    "run_exchange": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 102.04946996466431,
+     "tail": 2.3,
+     "ack": 39.049116607773854,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 195.62155477031803
+    },
+    "linkrate": {
+     "preamble": 9.045936395759718,
+     "header": 25.865724381625444,
+     "training": 1.2720848056537104,
+     "payload": 102.04946996466431,
+     "tail": 0.0,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 228.2332155477032
+    },
+    "hwprofile": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 102.04946996466431,
+     "tail": 2.3,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 232.37067137809188
+    },
+    "corrected": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 102.04946996466431,
+     "tail": 1.4134275618374559,
+     "ack": 39.010600706713774,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 194.6964664310954
+    }
+   },
+   "exchange_s": {
+    "run_exchange": 0.195621554770318,
+    "linkrate": 0.22823321554770318,
+    "hwprofile": 0.23237067137809186,
+    "corrected": 0.1946964664310954
+   },
+   "loop": {
+    "exchange_s": 0.19562155477031795,
+    "burst_model_s": 0.14237067137809187,
+    "burst_real_s": 0.14148409893992933,
+    "ack_real_s": 0.039010600706713784,
+    "gap_data_to_ack_s": 0.007849234393403987,
+    "gap_ack_to_next_s": 0.007277620730270849,
+    "i2s_period_s": 0.0008533333333333333,
+    "physical_s": 0.1946964664310954
+   },
+   "goodput_kbps": {
+    "run_exchange": 40.8952889132944,
+    "linkrate": 35.05186561387212,
+    "hwprofile": 34.42775266153596,
+    "corrected": 41.08960037459777,
+    "loop": 40.895288913294415
+   }
+  },
+  {
+   "label": "64-QAM 5/6, 1000 B",
+   "mode": 10,
+   "n_user": 1000,
+   "terms_ms": {
+    "run_exchange": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 61.272084805653705,
+     "tail": 2.3,
+     "ack": 39.049116607773854,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 154.84416961130742
+    },
+    "linkrate": {
+     "preamble": 9.045936395759718,
+     "header": 25.865724381625444,
+     "training": 1.2720848056537104,
+     "payload": 61.272084805653705,
+     "tail": 0.0,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 187.4558303886926
+    },
+    "hwprofile": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 61.272084805653705,
+     "tail": 2.3,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 191.59328621908128
+    },
+    "corrected": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 61.272084805653705,
+     "tail": 1.4134275618374559,
+     "ack": 39.010600706713774,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 153.91908127208478
+    }
+   },
+   "exchange_s": {
+    "run_exchange": 0.1548441696113074,
+    "linkrate": 0.18745583038869257,
+    "hwprofile": 0.19159328621908125,
+    "corrected": 0.15391908127208478
+   },
+   "loop": {
+    "exchange_s": 0.1548441696113072,
+    "burst_model_s": 0.10159328621908126,
+    "burst_real_s": 0.10070671378091872,
+    "ack_real_s": 0.039010600706713784,
+    "gap_data_to_ack_s": 0.008519952885748083,
+    "gap_ack_to_next_s": 0.006606902237926614,
+    "i2s_period_s": 0.0008533333333333333,
+    "physical_s": 0.15391908127208478
+   },
+   "goodput_kbps": {
+    "run_exchange": 51.66484485713439,
+    "linkrate": 42.67672007540057,
+    "hwprofile": 41.755116569440936,
+    "corrected": 51.97536220904473,
+    "loop": 51.664844857134455
+   }
+  },
+  {
+   "label": "QPSK 1/2, 1 B (ACK-like)",
+   "mode": 0,
+   "n_user": 1,
+   "terms_ms": {
+    "run_exchange": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 1.8021201413427563,
+     "tail": 2.3,
+     "ack": 39.049116607773854,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 95.37420494699646
+    },
+    "linkrate": {
+     "preamble": 9.045936395759718,
+     "header": 25.865724381625444,
+     "training": 1.2720848056537104,
+     "payload": 1.8021201413427563,
+     "tail": 0.0,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 127.98586572438163
+    },
+    "hwprofile": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 1.8021201413427563,
+     "tail": 2.3,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 132.1233215547703
+    },
+    "corrected": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 1.8021201413427563,
+     "tail": 1.4134275618374559,
+     "ack": 39.010600706713774,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 94.44911660777385
+    }
+   },
+   "exchange_s": {
+    "run_exchange": 0.09537420494699647,
+    "linkrate": 0.12798586572438161,
+    "hwprofile": 0.1321233215547703,
+    "corrected": 0.09444911660777383
+   },
+   "loop": {
+    "exchange_s": 0.09537420494699633,
+    "burst_model_s": 0.04212332155477032,
+    "burst_real_s": 0.041236749116607775,
+    "ack_real_s": 0.039010600706713784,
+    "gap_data_to_ack_s": 0.008256584216725614,
+    "gap_ack_to_next_s": 0.006870270906949159,
+    "i2s_period_s": 0.0008533333333333333,
+    "physical_s": 0.09444911660777386
+   },
+   "goodput_kbps": {
+    "run_exchange": 0.0838801225598257,
+    "linkrate": 0.06250690226394258,
+    "hwprofile": 0.060549491988692444,
+    "corrected": 0.08470169216322287,
+    "loop": 0.08388012255982584
+   }
+  },
+  {
+   "label": "64-QAM 5/6, 2048 B (aggregate)",
+   "mode": 10,
+   "n_user": 2048,
+   "terms_ms": {
+    "run_exchange": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 125.05300353356891,
+     "tail": 2.3,
+     "ack": 39.049116607773854,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 218.62508833922263
+    },
+    "linkrate": {
+     "preamble": 9.045936395759718,
+     "header": 25.865724381625444,
+     "training": 1.2720848056537104,
+     "payload": 125.05300353356891,
+     "tail": 0.0,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 251.2367491166078
+    },
+    "hwprofile": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 125.05300353356891,
+     "tail": 2.3,
+     "ack": 0.0,
+     "turnarounds": 0.0,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 90.0,
+     "total": 255.37420494699649
+    },
+    "corrected": {
+     "preamble": 9.045936395759718,
+     "header": 27.703180212014132,
+     "training": 1.2720848056537104,
+     "payload": 125.05300353356891,
+     "tail": 1.4134275618374559,
+     "ack": 39.010600706713774,
+     "turnarounds": 14.201766784452293,
+     "switching": 0.0,
+     "probe": 0.0,
+     "decode_ready": 0.0,
+     "unnamed_overhead": 0.0,
+     "total": 217.7
+    }
+   },
+   "exchange_s": {
+    "run_exchange": 0.21862508833922262,
+    "linkrate": 0.25123674911660776,
+    "hwprofile": 0.2553742049469965,
+    "corrected": 0.2177
+   },
+   "loop": {
+    "exchange_s": 0.21862508833922267,
+    "burst_model_s": 0.16537420494699648,
+    "burst_real_s": 0.16448763250883391,
+    "ack_real_s": 0.039010600706713784,
+    "gap_data_to_ack_s": 0.007885700824499353,
+    "gap_ack_to_next_s": 0.007241154299175621,
+    "i2s_period_s": 0.0008533333333333333,
+    "physical_s": 0.21769999999999998
+   },
+   "goodput_kbps": {
+    "run_exchange": 74.94107892401759,
+    "linkrate": 65.21338959212378,
+    "hwprofile": 64.15683214129062,
+    "corrected": 75.25953146531924,
+    "loop": 74.94107892401756
+   }
+  }
+ ],
+ "burst_length_check": {
+  "worst_abs_diff_exact_s": 1.1102230246251565e-16,
+  "worst_model_minus_real_s": 0.0008865724381625917,
+  "model_minus_real_by_rate_s": {
+   "0": [
+    0.0008865724381625223,
+    0.0008865724381625917
+   ],
+   "1": [
+    0.0006038869257949941,
+    0.0006038869257951052
+   ],
+   "2": [
+    3.851590105996561e-05,
+    3.851590106013214e-05
+   ]
+  },
+  "points": 99
+ },
+ "constants_ms": {
+  "header": 36.74911660777385,
+  "ack_model": 39.049116607773854,
+  "ack_exact": 39.010600706713774,
+  "ta": 14.201766784452293,
+  "ramp_model": 2.3,
+  "tail_rate0": 1.4134275618374559,
+  "tail_rate1": 1.696113074204947,
+  "tail_rate2": 2.2614840989399294,
+  "overhead": 90.0
+ },
+ "effects": {
+  "competition": [
+   {
+    "mode": "64-QAM 5/6",
+    "bytes": 256,
+    "now": 14.424688899950226,
+    "protocol_0052": 19.462189388851577,
+    "corrected": 18.885662987836078
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "bytes": 512,
+    "now": 25.967025089605734,
+    "protocol_0052": 33.854205607476636,
+    "corrected": 32.97859689152781
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "bytes": 1024,
+    "now": 43.36580621025066,
+    "protocol_0052": 53.83966558290758,
+    "corrected": 52.72648291641176
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "bytes": 2048,
+    "now": 65.21338959212378,
+    "protocol_0052": 76.38668863261944,
+    "corrected": 75.25953146531924
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "bytes": 4096,
+    "now": 87.1554887218045,
+    "protocol_0052": 96.59733333333334,
+    "corrected": 95.69115800270565
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "bytes": 7936,
+    "now": 104.09677867902666,
+    "protocol_0052": 110.77129469790381,
+    "corrected": 110.15390312373744
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "bytes": 256,
+    "now": 13.431842410196989,
+    "protocol_0052": 17.697221374045803,
+    "corrected": 17.21923640263703
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "bytes": 512,
+    "now": 22.92204864544196,
+    "protocol_0052": 28.85655962160817,
+    "corrected": 28.217950247206005
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "bytes": 1024,
+    "now": 35.52460925528654,
+    "protocol_0052": 42.25913233685746,
+    "corrected": 41.570260233713654
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "bytes": 2048,
+    "now": 48.97720502799197,
+    "protocol_0052": 55.02162098018273,
+    "corrected": 54.43438589982754
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "bytes": 4096,
+    "now": 60.43234929944607,
+    "protocol_0052": 64.82589304439007,
+    "corrected": 64.41651830276794
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "bytes": 7936,
+    "now": 68.12430423902329,
+    "protocol_0052": 70.92091260756295,
+    "corrected": 70.66732586270709
+   },
+   {
+    "mode": "QPSK 1/2",
+    "bytes": 256,
+    "now": 9.996274577440497,
+    "protocol_0052": 12.181252627154267,
+    "corrected": 11.9528718825468
+   },
+   {
+    "mode": "QPSK 1/2",
+    "bytes": 512,
+    "now": 14.448061822261002,
+    "protocol_0052": 16.59985679507375,
+    "corrected": 16.386524567035767
+   },
+   {
+    "mode": "QPSK 1/2",
+    "bytes": 1024,
+    "now": 18.64813384813385,
+    "protocol_0052": 20.350561797752807,
+    "corrected": 20.189446751738018
+   },
+   {
+    "mode": "QPSK 1/2",
+    "bytes": 2048,
+    "now": 21.818606183238437,
+    "protocol_0052": 22.941328979268715,
+    "corrected": 22.83859991498337
+   },
+   {
+    "mode": "QPSK 1/2",
+    "bytes": 4096,
+    "now": 23.845060426844945,
+    "protocol_0052": 24.50024834874505,
+    "corrected": 24.441543442157823
+   },
+   {
+    "mode": "QPSK 1/2",
+    "bytes": 7936,
+    "now": 24.974429401462295,
+    "protocol_0052": 25.34075766551014,
+    "corrected": 25.308307547894568
+   }
+  ],
+  "hat_group3": [
+   {
+    "snr": 0,
+    "inside_now": 4.594753332406403,
+    "inside_corrected": 4.961499956001913,
+    "at437_now": 0.0,
+    "at437_corrected": 0.0,
+    "cost_now": -4.594753332406403,
+    "cost_corrected": -4.961499956001913
+   },
+   {
+    "snr": 5,
+    "inside_now": 9.945419430410787,
+    "inside_corrected": 11.899315927594252,
+    "at437_now": 0.0,
+    "at437_corrected": 0.0,
+    "cost_now": -9.945419430410787,
+    "cost_corrected": -11.899315927594252
+   },
+   {
+    "snr": 10,
+    "inside_now": 11.743023899281937,
+    "inside_corrected": 14.56608383544297,
+    "at437_now": 1.7713960002789813e-11,
+    "at437_corrected": 2.1194079131286884e-11,
+    "cost_now": -11.743023899264223,
+    "cost_corrected": -14.566083835421777
+   },
+   {
+    "snr": 15,
+    "inside_now": 13.34819272708555,
+    "inside_corrected": 17.119843719624686,
+    "at437_now": 3.3741086111610125e-06,
+    "at437_corrected": 4.036992569207593e-06,
+    "cost_now": -13.34818935297694,
+    "cost_corrected": -17.11983968263212
+   },
+   {
+    "snr": 20,
+    "inside_now": 14.150204806310567,
+    "inside_corrected": 18.46305195976757,
+    "at437_now": 5.575934761401065,
+    "at437_corrected": 6.1255076305660685,
+    "cost_now": -8.574270044909502,
+    "cost_corrected": -12.3375443292015
+   },
+   {
+    "snr": 25,
+    "inside_now": 14.326258093888452,
+    "inside_corrected": 18.762573775043396,
+    "at437_now": 9.948184014693204,
+    "at437_corrected": 11.902623647496377,
+    "cost_now": -4.3780740791952475,
+    "cost_corrected": -6.85995012754702
+   },
+   {
+    "snr": 30,
+    "inside_now": 14.326258096661682,
+    "inside_corrected": 18.762573778675396,
+    "at437_now": 11.743026005583074,
+    "at437_corrected": 14.566086448105533,
+    "cost_now": -2.5832320910786084,
+    "cost_corrected": -4.1964873305698625
+   },
+   {
+    "snr": 35,
+    "inside_now": 14.326258096661682,
+    "inside_corrected": 18.762573778675396,
+    "at437_now": 13.578148602711819,
+    "at437_corrected": 17.500010448394676,
+    "cost_now": -0.7481094939498636,
+    "cost_corrected": -1.2625633302807202
+   },
+   {
+    "snr": 40,
+    "inside_now": 14.326258096661682,
+    "inside_corrected": 18.762573778675396,
+    "at437_now": 14.152608562467757,
+    "at437_corrected": 18.466188357822322,
+    "cost_now": -0.1736495341939257,
+    "cost_corrected": -0.29638542085307407
+   }
+  ],
+  "native_goodput_0048": [
+   {
+    "mode": "64-QAM 5/6",
+    "size": 256,
+    "table_formula": 14.424688899950226,
+    "emu_model": 18.683661660364464,
+    "corrected": 18.842683953691754,
+    "lossless_run": 18.641144318683466
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "size": 512,
+    "table_formula": 25.967025089605734,
+    "emu_model": 32.65179192640187,
+    "corrected": 32.894370174039636,
+    "lossless_run": 32.58684970250378
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "size": 1024,
+    "table_formula": 43.36580621025066,
+    "emu_model": 52.27258071425834,
+    "corrected": 52.58297402305785,
+    "lossless_run": 52.18933030169726
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "size": 2048,
+    "table_formula": 65.21338959212378,
+    "emu_model": 74.699609639944,
+    "corrected": 75.01600896955303,
+    "lossless_run": 74.61456277341746
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "size": 4096,
+    "table_formula": 87.1554887218045,
+    "emu_model": 95.11034257119677,
+    "corrected": 95.36641124815019,
+    "lossless_run": 95.04137684697739
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "size": 7902,
+    "table_formula": 104.07287958115185,
+    "emu_model": 109.50620949018462,
+    "corrected": 109.68197359926576,
+    "lossless_run": 109.45880821476096
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "size": 256,
+    "table_formula": 13.431842410196989,
+    "emu_model": 17.03110996182881,
+    "corrected": 17.16314618985996,
+    "lossless_run": 16.995776574417413
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "size": 512,
+    "table_formula": 22.92204864544196,
+    "emu_model": 27.924424669183278,
+    "corrected": 28.101655551272632,
+    "lossless_run": 27.876912135151297
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "size": 1024,
+    "table_formula": 35.52460925528654,
+    "emu_model": 41.21420279497751,
+    "corrected": 41.40691670342978,
+    "lossless_run": 41.162431693765974
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "size": 2048,
+    "table_formula": 48.97720502799197,
+    "emu_model": 54.03989934837513,
+    "corrected": 54.205293251857924,
+    "lossless_run": 53.995374273234255
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "size": 4096,
+    "table_formula": 60.43234929944607,
+    "emu_model": 64.02876734177582,
+    "corrected": 64.14471695542132,
+    "lossless_run": 63.997503222408454
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "size": 7902,
+    "table_formula": 68.10876004111623,
+    "emu_model": 70.29218787879027,
+    "corrected": 70.36456766218642,
+    "lossless_run": 70.27265335959441
+   }
+  ],
+  "ack_delay_0047": [
+   {
+    "mode": "64-QAM 5/6",
+    "bytes": 2048,
+    "now_0ms": 64.15683214129062,
+    "corrected_0ms": 75.25953146531924,
+    "now_59.5ms": 53.23398375542552,
+    "corrected_59.5ms": 60.65921357229809
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "bytes": 2048,
+    "now_0ms": 48.37884452253682,
+    "corrected_0ms": 54.43438589982754,
+    "now_59.5ms": 41.896433400786215,
+    "corrected_59.5ms": 46.36298777948375
+   },
+   {
+    "mode": "QPSK 1/2",
+    "bytes": 2048,
+    "now_0ms": 21.6990475049478,
+    "corrected_0ms": 22.83859991498337,
+    "now_59.5ms": 20.290906497028466,
+    "corrected_59.5ms": 21.28397293434575
+   }
+  ],
+  "presets": [
+   {
+    "profile": "protocol",
+    "case": "64-QAM 5/6, 2048 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 64.15683214129062,
+    "corrected": 75.25953146531924
+   },
+   {
+    "profile": "protocol",
+    "case": "QPSK 1/2, 1000 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 18.340760639301884,
+    "corrected": 20.074641489424902
+   },
+   {
+    "profile": "h3_batch_neon",
+    "case": "64-QAM 5/6, 2048 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 64.15683214129062,
+    "corrected": 75.25953146531924
+   },
+   {
+    "profile": "h3_batch_neon",
+    "case": "QPSK 1/2, 1000 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 18.340760639301884,
+    "corrected": 20.074641489424902
+   },
+   {
+    "profile": "pi4_batch_neon",
+    "case": "64-QAM 5/6, 2048 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 64.15683214129062,
+    "corrected": 75.25953146531924
+   },
+   {
+    "profile": "pi4_batch_neon",
+    "case": "QPSK 1/2, 1000 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 18.340760639301884,
+    "corrected": 20.074641489424902
+   },
+   {
+    "profile": "sdr-dev",
+    "case": "64-QAM 5/6, 2048 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777383,
+    "now": 25.827027442531218,
+    "corrected": 27.457683928272164
+   },
+   {
+    "profile": "sdr-dev",
+    "case": "QPSK 1/2, 1000 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777383,
+    "now": 9.813700081361816,
+    "corrected": 10.289220723326764
+   },
+   {
+    "profile": "sdr-dev-stamped",
+    "case": "64-QAM 5/6, 2048 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 63.9065853110584,
+    "corrected": 74.9154092363969
+   },
+   {
+    "profile": "sdr-dev-stamped",
+    "case": "QPSK 1/2, 1000 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777386,
+    "now": 18.298808880095116,
+    "corrected": 20.024393673919022
+   },
+   {
+    "profile": "sdr-dev-burststart",
+    "case": "64-QAM 5/6, 2048 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777384,
+    "now": 59.45404071165251,
+    "corrected": 68.86927280369903
+   },
+   {
+    "profile": "sdr-dev-burststart",
+    "case": "QPSK 1/2, 1000 B",
+    "overhead_minus_ta_minus_ack_ms": 36.74911660777384,
+    "now": 17.528985928033602,
+    "corrected": 19.106178536436342
+   }
+  ],
+  "linkrate": [
+   {
+    "mode": "QPSK 1/2",
+    "block": 256,
+    "frame_s_now": 0.21360424028268551,
+    "frame_s_corrected": 0.18006749116607773,
+    "now": 9.58782464846981,
+    "corrected": 11.373513268483942,
+    "rate_hint_now": 8.14965095119934,
+    "rate_hint_corrected": 9.667486278211351
+   },
+   {
+    "mode": "QPSK 1/2",
+    "block": 1000,
+    "frame_s_now": 0.44081272084805656,
+    "frame_s_corrected": 0.4072759717314487,
+    "now": 18.148296593186373,
+    "corrected": 19.642700663114674,
+    "rate_hint_now": 15.426052104208416,
+    "rate_hint_corrected": 16.69629556364747
+   },
+   {
+    "mode": "QPSK 1/2",
+    "block": 7875,
+    "frame_s_now": 2.532438162544169,
+    "frame_s_corrected": 2.498901413427562,
+    "now": 24.87721158676118,
+    "corrected": 25.211078620979876,
+    "rate_hint_now": 21.145629848747003,
+    "rate_hint_corrected": 21.429416827832895
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "block": 256,
+    "frame_s_now": 0.15537102473498232,
+    "frame_s_corrected": 0.12183427561837454,
+    "now": 13.181350921082558,
+    "corrected": 16.809719511240147,
+    "rate_hint_now": 11.204148282920174,
+    "rate_hint_corrected": 14.288261584554125
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "block": 1000,
+    "frame_s_now": 0.2311660777385159,
+    "frame_s_corrected": 0.19762932862190813,
+    "now": 34.607153775603784,
+    "corrected": 40.4798217743536,
+    "rate_hint_now": 29.416080709263216,
+    "rate_hint_corrected": 34.40784850820056
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "block": 7875,
+    "frame_s_now": 0.928303886925795,
+    "frame_s_corrected": 0.8947671378091873,
+    "now": 67.86570743405277,
+    "corrected": 70.40938065098565,
+    "rate_hint_now": 57.68585131894485,
+    "rate_hint_corrected": 59.8479735533378
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "block": 256,
+    "frame_s_now": 0.14371024734982332,
+    "frame_s_corrected": 0.11017349823321554,
+    "now": 14.250897467420703,
+    "corrected": 18.588862411038164,
+    "rate_hint_now": 12.113262847307597,
+    "rate_hint_corrected": 15.80053304938244
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "block": 1000,
+    "frame_s_now": 0.1892226148409894,
+    "frame_s_corrected": 0.15568586572438162,
+    "now": 42.27824463118581,
+    "corrected": 51.385525351176035,
+    "rate_hint_now": 35.93650793650794,
+    "rate_hint_corrected": 43.677696548499625
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "block": 7875,
+    "frame_s_now": 0.6074911660777385,
+    "frame_s_corrected": 0.5739544169611308,
+    "now": 103.70521172638436,
+    "corrected": 109.76481430975113,
+    "rate_hint_now": 88.14942996742671,
+    "rate_hint_corrected": 93.30009216328845
+   }
+  ],
+  "tnc_design_rule_a": {
+   "n": 7936,
+   "now": 103.39535560902316,
+   "corrected": 110.15390312373744
+  }
+ }
+}

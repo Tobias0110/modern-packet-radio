@@ -1,0 +1,133 @@
+{
+ "criterion": "identical burst counts, header / payload results, payload hashes and SNR (SINR and SNR in 34 kHz) within 0.05 dB",
+ "excerpts": 23,
+ "formats": {
+  "cf32": {
+   "bytes": 11280104,
+   "mb": 11.28,
+   "excerpts_with_problems": 0,
+   "max_snr_deviation_db": 0.0,
+   "ok": true,
+   "problems": []
+  },
+  "cs16": {
+   "bytes": 5640052,
+   "mb": 5.64,
+   "excerpts_with_problems": 0,
+   "max_snr_deviation_db": 0.0005,
+   "ok": true,
+   "problems": [],
+   "quantiser": "lattice (lossless) for 0 of 23 excerpts"
+  },
+  "ci8": {
+   "bytes": 2820026,
+   "mb": 2.82,
+   "excerpts_with_problems": 12,
+   "max_snr_deviation_db": 0.4397,
+   "ok": false,
+   "problems": [
+    {
+     "excerpt": "ladder_hackrf_g00_64-qam5-6_28.3k_00030",
+     "device": "hackrf",
+     "problems": [
+      "burst 2 sinr 20.8557 vs 20.416 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g10_qpsk5-6_28.3k_00108",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 23.5602 vs 23.4273 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g20_16-qam3-4_28.3k_00117",
+     "device": "hackrf",
+     "problems": [
+      "burst 2 sinr 30.7237 vs 30.8018 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g20_64-qam5-6_14.15k_00064",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 33.4753 vs 33.5453 (> 0.05 dB)",
+      "burst 1 sinr 33.8752 vs 33.9514 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g30_64-qam3-4_28.3k_00028",
+     "device": "hackrf",
+     "problems": [
+      "burst 1 sinr 32.9178 vs 32.973 (> 0.05 dB)",
+      "burst 2 sinr 32.6908 vs 32.8323 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g30_16-qam3-4_28.3k_00117",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 32.6796 vs 32.7664 (> 0.05 dB)",
+      "burst 1 sinr 32.5488 vs 32.6025 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g40_qpsk2-3_28.3k_00102",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 35.0208 vs 35.0782 (> 0.05 dB)",
+      "burst 1 sinr 34.8924 vs 34.9432 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g40_16-qam2-3_14.15k_00049",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 36.3258 vs 36.3815 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g40_64-qam3-4_28.3k_00028",
+     "device": "hackrf",
+     "problems": [
+      "burst 1 sinr 32.5562 vs 32.7117 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g50_16-qam1-2_28.3k_00111",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 33.7229 vs 33.8148 (> 0.05 dB)",
+      "burst 1 sinr 33.3398 vs 33.596 (> 0.05 dB)",
+      "burst 2 sinr 33.5764 vs 33.7536 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g50_64-qam2-3_7.08k_00091",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 36.2547 vs 36.203 (> 0.05 dB)"
+     ]
+    },
+    {
+     "excerpt": "ladder_hackrf_g50_qpsk2-3_28.3k_00102",
+     "device": "hackrf",
+     "problems": [
+      "burst 0 sinr 33.7579 vs 33.8866 (> 0.05 dB)",
+      "burst 1 sinr 33.8929 vs 33.9946 (> 0.05 dB)"
+     ]
+    }
+   ],
+   "quantiser": "lattice (lossless) for 0 of 23 excerpts"
+  }
+ },
+ "winner": "cs16",
+ "note": "the 8-bit format was tested last and not below (a smaller format is not tried)",
+ "dropped_for_budget": [],
+ "final": {
+  "format": "cs16",
+  "added": 23,
+  "bytes_added": 5640052,
+  "folder_bytes": 29729848
+ }
+}

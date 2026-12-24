@@ -1,0 +1,108 @@
+{
+ "start": "2026-11-06T16:35:29.746Z",
+ "chain_db": 28.0,
+ "gain": 44,
+ "rms_dbfs": -12.0,
+ "gap_ms": 300.0,
+ "minutes": 8,
+ "points": [
+  {
+   "t_s": 0.0,
+   "fc_burst_dbm": 24.629381956565236,
+   "fc_overload": 0,
+   "2f_burst_dbm": -22.575694382927956,
+   "2f_overload": 0,
+   "fc_drift_db": 0.0,
+   "2f_drift_db": 0.0
+  },
+  {
+   "t_s": 60.6,
+   "fc_burst_dbm": 24.669658731040105,
+   "fc_overload": 0,
+   "2f_burst_dbm": -23.164032399826144,
+   "2f_overload": 0,
+   "fc_drift_db": 0.04027677447486866,
+   "2f_drift_db": -0.588338016898188
+  },
+  {
+   "t_s": 120.1,
+   "fc_burst_dbm": 24.61380723484585,
+   "fc_overload": 0,
+   "2f_burst_dbm": -23.51335587710163,
+   "2f_overload": 0,
+   "fc_drift_db": -0.015574721719385565,
+   "2f_drift_db": -0.9376614941736747
+  },
+  {
+   "t_s": 180.6,
+   "fc_burst_dbm": 24.426646510298685,
+   "fc_overload": 0,
+   "2f_burst_dbm": -22.74815526618559,
+   "2f_overload": 0,
+   "fc_drift_db": -0.20273544626655138,
+   "2f_drift_db": -0.1724608832576351
+  },
+  {
+   "t_s": 240.1,
+   "fc_burst_dbm": 24.528635272538427,
+   "fc_overload": 0,
+   "2f_burst_dbm": -22.619970493474433,
+   "2f_overload": 0,
+   "fc_drift_db": -0.10074668402680942,
+   "2f_drift_db": -0.04427611054647684
+  },
+  {
+   "t_s": 300.6,
+   "fc_burst_dbm": 24.589114586040427,
+   "fc_overload": 0,
+   "2f_burst_dbm": -23.22225504878189,
+   "2f_overload": 0,
+   "fc_drift_db": -0.04026737052480911,
+   "2f_drift_db": -0.6465606658539329
+  },
+  {
+   "t_s": 360.1,
+   "fc_burst_dbm": 24.55918477833115,
+   "fc_overload": 0,
+   "2f_burst_dbm": -23.558506365747785,
+   "2f_overload": 0,
+   "fc_drift_db": -0.07019717823408556,
+   "2f_drift_db": -0.982811982819829
+  },
+  {
+   "t_s": 420.5,
+   "fc_burst_dbm": 24.389486632470266,
+   "fc_overload": 0,
+   "2f_burst_dbm": -22.684018550477557,
+   "2f_overload": 0,
+   "fc_drift_db": -0.23989532409497016,
+   "2f_drift_db": -0.1083241675496005
+  },
+  {
+   "t_s": 480.0,
+   "fc_burst_dbm": 24.551832378023875,
+   "fc_overload": 0,
+   "2f_burst_dbm": -22.734476399047644,
+   "2f_overload": 0,
+   "fc_drift_db": -0.0775495785413618,
+   "2f_drift_db": -0.15878201611968734
+  }
+ ],
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "cf24d30-dirty"
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "stop": "2026-11-06T16:43:38.832Z",
+ "case_temperature_c": {
+  "start": 33,
+  "5_min": 34,
+  "10_min": 34,
+  "how": "owner, thermal imaging camera on the right-side cooling vent",
+  "note": "first run (thermal_run1.json) stopped after 2 min on a falling 2nd harmonic (stop rule fixed); the restart followed within seconds, so the 10 min count from the first start"
+ }
+}

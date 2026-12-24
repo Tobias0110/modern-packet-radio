@@ -1,0 +1,80 @@
+#temp 38741 freq 1296000 gov performance
+#run cross bench_tx --check
+{"bench":"txcheck","variant":"scalar","param":"dc_gain_min","mode":"single","value":1.00003266,"unit":""}
+{"bench":"txcheck","variant":"scalar","param":"dc_gain_max","mode":"single","value":1.00003731,"unit":""}
+{"bench":"txcheck","variant":"scalar","param":"tone_10k_amp_db","mode":"single","value":-0.000173789135,"unit":"dB"}
+{"bench":"txcheck","variant":"scalar","param":"tone_10k_spur_db","mode":"single","value":-93.6350214,"unit":"dB"}
+{"bench":"txcheck","variant":"scalar","param":"tone_17k_amp_db","mode":"single","value":-0.00119094062,"unit":"dB"}
+{"bench":"txcheck","variant":"scalar","param":"tone_17k_spur_db","mode":"single","value":-93.6350214,"unit":"dB"}
+{"bench":"txcheck","variant":"scalar","param":"tone_100k_alias_amp_db","mode":"single","value":-92.1881933,"unit":"dB"}
+{"bench":"txcheck","variant":"scalar","param":"tone_100k_alias_spur_db","mode":"single","value":-1.81269137,"unit":"dB"}
+#run cross bench_tx
+resampler: taps/phase 16, total taps 4528, DC gain 0.99997
+{"bench":"tx","variant":"scalar","param":"resample_192_to_226k4","mode":"single","median_s":0.040550705,"min_s":0.040494249,"p90_s":0.040793365,"runs":15,"work":192000,"work_unit":"samples_in","rate":4734812.87}
+{"bench":"tx","variant":"neon","param":"resample_max_abs_diff_vs_scalar","mode":"single","value":1.78813934e-07,"unit":""}
+{"bench":"tx","variant":"neon","param":"resample_192_to_226k4","mode":"single","median_s":0.033570365,"min_s":0.033484575,"p90_s":0.033802317,"runs":15,"work":192000,"work_unit":"samples_in","rate":5719330.13}
+{"bench":"tx","variant":"scalar","param":"resample_226k4_to_192","mode":"single","median_s":0.035813592,"min_s":0.035744969,"p90_s":0.036059002,"runs":15,"work":192000,"work_unit":"samples_out","rate":5361093.07}
+{"bench":"tx","variant":"scalar","param":"resample_226k4_to_192_cw","mode":"single","median_s":0.035762344,"min_s":0.035692221,"p90_s":0.035785968,"runs":15,"work":192000,"work_unit":"samples_out","rate":5368775.6}
+{"bench":"tx","variant":"scalar","param":"ack_build_8832","mode":"single","median_s":0.0011381256,"min_s":0.0011343924,"p90_s":0.001167658,"runs":30,"work":8832,"work_unit":"samples","rate":7760127.71}
+{"bench":"tx","variant":"scalar","param":"burst_build_7936B","mode":"single","median_s":0.024124679,"min_s":0.024038724,"p90_s":0.024382255,"runs":15,"work":7936,"work_unit":"bytes","rate":328957.745}
+{"bench":"tx","variant":"scalar","param":"burst_build_samples","mode":"single","value":118440,"unit":"samples"}
+{"bench":"tx","variant":"neon","param":"ack_max_abs_diff_vs_scalar","mode":"single","value":3.57627869e-07,"unit":""}
+{"bench":"tx","variant":"neon","param":"ack_build_8832","mode":"single","median_s":0.001419309,"min_s":0.001416526,"p90_s":0.0014290588,"runs":30,"work":8832,"work_unit":"samples","rate":6222746.42}
+{"bench":"tx","variant":"neon","param":"burst_build_7936B","mode":"single","median_s":0.026180411,"min_s":0.026007667,"p90_s":0.026386822,"runs":15,"work":7936,"work_unit":"bytes","rate":303127.403}
+{"bench":"tx","variant":"scalar","param":"tail500_plus_ack","mode":"single","median_s":0.0072438494,"min_s":0.007239108,"p90_s":0.0072924814,"runs":30,"work":500,"work_unit":"bytes","rate":69024.0744}
+{"bench":"tx","variant":"neon","param":"tail500_plus_ack","mode":"single","median_s":0.0034123016,"min_s":0.00340966,"p90_s":0.0034202264,"runs":30,"work":500,"work_unit":"bytes","rate":146528.666}
+#temp 41890 freq 1296000 gov performance
+#run cross-scalar bench_tx
+note: no NEON in this build: only the scalar variants are measured
+resampler: taps/phase 16, total taps 4528, DC gain 0.99997
+{"bench":"tx","variant":"scalar","param":"resample_192_to_226k4","mode":"single","median_s":0.035522226,"min_s":0.035348522,"p90_s":0.035708429,"runs":15,"work":192000,"work_unit":"samples_in","rate":5405066.68}
+{"bench":"tx","variant":"scalar","param":"resample_226k4_to_192","mode":"single","median_s":0.035602057,"min_s":0.035563142,"p90_s":0.035674055,"runs":15,"work":192000,"work_unit":"samples_out","rate":5392946.82}
+{"bench":"tx","variant":"scalar","param":"resample_226k4_to_192_cw","mode":"single","median_s":0.035684179,"min_s":0.035583182,"p90_s":0.035899507,"runs":15,"work":192000,"work_unit":"samples_out","rate":5380535.73}
+{"bench":"tx","variant":"scalar","param":"ack_build_8832","mode":"single","median_s":0.0011490084,"min_s":0.0011474586,"p90_s":0.0011553084,"runs":30,"work":8832,"work_unit":"samples","rate":7686627.88}
+{"bench":"tx","variant":"scalar","param":"burst_build_7936B","mode":"single","median_s":0.023978725,"min_s":0.023887728,"p90_s":0.024199178,"runs":15,"work":7936,"work_unit":"bytes","rate":330960.049}
+{"bench":"tx","variant":"scalar","param":"burst_build_samples","mode":"single","value":118440,"unit":"samples"}
+{"bench":"tx","variant":"scalar","param":"tail500_plus_ack","mode":"single","median_s":0.007851032,"min_s":0.0078460404,"p90_s":0.00792013,"runs":30,"work":500,"work_unit":"bytes","rate":63685.8951}
+#temp 41648 freq 1296000 gov performance
+#run cross bench_concurrent 10 3 3 2
+bursts per second of input at 100% occupancy: 1.9115 (burst 118440 samples = 0.5231 s), 10 s x 3 repetitions
+rep 0 alone      rx cpu 0.3240 s/s wall 0.3241 s/s bursts/s 1.900
+rep 0 spinners   rx cpu 0.3229 s/s wall 0.3230 s/s bursts/s 1.900
+rep 0 concurrent rx cpu 0.3364 s/s wall 0.3366 s/s bursts/s 1.900  | tx builds 114, 34.13 ms each, cpu/wall 0.846
+rep 0 tx_adapt   rx cpu 0.3289 s/s wall 0.3290 s/s bursts/s 1.900  | tx builds 72, 52.68 ms each, cpu/wall 0.972
+rep 1 alone      rx cpu 0.3244 s/s wall 0.3246 s/s bursts/s 1.900
+rep 1 spinners   rx cpu 0.3229 s/s wall 0.3230 s/s bursts/s 1.900
+rep 1 concurrent rx cpu 0.3287 s/s wall 0.3289 s/s bursts/s 1.900  | tx builds 133, 28.77 ms each, cpu/wall 0.977
+rep 1 tx_adapt   rx cpu 0.3289 s/s wall 0.3290 s/s bursts/s 1.900  | tx builds 74, 51.91 ms each, cpu/wall 0.984
+rep 2 alone      rx cpu 0.3319 s/s wall 0.3321 s/s bursts/s 1.900
+rep 2 spinners   rx cpu 0.3313 s/s wall 0.3315 s/s bursts/s 1.900
+rep 2 concurrent rx cpu 0.3295 s/s wall 0.3296 s/s bursts/s 1.900  | tx builds 132, 28.94 ms each, cpu/wall 0.972
+rep 2 tx_adapt   rx cpu 0.3284 s/s wall 0.3285 s/s bursts/s 1.900  | tx builds 74, 51.83 ms each, cpu/wall 0.985
+{"bench":"concurrent","variant":"alone","param":"rx_cpu_per_s_of_input","mode":"single","value":0.324362924,"unit":"s/s"}
+{"bench":"concurrent","variant":"alone","param":"rx_cpu_per_s_of_input_max","mode":"single","value":0.331853503,"unit":"s/s"}
+{"bench":"concurrent","variant":"alone","param":"rx_wall_per_s_of_input","mode":"single","value":0.324581146,"unit":"s/s"}
+{"bench":"concurrent","variant":"spinners","param":"rx_cpu_per_s_of_input","mode":"single","value":0.322885228,"unit":"s/s"}
+{"bench":"concurrent","variant":"spinners","param":"rx_cpu_per_s_of_input_max","mode":"single","value":0.331272836,"unit":"s/s"}
+{"bench":"concurrent","variant":"spinners","param":"rx_wall_per_s_of_input","mode":"single","value":0.323046504,"unit":"s/s"}
+{"bench":"concurrent","variant":"concurrent","param":"rx_cpu_per_s_of_input","mode":"single","value":0.329506774,"unit":"s/s"}
+{"bench":"concurrent","variant":"concurrent","param":"rx_cpu_per_s_of_input_max","mode":"single","value":0.336439036,"unit":"s/s"}
+{"bench":"concurrent","variant":"concurrent","param":"rx_wall_per_s_of_input","mode":"single","value":0.329624373,"unit":"s/s"}
+{"bench":"concurrent","variant":"tx_adapt","param":"rx_cpu_per_s_of_input","mode":"single","value":0.328856944,"unit":"s/s"}
+{"bench":"concurrent","variant":"tx_adapt","param":"rx_cpu_per_s_of_input_max","mode":"single","value":0.328948511,"unit":"s/s"}
+{"bench":"concurrent","variant":"tx_adapt","param":"rx_wall_per_s_of_input","mode":"single","value":0.329038945,"unit":"s/s"}
+{"bench":"concurrent","variant":"ratio","param":"concurrent_over_alone_cpu","mode":"single","value":1.01585832,"unit":"x"}
+{"bench":"concurrent","variant":"ratio","param":"concurrent_over_alone_cpu_worst_rep","mode":"single","value":1.03723025,"unit":"x"}
+{"bench":"concurrent","variant":"ratio","param":"spinners_over_alone_cpu","mode":"single","value":0.995444314,"unit":"x"}
+{"bench":"concurrent","variant":"ratio","param":"concurrent_over_alone_wall","mode":"single","value":1.01553765,"unit":"x"}
+{"bench":"concurrent","variant":"tx","param":"burst_plus_ack_build_ms","mode":"single","value":28.9360534,"unit":"ms"}
+{"bench":"concurrent","variant":"tx","param":"cpu_over_wall_of_loop","mode":"single","value":0.972356535,"unit":"1"}
+{"bench":"concurrent","variant":"tx","param":"load_at_100pct_occupancy","mode":"single","value":0.05531174,"unit":"core fraction"}
+{"bench":"concurrent","variant":"ratio","param":"tx_adapt_over_alone_cpu","mode":"single","value":1.01385491,"unit":"x"}
+{"bench":"concurrent","variant":"ratio","param":"tx_adapt_over_alone_cpu_worst_rep","mode":"single","value":1.01413721,"unit":"x"}
+{"bench":"concurrent","variant":"tx_adapt","param":"burst_plus_ack_build_ms","mode":"single","value":51.9089796,"unit":"ms"}
+{"bench":"concurrent","variant":"tx_adapt","param":"cpu_over_wall_of_loop","mode":"single","value":0.98360095,"unit":"1"}
+{"bench":"concurrent","variant":"tx_adapt","param":"load_at_100pct_occupancy","mode":"single","value":0.0992248647,"unit":"core fraction"}
+{"bench":"concurrent","variant":"info","param":"rx_core","mode":"single","value":3,"unit":"core"}
+{"bench":"concurrent","variant":"info","param":"tx_core","mode":"single","value":2,"unit":"core"}
+{"bench":"concurrent","variant":"info","param":"bursts_per_s_of_input","mode":"single","value":1.91151638,"unit":"1/s"}
+{"bench":"concurrent","variant":"info","param":"seconds_of_input","mode":"single","value":10,"unit":"s"}
+#temp 64657 freq 1296000 gov performance

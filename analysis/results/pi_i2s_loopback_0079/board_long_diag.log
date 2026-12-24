@@ -1,0 +1,135 @@
+#diag mem core3|exec
+#info cpu_pin 2 (wanted 2)
+#info sched pid 3995's current scheduling policy: SCHED_FIFO pid 3995's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=39.9'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)
+#info host modem
+#info date_start 2026-11-27T13:16:26+01:00
+#info step long format S32_LE rate 192000
+#info governor performance
+#info temp_start_mC 39920
+#info load_start 0.00 0.53 2.10
+#info cards  0 [Headphones     ]: bcm2835_headpho - bcm2835 Headphones                       bcm2835 Headphones  1 [i2sloop        ]: simple-card - i2sloop                       i2sloop  2 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0                       vc4-hdmi-0  3 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1                       vc4-hdmi-1 
+#info slot_width_live 32
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 6042007 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 6042004 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#info loads LOADS='mem core3' DECODE=exec: memload cores 0/1 pids 4055 4056; idle_bench loop core 3 FIFO 70 pid 4057; demod_bench core 2 SCHED_OTHER pid 
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","play_device":"hw:i2sloop,1","cap_device":"hw:i2sloop,0","linked":true,"rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":2,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"checker_core":1,"correct_phase":"none","provoke_xruns":0,"pattern":"marker","ring_slots":1024,"temp_c":40.9,"cpu_mhz":1500,"seconds":300}
+{"bench":"i2s","variant":"phase","segment":1,"t_s":0.072,"phase_before":0,"phase_after":0,"corrected":0,"correct_ms":-1.0,"corrections":0}
+{"bench":"i2s","variant":"progress","t_s":300.0,"frames":57598336,"periods":449987,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":0,"delay_us":-1.00,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":57586176,"checked_frames":57586176,"skipped_frames":12032,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.000,"clock_ppm_hwstamp":0.000,"clock_span_s":0.0,"late_max_us":4948,"late_p9999_us":212,"late_p999_us":76,"late_over_1500us":34,"late_over_5000us":0,"interval_min_us":22.9,"interval_max_us":5615.2,"io_cpu_s":52.497,"io_cpu_per_s":0.1750,"io_cpu_max_1s":0.1793,"checker_cpu_per_s":0.0917,"gen_cpu_per_s":0.0269,"short_reads":0,"cap_avail_max_frames":1024,"temp_c":51.1,"cpu_mhz":1500}
+{"bench":"i2s","variant":"final","t_s":300.0,"frames":57598336,"periods":449987,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":0,"delay_us":-1.00,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":57586304,"checked_frames":57586304,"skipped_frames":12032,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":-0.130,"clock_ppm_hwstamp":-0.335,"clock_span_s":300.0,"late_max_us":4948,"late_p9999_us":212,"late_p999_us":76,"late_over_1500us":34,"late_over_5000us":0,"interval_min_us":22.9,"interval_max_us":5615.2,"io_cpu_s":52.499,"io_cpu_per_s":0.1750,"io_cpu_max_1s":0.1793,"checker_cpu_per_s":0.0917,"gen_cpu_per_s":0.0269,"short_reads":0,"cap_avail_max_frames":1024,"temp_c":51.1,"cpu_mhz":1500}
+{"bench":"i2s","variant":"end","t_s":300.0,"temp_c":51.1,"cpu_mhz":1500,"pass":1,"note":"clock_ppm = 192 kHz frame count against CLOCK_MONOTONIC_RAW (board 24 MHz crystal): the difference of two oscillators; clock_ppm_hwstamp uses the driver's hw pointer time stamps; pass counts provoked xruns as expected"}
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 6492003 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 6492000 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=50.6'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 50634
+#info load_end 3.61 2.54 2.55
+#info date_end 2026-11-27T13:21:26+01:00
+#exit 0
+#diag decode|exec
+#info cpu_pin 2 (wanted 2)
+#info sched pid 4144's current scheduling policy: SCHED_FIFO pid 4144's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=50.1'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)
+#info host modem
+#info date_start 2026-11-27T13:21:26+01:00
+#info step long format S32_LE rate 192000
+#info governor performance
+#info temp_start_mC 49660
+#info load_start 3.61 2.54 2.55
+#info cards  0 [Headphones     ]: bcm2835_headpho - bcm2835 Headphones                       bcm2835 Headphones  1 [i2sloop        ]: simple-card - i2sloop                       i2sloop  2 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0                       vc4-hdmi-0  3 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1                       vc4-hdmi-1 
+#info slot_width_live 32
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 6492003 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 6492000 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#info loads LOADS='decode' DECODE=exec: memload cores 0/1 pids  ; idle_bench loop core 3 FIFO 70 pid ; demod_bench core 2 SCHED_OTHER pid 4203
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","play_device":"hw:i2sloop,1","cap_device":"hw:i2sloop,0","linked":true,"rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":2,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"checker_core":1,"correct_phase":"none","provoke_xruns":0,"pattern":"marker","ring_slots":1024,"temp_c":49.7,"cpu_mhz":1500,"seconds":300}
+{"bench":"i2s","variant":"phase","segment":1,"t_s":0.069,"phase_before":0,"phase_after":0,"corrected":0,"correct_ms":-1.0,"corrections":0}
+{"bench":"i2s","variant":"progress","t_s":300.0,"frames":57598976,"periods":449992,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":0,"delay_us":-1.00,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":57586816,"checked_frames":57586816,"skipped_frames":12032,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.000,"clock_ppm_hwstamp":0.000,"clock_span_s":0.0,"late_max_us":2657,"late_p9999_us":1971,"late_p999_us":23,"late_over_1500us":60,"late_over_5000us":0,"interval_min_us":14.2,"interval_max_us":3323.6,"io_cpu_s":9.899,"io_cpu_per_s":0.0330,"io_cpu_max_1s":0.0481,"checker_cpu_per_s":0.0186,"gen_cpu_per_s":0.0056,"short_reads":0,"cap_avail_max_frames":512,"temp_c":40.4,"cpu_mhz":1500}
+{"bench":"i2s","variant":"final","t_s":300.0,"frames":57598976,"periods":449992,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":0,"delay_us":-1.00,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":57586944,"checked_frames":57586944,"skipped_frames":12032,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.151,"clock_ppm_hwstamp":-0.364,"clock_span_s":300.0,"late_max_us":2657,"late_p9999_us":1971,"late_p999_us":23,"late_over_1500us":60,"late_over_5000us":0,"interval_min_us":14.2,"interval_max_us":3323.6,"io_cpu_s":9.900,"io_cpu_per_s":0.0330,"io_cpu_max_1s":0.0481,"checker_cpu_per_s":0.0186,"gen_cpu_per_s":0.0056,"short_reads":0,"cap_avail_max_frames":512,"temp_c":40.4,"cpu_mhz":1500}
+{"bench":"i2s","variant":"end","t_s":300.0,"temp_c":40.4,"cpu_mhz":1500,"pass":1,"note":"clock_ppm = 192 kHz frame count against CLOCK_MONOTONIC_RAW (board 24 MHz crystal): the difference of two oscillators; clock_ppm_hwstamp uses the driver's hw pointer time stamps; pass counts provoked xruns as expected"}
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 6941998 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 6941995 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=40.4'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 40407
+#info load_end 0.25 1.09 1.91
+#info date_end 2026-11-27T13:26:26+01:00
+#exit 0
+#diag decode|persistent
+#info cpu_pin 2 (wanted 2)
+#info sched pid 4354's current scheduling policy: SCHED_FIFO pid 4354's current scheduling priority: 80  (wanted SCHED_FIFO 80)
+#info cmdline_isolcpus 2-3
+#info cmdline_irqaffinity 0-1
+#info cpu_isolated 2-3
+#info rt_runtime_us 950000 per 1000000
+#info board Raspberry Pi 4 Model B Rev 1.1
+#info vcgencmd_throttled_start 0x0
+#info vcgencmd_temp_start temp=39.9'C
+#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info product_configuration yes (core 2, SCHED_FIFO 80, isolcpus 2-3)
+#info host modem
+#info date_start 2026-11-27T13:26:26+01:00
+#info step long format S32_LE rate 192000
+#info governor performance
+#info temp_start_mC 40407
+#info load_start 0.25 1.09 1.91
+#info cards  0 [Headphones     ]: bcm2835_headpho - bcm2835 Headphones                       bcm2835 Headphones  1 [i2sloop        ]: simple-card - i2sloop                       i2sloop  2 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0                       vc4-hdmi-0  3 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1                       vc4-hdmi-1 
+#info slot_width_live 32
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 6941998 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 6941995 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#info loads LOADS='decode' DECODE=persistent: memload cores 0/1 pids  ; idle_bench loop core 3 FIFO 70 pid ; demod_bench core 2 SCHED_OTHER pid 4413
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","play_device":"hw:i2sloop,1","cap_device":"hw:i2sloop,0","linked":true,"rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":2,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"checker_core":1,"correct_phase":"none","provoke_xruns":0,"pattern":"marker","ring_slots":1024,"temp_c":39.4,"cpu_mhz":1500,"seconds":300}
+{"bench":"i2s","variant":"phase","segment":1,"t_s":0.066,"phase_before":0,"phase_after":0,"corrected":0,"correct_ms":-1.0,"corrections":0}
+{"bench":"i2s","variant":"progress","t_s":300.0,"frames":57599488,"periods":449996,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":0,"delay_us":-1.00,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":57587328,"checked_frames":57587328,"skipped_frames":12032,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.000,"clock_ppm_hwstamp":0.000,"clock_span_s":0.0,"late_max_us":319,"late_p9999_us":54,"late_p999_us":33,"late_over_1500us":0,"late_over_5000us":0,"interval_min_us":351.4,"interval_max_us":986.0,"io_cpu_s":15.356,"io_cpu_per_s":0.0512,"io_cpu_max_1s":0.0548,"checker_cpu_per_s":0.0263,"gen_cpu_per_s":0.0081,"short_reads":0,"cap_avail_max_frames":36,"temp_c":43.8,"cpu_mhz":1500}
+{"bench":"i2s","variant":"final","t_s":300.0,"frames":57599488,"periods":449996,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"provoked":0,"delay_frames":-1.0,"slot_shift":0,"delay_us":-1.00,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":57587456,"checked_frames":57587456,"skipped_frames":12032,"mismatch_frames":0,"bit_errors":0,"rx_ring_dropped_frames":0,"tx_ring_underrun_frames":0,"corrections":0,"corrections_applied":0,"phase1_starts":0,"phase_nonzero_after":0,"phase_changes":0,"clock_ppm":0.147,"clock_ppm_hwstamp":-0.360,"clock_span_s":300.0,"late_max_us":319,"late_p9999_us":54,"late_p999_us":33,"late_over_1500us":0,"late_over_5000us":0,"interval_min_us":351.4,"interval_max_us":986.0,"io_cpu_s":15.356,"io_cpu_per_s":0.0512,"io_cpu_max_1s":0.0548,"checker_cpu_per_s":0.0263,"gen_cpu_per_s":0.0081,"short_reads":0,"cap_avail_max_frames":36,"temp_c":44.8,"cpu_mhz":1500}
+{"bench":"i2s","variant":"end","t_s":300.0,"temp_c":44.8,"cpu_mhz":1500,"pass":1,"note":"clock_ppm = 192 kHz frame count against CLOCK_MONOTONIC_RAW (board 24 MHz crystal): the difference of two oscillators; clock_ppm_hwstamp uses the driver's hw pointer time stamps; pass counts provoked xruns as expected"}
+#irq  15: 327 0 0 0 GICv2 114 Level DMA IRQ
+#irq  16: 7391998 0 0 0 GICv2 116 Level DMA IRQ
+#irq  17: 7391995 0 0 0 GICv2 117 Level DMA IRQ
+#irq  21: 0 0 0 0 GICv2 122 Level DMA IRQ
+#irq  22: 0 0 0 0 GICv2 123 Level DMA IRQ
+#info vcgencmd_throttled_end 0x0
+#info vcgencmd_temp_end temp=44.8'C
+#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+#info temp_end_mC 44790
+#info load_end 1.10 1.08 1.67
+#info date_end 2026-11-27T13:31:26+01:00
+#exit 0

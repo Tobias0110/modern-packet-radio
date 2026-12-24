@@ -1,0 +1,86 @@
+{
+ "recording": "rec_rtlsdr_20261025T132918Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 49.6
+ },
+ "centre_hz": 144955030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 20.0,
+ "windows": 400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -49.37748678362843,
+  "median": -48.729894629587974,
+  "p90": -46.946868172627156
+ },
+ "noise_dbm": {
+  "p10": -112.69169767271322,
+  "median": -112.04410551867277,
+  "p90": -110.26107906171194
+ },
+ "dbm_per_dbfs": -63.31421088908479,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -116.47711062313314,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=49.6",
+ "noise_gaps_dbfs": -48.99203354604262,
+ "noise_gaps_dbm": -112.30624443512741,
+ "bursts_detected": false,
+ "noise_adjacent_dbfs": -49.425317004223174,
+ "noise_adjacent_dbm": -112.73952789330797,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": false,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -112.30624443512741,
+ "dynamic_range_limited": false,
+ "excess_db": 4.170866188005732,
+ "verdict": "marginal (+4.2 dB)",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842542.20703125,
+   145005017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": 0.22508545577455086,
+  "floor_dbfs_per_bin_median": -76.45016479492188,
+  "dc_spike": {
+   "level_dbfs_bin": -68.59747314453125,
+   "above_floor_db": 7.424072265625,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [
+   {
+    "rel_hz": 44311.5234375,
+    "rf_hz": 144999341.5234375,
+    "level_dbfs": -58.39710235595703,
+    "level_dbm": -121.71131324504182,
+    "above_floor_db": 16.465076446533203,
+    "width_bins": 1,
+    "in_channel": false
+   }
+  ],
+  "spurs_total": 1
+ },
+ "site": "in front of home",
+ "note": "",
+ "position": {
+  "available": true,
+  "reason": null,
+  "log": "rec_rtlsdr_20261025T132918Z.gps.jsonl",
+  "fixes": 550,
+  "spread_m": 2.3012398993512995,
+  "speed_mps": 0.035,
+  "h_acc_m": 0.283,
+  "satellites": 9,
+  "stationary": true,
+  "state": "stationary"
+ },
+ "analysis_s": 0.9006192684173584
+}

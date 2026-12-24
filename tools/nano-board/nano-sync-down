@@ -1,0 +1,9 @@
+#!/bin/bash
+# Fetch a file or folder from below NANO_WORK on the board to the same relative local path.
+# Usage: nano-sync-down PATH    (never overwrites a newer local file)
+set -euo pipefail
+. "$(dirname "$(readlink -f "$0")")/nano-common.sh"
+P=${1:?usage: nano-sync-down PATH}; check_rel "$P"
+D=$(dirname "$P"); mkdir -p "$D"
+run rsync -az --update --partial -e "ssh ${SSH_OPTS[*]}" "$NANO_HOST:$NANO_WORK/$P" "$D/"
+echo "down: $NANO_HOST:$NANO_WORK/$P -> $P"

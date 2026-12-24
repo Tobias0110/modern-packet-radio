@@ -1,0 +1,133 @@
+#info host nanopineo
+#info date_start 2026-11-19T14:09:38+01:00
+#info governor performance
+#info freq_start_kHz 1296000
+#info temp_start_mC 38983
+#info load_start 0.58 0.13 0.04
+#pass 1 build neon (PFFFT NEON)
+rx_bench fft: kernel pffft-neon, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               2.50         2.49        769
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 64, "median_us": 2.496, "min_us": 2.494, "mflops": 769.2, "reps": 31, "inner": 200}
+128              5.54         5.54        809
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 128, "median_us": 5.539, "min_us": 5.537, "mflops": 808.8, "reps": 31, "inner": 200}
+256             11.85        11.79        864
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 256, "median_us": 11.845, "min_us": 11.788, "mflops": 864.5, "reps": 31, "inner": 200}
+1024            58.91        58.67        869
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 1024, "median_us": 58.914, "min_us": 58.673, "mflops": 869.1, "reps": 31, "inner": 200}
+2048           142.05       141.91        793
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 2048, "median_us": 142.053, "min_us": 141.910, "mflops": 792.9, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 2.820 ms per batch (5.86 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "pffft-neon", "rows": 481, "n": 128, "median_ms": 2.8201, "reps": 31}
+#pass 1 build neon, scalar kernel
+rx_bench fft: kernel scalar-radix2, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               6.70         6.70        287
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 64, "median_us": 6.699, "min_us": 6.699, "mflops": 286.6, "reps": 31, "inner": 200}
+128             15.15        15.08        296
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 128, "median_us": 15.148, "min_us": 15.079, "mflops": 295.7, "reps": 31, "inner": 200}
+256             33.78        33.73        303
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 256, "median_us": 33.782, "min_us": 33.727, "mflops": 303.1, "reps": 31, "inner": 200}
+1024           164.52       164.45        311
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 1024, "median_us": 164.519, "min_us": 164.449, "mflops": 311.2, "reps": 31, "inner": 200}
+2048           362.82       362.60        310
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 2048, "median_us": 362.823, "min_us": 362.604, "mflops": 310.5, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 7.465 ms per batch (15.52 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "scalar-radix2", "rows": 481, "n": 128, "median_ms": 7.4655, "reps": 31}
+#pass 1 build none (PFFFT scalar)
+rx_bench fft: kernel pffft-scalar, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               2.63         2.63        729
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 64, "median_us": 2.635, "min_us": 2.634, "mflops": 728.8, "reps": 31, "inner": 200}
+128              6.28         6.28        713
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 128, "median_us": 6.283, "min_us": 6.279, "mflops": 713.1, "reps": 31, "inner": 200}
+256             12.82        12.76        799
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 256, "median_us": 12.823, "min_us": 12.755, "mflops": 798.5, "reps": 31, "inner": 200}
+1024            63.60        63.56        805
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 1024, "median_us": 63.599, "min_us": 63.556, "mflops": 805.0, "reps": 31, "inner": 200}
+2048           153.06       152.97        736
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 2048, "median_us": 153.060, "min_us": 152.968, "mflops": 735.9, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 3.172 ms per batch (6.60 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "pffft-scalar", "rows": 481, "n": 128, "median_ms": 3.1724, "reps": 31}
+#pass 1 build none, scalar kernel
+rx_bench fft: kernel scalar-radix2, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               6.70         6.70        287
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 64, "median_us": 6.699, "min_us": 6.699, "mflops": 286.6, "reps": 31, "inner": 200}
+128             15.13        15.08        296
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 128, "median_us": 15.133, "min_us": 15.079, "mflops": 296.0, "reps": 31, "inner": 200}
+256             33.78        33.73        303
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 256, "median_us": 33.779, "min_us": 33.726, "mflops": 303.2, "reps": 31, "inner": 200}
+1024           165.88       165.81        309
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 1024, "median_us": 165.885, "min_us": 165.813, "mflops": 308.6, "reps": 31, "inner": 200}
+2048           363.75       363.61        310
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 2048, "median_us": 363.750, "min_us": 363.609, "mflops": 309.7, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 7.717 ms per batch (16.04 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "scalar-radix2", "rows": 481, "n": 128, "median_ms": 7.7170, "reps": 31}
+#info temp_after_pass1_mC 42011
+#info freq_after_pass1_kHz 1296000
+#pass 2 build neon (PFFFT NEON)
+rx_bench fft: kernel pffft-neon, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               2.50         2.49        769
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 64, "median_us": 2.497, "min_us": 2.494, "mflops": 768.9, "reps": 31, "inner": 200}
+128              5.54         5.54        809
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 128, "median_us": 5.539, "min_us": 5.538, "mflops": 808.7, "reps": 31, "inner": 200}
+256             11.85        11.79        864
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 256, "median_us": 11.849, "min_us": 11.786, "mflops": 864.2, "reps": 31, "inner": 200}
+1024            59.21        59.11        865
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 1024, "median_us": 59.214, "min_us": 59.112, "mflops": 864.7, "reps": 31, "inner": 200}
+2048           140.73       140.57        800
+RESULT {"op": "fft", "kernel": "pffft-neon", "n": 2048, "median_us": 140.728, "min_us": 140.572, "mflops": 800.4, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 2.825 ms per batch (5.87 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "pffft-neon", "rows": 481, "n": 128, "median_ms": 2.8246, "reps": 31}
+#pass 2 build neon, scalar kernel
+rx_bench fft: kernel scalar-radix2, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               6.70         6.70        287
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 64, "median_us": 6.699, "min_us": 6.699, "mflops": 286.6, "reps": 31, "inner": 200}
+128             15.14        15.08        296
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 128, "median_us": 15.141, "min_us": 15.079, "mflops": 295.9, "reps": 31, "inner": 200}
+256             33.78        33.73        303
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 256, "median_us": 33.782, "min_us": 33.727, "mflops": 303.1, "reps": 31, "inner": 200}
+1024           166.01       164.45        308
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 1024, "median_us": 166.014, "min_us": 164.448, "mflops": 308.4, "reps": 31, "inner": 200}
+2048           369.30       363.60        305
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 2048, "median_us": 369.304, "min_us": 363.602, "mflops": 305.0, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 7.471 ms per batch (15.53 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "scalar-radix2", "rows": 481, "n": 128, "median_ms": 7.4706, "reps": 31}
+#pass 2 build none (PFFFT scalar)
+rx_bench fft: kernel pffft-scalar, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               2.63         2.63        729
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 64, "median_us": 2.635, "min_us": 2.634, "mflops": 728.8, "reps": 31, "inner": 200}
+128              6.28         6.28        713
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 128, "median_us": 6.283, "min_us": 6.279, "mflops": 713.1, "reps": 31, "inner": 200}
+256             12.82        12.76        799
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 256, "median_us": 12.819, "min_us": 12.755, "mflops": 798.8, "reps": 31, "inner": 200}
+1024            64.28        64.22        797
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 1024, "median_us": 64.277, "min_us": 64.222, "mflops": 796.5, "reps": 31, "inner": 200}
+2048           153.60       153.38        733
+RESULT {"op": "fft", "kernel": "pffft-scalar", "n": 2048, "median_us": 153.603, "min_us": 153.385, "mflops": 733.3, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 3.382 ms per batch (7.03 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "pffft-scalar", "rows": 481, "n": 128, "median_ms": 3.3823, "reps": 31}
+#pass 2 build none, scalar kernel
+rx_bench fft: kernel scalar-radix2, 31 repetitions x 200 calls, median of the per-call time
+N           median us   minimum us    Mflop/s
+64               7.03         6.70        273
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 64, "median_us": 7.025, "min_us": 6.700, "mflops": 273.3, "reps": 31, "inner": 200}
+128             15.67        15.08        286
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 128, "median_us": 15.666, "min_us": 15.079, "mflops": 286.0, "reps": 31, "inner": 200}
+256             35.87        34.39        285
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 256, "median_us": 35.867, "min_us": 34.392, "mflops": 285.5, "reps": 31, "inner": 200}
+1024           164.80       164.54        311
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 1024, "median_us": 164.801, "min_us": 164.537, "mflops": 310.7, "reps": 31, "inner": 200}
+2048           369.79       369.56        305
+RESULT {"op": "fft", "kernel": "scalar-radix2", "n": 2048, "median_us": 369.787, "min_us": 369.560, "mflops": 304.6, "reps": 31, "inner": 200}
+coarse batch 481 x (64 -> 128 points): median 7.468 ms per batch (15.53 us per row) [5.77104e+07]
+RESULT {"op": "coarse_batch", "kernel": "scalar-radix2", "rows": 481, "n": 128, "median_ms": 7.4676, "reps": 31}
+#info temp_after_pass2_mC 43101
+#info freq_after_pass2_kHz 1296000
+#info load_end 0.91 0.26 0.09
+#info date_end 2026-11-19T14:10:13+01:00
+#exit 0

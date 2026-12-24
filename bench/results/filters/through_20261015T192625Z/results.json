@@ -1,0 +1,69 @@
+{
+ "start": "2026-10-15T19:26:25.674Z",
+ "label": "through",
+ "gain": 52.0,
+ "offset_hz": 50000.0,
+ "rms_dbfs": -12.0,
+ "software": {
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-4build1",
+  "git": "45ffa62-dirty"
+ },
+ "reference": null,
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "path": {
+  "byte": 2,
+  "port": "fsu (RF2)",
+  "path": "fsu"
+ },
+ "radio": {
+  "driver": "FT601",
+  "hardware": "LimeSDR-Mini_v2",
+  "hardware_info": {
+   "boardSerialNumber": "0x1dbb79bb097f95",
+   "firmwareVersion": "10",
+   "gatewareVersion": "2.6",
+   "hardwareVersion": "7",
+   "protocolVersion": "1"
+  },
+  "sample_rate": 226399.99787012738,
+  "frequency": 144924999.47547913,
+  "frequency_components": {
+   "RF": 144924999.47547913,
+   "BB": 0.0
+  },
+  "antenna": "BAND2",
+  "bandwidth": -1.0,
+  "gain": 52.0,
+  "gain_elements": {
+   "PAD": 52.0,
+   "IAMP": 0.0
+  },
+  "clock_source": "internal",
+  "lo_locked": "true",
+  "calibration_mode": "stored",
+  "calibration": "stored DC offset -0.6775-0.2463j",
+  "calibration_log": [],
+  "dc_offset": "(-0.6771653543307087-0.2440944881889764j)",
+  "iq_balance": "(1+0j)"
+ },
+ "fsu_settings": {
+  "center": "1200050000",
+  "span": "20000",
+  "rbw": "1000",
+  "vbw": "3000",
+  "points": "401",
+  "sweep_time": "0.02",
+  "att": "20",
+  "ref": "10",
+  "level_offset": "0",
+  "detector": "POS",
+  "trace_mode": "WRIT",
+  "count": "1",
+  "ref_osc": "INT"
+ },
+ "stop": "2026-10-15T19:27:59.784Z"
+}

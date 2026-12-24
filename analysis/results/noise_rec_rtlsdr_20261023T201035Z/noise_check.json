@@ -1,0 +1,84 @@
+{
+ "recording": "rec_rtlsdr_20261023T201035Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 19.7
+ },
+ "centre_hz": 144955030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 120.0,
+ "windows": 2400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -39.245730510445135,
+  "median": -33.168280447279855,
+  "p90": -32.85904948045923
+ },
+ "noise_dbm": {
+  "p10": -82.85076904169736,
+  "median": -76.77331897853209,
+  "p90": -76.46408801171145
+ },
+ "dbm_per_dbfs": -43.605038531252234,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -97.95915640609208,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=19.7",
+ "noise_gaps_dbfs": -50.54949825622261,
+ "noise_gaps_dbm": -94.15453678747485,
+ "bursts_detected": 1.0,
+ "noise_adjacent_dbfs": -52.02299310955157,
+ "noise_adjacent_dbm": -95.62803164080381,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": 0.0,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -94.15453678747485,
+ "dynamic_range_limited": 0.0,
+ "excess_db": 3.804619618617224,
+ "verdict": "marginal (+3.8 dB)",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842542.20703125,
+   145005017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": -3.8936174729299404,
+  "floor_dbfs_per_bin_median": -79.92771911621094,
+  "dc_spike": {
+   "level_dbfs_bin": -68.15827941894531,
+   "above_floor_db": 11.539703369140625,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [
+   {
+    "rel_hz": 49377.44140625,
+    "rf_hz": 145004407.44140625,
+    "level_dbfs": -63.36334228515625,
+    "level_dbm": -106.96838081640848,
+    "above_floor_db": 14.16741943359375,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": 48461.9140625,
+    "rf_hz": 145003491.9140625,
+    "level_dbfs": -68.70941925048828,
+    "level_dbm": -112.31445778174051,
+    "above_floor_db": 10.018768310546875,
+    "width_bins": 1,
+    "in_channel": false
+   }
+  ],
+  "spurs_total": 2
+ },
+ "site": null,
+ "note": "",
+ "position": null,
+ "analysis_s": 4.8047895431518555
+}

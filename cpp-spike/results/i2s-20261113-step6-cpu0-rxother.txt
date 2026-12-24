@@ -1,0 +1,37 @@
+#before temp 34624 freq 1296000 gov performance uptime 987.53
+#stat cpu2 6724 0 12 91918 0 0 0 0 0 0
+#stat cpu3 29036 0 12300 56950 1 0 0 0 0 0
+#irq  26:          0          0          0          0    GICv2  29 Level     arch_timer
+#irq  27:     177911     172098      19545     114703    GICv2  30 Level     arch_timer
+#irq  30:    1233323          0          0          0    GICv2  82 Level     1c02000.dma-controller
+#irq IPI0:         0          0          0          0  CPU wakeup interrupts
+#irq IPI1:         0          0          0          0  Timer broadcast interrupts
+#irq IPI2:      8477       9161        241     498315  Rescheduling interrupts
+#irq IPI3:      7500       9208         14     114109  Function call interrupts
+#irq IPI4:         0          0          0          0  CPU stop interrupts
+#irq IPI5:       261        274          0          0  IRQ work interrupts
+#irq IPI6:         0          0          0          0  completion interrupts
+#dma irq 30 effective 0
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":3,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"temp_c":42.3,"cpu_mhz":1296,"seconds":3600}
+{"bench":"i2s","variant":"acquired","t_s":0.049,"segment":1,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"final","t_s":3600.0,"frames":691196672,"periods":5399974,"segments":1,"xruns_capture":0,"xruns_playback":0,"suspends":0,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48,"locked":1,"acquisitions":1,"acq_failures":0,"resyncs":0,"verified_frames":691188448,"mismatch_frames":0,"bit_errors":0,"clock_ppm":-3.023,"clock_ppm_hwstamp":-3.242,"clock_span_s":3600.0,"late_max_us":6668,"late_p9999_us":602,"late_p999_us":317,"interval_min_us":139.6,"interval_max_us":7335.1,"short_reads":0,"cap_avail_max_frames":1280,"temp_c":65.1,"cpu_mhz":1296}
+{"bench":"i2s","variant":"end","t_s":3600.0,"temp_c":65.1,"cpu_mhz":1296,"pass":1,"note":"clock_ppm = 192 kHz frame count against CLOCK_MONOTONIC_RAW (board 24 MHz crystal): the difference of two oscillators; clock_ppm_hwstamp uses the driver's hw pointer time stamps"}
+#rc 0
+#after temp 65141 freq 1296000 gov performance uptime 4592.74
+#stat cpu2 55169 0 19 405320 0 0 0 0 0 0
+#stat cpu3 242260 0 157886 58180 1 0 0 0 0 0
+#irq  26:          0          0          0          0    GICv2  29 Level     arch_timer
+#irq  27:    1096840    1075859     155965    1016281    GICv2  30 Level     arch_timer
+#irq  30:   11977750          0          0          0    GICv2  82 Level     1c02000.dma-controller
+#irq IPI0:         0          0          0          0  CPU wakeup interrupts
+#irq IPI1:         0          0          0          0  Timer broadcast interrupts
+#irq IPI2:     43677      24831        243    5851291  Rescheduling interrupts
+#irq IPI3:      7517       9238         16     146202  Function call interrupts
+#irq IPI4:         0          0          0          0  CPU stop interrupts
+#irq IPI5:       261        274          0          0  IRQ work interrupts
+#irq IPI6:         0          0          0          0  completion interrupts
+#dma irq 30 effective 0
+#ksoftirqd/3 ticks 3
+#proxy rx_proxy.out:{"bench":"proxy_load","variant":"rx_final","wall_s":3616.0,"cpu_per_s":0.4644,"iters":3550,"bursts":7416,"core":3,"fifo":0,"neon_viterbi":1}
+#proxy tx_proxy.out:{"bench":"proxy_load","variant":"tx_final","wall_s":3615.0,"cpu_per_s":0.1304,"iters":7230,"bursts":0,"core":2,"fifo":70,"neon_viterbi":1}
+

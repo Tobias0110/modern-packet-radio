@@ -1,0 +1,20 @@
+# Packages the scripts use, one per line: NAME  SCOPE  reason
+# SCOPE: image = belongs on the shipped modem image; test = test board only; i2s = only with an I2S option (--with-i2s-loopback / --with-i2s-slave32); hat = only with --with-hat (task 0084).
+# State 2026-11-26 (read-only, ssh raspi): all of them are installed; nothing is missing. apply.sh installs missing ones (owner, root).
+util-linux           test   taskset and chrt (board_placement.sh, raspi-run --cpu / --fifo)
+rsync                test   raspi-sync-up / raspi-sync-down
+python3              test   owner's tooling, Python receiver checks
+linux-cpupower       test   cpupower frequency-set -g performance (sudo line of klaus)
+raspi-utils-core     test   vcgencmd (get_throttled, measure_temp, measure_clk arm)
+linux-perf           test   profiling of the spike (perf stat / record)
+gcc                  test   compile spike code on the board if needed (normally cross-built in Docker on the PC)
+make                 test   same
+python3-dev          test   Python headers for building modem_native on the board (owner installed it 2026-12-20, task 0098 E)
+libasound2-dev       test   ALSA headers: modem_native built on the board has the ALSA back end only with them (task 0098 E; not installed on 2026-12-20: the owner installs)
+python3-scipy        image  the Python link layer (tnc.radio_ack via sounder/frame_v1.py: scipy.signal.upfirdn) needs it on the board (task 0098 E; not installed on 2026-12-20: the owner installs)
+device-tree-compiler i2s    dtc, compiles the later I2S overlay (task 0078 item 3d)
+raspi-utils-dt       i2s    dtoverlay / dtmerge (overlay parameter check, task 0079)
+alsa-utils           i2s    aplay -l / arecord -l (card check of the loopback, task 0079)
+python3-spidev       hat    SPI0 access of tools/sx1255_ctl.py (/dev/spidev0.0)
+gpiod                hat    gpioset / gpioget / gpiomon of the bring-up checks
+python3-libgpiod     hat    RESET pulse of sx1255_ctl.py (GPIO5, gpiochip0)

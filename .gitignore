@@ -1,0 +1,134 @@
+__pycache__/
+*.pyc
+.venv/
+# raw recordings are large: keep them out of git, keep the metadata
+*.cf32
+*.cu8
+*.sigmf-data
+recordings/*
+!recordings/.gitkeep
+# vendor manuals are not committed (copyright); keep them locally in docs/manuals/
+docs/manuals/*
+!docs/manuals/README.md
+sync/
+# bulky raw analyzer traces (thousands of lines per sweep); results.json, plots and short CSV are committed
+bench/results/*/spur_100M_1G.csv
+bench/results/*/spur_zoom_*.csv
+bench/results/*/wave_*.csv
+bench/results/*/idle_*.csv
+bench/results/spurious/*/traces/
+bench/results/hackrf_tx_*/traces/
+bench/results/hackrf_c1_*/*/traces/
+# emulator gain logs (per point, several MB per sweep): kept locally
+analysis/results/fading_sweep_*/gain_*.npz
+analysis/results/link_test_*/gain_*.npz
+
+# task 0014: per-frame analysis outputs of the emulator recordings (regenerate with analysis.analyze)
+analysis/results/emu_v0_0014/*/frames.csv
+analysis/results/emu_v0_0014/*/*.png
+analysis/results/phase0_hackrf_0014/frames.csv
+analysis/results/phase0_rtlsdr_0016/*/frames.csv
+# per-burst tables of field_check runs (hundreds of lines per run); field_check.json is committed
+analysis/results/field_*/bursts.csv
+analysis/results/field_*/bursts_noblanker.csv
+analysis/results/field_*/bursts_nofilter.csv
+
+# owner's local switch confirmations (task 0020)
+bench/switch_config.local.json
+
+bench/station.local.json
+analysis/results/field_*/*_bursts.csv
+analysis/results/blanker_*/_none_*.json
+analysis/results/blanker_*/*_blanker.csv
+
+# sim-box tools are tracked (task 0097 A.2); only the local files of a server setup stay out
+tools/remote-sim/.env
+tools/remote-sim/authorized_keys
+tools/remote-sim/client/local.env
+
+# armbian images used for initial installation
+image/os-installation
+
+# test vector for the C++ blanker port (800 kB, deliberately committed)
+!sim/vectors/blanker/input.cf32
+!sim/vectors/channel_filter/*.cf32
+analysis/results/acs_*/part*.json
+analysis/results/tx_neighbour_*/part*.json
+analysis/results/tx_spectrum_*/summary.json
+analysis/results/rc_dropout_*/*.seeds.json
+analysis/results/rc_dropout_*/dropout_*.json
+analysis/results/precision_*/results_full.json
+analysis/results/search_v2_*/*_rows.json.gz
+
+# pmft default quarantine folder and ad-hoc measurement runs (task 0041)
+pmft-received/
+apps/filexfer/results/20*/
+# task 0046: bulky per-burst re-decodes (summaries are committed)
+analysis/results/field_20261101/items123_persnr/
+analysis/results/field_20261101/items45_remote/items45_sfo_bursts.json
+
+# synthetic test vectors (not recordings) are committed: inputs of the Python and C++ stage tests (task 0053 item 4)
+!sim/vectors/**/*.cf32
+!sim/vectors/**/*.f32
+# synthetic C++ test bursts made by tools/gen_cpp_tx_shape_vectors.py (task 0072), not recordings
+!cpp/tests/vectors/*.cf32
+
+# task 0054 item 2: per-chunk noise results (bulky; summaries are committed)
+analysis/results/idle_load_0054/noise2_*/
+analysis/results/idle_load_0054/*.log
+analysis/results/idle_load_0054/pd_*_4000_*.json
+# task 0056: 4 MB per-burst file, regenerate with analysis.paired_compare_0056 --part field
+analysis/results/paired_compare_0056/bursts_field.csv.gz
+analysis/results/blanker_order_0063/field.json
+
+# third-party document, not ours to publish (OeVSV bandplan; owner 2026-11-20, task 0075 item 5b; kept locally)
+docs/regulation/FNV-Bandplan-oevsv-2023-03-22.pdf
+# per-case rows of the C++ / Python loopback (task 0075 item 3c; the summary is committed)
+analysis/results/loopback_0075/raw_rows.json.gz
+analysis/results/pi_i2s_loopback_0079/raw/
+analysis/results/pi_profile_0080/raw/
+analysis/results/scan_wait_0081/raw/
+
+# task 0088: per-transfer loop rows (652 kB; regenerate with the command in analysis/results/accounting_fix_0088/published.md; summaries are committed)
+analysis/results/loop_0088/table.json
+analysis/results/loop_varying_0088/*/table.json
+analysis/results/loop_varying_0088/v1_first_run_preA/
+analysis/results/tracking_0089/raw.json.gz
+analysis/results/tracking_0089/summary.json
+analysis/results/knobs_0089/table.json
+analysis/results/tracking_0089/loop_caps/table.json
+analysis/results/lo_effect_0089/table.json
+analysis/results/loop_0089_g5/table.json
+bench/hat_0090_files/
+bench/hat_0090_caps/
+bench/hat_0091_files/
+bench/hat_0091_caps/
+analysis/results/late_ack_0090/raw*.json
+analysis/results/late_ack_0090/phase_raw.json
+analysis/results/hat_txcal_0090/h1_decode*.json
+analysis/results/scan_0090/table.json
+analysis/results/scan_0090_fix/table.json
+analysis/results/harness_fix_0091/*/table.json
+analysis/results/v3b_loop_0091/table.json
+analysis/results/h4_rerun_0091/*/table.json
+analysis/results/update80_0092/loop_rows/*/table.json
+analysis/results/update81_0093/loop_rows/*/table.json
+analysis/results/hat_txcal_0090/h1_*_u*_c*.json
+analysis/results/hat_txcal_0090/h1_run_ustr_*.json
+analysis/results/hat_txcal_0090/h1_run_u_check.json
+analysis/results/hat_txcal_0090/h1_run_dupcpu.json
+analysis/results/hat_txcal_0090/h1_summary_u*_c*.md
+analysis/results/update82_0094/margin/*/table.json
+# task 0095: per-transfer loop rows (812 kB; compare.md is committed; rerun: analysis/loop_rows_0095_run.sh)
+analysis/results/update83_0095/loop_rows/*/table.json
+
+# task 0097 D.5: bulk attempt logs of the loop runs
+analysis/results/update85_0097/loop_rows_cpp/*/attempts.json.gz
+
+# task 0097 D.5 scratch re-runs (the committed summary is loop_rows_cpp/cpp/d5_loop.md)
+analysis/results/update85_0097/loop_rows_cpp/python/
+analysis/results/update85_0097/loop_rows_cpp_local/
+
+# task 0098 F: attempt logs of the loop re-runs (bulky; summaries are tracked)
+analysis/results/update86_0098/loop_rows_fair*/**/attempts.json.gz
+analysis/results/update86_0098/latency_runs/**/attempts.json.gz

@@ -1,0 +1,136 @@
+{
+ "params": {
+  "cases": 500000,
+  "chunk": 20,
+  "seed": 73005,
+  "jobs": 54,
+  "binary": "rx_port_check_7f8b1eec60fd"
+ },
+ "wall_seconds": 603.6,
+ "cases_per_second": 828.34,
+ "cpu_seconds_python": 23695.1,
+ "cpu_seconds_cpp": 8787.6,
+ "totals": {
+  "cases": 500000,
+  "bad_cases": 1,
+  "errors": 0,
+  "edges": 934504,
+  "candidates": 484537,
+  "refines": 484537,
+  "sum_start_f": 5.596566529037192,
+  "edge_ties": 1147,
+  "cell_ties": 4,
+  "start_ties": 13
+ },
+ "flips": {
+  "edges": 1,
+  "candidate_count": 0,
+  "candidate_edge": 0,
+  "cell_count": 0,
+  "cell_n0": 0,
+  "refine_start": 0,
+  "refine_valid": 0
+ },
+ "flip_total": 1,
+ "decisions_compared": 1903578,
+ "flip_rate_per_decision": 5.253265166964526e-07,
+ "outside_bound": {
+  "cfo_estimate": 0,
+  "rho_estimate": 0,
+  "refine_start_f": 0,
+  "refine_cfo": 0
+ },
+ "max_errors": {
+  "max_cfo_search_hz": 6.90918,
+  "max_rho_search": 8.44564e-07,
+  "max_start_f": 0.000306433,
+  "max_cfo_refine_hz": 4.00444e-05
+ },
+ "mean_start_f_error": 1.1550338836945768e-05,
+ "hist_labels": [
+  "0",
+  "<1e-4",
+  "<1e-3",
+  "<1e-2",
+  "<1e-1",
+  "<1",
+  "<6.91",
+  ">=6.91"
+ ],
+ "hist_cfo_search_hz": [
+  1450152,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  11
+ ],
+ "hist_cfo_refine_hz": [
+  0,
+  484519,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "coverage": {
+  "kinds": {
+   "ack": 140037,
+   "data": 224999,
+   "two": 74690,
+   "noise": 60274
+  },
+  "modes": {
+   "6": 27369,
+   "5": 27250,
+   "3": 27048,
+   "10": 27425,
+   "8": 26982,
+   "7": 27095,
+   "9": 27387,
+   "1": 27541,
+   "2": 27291,
+   "0": 27134,
+   "4": 27459
+  },
+  "cfo_abs_gt5k": 20796,
+  "esn0_lt3": 172699,
+  "samples": 11850139194,
+  "groups": 484537,
+  "edges": 934504
+ },
+ "checker_failures": [],
+ "first_mismatches": [
+  {
+   "line": "MISMATCH case=193239 what=edges",
+   "case": {
+    "id": 193239,
+    "kind": "ack",
+    "seed": 1129867701,
+    "lead": 2339,
+    "cfo": -1455.411569067755,
+    "sfo": -7.624609779130651,
+    "esn0": 4.281227431532955,
+    "gap_ms": 25.86710534258756,
+    "n_noise": 24770,
+    "bursts": [
+     {
+      "data": false,
+      "mode": 6,
+      "rate": 2,
+      "n_user": 8,
+      "src": "U",
+      "dest": 54511,
+      "seq": 18011,
+      "user_seed": 4047713537
+     }
+    ]
+   }
+  }
+ ],
+ "pass": false
+}

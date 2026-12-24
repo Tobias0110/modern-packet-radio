@@ -1,0 +1,218 @@
+{
+ "params": {
+  "cases": 3000,
+  "chunk": 20,
+  "seed": 75077,
+  "jobs": 54,
+  "large": false,
+  "binary": "demod_port_check",
+  "dc_fit": true,
+  "rx_line_dbc": null
+ },
+ "wall_seconds": 17.3,
+ "cases_per_second": 173.126,
+ "cpu_seconds_python": 717.3,
+ "cpu_seconds_cpp": 26.8,
+ "totals": {
+  "cases": 3000,
+  "bad_cases": 0,
+  "errors": 0,
+  "groups": 3037,
+  "skipped_python_error": 0,
+  "python_error_cpp_status": 0,
+  "python_error_cpp_other": 0,
+  "busy_groups": 1,
+  "python_error_cpp_by_status": {
+   "NO_HEADER": 0,
+   "HEADER_FAILED": 0,
+   "HEADER_ONLY": 0,
+   "PAYLOAD_TRUNCATED": 0,
+   "PAYLOAD_TOO_LONG": 0,
+   "PAYLOAD_BAD_FIELDS": 0,
+   "PAYLOAD_DECODED": 0,
+   "HEADER_EQ_NOT_TRAINABLE": 0,
+   "HEADER_POSITIONS_OUTSIDE": 0,
+   "PAYLOAD_EQ_NOT_TRAINABLE": 0,
+   "PAYLOAD_CLOCK_NOT_ESTIMABLE": 0,
+   "PAYLOAD_POSITIONS_OUTSIDE": 0
+  }
+ },
+ "counts": {
+  "found": 3023,
+  "header_ok": 2910,
+  "header_failed": 113,
+  "header_only": 503,
+  "payload_decoded": 2359,
+  "truncated": 48,
+  "codewords": 3720,
+  "codewords_ok": 2889,
+  "user_bytes_compared": 711727,
+  "clock_searched": 940,
+  "no_python_burst": 13,
+  "too_long": 0,
+  "cw_both_fail": 831,
+  "tie_skipped_groups": 1,
+  "rounds_gt1": 134,
+  "hdr_taps": [
+   0,
+   1173,
+   0,
+   878,
+   0,
+   737,
+   0,
+   0,
+   0,
+   235
+  ],
+  "pay_taps": [
+   0,
+   513,
+   0,
+   951,
+   0,
+   481,
+   0,
+   0,
+   0,
+   414
+  ]
+ },
+ "fails": {
+  "stage_ran": 0,
+  "found": 0,
+  "refine_start": 0,
+  "refine_start_f": 0,
+  "refine_cfo": 0,
+  "hdr_ok": 0,
+  "hdr_fields": 0,
+  "hdr_taps": 0,
+  "hdr_sinr": 0,
+  "hdr_z": 0,
+  "pay_status": 0,
+  "pay_ncw": 0,
+  "clock_argmin": 0,
+  "sfo": 0,
+  "pay_taps": 0,
+  "pay_half": 0,
+  "pay_sinr": 0,
+  "pay_nv": 0,
+  "pay_z": 0,
+  "cw_ok": 0,
+  "user_bytes": 0,
+  "payload_ok": 0,
+  "sinr_pay": 0,
+  "cpp_error": 0
+ },
+ "fail_total": 0,
+ "ties": {
+  "refine_start": [
+   0,
+   0.0,
+   0
+  ],
+  "tap_select": [
+   1,
+   3.74e-07,
+   0
+  ],
+  "static_local": [
+   0,
+   0.0,
+   0
+  ],
+  "clock_grid_argmin": [
+   0,
+   0.0,
+   0
+  ],
+  "half_window": [
+   0,
+   0.0,
+   0
+  ],
+  "decode_quant_edge": [
+   0,
+   0.0,
+   0
+  ],
+  "global_argmax": [
+   0,
+   0.0,
+   0
+  ],
+  "ramp_argmax": [
+   0,
+   0.0,
+   0
+  ],
+  "clock_cost_decision": [
+   0,
+   0.0,
+   0
+  ],
+  "clock_parabola": [
+   0,
+   0.0,
+   0
+  ]
+ },
+ "max_errors": {
+  "hdr_sinr_train_db": 2.90098e-05,
+  "cfo_hz": 1.84497e-06,
+  "hdr_z_rel_rms": 3.22091e-06,
+  "pay_z_rel_rms": 0.0126567,
+  "pay_sinr_pilot_db": 0.0680503,
+  "clock_cost_rel": 0.000128396,
+  "pay_sinr_db": 0.000133711,
+  "hdr_sinr_db": 3.38517e-05,
+  "start_f": 6.0383e-05,
+  "sfo_ppm": 0.00426022,
+  "pay_nv_rel": 0.0449503,
+  "pay_sinr_train_db": 0.000795425
+ },
+ "coverage": {
+  "kinds": {
+   "data": 2144,
+   "ack": 427,
+   "two": 282,
+   "noise": 147
+  },
+  "modes": {
+   "9": 206,
+   "8": 258,
+   "7": 238,
+   "4": 220,
+   "5": 216,
+   "2": 231,
+   "3": 243,
+   "1": 212,
+   "10": 264,
+   "6": 196,
+   "0": 217
+  },
+  "rates": {
+   "0": 1466,
+   "1": 637,
+   "2": 398
+  },
+  "scenarios": {
+   "STRESS": 467,
+   "clean": 1656,
+   "ALPINE": 877
+  },
+  "samples": 118599364,
+  "groups": 3037,
+  "found": 3023,
+  "hdr_ok": 2910,
+  "pay_stage": 2359,
+  "pay_ok": 1848,
+  "python_errors": 0,
+  "low_snr": 243,
+  "n_user_gt_2048": 68,
+  "cfo_abs_gt5k": 128
+ },
+ "checker_failures": [],
+ "first_mismatches": [],
+ "pass": true
+}

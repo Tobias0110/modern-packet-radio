@@ -1,0 +1,146 @@
+{
+ "step": "idle",
+ "start": "2026-12-07T10:28:47.663936+00:00",
+ "cabling": "j2-pads-fsu",
+ "pads_db": 20.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "34ef79d",
+ "f_lo_hz": 430000000.0,
+ "offset_hz": 10000.0,
+ "limits": {
+  "j2_bound_dbm": 25.0,
+  "idle_limit_dbm": -30.0,
+  "tx_limit_dbm": 10.0,
+  "step_db": 3.0,
+  "jump_margin_db": 2.0,
+  "j1_limit_dbm": -30.0,
+  "j1_margin_db": 3.0
+ },
+ "d1": "lit",
+ "setup": {
+  "rc": 0,
+  "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (second process, loop / rfloop only) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: bookkeeping cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa and the analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+  "items": [
+   "PASS  pa_safe: hat_pa safe (GPIO23 low read back, GPIO22 low read back, released in order)",
+   "INFO  devices: capture hw:1,0, playback hw:1,1 (1 playback entries of card sx1255)",
+   "PASS  init: init-rx-b2 (TX off)",
+   "PASS  freq: RX and TX LO 430.0 MHz (FRF words [179, 42, 171], actual 430000012.20703125 Hz)",
+   "PASS  pll_rx: RX PLL locked at 430.0 MHz",
+   "INFO  pll_tx: TX PLL lock now 0 (MODE.tx_enable is 0: the TX synthesiser runs only in a burst; _burst reads it after tx_enable and aborts without lock)",
+   "INFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 15, 'rx_zin_200': 0}",
+   "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+   "PASS  loopback_off: CK_SEL 2: no loopback bit",
+   "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+   "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+   "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY group4_setup: OK (9 pass, 0 fail) -> /home/klaus/work/hat0084_group4_setup_summary.json"
+  ]
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "off": {
+  "harm2": {
+   "center_hz": 860000000.0,
+   "span_hz": 2000000.0,
+   "rbw_hz": 10000.0,
+   "sweep_s": 0.21,
+   "max_dbm": -64.73870087,
+   "max_hz": 860955000.0,
+   "median_dbm": -71.21102142,
+   "overload": 0
+  },
+  "harm3": {
+   "center_hz": 1290000000.0,
+   "span_hz": 2000000.0,
+   "rbw_hz": 10000.0,
+   "sweep_s": 0.12,
+   "max_dbm": -62.57990265,
+   "max_hz": 1289800000.0,
+   "median_dbm": -71.00695801,
+   "overload": 0
+  },
+  "wide": {
+   "center_hz": 430000000.0,
+   "span_hz": 20000000.0,
+   "rbw_hz": 10000.0,
+   "sweep_s": 0.34,
+   "max_dbm": -64.07918549,
+   "max_hz": 425475000.0,
+   "median_dbm": -70.0345459,
+   "overload": 0
+  },
+  "narrow": {
+   "center_hz": 430000000.0,
+   "span_hz": 200000.0,
+   "rbw_hz": 100.0,
+   "sweep_s": 24.01,
+   "max_dbm": -82.63988495,
+   "max_hz": 429979750.0,
+   "median_dbm": -88.64260101,
+   "overload": 0,
+   "max_pm15k_dbm": -83.23243713
+  }
+ },
+ "supply_s": 76,
+ "on": {
+  "harm2": {
+   "center_hz": 860000000.0,
+   "span_hz": 2000000.0,
+   "rbw_hz": 10000.0,
+   "sweep_s": 0.14,
+   "max_dbm": -62.39696503,
+   "max_hz": 860285000.0,
+   "median_dbm": -71.44647217,
+   "overload": 0
+  },
+  "harm3": {
+   "center_hz": 1290000000.0,
+   "span_hz": 2000000.0,
+   "rbw_hz": 10000.0,
+   "sweep_s": 0.12,
+   "max_dbm": -63.89601898,
+   "max_hz": 1289912500.0,
+   "median_dbm": -70.78812408,
+   "overload": 0
+  },
+  "wide": {
+   "center_hz": 430000000.0,
+   "span_hz": 20000000.0,
+   "rbw_hz": 10000.0,
+   "sweep_s": 0.34,
+   "max_dbm": -64.15904236,
+   "max_hz": 433150000.0,
+   "median_dbm": -69.99897003,
+   "overload": 0
+  },
+  "narrow": {
+   "center_hz": 430000000.0,
+   "span_hz": 200000.0,
+   "rbw_hz": 100.0,
+   "sweep_s": 24.01,
+   "max_dbm": -82.64212036,
+   "max_hz": 430084000.0,
+   "median_dbm": -88.71885681,
+   "overload": 0,
+   "max_pm15k_dbm": -83.30943298
+  }
+ },
+ "supply_rc": 0,
+ "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (second process, loop / rfloop only) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: bookkeeping cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa and the analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY group4_end: OK (5 pass, 0 fail) -> /home/klaus/work/hat0084_group4_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "delta_on_minus_off_db": {
+  "harm2": 2.3417358400000055,
+  "harm3": -1.3161163299999998,
+  "wide": -0.07985687000000041,
+  "narrow": -0.002235410000011484
+ },
+ "end_ok": true,
+ "d1_recorded": "2026-12-07T10:38:29.284321+00:00"
+}

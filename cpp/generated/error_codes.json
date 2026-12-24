@@ -1,0 +1,119 @@
+{
+ "generator": "tools/gen_cpp_constants.py",
+ "source": "tools/cpp_error_codes.py",
+ "groups": {
+  "general": {
+   "value": 0,
+   "description": "failures any subsystem can report"
+  },
+  "frame": {
+   "value": 1,
+   "description": "frame and protocol fields (frame/)"
+  },
+  "rx": {
+   "value": 2,
+   "description": "receive chain (rx/)"
+  },
+  "test": {
+   "value": 240,
+   "description": "test utilities only (cpp/tests/: vector and JSON readers); duplicates of general codes, never used by library code (style guide 4.1; tests/test_cpp_constants.py scans cpp/src)"
+  }
+ },
+ "codes": [
+  {
+   "name": "OUT_OF_MEMORY",
+   "value": 1,
+   "description": "an allocation at create() failed"
+  },
+  {
+   "name": "SIZE_OUT_OF_RANGE",
+   "value": 2,
+   "description": "a size or capacity argument is negative, zero or too large (create() and its parameters)"
+  },
+  {
+   "name": "ARGUMENT_OUT_OF_RANGE",
+   "value": 3,
+   "description": "a parameter is outside its domain (mode, rate index, samples per symbol, bits per symbol, spacing, order, window)"
+  },
+  {
+   "name": "ABOVE_CAPACITY",
+   "value": 4,
+   "description": "an input is larger than the capacity the instance was created for"
+  },
+  {
+   "name": "OUTPUT_TOO_SMALL",
+   "value": 5,
+   "description": "the caller's output span is too small or has the wrong size"
+  },
+  {
+   "name": "SIZE_MISMATCH",
+   "value": 6,
+   "description": "input spans have inconsistent sizes or not the size the operation needs"
+  },
+  {
+   "name": "NOT_FINITE",
+   "value": 7,
+   "description": "an input value is NaN or infinite"
+  },
+  {
+   "name": "CALL_ORDER",
+   "value": 8,
+   "description": "a method was called in the wrong state (begin() missing, finish() twice, advance() after finish())"
+  },
+  {
+   "name": "NOT_SUPPORTED",
+   "value": 9,
+   "description": "a configuration the port does not provide (no filter design for the rate, an option not ported, a size PFFFT refuses)"
+  },
+  {
+   "name": "INVALID_BIT",
+   "value": 10,
+   "description": "an entry of a bit array is neither 0 nor 1"
+  },
+  {
+   "name": "SYSTEM_CALL_FAILED",
+   "value": 11,
+   "description": "the operating system refused a call at create() or in a wait (eventfd, poll): the message carries errno"
+  },
+  {
+   "name": "PAYLOAD_TOO_LONG",
+   "value": 257,
+   "description": "the payload has more user bytes than the frame or the builder allows"
+  },
+  {
+   "name": "TEXT_NOT_ASCII",
+   "value": 258,
+   "description": "a callsign byte is not printable ASCII"
+  },
+  {
+   "name": "FIELD_TOO_WIDE",
+   "value": 259,
+   "description": "a value does not fit its header field"
+  },
+  {
+   "name": "RESERVED_FIELD_SET",
+   "value": 260,
+   "description": "a reserved or unused field carries a value (data frames carry ack = 0)"
+  },
+  {
+   "name": "DEGENERATE",
+   "value": 513,
+   "description": "the numerical problem is degenerate (zero centre-tap gain, normal matrix not positive definite, no candidate or grid point evaluable)"
+  },
+  {
+   "name": "TOO_MANY_RESULTS",
+   "value": 514,
+   "description": "more edges or candidates than the output capacity"
+  },
+  {
+   "name": "TEST_ARGUMENT_OUT_OF_RANGE",
+   "value": 61443,
+   "description": "a test utility got an input it cannot use: a file that cannot be opened or read, malformed JSON, a raw sample file of the wrong length, a bad hex string"
+  },
+  {
+   "name": "TEST_NOT_SUPPORTED",
+   "value": 61449,
+   "description": "a test utility meets input of a kind it does not provide: a JSON \\u escape above 0x7F (the vector files are ASCII; reading it as '?' would hide the difference)"
+  }
+ ]
+}

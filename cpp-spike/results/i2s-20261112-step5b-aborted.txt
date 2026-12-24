@@ -1,0 +1,142 @@
+#before temp 49882 freq 1296000 gov performance uptime 1379.70
+#stat cpu2 3986 0 590 133397 0 0 0 0 0 0
+#stat cpu3 38924 0 22490 66307 1 0 10316 0 0 0
+#irq  26:          0          0          0          0    GICv2  29 Level     arch_timer
+#irq  27:     160976     152605      28462     204608    GICv2  30 Level     arch_timer
+#irq  30:          0          0          0    2379764    GICv2  82 Level     1c02000.dma-controller
+#irq IPI0:         0          0          0          0  CPU wakeup interrupts
+#irq IPI1:         0          0          0          0  Timer broadcast interrupts
+#irq IPI2:      3144       3296        278        533  Rescheduling interrupts
+#irq IPI3:      7133       7728     120025        245  Function call interrupts
+#irq IPI4:         0          0          0          0  CPU stop interrupts
+#irq IPI5:       266        235          0          0  IRQ work interrupts
+#irq IPI6:         0          0          0          0  completion interrupts
+#dma irq 30 effective 3
+{"bench":"i2s","variant":"start","device":"hw:loopback,0","rate":192000,"channels":2,"format":"S32_LE","period":128,"buffer":3840,"buffer_ms":20.000,"core":3,"fifo":80,"fifo_ok":1,"fifo_errno":0,"mlock":1,"temp_c":54.1,"cpu_mhz":1296,"seconds":3600}
+{"bench":"i2s","variant":"acquired","t_s":0.049,"segment":1,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":26.428,"xruns_capture":1,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":26.473,"segment":2,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":27.428,"xruns_capture":2,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":27.473,"segment":3,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":28.428,"xruns_capture":3,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":28.473,"segment":4,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":29.428,"xruns_capture":4,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":29.473,"segment":5,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":54.429,"xruns_capture":5,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":54.474,"segment":6,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":55.429,"xruns_capture":6,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":55.474,"segment":7,"delay_frames":31.5,"slot_shift":1,"delay_us":164.06}
+{"bench":"i2s","variant":"xrun","t_s":56.429,"xruns_capture":7,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":56.474,"segment":8,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":57.429,"xruns_capture":8,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":57.474,"segment":9,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":78.430,"xruns_capture":9,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":78.474,"segment":10,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":79.430,"xruns_capture":10,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":79.474,"segment":11,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":80.430,"xruns_capture":11,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":80.474,"segment":12,"delay_frames":30.5,"slot_shift":1,"delay_us":158.85}
+{"bench":"i2s","variant":"xrun","t_s":101.430,"xruns_capture":12,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":101.475,"segment":13,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":102.430,"xruns_capture":13,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":102.475,"segment":14,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":103.430,"xruns_capture":14,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":103.475,"segment":15,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":104.430,"xruns_capture":15,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":104.475,"segment":16,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":125.431,"xruns_capture":16,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":125.475,"segment":17,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":126.431,"xruns_capture":17,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":126.475,"segment":18,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":127.431,"xruns_capture":18,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":127.475,"segment":19,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":128.431,"xruns_capture":19,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":128.475,"segment":20,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":149.431,"xruns_capture":20,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":149.476,"segment":21,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":150.431,"xruns_capture":21,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":150.476,"segment":22,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":151.431,"xruns_capture":22,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":151.476,"segment":23,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":152.431,"xruns_capture":23,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":152.476,"segment":24,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":173.432,"xruns_capture":24,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":173.476,"segment":25,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":174.432,"xruns_capture":25,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":174.476,"segment":26,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":175.432,"xruns_capture":26,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":175.476,"segment":27,"delay_frames":31.5,"slot_shift":1,"delay_us":164.06}
+{"bench":"i2s","variant":"xrun","t_s":196.432,"xruns_capture":27,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":196.477,"segment":28,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":197.432,"xruns_capture":28,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":197.477,"segment":29,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":198.432,"xruns_capture":29,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":198.477,"segment":30,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":199.432,"xruns_capture":30,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":199.477,"segment":31,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":220.432,"xruns_capture":31,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":220.477,"segment":32,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":221.432,"xruns_capture":32,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":221.477,"segment":33,"delay_frames":31.5,"slot_shift":1,"delay_us":164.06}
+{"bench":"i2s","variant":"xrun","t_s":222.432,"xruns_capture":33,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":222.477,"segment":34,"delay_frames":29.5,"slot_shift":1,"delay_us":153.65}
+{"bench":"i2s","variant":"xrun","t_s":244.433,"xruns_capture":34,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":244.478,"segment":35,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":245.433,"xruns_capture":35,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":245.478,"segment":36,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":246.433,"xruns_capture":36,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":246.478,"segment":37,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":267.433,"xruns_capture":37,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":267.478,"segment":38,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":268.433,"xruns_capture":38,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":268.478,"segment":39,"delay_frames":31.5,"slot_shift":1,"delay_us":164.06}
+{"bench":"i2s","variant":"xrun","t_s":269.433,"xruns_capture":39,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":269.478,"segment":40,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":270.433,"xruns_capture":40,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":270.478,"segment":41,"delay_frames":31.5,"slot_shift":1,"delay_us":164.06}
+{"bench":"i2s","variant":"xrun","t_s":290.434,"xruns_capture":41,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":290.478,"segment":42,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":291.434,"xruns_capture":42,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":291.478,"segment":43,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":292.434,"xruns_capture":43,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":292.479,"segment":44,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":293.434,"xruns_capture":44,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":293.478,"segment":45,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":294.434,"xruns_capture":45,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":294.478,"segment":46,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"progress","t_s":300.0,"frames":57182720,"periods":446740,"segments":46,"xruns_capture":45,"xruns_playback":0,"suspends":0,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27,"locked":1,"acquisitions":46,"acq_failures":0,"resyncs":0,"verified_frames":56804416,"mismatch_frames":0,"bit_errors":0,"clock_ppm":10.170,"clock_ppm_hwstamp":0.000,"clock_span_s":292.2,"late_max_us":11305,"late_p9999_us":313,"late_p999_us":220,"interval_min_us":160.4,"interval_max_us":11971.5,"short_reads":45,"cap_avail_max_frames":2176,"temp_c":60.3,"cpu_mhz":1296}
+{"bench":"i2s","variant":"xrun","t_s":315.434,"xruns_capture":46,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":315.479,"segment":47,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":316.434,"xruns_capture":47,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":316.479,"segment":48,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":317.434,"xruns_capture":48,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":317.479,"segment":49,"delay_frames":32.5,"slot_shift":1,"delay_us":169.27}
+{"bench":"i2s","variant":"xrun","t_s":318.434,"xruns_capture":49,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":318.479,"segment":50,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":319.434,"xruns_capture":50,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":319.479,"segment":51,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":320.434,"xruns_capture":51,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":320.479,"segment":52,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":321.434,"xruns_capture":52,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":321.479,"segment":53,"delay_frames":33.5,"slot_shift":1,"delay_us":174.48}
+{"bench":"i2s","variant":"xrun","t_s":342.435,"xruns_capture":53,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":342.479,"segment":54,"delay_frames":30.5,"slot_shift":1,"delay_us":158.85}
+{"bench":"i2s","variant":"xrun","t_s":343.435,"xruns_capture":54,"xruns_playback":0,"suspends":0}
+{"bench":"i2s","variant":"acquired","t_s":343.480,"segment":55,"delay_frames":30.5,"slot_shift":1,"delay_us":158.85}
+Terminated
+#rc 143
+#after temp 62598 freq 1296000 gov performance uptime 1729.08
+#stat cpu2 8205 0 591 164142 0 0 0 0 0 0
+#stat cpu3 54868 0 30636 68982 1 0 18727 0 0 0
+#irq  26:          0          0          0          0    GICv2  29 Level     arch_timer
+#irq  27:     179204     240677      40767     291707    GICv2  30 Level     arch_timer
+#irq  30:          0          0          0    3406240    GICv2  82 Level     1c02000.dma-controller
+#irq IPI0:         0          0          0          0  CPU wakeup interrupts
+#irq IPI1:         0          0          0          0  Timer broadcast interrupts
+#irq IPI2:      3529       4544        280        550  Rescheduling interrupts
+#irq IPI3:     12478       7734     120026        247  Function call interrupts
+#irq IPI4:         0          0          0          0  CPU stop interrupts
+#irq IPI5:       266        235          0          0  IRQ work interrupts
+#irq IPI6:         0          0          0          0  completion interrupts
+#dma irq 30 effective 3
+#ksoftirqd/3 ticks 221

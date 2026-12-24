@@ -1,0 +1,14 @@
+#!/bin/bash
+# Copy a local file or folder to the board, below NANO_WORK, at the same relative path.
+# Usage: nano-sync-up PATH      (PATH relative to the current directory; recordings are never copied)
+# Never deletes board files, never overwrites newer board files.
+set -euo pipefail
+. "$(dirname "$(readlink -f "$0")")/nano-common.sh"
+P=${1:?usage: nano-sync-up PATH}; check_rel "$P"
+[ -e "$P" ] || { echo "no such local path: $P" >&2; exit 1; }
+D=$(dirname "$P")
+run ssh "${SSH_OPTS[@]}" "$NANO_HOST" "mkdir -p $(printf '%q' "$NANO_WORK/$D")"
+run rsync -az --update --partial -e "ssh ${SSH_OPTS[*]}" \
+    --exclude '__pycache__/' --exclude '*.cf32' --exclude '*.cu8' --exclude '*.sigmf-data' \
+    "$P" "$NANO_HOST:$NANO_WORK/$D/"
+echo "up: $P -> $NANO_HOST:$NANO_WORK/$P"

@@ -1,0 +1,52 @@
+#!/bin/bash
+# Detached long-running jobs, so an SSH call returns immediately and the job survives a dropped connection.
+#   job start NAME CMD...    run CMD in $JOB_CWD (default /work/modern-packet-radio), log to /work/jobs/NAME.log
+#   job ls                   list jobs with state and runtime
+#   job tail NAME [N]        last N log lines (default 40)
+#   job wait NAME [SECONDS]  wait until finished (default max 600 s), prints exit code
+#   job stop NAME            SIGTERM the whole process group
+set -u
+J=${JOB_DIR:-/work/jobs}
+mkdir -p "$J"
+usage() { sed -n '2,8p' "$0" | sed 's/^# \{0,1\}//'; exit 2; }
+valid() { [[ "${1:-}" =~ ^[A-Za-z0-9_.-]+$ ]] || { echo "invalid job name" >&2; exit 2; }; }
+running() { [ -f "$J/$1.pid" ] && kill -0 "$(cat "$J/$1.pid")" 2>/dev/null; }
+
+case "${1:-}" in
+start)
+    name=${2:-}; valid "$name"; shift 2
+    [ $# -gt 0 ] || usage
+    running "$name" && { echo "job $name is already running" >&2; exit 1; }
+    rm -f "$J/$name".{exit,end}
+    cd "${JOB_CWD:-/work/modern-packet-radio}" || exit 1
+    cmd=$(printf '%q ' "$@")
+    setsid bash -c "echo \$\$ > '$J/$name.pid'; date -u +%FT%TZ > '$J/$name.start'; $cmd; echo \$? > '$J/$name.exit'; date -u +%FT%TZ > '$J/$name.end'" \
+        > "$J/$name.log" 2>&1 < /dev/null &
+    disown
+    sleep 0.3
+    echo "started $name (log: $J/$name.log)"
+    ;;
+ls)
+    shopt -s nullglob
+    for f in "$J"/*.pid; do
+        n=$(basename "$f" .pid)
+        if running "$n"; then st="running"
+        elif [ -f "$J/$n.exit" ]; then st="exit $(cat "$J/$n.exit")"
+        else st="killed/unknown"; fi
+        printf '%-28s %-16s started %s\n' "$n" "$st" "$(cat "$J/$n.start" 2>/dev/null)"
+    done
+    ;;
+tail)
+    valid "${2:-}"; tail -n "${3:-40}" "$J/$2.log" ;;
+wait)
+    valid "${2:-}"; end=$((SECONDS + ${3:-600}))
+    while running "$2" && [ $SECONDS -lt $end ]; do sleep 2; done
+    if running "$2"; then echo "still running"; exit 3; fi
+    echo "exit $(cat "$J/$2.exit" 2>/dev/null || echo unknown)"
+    ;;
+stop)
+    valid "${2:-}"
+    if running "$2"; then kill -TERM -- "-$(cat "$J/$2.pid")" && echo "stopped $2"; else echo "not running"; fi
+    ;;
+*) usage ;;
+esac

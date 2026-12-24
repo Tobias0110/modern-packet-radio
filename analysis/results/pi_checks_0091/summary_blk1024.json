@@ -1,0 +1,41 @@
+{
+ "label": "blk1024",
+ "log": "analysis/results/pi_checks_0091/board_blk1024.log",
+ "options": "--span 8 --tx-core 2 --tx-fifo 70 --io-fifo 80 --load-cores 0,1 --load-duty 0.5 --worker-core 2 --worker-policy other --monitor-core 1 --block 1024",
+ "results": 36,
+ "passes": 2,
+ "rt_second_max": 0.25094,
+ "rt_second_max_case": "10:1:0",
+ "a1_limit": 0.95,
+ "all_pass": true,
+ "core_load_max": {
+  "0": 0.50024,
+  "1": 0.50042,
+  "2": 0.12856,
+  "3": 0.22732
+ },
+ "core_load_mean": {
+  "0": 0.49866111111111106,
+  "1": 0.49911694444444443,
+  "2": 0.09057944444444446,
+  "3": 0.11191749999999999
+ },
+ "decode_frac_max": 0.1429,
+ "decode_frac_mean": 0.11830970588235293,
+ "idle_frac_max": 0.13818,
+ "occupancy": "100 % (exchanges back to back: burst + 14.2 ms turn-around + 39.05 ms ACK slot)",
+ "burst_frac_range": [
+  0.2801167975377816,
+  0.9787731900407395
+ ],
+ "data_ok": 1098,
+ "data_sent": 1098,
+ "hand_over_ms_mean": 15.726470588235292,
+ "hand_over_ms_range": [
+  6.300000000000001,
+  59.2
+ ],
+ "hand_over_cases": 34,
+ "io_late_max_ms": 0.069,
+ "lag_max_s": 0.0238
+}

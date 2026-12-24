@@ -1,0 +1,97 @@
+{
+ "packets_per_point": 4000,
+ "K_bits": 2000,
+ "interleaver": "xorshift32 Fisher-Yates (ADR 0018)",
+ "modes": {
+  "QPSK 1/2": {
+   "threshold_sim_db": 3.0382705482242764,
+   "points": [
+    {
+     "esn0_db": 2.738,
+     "offset_db": -0.3,
+     "per": 0.22625,
+     "se": 0.00661552978793082
+    },
+    {
+     "esn0_db": 3.038,
+     "offset_db": 0.0,
+     "per": 0.118,
+     "se": 0.00510088227662627
+    },
+    {
+     "esn0_db": 3.338,
+     "offset_db": 0.3,
+     "per": 0.05525,
+     "se": 0.0036123897041985932
+    }
+   ],
+   "threshold_modem_db": 3.093141245918936,
+   "difference_db": 0.054870697694659576,
+   "earlier_per_at_threshold": {
+    "numpy": 0.109,
+    "xorshift": 0.114
+   },
+   "within_0.3_db": true
+  },
+  "16-QAM 3/4": {
+   "threshold_sim_db": 11.897859996698902,
+   "points": [
+    {
+     "esn0_db": 11.598,
+     "offset_db": -0.3,
+     "per": 0.215,
+     "se": 0.0064956716357894816
+    },
+    {
+     "esn0_db": 11.898,
+     "offset_db": 0.0,
+     "per": 0.1215,
+     "se": 0.005165698161913838
+    },
+    {
+     "esn0_db": 12.198,
+     "offset_db": 0.3,
+     "per": 0.05475,
+     "se": 0.003596958350467795
+    }
+   ],
+   "threshold_modem_db": 11.950318063126314,
+   "difference_db": 0.052458066427412575,
+   "earlier_per_at_threshold": {
+    "numpy": 0.116,
+    "xorshift": 0.125
+   },
+   "within_0.3_db": true
+  },
+  "64-QAM 5/6": {
+   "threshold_sim_db": 18.75428342474273,
+   "points": [
+    {
+     "esn0_db": 18.454,
+     "offset_db": -0.3,
+     "per": 0.16725,
+     "se": 0.005900793114065261
+    },
+    {
+     "esn0_db": 18.754,
+     "offset_db": 0.0,
+     "per": 0.08925,
+     "se": 0.004507894117545353
+    },
+    {
+     "esn0_db": 19.054,
+     "offset_db": 0.3,
+     "per": 0.05275,
+     "se": 0.0035343824602043286
+    }
+   ],
+   "threshold_modem_db": 18.712573481985366,
+   "difference_db": -0.041709942757364615,
+   "earlier_per_at_threshold": {
+    "numpy": 0.092,
+    "xorshift": 0.103
+   },
+   "within_0.3_db": true
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# Settings of /usr/local/sbin/i2s-dma-irq.sh (i2s-dma-irq.service; installed, not enabled by apply.sh).
+# Core for the DMA controller interrupt (I2S0 DMA); task 0065 step 8b: core 2, where the I2S I/O thread runs.
+I2S_DMA_IRQ_CPU=2
+# Empty: ksoftirqd/N stays SCHED_OTHER (step 8b). A number: SCHED_FIFO priority for ksoftirqd/N.
+I2S_DMA_KSOFTIRQD_FIFO=

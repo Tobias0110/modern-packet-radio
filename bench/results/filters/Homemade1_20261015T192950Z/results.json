@@ -1,0 +1,109 @@
+{
+ "start": "2026-10-15T19:29:50.330Z",
+ "label": "Homemade1",
+ "gain": 52.0,
+ "offset_hz": 50000.0,
+ "rms_dbfs": -12.0,
+ "software": {
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-4build1",
+  "git": "45ffa62-dirty"
+ },
+ "reference": "bench/results/filters/through_20261015T192625Z/sweep.csv",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "path": {
+  "byte": 2,
+  "port": "fsu (RF2)",
+  "path": "fsu"
+ },
+ "radio": {
+  "driver": "FT601",
+  "hardware": "LimeSDR-Mini_v2",
+  "hardware_info": {
+   "boardSerialNumber": "0x1dbb79bb097f95",
+   "firmwareVersion": "10",
+   "gatewareVersion": "2.6",
+   "hardwareVersion": "7",
+   "protocolVersion": "1"
+  },
+  "sample_rate": 226399.99787012738,
+  "frequency": 144924999.47547913,
+  "frequency_components": {
+   "RF": 144924999.47547913,
+   "BB": 0.0
+  },
+  "antenna": "BAND2",
+  "bandwidth": -1.0,
+  "gain": 52.0,
+  "gain_elements": {
+   "PAD": 52.0,
+   "IAMP": 0.0
+  },
+  "clock_source": "internal",
+  "lo_locked": "true",
+  "calibration_mode": "stored",
+  "calibration": "stored DC offset -0.6775-0.2463j",
+  "calibration_log": [],
+  "dc_offset": "(-0.6771653543307087-0.2440944881889764j)",
+  "iq_balance": "(1+0j)"
+ },
+ "fsu_settings": {
+  "center": "1200050000",
+  "span": "20000",
+  "rbw": "1000",
+  "vbw": "3000",
+  "points": "401",
+  "sweep_time": "0.02",
+  "att": "20",
+  "ref": "10",
+  "level_offset": "0",
+  "detector": "POS",
+  "trace_mode": "WRIT",
+  "count": "1",
+  "ref_osc": "INT"
+ },
+ "stop": "2026-10-15T19:31:24.026Z",
+ "response": {
+  "insertion_loss_db_at_fc": 0.17028522399999968,
+  "ripple_db_144_9_to_144_95": 0.01908636000000019,
+  "flatness_db_over_34k_channel": 0.013065338999999732,
+  "rejection": {
+   "3f_lo": {
+    "freq_hz": 434775000.0,
+    "attenuation_db": 52.679900649,
+    "rejection_vs_passband_db": 52.509615425,
+    "min_attenuation_db_within_10mhz": 50.598697187999996,
+    "measurement_limit_db": 92.252639289,
+    "at_floor": false,
+    "meets_legal_low_power": true,
+    "meets_target_30db": true,
+    "meets_final_60db": false
+   },
+   "5f_lo": {
+    "freq_hz": 724625000.0,
+    "attenuation_db": 15.673180579,
+    "rejection_vs_passband_db": 15.502895355,
+    "min_attenuation_db_within_10mhz": 12.67609311,
+    "measurement_limit_db": 83.683211329,
+    "at_floor": false,
+    "meets_legal_low_power": true,
+    "meets_target_30db": false,
+    "meets_final_60db": false
+   },
+   "7f_lo": {
+    "freq_hz": 1014475000.0,
+    "attenuation_db": 60.557341577,
+    "rejection_vs_passband_db": 60.387056353000006,
+    "min_attenuation_db_within_10mhz": 60.137253764,
+    "measurement_limit_db": 87.503943447,
+    "at_floor": false,
+    "meets_legal_low_power": null,
+    "meets_target_30db": true,
+    "meets_final_60db": true
+   }
+  }
+ }
+}

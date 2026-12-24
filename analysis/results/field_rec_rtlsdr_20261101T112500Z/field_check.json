@@ -1,0 +1,202 @@
+{
+ "kind": "v0",
+ "bursts_found": 0,
+ "header_ok": 0,
+ "header_crc_rate": null,
+ "snr_db_34k_median": null,
+ "cfo_hz_median": null,
+ "callsigns": [],
+ "modes": [],
+ "best": null,
+ "decode_s": 15.228368282318115,
+ "modes_incl_overloaded": [],
+ "overload": {
+  "bursts": 0,
+  "failed": 0,
+  "times_s": [],
+  "events": [
+   {
+    "start_s": 0.0,
+    "end_s": 6.451,
+    "duration_s": 6.451
+   },
+   {
+    "start_s": 6.505,
+    "end_s": 6.591,
+    "duration_s": 0.0860000000000003
+   },
+   {
+    "start_s": 6.664,
+    "end_s": 6.701,
+    "duration_s": 0.03699999999999992
+   },
+   {
+    "start_s": 6.751,
+    "end_s": 6.902,
+    "duration_s": 0.1509999999999998
+   },
+   {
+    "start_s": 6.963,
+    "end_s": 6.964,
+    "duration_s": 0.001000000000000334
+   },
+   {
+    "start_s": 7.045,
+    "end_s": 7.046,
+    "duration_s": 0.001000000000000334
+   },
+   {
+    "start_s": 7.12,
+    "end_s": 7.184,
+    "duration_s": 0.06400000000000006
+   },
+   {
+    "start_s": 7.24,
+    "end_s": 7.249,
+    "duration_s": 0.008999999999999453
+   },
+   {
+    "start_s": 7.319,
+    "end_s": 7.32,
+    "duration_s": 0.001000000000000334
+   },
+   {
+    "start_s": 7.376,
+    "end_s": 7.418,
+    "duration_s": 0.041999999999999815
+   },
+   {
+    "start_s": 7.589,
+    "end_s": 7.59,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 7.7,
+    "end_s": 7.822,
+    "duration_s": 0.12199999999999989
+   },
+   {
+    "start_s": 7.885,
+    "end_s": 7.942,
+    "duration_s": 0.057000000000000384
+   },
+   {
+    "start_s": 8.163,
+    "end_s": 8.164,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 8.217,
+    "end_s": 8.218,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 8.301,
+    "end_s": 8.303,
+    "duration_s": 0.002000000000000668
+   },
+   {
+    "start_s": 8.399,
+    "end_s": 8.477,
+    "duration_s": 0.07800000000000118
+   },
+   {
+    "start_s": 8.681,
+    "end_s": 8.682,
+    "duration_s": 0.0010000000000012221
+   },
+   {
+    "start_s": 8.735,
+    "end_s": 8.743,
+    "duration_s": 0.008000000000000895
+   },
+   {
+    "start_s": 8.955,
+    "end_s": 8.956,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 9.085,
+    "end_s": 9.086,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 9.225,
+    "end_s": 9.239,
+    "duration_s": 0.014000000000001123
+   },
+   {
+    "start_s": 9.543,
+    "end_s": 9.544,
+    "duration_s": 0.0010000000000012221
+   },
+   {
+    "start_s": 10.378,
+    "end_s": 10.379,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 10.778,
+    "end_s": 10.779,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 11.714,
+    "end_s": 11.715,
+    "duration_s": 0.0009999999999994458
+   },
+   {
+    "start_s": 13.372,
+    "end_s": 13.373000000000001,
+    "duration_s": 0.0010000000000012221
+   }
+  ],
+  "event_s": 7.135000000000003
+ },
+ "v0": {
+  "frames": 200,
+  "crc_ok": 200,
+  "snr_db_median": 34.5422718489088,
+  "sinr_eq15_db_median": 31.800502450901746,
+  "callsigns": [
+   "OE3TEC"
+  ]
+ },
+ "payload_ok": {
+  "excl_overloaded": 0,
+  "incl_overloaded": 0
+ },
+ "blanker": {
+  "enabled": true,
+  "layout": "r226_o-75_n12",
+  "events": 30,
+  "impulses_per_s": 0.6666666666666666,
+  "blanked_fraction": 7.393992932862191e-05,
+  "compared": false
+ },
+ "channel_filter": {
+  "enabled": true,
+  "taps": 125,
+  "compared": false
+ },
+ "recording": "rec_rtlsdr_20261101T112500Z.cf32",
+ "site": "home next room",
+ "note": "-10dBm, --power-dbm -10 --mode sounder --duration 60",
+ "position": {
+  "available": false,
+  "reason": "no datagrams received on UDP port 5005: tracker not running, wrong port or host",
+  "log": "rec_rtlsdr_20261101T112500Z.gps.jsonl",
+  "station_note": "no station file station.local.json (copy bench/station.example.json and enter the transmitter position): no distance"
+ },
+ "window_s": 10.0,
+ "jobs": 8,
+ "search": "v2",
+ "receiver": {
+  "device": "rtlsdr",
+  "gain_elements": {
+   "TUNER": 49.6
+  },
+  "ppm": 30.0,
+  "rate": 250000.0
+ }
+}

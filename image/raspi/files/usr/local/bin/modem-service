@@ -1,0 +1,87 @@
+#!/usr/bin/python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Tobias Ecker and Matthias Preymann
+"""The modem service (task 0098 E.3): the product process of modem.service. Python with the native module `modem_native`: one BurstTransceiver in WORKER mode on the HAT
+(ALSA I2S stream, product placement, mlockall), configured from the hardware profile of /etc/default/modem (MODEM_HW_PROFILE, default pi4_hat150), polling the layer's events
+and writing one counter line per minute to the journal; SIGTERM / SIGINT stop it cleanly (exit 0). The link layer (tnc, KISS / ARDOP interfaces) is NOT attached yet: this is the
+process whose memory the memlock limit has to cover (task 0098 E.2) and the frame the later steps fill.
+
+Safe by default: the TX bits of the chip are never written unless MODEM_ALLOW_TX=1 (then MODEM_USE_PA=1 also drives the PA lines through the state machine); without them the
+layer only receives. Environment (EnvironmentFile=/etc/default/modem; all optional): MODEM_HW_PROFILE, MODEM_HOME (where tnc/ and modem_native live, default /home/klaus/work),
+MODEM_NATIVE_DIR (the folder of modem_native*.so), MODEM_ALSA_BUFFER (playback buffer frames, a multiple of 128; 0 = 20 ms), MODEM_ALLOW_TX, MODEM_USE_PA, MODEM_TX_DC (I,Q),
+MODEM_BACKEND (alsa; "file" = measurement without a sound card), MODEM_RUN_SECONDS (stop after that many seconds, for tests; default: run until SIGTERM).
+"""
+import os
+import signal
+import sys
+import time
+
+HOME = os.environ.get("MODEM_HOME", "/home/klaus/work")
+sys.path.insert(0, HOME)
+NATIVE = os.environ.get("MODEM_NATIVE_DIR", os.path.join(HOME, "cpp", "build", "native-release-vext", "lib"))
+sys.path.insert(0, NATIVE)
+
+from tnc import hwprofile  # noqa: E402
+
+DEVICE_RATE = 150000
+ALSA_RATE = 192000            # the dummy rate of the slave overlay (docs/hardware/hat-datasheet-notes.md)
+PERIOD = 128
+DRIVER_LEAD_S, PA_LEAD_S, TAIL_S = 0.003, 0.005, 0.005     # task 0098 C (the SPI criterion's L, E.3's PA lead and tail)
+_stop = False
+
+
+def _on_signal(signum, frame):
+    global _stop
+    _stop = True
+
+
+def _state():
+    out = {}
+    for line in open("/proc/self/status"):
+        key, _, value = line.partition(":")
+        if key in ("VmLck", "VmRSS", "VmSize", "VmHWM"):
+            out[key] = value.split()[0]
+    return out
+
+
+def main():
+    hw = hwprofile.PRESETS[os.environ.get("MODEM_HW_PROFILE", hwprofile.PRODUCT_PRESET)]
+    import modem_native as N
+    sm = lambda sec: int(round(sec * DEVICE_RATE))          # noqa: E731
+    if os.environ.get("MODEM_BACKEND", "alsa") == "file":     # measurement only (task 0098 E, a board without the ALSA headers): silence at the real-time rate, same threads and memory
+        kw = dict(mode="worker", device_rate=DEVICE_RATE, backend="file", io_realtime=True, placement="product", lock_memory=True, phase_check="none")
+    else:
+        kw = dict(mode="worker", device_rate=DEVICE_RATE, backend="alsa", capture_device="hw:sx1255,0", playback_device="hw:sx1255,1", alsa_rate=ALSA_RATE,
+                  alsa_period=PERIOD, alsa_buffer=int(os.environ.get("MODEM_ALSA_BUFFER", "0")), placement="product", lock_memory=True, phase_check="none")
+    allow_tx = os.environ.get("MODEM_ALLOW_TX") == "1"
+    if allow_tx:
+        dc = [float(v) for v in os.environ.get("MODEM_TX_DC", "0,0").split(",")]
+        kw.update(hat=True, spi_dev="/dev/spidev0.0", allow_tx=True, tx_dc_i=dc[0], tx_dc_q=dc[1], driver_lead=sm(DRIVER_LEAD_S), pa_lead=sm(PA_LEAD_S), tail=sm(TAIL_S),
+                  mark_own_tx=True)
+        if os.environ.get("MODEM_USE_PA") == "1":
+            kw.update(use_pa=True, gpiochip="/dev/gpiochip0")
+    t = N.BurstTransceiver(**kw)
+    decode = dict(c0=hw.decode_c0_s * DEVICE_RATE, c1=hw.decode_c1_s_per_bit * DEVICE_RATE, c2=tuple(x * DEVICE_RATE for x in hw.decode_c2_s_per_symbol),
+                  streaming=bool(hw.decode_streaming), k=float(hw.ack_ready_k), margin=sm(hw.ack_margin_total_s), tx_output_latency=sm(hw.tx_output_latency_s))
+    t.set_hardware_profile(sm(hw.ta_s), sm(hw.ack_s), sm(10.0), **decode)
+    signal.signal(signal.SIGTERM, _on_signal)
+    signal.signal(signal.SIGINT, _on_signal)
+    t.start()
+    print(f"modem-service: worker started, profile {hw.name}, tx {'ALLOWED' if allow_tx else 'off'}, {_state()}", flush=True)
+    t0 = last = time.time()
+    run_s = float(os.environ.get("MODEM_RUN_SECONDS", "0"))
+    events = 0
+    while not _stop and not (run_s and time.time() - t0 >= run_s):
+        if t.wait_events(0.5):
+            events += len(t.poll_events())
+        if time.time() - last >= 60.0:
+            last = time.time()
+            c = t.counters()
+            print(f"modem-service: {int(last - t0)} s events {events} rx_overflows {c.get('rx_overflows')} xruns {c.get('io_xruns_capture')}/{c.get('io_xruns_playback')} {_state()}", flush=True)
+    t.stop()
+    print(f"modem-service: stopped, {_state()}", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

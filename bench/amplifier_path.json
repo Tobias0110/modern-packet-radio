@@ -1,0 +1,22 @@
+{
+ "measured": "2026-11-05 (rescaled 2026-11-07)",
+ "source": "task 0055, docs/hardware/pa-eni406l.md (bench/results/pa_eni406l_20261105/)",
+ "chain": "Lime TX -> Homemade1 -> ENI 406L -> 2 m low-pass (owner's, cut-off unknown) -> antenna",
+ "amplifier": "ENI 406L",
+ "filter": "2 m low-pass, 50 W, cut-off and loss unknown",
+ "gain_db": 37.2,
+ "filter_loss_db": 0.0,
+ "max_mean_dbm": 22.8,
+ "max_mean_qpsk_dbm": 24.8,
+ "uncertainty_db": 0.5,
+ "referred_to": "amplifier output after the low-pass (antenna cable not included)",
+ "basis": "max_mean_dbm: 64-QAM loses 0.5 dB SINR, +-40 kHz -50 dBc, 2nd harmonic margin about 9.5 dB as measured on the nominal scale (not re-derived on the true scale); max_mean_qpsk_dbm: QPSK-only runs, 2nd harmonic margin about 5.5 dB as measured. Re-measure (task 0055 / 0057 method) when the filter, the amplifier or the Lime changes.",
+ "scale": "true (chain 26.34 dB, 2026-11-06)",
+ "nominal_scale_2026_11_05": {
+  "note": "values before the chain calibration (nominal 28 dB chain; every level 1.66 dB high); same Lime drive",
+  "gain_db": 38.9,
+  "max_mean_dbm": 24.5,
+  "max_mean_qpsk_dbm": 26.5,
+  "uncertainty_db": 1.5
+ }
+}

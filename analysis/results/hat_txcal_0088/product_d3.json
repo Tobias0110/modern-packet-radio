@@ -1,0 +1,209 @@
+{
+ "step": "product",
+ "start": "2026-12-07T22:41:37.311525+00:00",
+ "cabling": "j2-pads-fsu, J1 50 ohm",
+ "pads_db": 20.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "a79bd65",
+ "freq_mhz": 430.0,
+ "limits": {
+  "j2_limit_dbm": 10.0,
+  "jump_margin_db": 2.0,
+  "fs_tone_dbm_lowest": -0.34,
+  "leak_dbm_lowest": -2.8,
+  "dac_step_db": 3.0,
+  "mixer_step_db": 2.0,
+  "max_dc_fs": 0.9,
+  "clip_fs": 0.98
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "j2_watch": {
+  "sweeps": 21,
+  "max_dbm": -3.030096054
+ },
+ "tool_rc": 0,
+ "tool_tail": "hz\": 429980017.08984375}, \"tx\": {\"requested_mhz\": 430.0, \"freq_rf\": 11741867, \"regs\": [179, 42, 171], \"actual_hz\": 430000012.20703125}}, \"rxfe1\": 208}, \"child_rc\": 0, \"converged\": true, \"feasible\": true, \"stop_reason\": \"converged\", \"sign\": {\"plus_dbfs\": -64.05366313079904, \"minus_dbfs\": -114.72074530062969, \"noise_dbfs\": -132.62969153264905, \"sign\": 1}, \"correction\": [0.19213259684657086, 0.18032642444211847], \"uncorrected_level\": -62.53491237755086, \"residual_level\": -113.16601503317597, \"suppression_db\": 50.63110265562511, \"floor_level\": -126.89615645373834, \"level_unit\": \"dBFS at the RX (line at +offset, loopback)\", \"steps\": [{\"iteration\": 1, \"c\": [0.0, 0.0], \"d\": 0.1, \"r_dbfs\": [-62.67037147804909, -64.88080806767006, -64.68501206483334], \"stderr_dbfs\": -124.74639019537773, \"gI_dbfs_per_fs\": -50.9984175768809, \"gQ_dbfs_per_fs\": -51.04930166070226, \"gQ_over_gI_deg\": 91.95808106139177, \"delta\": [0.19197662072701724, 0.18436877440739116], \"c_new\": [0.19197662072701724, 0.18436877440739116], \"drift_db_rel\": -44.49618201081638, \"periods\": 3, \"peak_fs\": 0.0013380050659179688}, {\"iteration\": 2, \"c\": [0.19197662072701724, 0.18436877440739116], \"d\": 0.1, \"r_dbfs\": [-96.2268146564068, -71.00241984911334, -71.40842810965613], \"stderr_dbfs\": -124.7487855101967, \"gI_dbfs_per_fs\": -51.09533072704282, \"gQ_dbfs_per_fs\": -50.93080806534697, \"gQ_over_gI_deg\": 89.794907180677, \"delta\": [0.0009473482360255915, -0.005358245427867192], \"c_new\": [0.19292396896304284, 0.17901052897952396], \"drift_db_rel\": -9.792084892588647, \"periods\": 3, \"peak_fs\": 0.0009002685546875}, {\"iteration\": 3, \"c\": [0.19292396896304284, 0.17901052897952396], \"d\": 0.01088269502385516, \"r_dbfs\": [-107.2702428035001, -89.16140961599407, -91.76689810522291], \"stderr_dbfs\": -125.19979583002467, \"gI_dbfs_per_fs\": -50.58825613835544, \"gQ_dbfs_per_fs\": -51.385083265074186, \"gQ_over_gI_deg\": 92.39061277640937, \"delta\": [-0.0007913721164719964, 0.0013158954625945012], \"c_new\": [0.19213259684657086, 0.18032642444211847], \"drift_db_rel\": -1.8613480654710912, \"periods\": 3, \"peak_fs\": 0.000698089599609375}], \"n_readings\": 4, \"seconds\": 8.62, \"temp_end_mc\": 37972, \"tx_off_child\": {\"MODE\": 3, \"CK_SEL\": 2, \"TXFE1\": 0, \"tx_off\": true}, \"tx_off_parent\": {\"MODE\": 3, \"CK_SEL\": 2, \"TXFE1\": 0, \"tx_off\": true}, \"pa_safe_rc\": 0, \"pa_status\": \"{\\\"gpio22_allow_tx\\\": 0, \\\"gpio23_allow_rx\\\": 0, \\\"row\\\": 1, \\\"tx_supply\\\": \\\"off\\\"}\", \"end_ok\": true}}\nSUMMARY txcal: OK (end state TX off, PA row 1)\nConnection to 10.66.1.113 closed.",
+ "loopback_entry": {
+  "method": "loopback",
+  "board_id": "hat-4206e123",
+  "date": "2026-12-07T22:41:51+00:00",
+  "commit": null,
+  "freq_hz": 430000000.0,
+  "tx_dac_gain": 3,
+  "tx_mixer_gain": 0,
+  "txfe1": 48,
+  "correction": [
+   0.19213259684657086,
+   0.18032642444211847
+  ],
+  "uncorrected_level": -62.53491237755086,
+  "residual_level": -113.16601503317597,
+  "suppression_db": 50.63110265562511,
+  "floor_level": -126.89615645373834,
+  "level_unit": "dBFS at the RX (line at +offset, loopback)",
+  "n_readings": 4,
+  "seconds": 8.62,
+  "converged": true,
+  "feasible": true,
+  "stop_reason": "converged",
+  "tx_offset_hz": 19995.1171875,
+  "rx_lna_gain": 6,
+  "rx_pga_gain": 8,
+  "mode_bits": "tx-driver",
+  "steps": [
+   {
+    "iteration": 1,
+    "c": [
+     0.0,
+     0.0
+    ],
+    "d": 0.1,
+    "r_dbfs": [
+     -62.67037147804909,
+     -64.88080806767006,
+     -64.68501206483334
+    ],
+    "stderr_dbfs": -124.74639019537773,
+    "gI_dbfs_per_fs": -50.9984175768809,
+    "gQ_dbfs_per_fs": -51.04930166070226,
+    "gQ_over_gI_deg": 91.95808106139177,
+    "delta": [
+     0.19197662072701724,
+     0.18436877440739116
+    ],
+    "c_new": [
+     0.19197662072701724,
+     0.18436877440739116
+    ],
+    "drift_db_rel": -44.49618201081638,
+    "periods": 3,
+    "peak_fs": 0.0013380050659179688
+   },
+   {
+    "iteration": 2,
+    "c": [
+     0.19197662072701724,
+     0.18436877440739116
+    ],
+    "d": 0.1,
+    "r_dbfs": [
+     -96.2268146564068,
+     -71.00241984911334,
+     -71.40842810965613
+    ],
+    "stderr_dbfs": -124.7487855101967,
+    "gI_dbfs_per_fs": -51.09533072704282,
+    "gQ_dbfs_per_fs": -50.93080806534697,
+    "gQ_over_gI_deg": 89.794907180677,
+    "delta": [
+     0.0009473482360255915,
+     -0.005358245427867192
+    ],
+    "c_new": [
+     0.19292396896304284,
+     0.17901052897952396
+    ],
+    "drift_db_rel": -9.792084892588647,
+    "periods": 3,
+    "peak_fs": 0.0009002685546875
+   },
+   {
+    "iteration": 3,
+    "c": [
+     0.19292396896304284,
+     0.17901052897952396
+    ],
+    "d": 0.01088269502385516,
+    "r_dbfs": [
+     -107.2702428035001,
+     -89.16140961599407,
+     -91.76689810522291
+    ],
+    "stderr_dbfs": -125.19979583002467,
+    "gI_dbfs_per_fs": -50.58825613835544,
+    "gQ_dbfs_per_fs": -51.385083265074186,
+    "gQ_over_gI_deg": 92.39061277640937,
+    "delta": [
+     -0.0007913721164719964,
+     0.0013158954625945012
+    ],
+    "c_new": [
+     0.19213259684657086,
+     0.18032642444211847
+    ],
+    "drift_db_rel": -1.8613480654710912,
+    "periods": 3,
+    "peak_fs": 0.000698089599609375
+   }
+  ],
+  "sign": {
+   "plus_dbfs": -64.05366313079904,
+   "minus_dbfs": -114.72074530062969,
+   "noise_dbfs": -132.62969153264905,
+   "sign": 1
+  },
+  "end_ok": true,
+  "error": null,
+  "fake": false
+ },
+ "setups": [
+  {
+   "args": [
+    "setup",
+    "--freq-mhz",
+    "430.0",
+    "--tx-offset-hz",
+    "0"
+   ],
+   "rc": 0,
+   "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+   "words": "#words tx 11741867 rx 11741867 delta 0",
+   "items": [
+    "PASS  pa_safe: hat_pa safe",
+    "INFO  devices: capture hw:1,0, playback hw:1,1",
+    "PASS  init: init-rx-b2 (TX off)",
+    "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 430.000000 MHz (word 11741867): offset 0 words = 0.0 Hz",
+    "INFO  rx_gains: RXFE1: {'rx_lna_gain': 6, 'rx_pga_gain': 0, 'rx_zin_200': 0}",
+    "PASS  pll_rx: RX PLL locked at 430.000000 MHz",
+    "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+    "PASS  loopback_off: CK_SEL 2: no loopback bit",
+    "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+    "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+    "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+    "SUMMARY txcal_setup: OK (9 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+   ]
+  }
+ ],
+ "board_id": "hat-4206e123",
+ "hat_uuid": null,
+ "compare": {
+  "uncorrected_dbm": -3.243013382,
+  "fsu_dbm": -38.4284935,
+  "loopback_dbm": -39.39163589,
+  "loopback_minus_fsu_db": -0.9631423900000016,
+  "tolerance_db": 6.0,
+  "within_tolerance": true,
+  "fsu_suppression_db": 35.185480118,
+  "loopback_suppression_db": 36.148622508,
+  "c_fsu": [
+   0.1894145029315837,
+   0.1743245686147462
+  ],
+  "c_loopback": [
+   0.19213259684657086,
+   0.18032642444211847
+  ],
+  "c_distance_fs": 0.0065886499302400675,
+  "floor_dbm": -65.57433319
+ },
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (5 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

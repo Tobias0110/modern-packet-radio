@@ -1,0 +1,118 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Tobias Ecker and Matthias Preymann
+//
+// PCM / I2S block of the Raspberry Pi 4 as clock PROVIDER ("master") for the external LOOPBACK test (task 0079 item 3a).
+// No SX1255, no HAT, no radio. Applied only by the owner: image/raspi/apply.sh --with-i2s-loopback [--slot-width 24].
+// Compile and merge check (PC):
+//   dtc -q -@ -I dts -O dtb -o i2s-loopback.dtbo i2s-loopback.dts
+//   fdtoverlay -i base.dtb -o merged.dtb i2s-loopback.dtbo
+//
+// Wiring (owner, board powered off): ONE jumper from header pin 40 (GPIO21, PCM_DOUT) to header pin 38 (GPIO20, PCM_DIN).
+//   Pin 12 (GPIO18, PCM_CLK) and pin 35 (GPIO19, PCM_FS) are OUTPUTS of the Pi in this test and stay unconnected.
+//   Pins checked on the board (2026-11-27, read-only): the base tree's pin group i2s / pcm-gpio18 = GPIO 18-21,
+//   function 4 (alt0); pinctrl funcs 18-21 = PCM_CLK, PCM_FS, PCM_DIN, PCM_DOUT; header numbers from gpiozero's
+//   table for revision c03111 (12 = GPIO18, 35 = GPIO19, 38 = GPIO20, 40 = GPIO21); docs/hardware/pi-i2s-notes.md.
+//
+// Structure (as sx1255-i2s-slave32.dts, roles reversed):
+//   - the PCM block, enabled through its label i2s_clk_producer (the same node as i2s_clk_consumer); pins from the base tree.
+//   - simple-audio-card with two links on the one block (stub codecs are one-directional: spdif-dit playback,
+//     spdif-dir capture); here the CPU side of each link is the bit-clock and frame master, so the driver sets
+//     the PCM clock to frame_length x rate (clk_set_rate) and drives PCM_CLK and PCM_FS.
+//   - 2 slots; slot width 32 by default, overlay parameter slot_width=24 for the 24-bit variant
+//     ("dtoverlay=i2s-loopback,slot_width=24"). With 24-bit slots ALSA must use S24_LE (S32_LE is refused:
+//     data width 32 > slot width 24, -EINVAL in hw_params).
+//
+// Rates (clk-bcm2835, rpi-6.18.y; PCM clock: 12.12 fixed-point MASH divider, parents xosc 54 MHz and plld_per
+//   750 MHz (750 MHz = the Pi 4 value, not read from the board: clk_summary needs root); the driver picks the
+//   parent whose result is closest below, preferring an integer divider ("low_jitter")):
+//     32-bit slots, BCLK = 64 fs: 192000 -> plld_per / 61.03516 (fractional, MASH): mean rate exact, edge jitter;
+//                                 168750 -> xosc / 5 (integer): exact, no jitter;  150000, 200000: exact mean (MASH).
+//     24-bit slots, BCLK = 48 fs: 192000 -> plld_per / 81.38013: +1.0 ppm (mean); 200000 -> / 78.125: exact (MASH).
+//   In the loopback both directions share the same BCLK and FS, so the jitter and ppm do not matter for the data.
+//
+// Do not combine with spi1, pwm audio on GPIO18/19, i2s-gpio28-31, any other i2s overlay or sx1255-i2s-slave32
+// (apply.sh refuses two I2S overlays). Only this card ("i2sloop") is opened by the tests; HDMI and headphone audio
+// are not touched.
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2711";
+
+	// The PCM block, enabled in its provider role.
+	fragment@0 {
+		target = <&i2s_clk_producer>;
+		__overlay__ {
+			status = "okay";
+		};
+	};
+
+	// Stub codecs (no registers): one per direction.
+	fragment@1 {
+		target-path = "/";
+		__overlay__ {
+			loop_tx_stub: i2sloop-tx-stub {
+				compatible = "linux,spdif-dit";
+				#sound-dai-cells = <0>;
+				status = "okay";
+			};
+
+			loop_rx_stub: i2sloop-rx-stub {
+				compatible = "linux,spdif-dir";
+				#sound-dai-cells = <0>;
+				status = "okay";
+			};
+		};
+	};
+
+	fragment@2 {
+		target = <&sound>;
+		__overlay__ {
+			compatible = "simple-audio-card";
+			i2s-controller = <&i2s_clk_producer>;
+			status = "okay";
+
+			simple-audio-card,name = "i2sloop";
+			simple-audio-card,format = "i2s";
+
+			// Playback: PCM_DOUT, GPIO21, header pin 40.
+			simple-audio-card,dai-link@0 {
+				format = "i2s";
+				bitclock-master = <&loop_tx_cpu>;
+				frame-master = <&loop_tx_cpu>;
+
+				loop_tx_cpu: cpu {
+					sound-dai = <&i2s_clk_producer>;
+					dai-tdm-slot-num = <2>;
+					dai-tdm-slot-width = <32>;
+				};
+
+				codec {
+					sound-dai = <&loop_tx_stub>;
+				};
+			};
+
+			// Capture: PCM_DIN, GPIO20, header pin 38 (the jumper from pin 40).
+			simple-audio-card,dai-link@1 {
+				format = "i2s";
+				bitclock-master = <&loop_rx_cpu>;
+				frame-master = <&loop_rx_cpu>;
+
+				loop_rx_cpu: cpu {
+					sound-dai = <&i2s_clk_producer>;
+					dai-tdm-slot-num = <2>;
+					dai-tdm-slot-width = <32>;
+				};
+
+				codec {
+					sound-dai = <&loop_rx_stub>;
+				};
+			};
+		};
+	};
+
+	__overrides__ {
+		slot_width = <&loop_tx_cpu>, "dai-tdm-slot-width:0",
+			     <&loop_rx_cpu>, "dai-tdm-slot-width:0";
+	};
+};

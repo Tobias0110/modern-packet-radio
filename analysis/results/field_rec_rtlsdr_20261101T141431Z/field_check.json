@@ -1,0 +1,157 @@
+{
+ "kind": "v1",
+ "bursts_found": 322,
+ "header_ok": 321,
+ "header_crc_rate": 0.9968944099378882,
+ "snr_db_34k_median": 25.12343594912746,
+ "cfo_hz_median": -118.65038096828822,
+ "callsigns": [
+  "OE3TEC"
+ ],
+ "modes": [
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 320,
+   "payload_ok": 319,
+   "per": 0.0031250000000000444,
+   "sinr_db": 25.32851460044983,
+   "goodput_kbps": 113.49741927562921
+  }
+ ],
+ "best": {
+  "mode": "64-QAM 5/6",
+  "rate": "28.3k",
+  "bursts": 320,
+  "payload_ok": 319,
+  "per": 0.0031250000000000444,
+  "sinr_db": 25.32851460044983,
+  "goodput_kbps": 113.49741927562921
+ },
+ "decode_s": 85.87025046348572,
+ "burst_power_db": -25.40233592148432,
+ "noise_power_db": -50.53910015135194,
+ "burst_power_dbm": -88.71654681056911,
+ "noise_power_dbm": -113.85331104043672,
+ "modes_incl_overloaded": [
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 321,
+   "payload_ok": 319,
+   "per": 0.006230529595015577,
+   "sinr_db": 25.327872827556906,
+   "goodput_kbps": 113.14384476075188
+  }
+ ],
+ "overload": {
+  "bursts": 2,
+  "failed": 2,
+  "times_s": [
+   14.835728750173924,
+   15.454169502993029
+  ],
+  "events": [
+   {
+    "start_s": 14.926,
+    "end_s": 15.673,
+    "duration_s": 0.7469999999999999
+   }
+  ],
+  "event_s": 0.7469999999999999
+ },
+ "payload_ok": {
+  "excl_overloaded": 319,
+  "incl_overloaded": 319
+ },
+ "blanker": {
+  "enabled": true,
+  "layout": "r226_o-75_n12",
+  "events": 0,
+  "impulses_per_s": 0.0,
+  "blanked_fraction": 0.0,
+  "compared": true,
+  "best_without": {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 320,
+   "payload_ok": 319,
+   "per": 0.0031250000000000444,
+   "sinr_db": 25.33514784945703,
+   "goodput_kbps": 113.49741927562921
+  },
+  "modes_without": [
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "bursts": 320,
+    "payload_ok": 319,
+    "per": 0.0031250000000000444,
+    "sinr_db": 25.33514784945703,
+    "goodput_kbps": 113.49741927562921
+   }
+  ],
+  "header_ok_without": 321,
+  "payload_ok_with": 319,
+  "payload_ok_without": 319
+ },
+ "channel_filter": {
+  "enabled": true,
+  "taps": 125,
+  "compared": true,
+  "best_without": {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 320,
+   "payload_ok": 319,
+   "per": 0.0031250000000000444,
+   "sinr_db": 25.33029935383981,
+   "goodput_kbps": 113.49741927562921
+  },
+  "modes_without": [
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "bursts": 320,
+    "payload_ok": 319,
+    "per": 0.0031250000000000444,
+    "sinr_db": 25.33029935383981,
+    "goodput_kbps": 113.49741927562921
+   }
+  ],
+  "header_ok_with": 321,
+  "header_ok_without": 321,
+  "payload_ok_with": 319,
+  "payload_ok_without": 319
+ },
+ "recording": "rec_rtlsdr_20261101T141431Z.cf32",
+ "site": "Site A",
+ "note": "long bursts 4096 B, 64-QAM 5/6, TX -10 dBm, engine off",
+ "position": {
+  "available": true,
+  "reason": null,
+  "log": "rec_rtlsdr_20261101T141431Z.gps.jsonl",
+  "fixes": 2537,
+  "spread_m": 2.685072914560009,
+  "speed_mps": 0.048,
+  "speed_max_mps": 0.185,
+  "speed_p90_mps": 0.09040000000000009,
+  "moving_fraction": 0.0,
+  "duration_s": 101.59999990463257,
+  "h_acc_m": 0.15,
+  "satellites": 12,
+  "stationary": true,
+  "state": "stationary"
+ },
+ "window_s": 10.0,
+ "jobs": 8,
+ "search": "v2",
+ "receiver": {
+  "device": "rtlsdr",
+  "gain_elements": {
+   "TUNER": 49.6
+  },
+  "ppm": 30.0,
+  "rate": 250000.0
+ }
+}

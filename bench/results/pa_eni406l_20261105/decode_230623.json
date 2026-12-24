@@ -1,0 +1,307 @@
+{
+ "start": "2026-11-05T22:55:57.406Z",
+ "rx_gain": 40.0,
+ "chain_db": 88.0,
+ "pa_gain_db": 38.9,
+ "gap_ms": 300.0,
+ "bursts_per_mode": 8,
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "7702177-dirty"
+ },
+ "steps": [
+  {
+   "tx_gain": 40,
+   "rms_dbfs": -12.0,
+   "payload_mode": "64-QAM 3/4",
+   "mean_out_dbm_pred": 20.111151448504415,
+   "peak_out_dbm_pred": 27.411151448504416,
+   "on_s": 17.32144331932068,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -32.6 dBFS, peak -17.6 dBFS, overflows 0",
+    "channel at -50 kHz: median -72.3 dBFS, max -27.1 dBFS; noise in 34 kHz -75.7 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g40_r12_64-QAM3-4.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 3/4": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 35.12221227840443
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 40,
+   "rms_dbfs": -12.0,
+   "payload_mode": "64-QAM 5/6",
+   "mean_out_dbm_pred": 20.111151448504415,
+   "peak_out_dbm_pred": 27.411151448504416,
+   "on_s": 17.31107521057129,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -32.7 dBFS, peak -17.2 dBFS, overflows 0",
+    "channel at -50 kHz: median -72.4 dBFS, max -27.2 dBFS; noise in 34 kHz -75.7 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g40_r12_64-QAM5-6.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 5/6": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 34.94877328146556
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 42,
+   "rms_dbfs": -12.0,
+   "payload_mode": "64-QAM 3/4",
+   "mean_out_dbm_pred": 21.899381087549862,
+   "peak_out_dbm_pred": 29.199381087549863,
+   "on_s": 17.30557680130005,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -30.7 dBFS, peak -15.8 dBFS, overflows 0",
+    "channel at -50 kHz: median -70.7 dBFS, max -25.2 dBFS; noise in 34 kHz -75.5 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g42_r12_64-QAM3-4.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 3/4": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 35.049498018078964
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 42,
+   "rms_dbfs": -12.0,
+   "payload_mode": "64-QAM 5/6",
+   "mean_out_dbm_pred": 21.899381087549862,
+   "peak_out_dbm_pred": 29.199381087549863,
+   "on_s": 17.31082010269165,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -30.8 dBFS, peak -15.4 dBFS, overflows 0",
+    "channel at -50 kHz: median -70.2 dBFS, max -25.3 dBFS; noise in 34 kHz -75.6 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g42_r12_64-QAM5-6.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 5/6": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 34.69722066010323
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -12.0,
+   "payload_mode": "64-QAM 3/4",
+   "mean_out_dbm_pred": 24.51482602345064,
+   "peak_out_dbm_pred": 31.814826023450642,
+   "on_s": 17.30902647972107,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -28.9 dBFS, peak -14.2 dBFS, overflows 0",
+    "channel at -50 kHz: median -70.2 dBFS, max -23.4 dBFS; noise in 34 kHz -75.3 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r12_64-QAM3-4.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 3/4": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 34.52608975324438
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -12.0,
+   "payload_mode": "64-QAM 5/6",
+   "mean_out_dbm_pred": 24.51482602345064,
+   "peak_out_dbm_pred": 31.814826023450642,
+   "on_s": 17.313756465911865,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -28.9 dBFS, peak -13.8 dBFS, overflows 0",
+    "channel at -50 kHz: median -70.3 dBFS, max -23.4 dBFS; noise in 34 kHz -75.3 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r12_64-QAM5-6.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 5/6": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 34.3802711469708
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -11.0,
+   "payload_mode": "64-QAM 3/4",
+   "mean_out_dbm_pred": 25.51482602345064,
+   "peak_out_dbm_pred": 32.81482602345064,
+   "on_s": 17.313798189163208,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -27.7 dBFS, peak -13.2 dBFS, overflows 0",
+    "channel at -50 kHz: median -69.9 dBFS, max -22.3 dBFS; noise in 34 kHz -75.0 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r11_64-QAM3-4.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 3/4": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 34.079437018521595
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -11.0,
+   "payload_mode": "64-QAM 5/6",
+   "mean_out_dbm_pred": 25.51482602345064,
+   "peak_out_dbm_pred": 32.81482602345064,
+   "on_s": 17.306551694869995,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -27.9 dBFS, peak -12.9 dBFS, overflows 0",
+    "channel at -50 kHz: median -69.2 dBFS, max -22.4 dBFS; noise in 34 kHz -75.0 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r11_64-QAM5-6.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 5/6": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 33.86779054669823
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -10.0,
+   "payload_mode": "64-QAM 3/4",
+   "mean_out_dbm_pred": 26.51482602345064,
+   "peak_out_dbm_pred": 33.81482602345064,
+   "on_s": 17.311118364334106,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -26.8 dBFS, peak -12.5 dBFS, overflows 0",
+    "channel at -50 kHz: median -69.8 dBFS, max -21.3 dBFS; noise in 34 kHz -74.8 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r10_64-QAM3-4.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 3/4": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 33.1034296702429
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -10.0,
+   "payload_mode": "64-QAM 5/6",
+   "mean_out_dbm_pred": 26.51482602345064,
+   "peak_out_dbm_pred": 33.81482602345064,
+   "on_s": 17.30953025817871,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -27.0 dBFS, peak -12.3 dBFS, overflows 0",
+    "channel at -50 kHz: median -70.5 dBFS, max -21.5 dBFS; noise in 34 kHz -74.8 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r10_64-QAM5-6.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 5/6": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 33.04508590290612
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -9.0,
+   "payload_mode": "64-QAM 3/4",
+   "mean_out_dbm_pred": 27.51482602345064,
+   "peak_out_dbm_pred": 34.81482602345064,
+   "on_s": 17.31740689277649,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -25.8 dBFS, peak -11.8 dBFS, overflows 0",
+    "channel at -50 kHz: median -71.4 dBFS, max -20.3 dBFS; noise in 34 kHz -74.5 dBFS; DC -69.2 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r9_64-QAM3-4.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 3/4": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 31.811911410970236
+    }
+   },
+   "bursts": 34
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -9.0,
+   "payload_mode": "64-QAM 5/6",
+   "mean_out_dbm_pred": 27.51482602345064,
+   "peak_out_dbm_pred": 34.81482602345064,
+   "on_s": 17.33923101425171,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 12.0 s, RMS -25.9 dBFS, peak -11.6 dBFS, overflows 0",
+    "channel at -50 kHz: median -67.9 dBFS, max -20.4 dBFS; noise in 34 kHz -74.6 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r9_64-QAM5-6.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "64-QAM 5/6": {
+     "bursts": 34,
+     "hdr_ok": 34,
+     "pay_ok": 34,
+     "sinr_median_db": 31.579960811114177
+    }
+   },
+   "bursts": 34
+  }
+ ],
+ "stop": "2026-11-05T23:06:23.665Z"
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "scenario": "no decode wait (ideal, today's tables)",
+  "ack_delay_s": 0.0,
+  "conservative_exchange_s": 0.6140314487632508,
+  "conservative_kbps": 103.39535560902316,
+  "protocol_exchange_s": 0.577282332155477,
+  "protocol_kbps": 109.97738275298724
+ },
+ {
+  "scenario": "streaming: tail latency 0.4 ms air time + 6 ms Viterbi of the last codeword (C++ estimate)",
+  "ack_delay_s": 0.006410777385159011,
+  "conservative_exchange_s": 0.6140314487632508,
+  "conservative_kbps": 103.39535560902316,
+  "protocol_exchange_s": 0.577282332155477,
+  "protocol_kbps": 109.97738275298724
+ },
+ {
+  "scenario": "batch, C++ NEON (performance-budget: 60-100 ms, use 80)",
+  "ack_delay_s": 0.08,
+  "conservative_exchange_s": 0.6869305653710246,
+  "conservative_kbps": 92.42273266106436,
+  "protocol_exchange_s": 0.6501814487632508,
+  "protocol_kbps": 97.64658791905603
+ },
+ {
+  "scenario": "batch, C++ scalar (240-280 ms, use 260)",
+  "ack_delay_s": 0.26,
+  "conservative_exchange_s": 0.8669305653710246,
+  "conservative_kbps": 73.23308525040726,
+  "protocol_exchange_s": 0.8301814487632508,
+  "protocol_kbps": 76.47484787160711
+ },
+ {
+  "scenario": "batch, Python (measured 0.3 s after the burst)",
+  "ack_delay_s": 0.34,
+  "conservative_exchange_s": 0.9469305653710247,
+  "conservative_kbps": 67.04609854379792,
+  "protocol_exchange_s": 0.9101814487632509,
+  "protocol_kbps": 69.75312459539481
+ }
+]

@@ -1,0 +1,2048 @@
+{
+ "meta": {
+  "seconds": 13.0683114528656,
+  "seeds": 3,
+  "sizes": [
+   100000,
+   1000000,
+   5000000
+  ],
+  "bins": [
+   0,
+   1000,
+   2000,
+   3000,
+   4000,
+   6000,
+   7937
+  ],
+  "runs": 90
+ },
+ "cells": [
+  {
+   "mode": "automatic",
+   "cond": "AWGN 16 dB",
+   "snr34": 16.0,
+   "fading_hz": 0.0,
+   "size": 100000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 76.34236053939894,
+    "goodput_from_accept_kbps": 79.1444236872308,
+    "goodput_table_conv_kbps": 71.11003882446322,
+    "seconds": 10.484307067137806,
+    "rounds": 2,
+    "exchanges_a": 16,
+    "exchanges_b": 4,
+    "retx_blocks": 0,
+    "radio_retries": 1,
+    "busy": 0.9552271506735833,
+    "bursts": {
+     "n": 16,
+     "mean": 6357.9375,
+     "median": 7278,
+     "p10": 2426,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.6875
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     13
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 10.365717314487629,
+      "goodput_kbps": 77.17748571841538,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 10.274660424028266,
+      "goodput_kbps": 77.86145400281302,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 10.812543462897523,
+      "goodput_kbps": 73.9881418969684,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 79.16438852845278,
+    "goodput_from_accept_kbps": 81.85969964328537,
+    "goodput_table_conv_kbps": 74.55100772071587,
+    "seconds": 10.116226030624262,
+    "rounds": 0,
+    "exchanges_a": 14,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 1,
+    "busy": 0.9734377251535012,
+    "bursts": {
+     "n": 14,
+     "mean": 7224.571428571428,
+     "median": 7936,
+     "p10": 5839,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.7142857142857144
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     12
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 10.089206007067135,
+      "goodput_kbps": 79.2926618248877,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 9.727297879858655,
+      "goodput_kbps": 82.24277799248651,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 10.532174204946994,
+      "goodput_kbps": 75.95772576798413,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 16 dB",
+   "snr34": 16.0,
+   "fading_hz": 0.0,
+   "size": 1000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 82.44117422003325,
+    "goodput_from_accept_kbps": 82.75742146585651,
+    "goodput_table_conv_kbps": 77.07097418243757,
+    "seconds": 97.0396782096582,
+    "rounds": 13,
+    "exchanges_a": 147.66666666666666,
+    "exchanges_b": 15,
+    "retx_blocks": 0,
+    "radio_retries": 21.333333333333332,
+    "busy": 0.9654858841506717,
+    "bursts": {
+     "n": 147.66666666666666,
+     "mean": 6883.343445486303,
+     "median": 7278,
+     "p10": 6469.333333333333,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.844272844272844
+    },
+    "burst_hist": [
+     1,
+     0,
+     9,
+     0,
+     3,
+     134.66666666666666
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 97.34900141342736,
+      "goodput_kbps": 82.17855225884792,
+      "rounds": 13,
+      "retx": 0,
+      "exchanges_a": 148,
+      "exchanges_b": 15
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 96.67778727915176,
+      "goodput_kbps": 82.74910116530123,
+      "rounds": 13,
+      "retx": 0,
+      "exchanges_a": 148,
+      "exchanges_b": 15
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 97.09224593639551,
+      "goodput_kbps": 82.3958692359506,
+      "rounds": 13,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 15
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 85.6666710405758,
+    "goodput_from_accept_kbps": 85.9726689858178,
+    "goodput_table_conv_kbps": 80.78130429029473,
+    "seconds": 93.38721425206089,
+    "rounds": 0,
+    "exchanges_a": 129,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 22.666666666666668,
+    "busy": 0.9763408314282844,
+    "bursts": {
+     "n": 129,
+     "mean": 7835.496124031008,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9612403100775193
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     127
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 93.31685017667807,
+      "goodput_kbps": 85.72942598098297,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 92.89565194346252,
+      "goodput_kbps": 86.11813182460791,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 93.94914063604206,
+      "goodput_kbps": 85.15245531613655,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 16 dB",
+   "snr34": 16.0,
+   "fading_hz": 0.0,
+   "size": 5000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 82.86208767166612,
+    "goodput_from_accept_kbps": 82.92578937727572,
+    "goodput_table_conv_kbps": 77.40928380534287,
+    "seconds": 482.73368480566444,
+    "rounds": 62.666666666666664,
+    "exchanges_a": 739.3333333333334,
+    "exchanges_b": 64.66666666666667,
+    "retx_blocks": 0,
+    "radio_retries": 121.33333333333333,
+    "busy": 0.9661697712958698,
+    "bursts": {
+     "n": 739.3333333333334,
+     "mean": 6873.4816028477735,
+     "median": 7278,
+     "p10": 7278,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.8349876263272744
+    },
+    "burst_hist": [
+     1,
+     0,
+     58.666666666666664,
+     0,
+     2.6666666666666665,
+     677
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 483.93807809188365,
+      "goodput_kbps": 82.65520282618748,
+      "rounds": 63,
+      "retx": 0,
+      "exchanges_a": 740,
+      "exchanges_b": 65
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 480.8233017667949,
+      "goodput_kbps": 83.19064374172216,
+      "rounds": 62,
+      "retx": 0,
+      "exchanges_a": 739,
+      "exchanges_b": 64
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 483.4396745583148,
+      "goodput_kbps": 82.7404164470887,
+      "rounds": 63,
+      "retx": 0,
+      "exchanges_a": 739,
+      "exchanges_b": 65
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 86.18831081599959,
+    "goodput_from_accept_kbps": 86.25008242363174,
+    "goodput_table_conv_kbps": 81.2583867381816,
+    "seconds": 464.11515795054055,
+    "rounds": 0,
+    "exchanges_a": 638,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 126.33333333333333,
+    "busy": 0.9764939667565139,
+    "bursts": {
+     "n": 638,
+     "mean": 7920.96394984326,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9952978056426334
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     637
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 464.4964544169717,
+      "goodput_kbps": 86.11475850812971,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 460.7010650176782,
+      "goodput_kbps": 86.82419694094935,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 467.14795441697174,
+      "goodput_kbps": 85.62597699891968,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 22 dB",
+   "snr34": 22.0,
+   "fading_hz": 0.0,
+   "size": 100000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 96.22335321166379,
+    "goodput_from_accept_kbps": 100.7154845834953,
+    "goodput_table_conv_kbps": 88.40777611698145,
+    "seconds": 8.314056537102475,
+    "rounds": 2,
+    "exchanges_a": 16,
+    "exchanges_b": 4,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9452518446247592,
+    "bursts": {
+     "n": 16,
+     "mean": 6357.9375,
+     "median": 7278,
+     "p10": 2426,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.6875
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     13
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 8.297413427561839,
+      "goodput_kbps": 96.41558866316207,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 8.297413427561839,
+      "goodput_kbps": 96.41558866316207,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 8.347342756183746,
+      "goodput_kbps": 95.83888230866724,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 102.09751427861987,
+    "goodput_from_accept_kbps": 106.62019832733371,
+    "goodput_table_conv_kbps": 94.97084529207642,
+    "seconds": 7.835728150765606,
+    "rounds": 0,
+    "exchanges_a": 14,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.967555358112704,
+    "bursts": {
+     "n": 14,
+     "mean": 7224.571428571428,
+     "median": 7936,
+     "p10": 5839,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.7142857142857144
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     12
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 7.817789399293285,
+      "goodput_kbps": 102.33071769269183,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 7.817789399293285,
+      "goodput_kbps": 102.33071769269183,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 7.871605653710247,
+      "goodput_kbps": 101.63110745047595,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 22 dB",
+   "snr34": 22.0,
+   "fading_hz": 0.0,
+   "size": 1000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 103.488902597544,
+    "goodput_from_accept_kbps": 103.98772735404313,
+    "goodput_table_conv_kbps": 96.17368923195558,
+    "seconds": 77.30298233215504,
+    "rounds": 11,
+    "exchanges_a": 147,
+    "exchanges_b": 13,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9624421979105716,
+    "bursts": {
+     "n": 147,
+     "mean": 6914.489795918367,
+     "median": 7278,
+     "p10": 7278,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.857142857142857
+    },
+    "burst_hist": [
+     1,
+     0,
+     8,
+     0,
+     3,
+     135
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 77.28559717314442,
+      "goodput_kbps": 103.51217164146955,
+      "rounds": 11,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 13
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 77.28559717314442,
+      "goodput_kbps": 103.51217164146955,
+      "rounds": 11,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 13
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 77.33775265017626,
+      "goodput_kbps": 103.4423645096929,
+      "rounds": 11,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 13
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 108.04953729644267,
+    "goodput_from_accept_kbps": 108.53677032407532,
+    "goodput_table_conv_kbps": 101.45299938301577,
+    "seconds": 74.04012214369843,
+    "rounds": 0,
+    "exchanges_a": 129,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9745080358853574,
+    "bursts": {
+     "n": 129,
+     "mean": 7835.496124031008,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9612403100775193
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     127
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 74.0221833922261,
+      "goodput_kbps": 108.07570965057714,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 74.0221833922261,
+      "goodput_kbps": 108.07570965057714,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 74.07599964664307,
+      "goodput_kbps": 107.99719258817373,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 22 dB",
+   "snr34": 22.0,
+   "fading_hz": 0.0,
+   "size": 5000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 104.1479160217985,
+    "goodput_from_accept_kbps": 104.24856810472362,
+    "goodput_table_conv_kbps": 96.88034572941507,
+    "seconds": 384.0691363957696,
+    "rounds": 50,
+    "exchanges_a": 732,
+    "exchanges_b": 52,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9643699030852549,
+    "bursts": {
+     "n": 732,
+     "mean": 6942.338797814207,
+     "median": 7278,
+     "p10": 7278,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.8633879781420766
+    },
+    "burst_hist": [
+     1,
+     1,
+     47,
+     0,
+     2,
+     681
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 384.051751236759,
+      "goodput_kbps": 104.15263013692373,
+      "rounds": 50,
+      "retx": 0,
+      "exchanges_a": 732,
+      "exchanges_b": 52
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 384.051751236759,
+      "goodput_kbps": 104.15263013692373,
+      "rounds": 50,
+      "retx": 0,
+      "exchanges_a": 732,
+      "exchanges_b": 52
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 384.1039067137908,
+      "goodput_kbps": 104.138487791548,
+      "rounds": 50,
+      "retx": 0,
+      "exchanges_a": 732,
+      "exchanges_b": 52
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 108.67135787726018,
+    "goodput_from_accept_kbps": 108.76957549311271,
+    "goodput_table_conv_kbps": 102.14460152343992,
+    "seconds": 368.0822709069547,
+    "rounds": 0,
+    "exchanges_a": 638,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9752334519417989,
+    "bursts": {
+     "n": 638,
+     "mean": 7920.96394984326,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9952978056426334
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     637
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 368.06433215548236,
+      "goodput_kbps": 108.6766537951379,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 368.06433215548236,
+      "goodput_kbps": 108.6766537951379,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 368.11814840989933,
+      "goodput_kbps": 108.66076604150476,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 30 dB",
+   "snr34": 30.0,
+   "fading_hz": 0.0,
+   "size": 100000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 96.41558866316207,
+    "goodput_from_accept_kbps": 100.92606799974071,
+    "goodput_table_conv_kbps": 88.5700783360092,
+    "seconds": 8.297413427561839,
+    "rounds": 2,
+    "exchanges_a": 16,
+    "exchanges_b": 4,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9451424685116226,
+    "bursts": {
+     "n": 16,
+     "mean": 6357.9375,
+     "median": 7278,
+     "p10": 2426,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.6875
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     13
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 8.297413427561839,
+      "goodput_kbps": 96.41558866316207,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 8.297413427561839,
+      "goodput_kbps": 96.41558866316207,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 8.297413427561839,
+      "goodput_kbps": 96.41558866316207,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 102.33071769269183,
+    "goodput_from_accept_kbps": 106.87449412818125,
+    "goodput_table_conv_kbps": 95.17266103096543,
+    "seconds": 7.817789399293285,
+    "rounds": 0,
+    "exchanges_a": 14,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9674812505175298,
+    "bursts": {
+     "n": 14,
+     "mean": 7224.571428571428,
+     "median": 7936,
+     "p10": 5839,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.7142857142857144
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     12
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 7.817789399293285,
+      "goodput_kbps": 102.33071769269183,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 7.817789399293285,
+      "goodput_kbps": 102.33071769269183,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 7.817789399293285,
+      "goodput_kbps": 102.33071769269183,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 30 dB",
+   "snr34": 30.0,
+   "fading_hz": 0.0,
+   "size": 1000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 103.51217164146955,
+    "goodput_from_accept_kbps": 104.01122123038887,
+    "goodput_table_conv_kbps": 96.19378526963884,
+    "seconds": 77.28559717314442,
+    "rounds": 11,
+    "exchanges_a": 147,
+    "exchanges_b": 13,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9624337153286097,
+    "bursts": {
+     "n": 147,
+     "mean": 6914.489795918367,
+     "median": 7278,
+     "p10": 7278,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.857142857142857
+    },
+    "burst_hist": [
+     1,
+     0,
+     8,
+     0,
+     3,
+     135
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 77.28559717314442,
+      "goodput_kbps": 103.51217164146955,
+      "rounds": 11,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 13
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 77.28559717314442,
+      "goodput_kbps": 103.51217164146955,
+      "rounds": 11,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 13
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 77.28559717314442,
+      "goodput_kbps": 103.51217164146955,
+      "rounds": 11,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 13
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 108.07570965057714,
+    "goodput_from_accept_kbps": 108.56317922206635,
+    "goodput_table_conv_kbps": 101.47607392960487,
+    "seconds": 74.0221833922261,
+    "rounds": 0,
+    "exchanges_a": 129,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9745018610813825,
+    "bursts": {
+     "n": 129,
+     "mean": 7835.496124031008,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9612403100775193
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     127
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 74.0221833922261,
+      "goodput_kbps": 108.07570965057714,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 74.0221833922261,
+      "goodput_kbps": 108.07570965057714,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 74.0221833922261,
+      "goodput_kbps": 108.07570965057714,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "AWGN 30 dB",
+   "snr34": 30.0,
+   "fading_hz": 0.0,
+   "size": 5000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 104.15263013692373,
+    "goodput_from_accept_kbps": 104.25329133580706,
+    "goodput_table_conv_kbps": 96.88442489887858,
+    "seconds": 384.051751236759,
+    "rounds": 50,
+    "exchanges_a": 732,
+    "exchanges_b": 52,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9643682964732594,
+    "bursts": {
+     "n": 732,
+     "mean": 6942.338797814207,
+     "median": 7278,
+     "p10": 7278,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.8633879781420766
+    },
+    "burst_hist": [
+     1,
+     1,
+     47,
+     0,
+     2,
+     681
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 384.051751236759,
+      "goodput_kbps": 104.15263013692373,
+      "rounds": 50,
+      "retx": 0,
+      "exchanges_a": 732,
+      "exchanges_b": 52
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 384.051751236759,
+      "goodput_kbps": 104.15263013692373,
+      "rounds": 50,
+      "retx": 0,
+      "exchanges_a": 732,
+      "exchanges_b": 52
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 384.051751236759,
+      "goodput_kbps": 104.15263013692373,
+      "rounds": 50,
+      "retx": 0,
+      "exchanges_a": 732,
+      "exchanges_b": 52
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 108.6766537951379,
+    "goodput_from_accept_kbps": 108.77488098802702,
+    "goodput_table_conv_kbps": 102.1492804169727,
+    "seconds": 368.06433215548236,
+    "rounds": 0,
+    "exchanges_a": 638,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 0,
+    "busy": 0.9752322449852724,
+    "bursts": {
+     "n": 638,
+     "mean": 7920.96394984326,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9952978056426334
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     637
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 368.06433215548236,
+      "goodput_kbps": 108.6766537951379,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 368.06433215548236,
+      "goodput_kbps": 108.6766537951379,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 368.06433215548236,
+      "goodput_kbps": 108.6766537951379,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "fading 5 Hz 22 dB",
+   "snr34": 22.0,
+   "fading_hz": 5.0,
+   "size": 100000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 50.89639970429188,
+    "goodput_from_accept_kbps": 52.17840571939329,
+    "goodput_table_conv_kbps": 46.938523552744336,
+    "seconds": 16.49517502944644,
+    "rounds": 2,
+    "exchanges_a": 16.333333333333332,
+    "exchanges_b": 4.333333333333333,
+    "retx_blocks": 0,
+    "radio_retries": 14.333333333333334,
+    "busy": 0.826967145737657,
+    "bursts": {
+     "n": 16.333333333333332,
+     "mean": 6233.781862745098,
+     "median": 7278,
+     "p10": 1647,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.6544117647058822
+    },
+    "burst_hist": [
+     1.3333333333333333,
+     0,
+     1,
+     0,
+     1,
+     13
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 21.93707243816266,
+      "goodput_kbps": 36.46794722746533,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 17,
+      "exchanges_b": 5
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 14.093079505300345,
+      "goodput_kbps": 56.765449999705424,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 13.455373144876315,
+      "goodput_kbps": 59.45580188570488,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 61.47746447157516,
+    "goodput_from_accept_kbps": 63.092466650452955,
+    "goodput_table_conv_kbps": 56.789836926695855,
+    "seconds": 13.04008150765606,
+    "rounds": 0,
+    "exchanges_a": 14,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 13.333333333333334,
+    "busy": 0.9659986471757244,
+    "bursts": {
+     "n": 14,
+     "mean": 7224.571428571428,
+     "median": 7936,
+     "p10": 5839,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.7142857142857144
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     12
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 12.262915901060065,
+      "goodput_kbps": 65.23733885599299,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 13.162170671378085,
+      "goodput_kbps": 60.78024818046518,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 13.69515795053003,
+      "goodput_kbps": 58.41480637826732,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "fading 5 Hz 22 dB",
+   "snr34": 22.0,
+   "fading_hz": 5.0,
+   "size": 1000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 52.59071666369599,
+    "goodput_from_accept_kbps": 52.72053956565039,
+    "goodput_table_conv_kbps": 48.95228669258187,
+    "seconds": 153.606344640754,
+    "rounds": 19.333333333333332,
+    "exchanges_a": 152,
+    "exchanges_b": 24.333333333333332,
+    "retx_blocks": 0.3333333333333333,
+    "radio_retries": 127.66666666666667,
+    "busy": 0.8585808454808656,
+    "bursts": {
+     "n": 152,
+     "mean": 6693.032508119626,
+     "median": 7278,
+     "p10": 4043.3333333333335,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.785211212791534
+    },
+    "burst_hist": [
+     4,
+     0,
+     9.666666666666666,
+     0,
+     5.333333333333333,
+     133
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 169.33019611307535,
+      "goodput_kbps": 47.24496979060817,
+      "rounds": 21,
+      "retx": 0,
+      "exchanges_a": 152,
+      "exchanges_b": 28
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 157.71776254416937,
+      "goodput_kbps": 50.723519475237126,
+      "rounds": 19,
+      "retx": 0,
+      "exchanges_a": 151,
+      "exchanges_b": 25
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 133.77107526501732,
+      "goodput_kbps": 59.80366072524269,
+      "rounds": 18,
+      "retx": 1,
+      "exchanges_a": 153,
+      "exchanges_b": 20
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 62.99689549651262,
+    "goodput_from_accept_kbps": 63.16221231701684,
+    "goodput_table_conv_kbps": 58.70488192585213,
+    "seconds": 126.99146313309754,
+    "rounds": 0,
+    "exchanges_a": 129,
+    "exchanges_b": 2,
+    "retx_blocks": 0.6666666666666666,
+    "radio_retries": 121.33333333333333,
+    "busy": 0.9710695583795386,
+    "bursts": {
+     "n": 129,
+     "mean": 7845.749354005168,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.96640826873385
+    },
+    "burst_hist": [
+     1,
+     0,
+     0.3333333333333333,
+     0,
+     0.6666666666666666,
+     127
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 126.50984911660755,
+      "goodput_kbps": 63.23618323681806,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 127.05537243816234,
+      "goodput_kbps": 62.96467316951583,
+      "rounds": 0,
+      "retx": 1,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 127.40916784452274,
+      "goodput_kbps": 62.78983008320399,
+      "rounds": 0,
+      "retx": 1,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "fading 5 Hz 22 dB",
+   "snr34": 22.0,
+   "fading_hz": 5.0,
+   "size": 5000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 54.417004887886044,
+    "goodput_from_accept_kbps": 54.44448030234758,
+    "goodput_table_conv_kbps": 50.63847010734091,
+    "seconds": 735.3212778563087,
+    "rounds": 96,
+    "exchanges_a": 750.6666666666666,
+    "exchanges_b": 109,
+    "retx_blocks": 3,
+    "radio_retries": 629,
+    "busy": 0.864982971320332,
+    "bursts": {
+     "n": 750.6666666666666,
+     "mean": 6779.904959418695,
+     "median": 7278,
+     "p10": 4852,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.811759417863618
+    },
+    "burst_hist": [
+     12.666666666666666,
+     0,
+     43.333333333333336,
+     0,
+     29.333333333333332,
+     665.3333333333334
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 747.0428077738461,
+      "goodput_kbps": 53.54445499475217,
+      "rounds": 101,
+      "retx": 1,
+      "exchanges_a": 751,
+      "exchanges_b": 116
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 742.7605307420713,
+      "goodput_kbps": 53.85315770620864,
+      "rounds": 97,
+      "retx": 4,
+      "exchanges_a": 754,
+      "exchanges_b": 110
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 716.1604950530087,
+      "goodput_kbps": 55.85340196269732,
+      "rounds": 90,
+      "retx": 4,
+      "exchanges_a": 747,
+      "exchanges_b": 101
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 63.2884798466565,
+    "goodput_from_accept_kbps": 63.321782570079044,
+    "goodput_table_conv_kbps": 59.072728348384544,
+    "seconds": 632.0774131920065,
+    "rounds": 0,
+    "exchanges_a": 639,
+    "exchanges_b": 2,
+    "retx_blocks": 2.6666666666666665,
+    "radio_retries": 586.3333333333334,
+    "busy": 0.9721005078141114,
+    "bursts": {
+     "n": 639,
+     "mean": 7916.84767866458,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9932185706833594
+    },
+    "burst_hist": [
+     1,
+     0,
+     0.6666666666666666,
+     0,
+     0,
+     637.3333333333334
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 637.9916614841158,
+      "goodput_kbps": 62.696744197174574,
+      "rounds": 0,
+      "retx": 2,
+      "exchanges_a": 639,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 624.45135971733,
+      "goodput_kbps": 64.0562301251242,
+      "rounds": 0,
+      "retx": 2,
+      "exchanges_a": 639,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 633.7892183745738,
+      "goodput_kbps": 63.11246521767072,
+      "rounds": 0,
+      "retx": 4,
+      "exchanges_a": 639,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "fading 5 Hz 30 dB",
+   "snr34": 30.0,
+   "fading_hz": 5.0,
+   "size": 100000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 86.68480738060465,
+    "goodput_from_accept_kbps": 90.31821757943166,
+    "goodput_table_conv_kbps": 78.31026538620573,
+    "seconds": 9.23950871613663,
+    "rounds": 2,
+    "exchanges_a": 16,
+    "exchanges_b": 4,
+    "retx_blocks": 0,
+    "radio_retries": 7,
+    "busy": 0.940035189506169,
+    "bursts": {
+     "n": 16,
+     "mean": 6357.9375,
+     "median": 7278,
+     "p10": 2426,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.6875
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     13
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 8.849298939929328,
+      "goodput_kbps": 90.40264154601934,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 9.617127208480564,
+      "goodput_kbps": 83.18492442260147,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 9.252099999999997,
+      "goodput_kbps": 86.46685617319314,
+      "rounds": 2,
+      "retx": 0,
+      "exchanges_a": 16,
+      "exchanges_b": 4
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 91.03264961401132,
+    "goodput_from_accept_kbps": 94.61398078901247,
+    "goodput_table_conv_kbps": 83.06480971959995,
+    "seconds": 8.794890577149587,
+    "rounds": 0,
+    "exchanges_a": 14,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 7,
+    "busy": 0.9598206888417429,
+    "bursts": {
+     "n": 14,
+     "mean": 7224.571428571428,
+     "median": 7936,
+     "p10": 5839,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.7142857142857144
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     12
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 8.466674558303886,
+      "goodput_kbps": 94.48810090561253,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 9.050076325088337,
+      "goodput_kbps": 88.39704454008472,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 8.867920848056537,
+      "goodput_kbps": 90.21280339633672,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 14,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "fading 5 Hz 30 dB",
+   "snr34": 30.0,
+   "fading_hz": 5.0,
+   "size": 1000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 86.4581410818367,
+    "goodput_from_accept_kbps": 86.80747754144976,
+    "goodput_table_conv_kbps": 79.20294062739345,
+    "seconds": 92.9065431095398,
+    "rounds": 12.333333333333334,
+    "exchanges_a": 146,
+    "exchanges_b": 15.333333333333334,
+    "retx_blocks": 0,
+    "radio_retries": 69.33333333333333,
+    "busy": 0.8950408300091979,
+    "bursts": {
+     "n": 146,
+     "mean": 6963.563462063462,
+     "median": 7278,
+     "p10": 6469.333333333333,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.884119955548527
+    },
+    "burst_hist": [
+     2,
+     0,
+     3.3333333333333335,
+     0,
+     6.333333333333333,
+     134.33333333333334
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 85.12737173144826,
+      "goodput_kbps": 93.97682363831976,
+      "rounds": 12,
+      "retx": 0,
+      "exchanges_a": 143,
+      "exchanges_b": 14
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 94.39550459363872,
+      "goodput_kbps": 84.74979856762286,
+      "rounds": 13,
+      "retx": 0,
+      "exchanges_a": 147,
+      "exchanges_b": 16
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 99.19675300353241,
+      "goodput_kbps": 80.64780103956748,
+      "rounds": 12,
+      "retx": 0,
+      "exchanges_a": 148,
+      "exchanges_b": 16
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 96.17988032893702,
+    "goodput_from_accept_kbps": 96.5657571887277,
+    "goodput_table_conv_kbps": 88.41934393041686,
+    "seconds": 83.17833498233203,
+    "rounds": 0,
+    "exchanges_a": 129,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 67.66666666666667,
+    "busy": 0.965755944595591,
+    "bursts": {
+     "n": 129,
+     "mean": 7835.496124031008,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9612403100775193
+    },
+    "burst_hist": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     127
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 83.23296819787971,
+      "goodput_kbps": 96.11576005532616,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 82.8278671378091,
+      "goodput_kbps": 96.58585058926595,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 83.4741696113073,
+      "goodput_kbps": 95.83803034221894,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 129,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  },
+  {
+   "mode": "automatic",
+   "cond": "fading 5 Hz 30 dB",
+   "snr34": 30.0,
+   "fading_hz": 5.0,
+   "size": 5000000,
+   "kiss": {
+    "completed": 3,
+    "runs": 3,
+    "block": 2387,
+    "goodput_kbps": 89.07919665220896,
+    "goodput_from_accept_kbps": 89.15285097075481,
+    "goodput_table_conv_kbps": 81.59354100590278,
+    "seconds": 449.23004546527073,
+    "rounds": 57.333333333333336,
+    "exchanges_a": 721.3333333333334,
+    "exchanges_b": 62.666666666666664,
+    "retx_blocks": 0,
+    "radio_retries": 337.3333333333333,
+    "busy": 0.9151953265089662,
+    "bursts": {
+     "n": 721.3333333333334,
+     "mean": 7046.367895217451,
+     "median": 7278,
+     "p10": 7278,
+     "p90": 7278,
+     "max": 7278,
+     "frames_mean": 2.9108478669805895
+    },
+    "burst_hist": [
+     4.333333333333333,
+     0.3333333333333333,
+     22.333333333333332,
+     0,
+     10.666666666666666,
+     683.6666666666666
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 438.4124272084963,
+      "goodput_kbps": 91.23828960481805,
+      "rounds": 55,
+      "retx": 0,
+      "exchanges_a": 708,
+      "exchanges_b": 59
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 448.18581024736733,
+      "goodput_kbps": 89.24869794053228,
+      "rounds": 59,
+      "retx": 0,
+      "exchanges_a": 726,
+      "exchanges_b": 64
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 461.09189893994863,
+      "goodput_kbps": 86.75060241127657,
+      "rounds": 58,
+      "retx": 0,
+      "exchanges_a": 730,
+      "exchanges_b": 65
+     }
+    ]
+   },
+   "native": {
+    "completed": 3,
+    "runs": 3,
+    "block": 1963,
+    "goodput_kbps": 96.79240186757812,
+    "goodput_from_accept_kbps": 96.87031380155443,
+    "goodput_table_conv_kbps": 89.08494796932182,
+    "seconds": 413.2604853945886,
+    "rounds": 0,
+    "exchanges_a": 638,
+    "exchanges_b": 2,
+    "retx_blocks": 0,
+    "radio_retries": 333,
+    "busy": 0.966392076696834,
+    "bursts": {
+     "n": 638,
+     "mean": 7920.96394984326,
+     "median": 7936,
+     "p10": 7936,
+     "p90": 7936,
+     "max": 7936,
+     "frames_mean": 3.9952978056426334
+    },
+    "burst_hist": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     637
+    ],
+    "runs_detail": [
+     {
+      "seed": 1,
+      "state": "done",
+      "seconds": 415.19363674912347,
+      "goodput_kbps": 96.3405901718325,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 2,
+      "state": "done",
+      "seconds": 412.7878116607841,
+      "goodput_kbps": 96.90208593869707,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     },
+     {
+      "seed": 3,
+      "state": "done",
+      "seconds": 411.80000777385834,
+      "goodput_kbps": 97.13452949220478,
+      "rounds": 0,
+      "retx": 0,
+      "exchanges_a": 638,
+      "exchanges_b": 2
+     }
+    ]
+   }
+  }
+ ]
+}

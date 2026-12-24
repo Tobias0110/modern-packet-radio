@@ -1,0 +1,80 @@
+{
+ "recording": "rec_rtlsdr_20261101T133524Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 49.6
+ },
+ "centre_hz": 144955030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 20.0,
+ "windows": 400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -51.23288648649817,
+  "median": -50.90426209809217,
+  "p90": -50.28192675649403
+ },
+ "noise_dbm": {
+  "p10": -114.54709737558295,
+  "median": -114.21847298717697,
+  "p90": -113.59613764557882
+ },
+ "dbm_per_dbfs": -63.31421088908479,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -116.47711062313314,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=49.6",
+ "noise_gaps_dbfs": -50.96198705276778,
+ "noise_gaps_dbm": -114.27619794185257,
+ "bursts_detected": false,
+ "noise_adjacent_dbfs": -51.449705584025686,
+ "noise_adjacent_dbm": -114.76391647311047,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": false,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -114.27619794185257,
+ "dynamic_range_limited": false,
+ "excess_db": 2.2009126812805704,
+ "verdict": "receiver-limited",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842542.20703125,
+   145005017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": -0.13401046925075133,
+  "floor_dbfs_per_bin_median": -78.70945739746094,
+  "dc_spike": {
+   "level_dbfs_bin": -68.634765625,
+   "above_floor_db": 9.71417236328125,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [],
+  "spurs_total": 0
+ },
+ "site": "Site A",
+ "note": "engine off",
+ "position": {
+  "available": true,
+  "reason": null,
+  "log": "rec_rtlsdr_20261101T133524Z.gps.jsonl",
+  "fixes": 545,
+  "spread_m": 0.4923384882214147,
+  "speed_mps": 0.049,
+  "speed_max_mps": 0.166,
+  "speed_p90_mps": 0.091,
+  "moving_fraction": 0.0,
+  "duration_s": 21.920000076293945,
+  "h_acc_m": 0.194,
+  "satellites": 14,
+  "stationary": true,
+  "state": "stationary"
+ },
+ "analysis_s": 0.9157772064208984
+}

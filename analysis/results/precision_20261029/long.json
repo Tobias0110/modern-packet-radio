@@ -1,0 +1,63 @@
+{
+ "stream_s": 60,
+ "bursts": 29,
+ "snr_db": 5.0,
+ "edges": {
+  "float64": {
+   "n": 909,
+   "identical": true,
+   "only_float64": 0,
+   "only_float32": 0,
+   "differing_near_bursts": 0,
+   "bursts_with_edge": 29
+  },
+  "float32_cumsum": {
+   "n": 925,
+   "identical": false,
+   "only_float64": 105,
+   "only_float32": 121,
+   "differing_near_bursts": 13,
+   "bursts_with_edge": 29
+  },
+  "float32_window_sums": {
+   "n": 909,
+   "identical": true,
+   "only_float64": 0,
+   "only_float32": 0,
+   "differing_near_bursts": 0,
+   "bursts_with_edge": 29
+  },
+  "edges_per_s_noise": 15.15
+ },
+ "cfo_phase_error_5khz": {
+  "float32@0e+00": {
+   "rms_rad": 1.041607140674387e-05,
+   "max_rad": 4.095754535351828e-05
+  },
+  "float32@1e+06": {
+   "rms_rad": 0.004509935989622519,
+   "max_rad": 0.007811334924673246
+  },
+  "float32@1e+07": {
+   "rms_rad": 0.03608309311505565,
+   "max_rad": 0.06247159544729724
+  },
+  "float32@1e+08": {
+   "rms_rad": 0.43487053923201896,
+   "max_rad": 1.055329718976155
+  },
+  "rotator@1e+08": {
+   "rms_rad": 1.635129625625536e-06,
+   "max_rad": 3.021579812647518e-06
+  },
+  "rotator@1e+09": {
+   "rms_rad": 1.635113448833773e-06,
+   "max_rad": 3.00638789982701e-06
+  }
+ },
+ "filters_float32_error_db": {
+  "channel_filter_125": -133.75686151840458,
+  "blanker_side_band_fir": -134.6758161462008,
+  "dtype": "complex64"
+ }
+}

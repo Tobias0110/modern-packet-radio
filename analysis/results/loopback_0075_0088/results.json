@@ -1,0 +1,1140 @@
+{
+ "params": {
+  "cases_per_cell": 200,
+  "cases_per_cell_thr": 100,
+  "chunk": 10,
+  "seed": 75033,
+  "jobs": 2,
+  "sets": "main,thr",
+  "cells": 27
+ },
+ "wall_seconds": 3610.8,
+ "cpu_seconds": {
+  "t_tx": 120.9,
+  "t_cpp": 979.5,
+  "t_py": 4988.9
+ },
+ "cells": [
+  {
+   "cell": "main/QPSK 1/2/256B/clean/18dB",
+   "set": "main",
+   "mode": "QPSK 1/2",
+   "size": 256,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.11812720848056536,
+   "tx_rel_rms_max": 1.1437576925933477e-07,
+   "fer_py_py": 0.0,
+   "fer_py_cpp": 0.0,
+   "fer_cpp_py": 0.0,
+   "fer_cpp_cpp": 0.0,
+   "fer_py_pyfloat": 0.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.5503395759717314,
+     "py_py": 3.7213387686754276,
+     "py_cpp": 3.7213387686754276,
+     "cpp_py": 3.7213387686754276,
+     "cpp_cpp": 3.7213387686754276,
+     "py_pyfloat": 3.7213387686754276
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.17133957597173144,
+     "py_py": 11.9528718825468,
+     "py_cpp": 11.9528718825468,
+     "cpp_py": 11.9528718825468,
+     "cpp_cpp": 11.9528718825468,
+     "py_pyfloat": 11.9528718825468
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 5.029881936025049e-05
+  },
+  {
+   "cell": "main/QPSK 1/2/256B/ALPINE/18dB",
+   "set": "main",
+   "mode": "QPSK 1/2",
+   "size": 256,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.11812720848056536,
+   "tx_rel_rms_max": 1.1449697498640914e-07,
+   "fer_py_py": 0.0050000000000000044,
+   "fer_py_cpp": 0.0050000000000000044,
+   "fer_cpp_py": 0.0050000000000000044,
+   "fer_cpp_cpp": 0.0050000000000000044,
+   "fer_py_pyfloat": 0.0050000000000000044,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.5503395759717314,
+     "py_py": 3.7027320748320505,
+     "py_cpp": 3.7027320748320505,
+     "cpp_py": 3.7027320748320505,
+     "cpp_cpp": 3.7027320748320505,
+     "py_pyfloat": 3.7027320748320505
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.17133957597173144,
+     "py_py": 11.893107523134066,
+     "py_cpp": 11.893107523134066,
+     "cpp_py": 11.893107523134066,
+     "cpp_cpp": 11.893107523134066,
+     "py_pyfloat": 11.893107523134066
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.965859416650176e-05
+  },
+  {
+   "cell": "main/QPSK 1/2/2048B/clean/18dB",
+   "set": "main",
+   "mode": "QPSK 1/2",
+   "size": 2048,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.6641696113074204,
+   "tx_rel_rms_max": 1.1386675757789748e-07,
+   "fer_py_py": 0.0,
+   "fer_py_cpp": 0.0,
+   "fer_cpp_py": 0.0,
+   "fer_cpp_cpp": 0.0,
+   "fer_py_pyfloat": 0.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 1.0963819787985865,
+     "py_py": 14.943696920259086,
+     "py_cpp": 14.943696920259086,
+     "cpp_py": 14.943696920259086,
+     "cpp_cpp": 14.943696920259086,
+     "py_pyfloat": 14.943696920259086
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.7173819787985865,
+     "py_py": 22.838599914983373,
+     "py_cpp": 22.838599914983373,
+     "cpp_py": 22.838599914983373,
+     "cpp_cpp": 22.838599914983373,
+     "py_pyfloat": 22.838599914983373
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.972806764769189e-05
+  },
+  {
+   "cell": "main/QPSK 1/2/2048B/ALPINE/18dB",
+   "set": "main",
+   "mode": "QPSK 1/2",
+   "size": 2048,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.6641696113074204,
+   "tx_rel_rms_max": 1.1395637721044546e-07,
+   "fer_py_py": 0.0050000000000000044,
+   "fer_py_cpp": 0.0050000000000000044,
+   "fer_cpp_py": 0.0050000000000000044,
+   "fer_cpp_cpp": 0.0050000000000000044,
+   "fer_py_pyfloat": 0.0050000000000000044,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 1.0963819787985865,
+     "py_py": 14.868978435657791,
+     "py_cpp": 14.868978435657791,
+     "cpp_py": 14.868978435657791,
+     "cpp_cpp": 14.868978435657791,
+     "py_pyfloat": 14.868978435657791
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.7173819787985865,
+     "py_py": 22.72440691540846,
+     "py_cpp": 22.72440691540846,
+     "cpp_py": 22.72440691540846,
+     "cpp_cpp": 22.72440691540846,
+     "py_pyfloat": 22.72440691540846
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 5.433606738591834e-05
+  },
+  {
+   "cell": "main/QPSK 1/2/7936B/clean/18dB",
+   "set": "main",
+   "mode": "QPSK 1/2",
+   "size": 7936,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 2.455371024734983,
+   "tx_rel_rms_max": 1.137352997029017e-07,
+   "fer_py_py": 0.0,
+   "fer_py_cpp": 0.0,
+   "fer_cpp_py": 0.0,
+   "fer_cpp_cpp": 0.0,
+   "fer_py_pyfloat": 0.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 2.887583392226149,
+     "py_py": 21.986551166252088,
+     "py_cpp": 21.986551166252088,
+     "cpp_py": 21.986551166252088,
+     "cpp_cpp": 21.986551166252088,
+     "py_pyfloat": 21.986551166252088
+    },
+    "h3_batch_neon": {
+     "exchange_s": 2.508583392226149,
+     "py_py": 25.308307547894564,
+     "py_cpp": 25.308307547894564,
+     "cpp_py": 25.308307547894564,
+     "cpp_cpp": 25.308307547894564,
+     "py_pyfloat": 25.308307547894564
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 0.0004440145439303933
+  },
+  {
+   "cell": "main/QPSK 1/2/7936B/ALPINE/18dB",
+   "set": "main",
+   "mode": "QPSK 1/2",
+   "size": 7936,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 2.455371024734983,
+   "tx_rel_rms_max": 1.1369358263355499e-07,
+   "fer_py_py": 0.0,
+   "fer_py_cpp": 0.0,
+   "fer_cpp_py": 0.0,
+   "fer_cpp_cpp": 0.0,
+   "fer_py_pyfloat": 0.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 2.887583392226149,
+     "py_py": 21.986551166252088,
+     "py_cpp": 21.986551166252088,
+     "cpp_py": 21.986551166252088,
+     "cpp_cpp": 21.986551166252088,
+     "py_pyfloat": 21.986551166252088
+    },
+    "h3_batch_neon": {
+     "exchange_s": 2.508583392226149,
+     "py_py": 25.308307547894564,
+     "py_cpp": 25.308307547894564,
+     "cpp_py": 25.308307547894564,
+     "cpp_cpp": 25.308307547894564,
+     "py_pyfloat": 25.308307547894564
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 5.184728357576773e-05
+  },
+  {
+   "cell": "main/16-QAM 3/4/256B/clean/18dB",
+   "set": "main",
+   "mode": "16-QAM 3/4",
+   "size": 256,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.0657243816254417,
+   "tx_rel_rms_max": 1.0758789596888389e-07,
+   "fer_py_py": 0.0,
+   "fer_py_cpp": 0.0,
+   "fer_cpp_py": 0.0,
+   "fer_cpp_cpp": 0.0,
+   "fer_py_pyfloat": 0.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.4979367491166078,
+     "py_py": 4.112972186996376,
+     "py_cpp": 4.112972186996376,
+     "cpp_py": 4.112972186996376,
+     "cpp_cpp": 4.112972186996376,
+     "py_pyfloat": 4.112972186996376
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.11893674911660776,
+     "py_py": 17.21923640263703,
+     "py_cpp": 17.21923640263703,
+     "cpp_py": 17.21923640263703,
+     "cpp_cpp": 17.21923640263703,
+     "py_pyfloat": 17.21923640263703
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 7.264103699000657e-05
+  },
+  {
+   "cell": "main/16-QAM 3/4/256B/ALPINE/18dB",
+   "set": "main",
+   "mode": "16-QAM 3/4",
+   "size": 256,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.0657243816254417,
+   "tx_rel_rms_max": 1.071782461844071e-07,
+   "fer_py_py": 0.10999999999999999,
+   "fer_py_cpp": 0.10999999999999999,
+   "fer_cpp_py": 0.10999999999999999,
+   "fer_cpp_cpp": 0.10999999999999999,
+   "fer_py_pyfloat": 0.10999999999999999,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.4979367491166078,
+     "py_py": 3.6605452464267745,
+     "py_cpp": 3.6605452464267745,
+     "cpp_py": 3.6605452464267745,
+     "cpp_cpp": 3.6605452464267745,
+     "py_pyfloat": 3.6605452464267745
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.11893674911660776,
+     "py_py": 15.325120398346957,
+     "py_cpp": 15.325120398346957,
+     "cpp_py": 15.325120398346957,
+     "cpp_cpp": 15.325120398346957,
+     "py_pyfloat": 15.325120398346957
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.9837307898314975e-05
+  },
+  {
+   "cell": "main/16-QAM 3/4/2048B/clean/18dB",
+   "set": "main",
+   "mode": "16-QAM 3/4",
+   "size": 2048,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.24777385159010598,
+   "tx_rel_rms_max": 9.808338116600961e-08,
+   "fer_py_py": 0.0,
+   "fer_py_cpp": 0.0,
+   "fer_cpp_py": 0.0,
+   "fer_cpp_cpp": 0.0,
+   "fer_py_pyfloat": 0.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.6799862190812721,
+     "py_py": 24.094605949715255,
+     "py_cpp": 24.094605949715255,
+     "cpp_py": 24.094605949715255,
+     "cpp_cpp": 24.094605949715255,
+     "py_pyfloat": 24.094605949715255
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.30098621908127204,
+     "py_py": 54.43438589982755,
+     "py_cpp": 54.43438589982755,
+     "cpp_py": 54.43438589982755,
+     "cpp_cpp": 54.43438589982755,
+     "py_pyfloat": 54.43438589982755
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.932493146014849e-05
+  },
+  {
+   "cell": "main/16-QAM 3/4/2048B/ALPINE/18dB",
+   "set": "main",
+   "mode": "16-QAM 3/4",
+   "size": 2048,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.24777385159010598,
+   "tx_rel_rms_max": 9.823003137866417e-08,
+   "fer_py_py": 0.16500000000000004,
+   "fer_py_cpp": 0.16500000000000004,
+   "fer_cpp_py": 0.16500000000000004,
+   "fer_cpp_cpp": 0.16500000000000004,
+   "fer_py_pyfloat": 0.16500000000000004,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.6799862190812721,
+     "py_py": 20.118995968012236,
+     "py_cpp": 20.118995968012236,
+     "cpp_py": 20.118995968012236,
+     "cpp_cpp": 20.118995968012236,
+     "py_pyfloat": 20.118995968012236
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.30098621908127204,
+     "py_py": 45.452712226356,
+     "py_cpp": 45.452712226356,
+     "cpp_py": 45.452712226356,
+     "cpp_cpp": 45.452712226356,
+     "py_pyfloat": 45.452712226356
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.9794872975184035e-05
+  },
+  {
+   "cell": "main/16-QAM 3/4/7936B/clean/18dB",
+   "set": "main",
+   "mode": "16-QAM 3/4",
+   "size": 7936,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.8451943462897527,
+   "tx_rel_rms_max": 9.565991292224055e-08,
+   "fer_py_py": 0.0,
+   "fer_py_cpp": 0.0,
+   "fer_cpp_py": 0.0,
+   "fer_cpp_cpp": 0.0,
+   "fer_py_pyfloat": 0.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 1.2774067137809189,
+     "py_py": 49.70069384721309,
+     "py_cpp": 49.70069384721309,
+     "cpp_py": 49.70069384721309,
+     "cpp_cpp": 49.70069384721309,
+     "py_pyfloat": 49.70069384721309
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.8984067137809187,
+     "py_py": 70.66732586270709,
+     "py_cpp": 70.66732586270709,
+     "cpp_py": 70.66732586270709,
+     "cpp_cpp": 70.66732586270709,
+     "py_pyfloat": 70.66732586270709
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 5.0236170064721364e-05
+  },
+  {
+   "cell": "main/16-QAM 3/4/7936B/ALPINE/18dB",
+   "set": "main",
+   "mode": "16-QAM 3/4",
+   "size": 7936,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.8451943462897527,
+   "tx_rel_rms_max": 9.5713817904872e-08,
+   "fer_py_py": 0.135,
+   "fer_py_cpp": 0.135,
+   "fer_cpp_py": 0.135,
+   "fer_cpp_cpp": 0.135,
+   "fer_py_pyfloat": 0.135,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 1.2774067137809189,
+     "py_py": 42.99110017783932,
+     "py_cpp": 42.99110017783932,
+     "cpp_py": 42.99110017783932,
+     "cpp_cpp": 42.99110017783932,
+     "py_pyfloat": 42.99110017783932
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.8984067137809187,
+     "py_py": 61.12723687124163,
+     "py_cpp": 61.12723687124163,
+     "cpp_py": 61.12723687124163,
+     "cpp_cpp": 61.12723687124163,
+     "py_pyfloat": 61.12723687124163
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 5.0509420624678114e-05
+  },
+  {
+   "cell": "main/64-QAM 5/6/256B/clean/18dB",
+   "set": "main",
+   "mode": "64-QAM 5/6",
+   "size": 256,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.05522968197879859,
+   "tx_rel_rms_max": 1.0889946429990459e-07,
+   "fer_py_py": 0.71,
+   "fer_py_cpp": 0.71,
+   "fer_cpp_py": 0.71,
+   "fer_cpp_cpp": 0.71,
+   "fer_py_pyfloat": 0.7050000000000001,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 9,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.48744204946996467,
+     "py_py": 1.2184422756424431,
+     "py_cpp": 1.2184422756424431,
+     "cpp_py": 1.2184422756424431,
+     "cpp_cpp": 1.2184422756424431,
+     "py_pyfloat": 1.2394499010845537
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.10844204946996466,
+     "py_py": 5.476842266472461,
+     "py_cpp": 5.476842266472461,
+     "cpp_py": 5.476842266472461,
+     "cpp_cpp": 5.476842266472461,
+     "py_pyfloat": 5.57127058141164
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 5.0324897667763935e-05
+  },
+  {
+   "cell": "main/64-QAM 5/6/256B/ALPINE/18dB",
+   "set": "main",
+   "mode": "64-QAM 5/6",
+   "size": 256,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.05522968197879859,
+   "tx_rel_rms_max": 1.0864577844661905e-07,
+   "fer_py_py": 0.655,
+   "fer_py_cpp": 0.655,
+   "fer_cpp_py": 0.655,
+   "fer_cpp_cpp": 0.655,
+   "fer_py_pyfloat": 0.6599999999999999,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 1,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.48744204946996467,
+     "py_py": 1.4495261555056647,
+     "py_cpp": 1.4495261555056647,
+     "cpp_py": 1.4495261555056647,
+     "cpp_cpp": 1.4495261555056647,
+     "py_pyfloat": 1.4285185300635541
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.10844204946996466,
+     "py_py": 6.515553730803444,
+     "py_cpp": 6.515553730803444,
+     "cpp_py": 6.515553730803444,
+     "cpp_cpp": 6.515553730803444,
+     "py_pyfloat": 6.421125415864266
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 5.2209834791483445e-05
+  },
+  {
+   "cell": "main/64-QAM 5/6/2048B/clean/18dB",
+   "set": "main",
+   "mode": "64-QAM 5/6",
+   "size": 2048,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.16448763250883394,
+   "tx_rel_rms_max": 9.791767615332468e-08,
+   "fer_py_py": 1.0,
+   "fer_py_cpp": 1.0,
+   "fer_cpp_py": 1.0,
+   "fer_cpp_cpp": 1.0,
+   "fer_py_pyfloat": 1.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.5967,
+     "py_py": 0.0,
+     "py_cpp": 0.0,
+     "cpp_py": 0.0,
+     "cpp_cpp": 0.0,
+     "py_pyfloat": 0.0
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.2177,
+     "py_py": 0.0,
+     "py_cpp": 0.0,
+     "cpp_py": 0.0,
+     "cpp_cpp": 0.0,
+     "py_pyfloat": 0.0
+    }
+   },
+   "sinr_pay_db_abs_diff_max": null
+  },
+  {
+   "cell": "main/64-QAM 5/6/2048B/ALPINE/18dB",
+   "set": "main",
+   "mode": "64-QAM 5/6",
+   "size": 2048,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.16448763250883394,
+   "tx_rel_rms_max": 9.783240218461666e-08,
+   "fer_py_py": 0.795,
+   "fer_py_cpp": 0.795,
+   "fer_cpp_py": 0.795,
+   "fer_cpp_cpp": 0.795,
+   "fer_py_pyfloat": 0.795,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.5967,
+     "py_py": 5.628825205295792,
+     "py_cpp": 5.628825205295792,
+     "cpp_py": 5.628825205295792,
+     "cpp_cpp": 5.628825205295792,
+     "py_pyfloat": 5.628825205295792
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.2177,
+     "py_py": 15.428203950390442,
+     "py_cpp": 15.428203950390442,
+     "cpp_py": 15.428203950390442,
+     "cpp_cpp": 15.428203950390442,
+     "py_pyfloat": 15.428203950390442
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.9233542792848084e-05
+  },
+  {
+   "cell": "main/64-QAM 5/6/7936B/clean/18dB",
+   "set": "main",
+   "mode": "64-QAM 5/6",
+   "size": 7936,
+   "scenario": "clean",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.5231448763250883,
+   "tx_rel_rms_max": 9.383665198478148e-08,
+   "fer_py_py": 1.0,
+   "fer_py_cpp": 1.0,
+   "fer_cpp_py": 1.0,
+   "fer_cpp_cpp": 1.0,
+   "fer_py_pyfloat": 1.0,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.9553572438162544,
+     "py_py": 0.0,
+     "py_cpp": 0.0,
+     "cpp_py": 0.0,
+     "cpp_cpp": 0.0,
+     "py_pyfloat": 0.0
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.5763572438162544,
+     "py_py": 0.0,
+     "py_cpp": 0.0,
+     "cpp_py": 0.0,
+     "cpp_cpp": 0.0,
+     "py_pyfloat": 0.0
+    }
+   },
+   "sinr_pay_db_abs_diff_max": null
+  },
+  {
+   "cell": "main/64-QAM 5/6/7936B/ALPINE/18dB",
+   "set": "main",
+   "mode": "64-QAM 5/6",
+   "size": 7936,
+   "scenario": "ALPINE",
+   "esn0_db": 18.0,
+   "cases": 200,
+   "burst_s": 0.5231448763250883,
+   "tx_rel_rms_max": 9.386756454528839e-08,
+   "fer_py_py": 0.87,
+   "fer_py_cpp": 0.87,
+   "fer_cpp_py": 0.87,
+   "fer_cpp_cpp": 0.87,
+   "fer_py_pyfloat": 0.87,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.9553572438162544,
+     "py_py": 8.639113853401001,
+     "py_cpp": 8.639113853401001,
+     "cpp_py": 8.639113853401001,
+     "cpp_cpp": 8.639113853401001,
+     "py_pyfloat": 8.639113853401001
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.5763572438162544,
+     "py_py": 14.320007406085866,
+     "py_cpp": 14.320007406085866,
+     "cpp_py": 14.320007406085866,
+     "cpp_cpp": 14.320007406085866,
+     "py_pyfloat": 14.320007406085866
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.589925511311321e-05
+  },
+  {
+   "cell": "thr/QPSK 1/2/256B/ALPINE/5.6dB",
+   "set": "thr",
+   "mode": "QPSK 1/2",
+   "size": 256,
+   "scenario": "ALPINE",
+   "esn0_db": 5.6,
+   "cases": 100,
+   "burst_s": 0.11812720848056538,
+   "tx_rel_rms_max": 1.1430291253174238e-07,
+   "fer_py_py": 0.29000000000000004,
+   "fer_py_cpp": 0.29000000000000004,
+   "fer_cpp_py": 0.29000000000000004,
+   "fer_cpp_cpp": 0.29000000000000004,
+   "fer_py_pyfloat": 0.29000000000000004,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.5503395759717314,
+     "py_py": 2.6421505257595537,
+     "py_cpp": 2.6421505257595537,
+     "cpp_py": 2.6421505257595537,
+     "cpp_cpp": 2.6421505257595537,
+     "py_pyfloat": 2.6421505257595537
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.17133957597173144,
+     "py_py": 8.486539036608228,
+     "py_cpp": 8.486539036608228,
+     "cpp_py": 8.486539036608228,
+     "cpp_cpp": 8.486539036608228,
+     "py_pyfloat": 8.486539036608228
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 6.328186714199546e-06
+  },
+  {
+   "cell": "thr/QPSK 1/2/2048B/ALPINE/5.6dB",
+   "set": "thr",
+   "mode": "QPSK 1/2",
+   "size": 2048,
+   "scenario": "ALPINE",
+   "esn0_db": 5.6,
+   "cases": 100,
+   "burst_s": 0.6641696113074201,
+   "tx_rel_rms_max": 1.139270421440628e-07,
+   "fer_py_py": 0.31000000000000005,
+   "fer_py_cpp": 0.31000000000000005,
+   "fer_cpp_py": 0.31000000000000005,
+   "fer_cpp_cpp": 0.31000000000000005,
+   "fer_py_pyfloat": 0.31000000000000005,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 1.0963819787985862,
+     "py_py": 10.311150874978772,
+     "py_cpp": 10.311150874978772,
+     "cpp_py": 10.311150874978772,
+     "cpp_cpp": 10.311150874978772,
+     "py_pyfloat": 10.311150874978772
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.7173819787985862,
+     "py_py": 15.75863394133853,
+     "py_cpp": 15.75863394133853,
+     "cpp_py": 15.75863394133853,
+     "cpp_cpp": 15.75863394133853,
+     "py_pyfloat": 15.75863394133853
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.951135489150715e-06
+  },
+  {
+   "cell": "thr/QPSK 1/2/7936B/ALPINE/5.6dB",
+   "set": "thr",
+   "mode": "QPSK 1/2",
+   "size": 7936,
+   "scenario": "ALPINE",
+   "esn0_db": 5.6,
+   "cases": 100,
+   "burst_s": 2.4553710247349825,
+   "tx_rel_rms_max": 1.1370244312008185e-07,
+   "fer_py_py": 0.4,
+   "fer_py_cpp": 0.4,
+   "fer_cpp_py": 0.4,
+   "fer_cpp_cpp": 0.4,
+   "fer_py_pyfloat": 0.4,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 2.8875833922261487,
+     "py_py": 13.191930699751254,
+     "py_cpp": 13.191930699751254,
+     "cpp_py": 13.191930699751254,
+     "cpp_cpp": 13.191930699751254,
+     "py_pyfloat": 13.191930699751254
+    },
+    "h3_batch_neon": {
+     "exchange_s": 2.5085833922261487,
+     "py_py": 15.184984528736738,
+     "py_cpp": 15.184984528736738,
+     "cpp_py": 15.184984528736738,
+     "cpp_cpp": 15.184984528736738,
+     "py_pyfloat": 15.184984528736738
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 3.511927251764746e-05
+  },
+  {
+   "cell": "thr/16-QAM 3/4/256B/ALPINE/14.7dB",
+   "set": "thr",
+   "mode": "16-QAM 3/4",
+   "size": 256,
+   "scenario": "ALPINE",
+   "esn0_db": 14.7,
+   "cases": 100,
+   "burst_s": 0.0657243816254417,
+   "tx_rel_rms_max": 1.0711788368065964e-07,
+   "fer_py_py": 0.35,
+   "fer_py_cpp": 0.35,
+   "fer_cpp_py": 0.35,
+   "fer_cpp_cpp": 0.35,
+   "fer_py_pyfloat": 0.35,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.4979367491166078,
+     "py_py": 2.6734319215476443,
+     "py_cpp": 2.6734319215476443,
+     "cpp_py": 2.6734319215476443,
+     "cpp_cpp": 2.6734319215476443,
+     "py_pyfloat": 2.6734319215476443
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.11893674911660776,
+     "py_py": 11.19250366171407,
+     "py_cpp": 11.19250366171407,
+     "cpp_py": 11.19250366171407,
+     "cpp_cpp": 11.19250366171407,
+     "py_pyfloat": 11.19250366171407
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.8537643536405994e-05
+  },
+  {
+   "cell": "thr/16-QAM 3/4/2048B/ALPINE/14.7dB",
+   "set": "thr",
+   "mode": "16-QAM 3/4",
+   "size": 2048,
+   "scenario": "ALPINE",
+   "esn0_db": 14.7,
+   "cases": 100,
+   "burst_s": 0.24777385159010606,
+   "tx_rel_rms_max": 9.805197079701623e-08,
+   "fer_py_py": 0.31000000000000005,
+   "fer_py_cpp": 0.31000000000000005,
+   "fer_cpp_py": 0.31000000000000005,
+   "fer_cpp_cpp": 0.31000000000000005,
+   "fer_py_pyfloat": 0.31000000000000005,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.6799862190812722,
+     "py_py": 16.625278105303522,
+     "py_cpp": 16.625278105303522,
+     "cpp_py": 16.625278105303522,
+     "cpp_cpp": 16.625278105303522,
+     "py_pyfloat": 16.625278105303522
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.30098621908127215,
+     "py_py": 37.559726270880994,
+     "py_cpp": 37.559726270880994,
+     "cpp_py": 37.559726270880994,
+     "cpp_cpp": 37.559726270880994,
+     "py_pyfloat": 37.559726270880994
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.922607712565252e-05
+  },
+  {
+   "cell": "thr/16-QAM 3/4/7936B/ALPINE/14.7dB",
+   "set": "thr",
+   "mode": "16-QAM 3/4",
+   "size": 7936,
+   "scenario": "ALPINE",
+   "esn0_db": 14.7,
+   "cases": 100,
+   "burst_s": 0.8451943462897529,
+   "tx_rel_rms_max": 9.56006228395025e-08,
+   "fer_py_py": 0.35,
+   "fer_py_cpp": 0.35,
+   "fer_cpp_py": 0.35,
+   "fer_cpp_cpp": 0.35,
+   "fer_py_pyfloat": 0.35,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 1.2774067137809189,
+     "py_py": 32.30545100068851,
+     "py_cpp": 32.30545100068851,
+     "cpp_py": 32.30545100068851,
+     "cpp_cpp": 32.30545100068851,
+     "py_pyfloat": 32.30545100068851
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.898406713780919,
+     "py_py": 45.9337618107596,
+     "py_cpp": 45.9337618107596,
+     "cpp_py": 45.9337618107596,
+     "cpp_cpp": 45.9337618107596,
+     "py_pyfloat": 45.9337618107596
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.947186469905773e-05
+  },
+  {
+   "cell": "thr/64-QAM 5/6/256B/ALPINE/21.8dB",
+   "set": "thr",
+   "mode": "64-QAM 5/6",
+   "size": 256,
+   "scenario": "ALPINE",
+   "esn0_db": 21.8,
+   "cases": 100,
+   "burst_s": 0.05522968197879859,
+   "tx_rel_rms_max": 1.0826247371383082e-07,
+   "fer_py_py": 0.24,
+   "fer_py_cpp": 0.24,
+   "fer_cpp_py": 0.24,
+   "fer_cpp_cpp": 0.24,
+   "fer_py_pyfloat": 0.24,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.48744204946996467,
+     "py_py": 3.193159067200885,
+     "py_cpp": 3.193159067200885,
+     "cpp_py": 3.193159067200885,
+     "cpp_cpp": 3.193159067200885,
+     "py_pyfloat": 3.193159067200885
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.10844204946996466,
+     "py_py": 14.353103870755415,
+     "py_cpp": 14.353103870755415,
+     "cpp_py": 14.353103870755415,
+     "cpp_cpp": 14.353103870755415,
+     "py_pyfloat": 14.353103870755415
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.980619418759602e-05
+  },
+  {
+   "cell": "thr/64-QAM 5/6/2048B/ALPINE/21.8dB",
+   "set": "thr",
+   "mode": "64-QAM 5/6",
+   "size": 2048,
+   "scenario": "ALPINE",
+   "esn0_db": 21.8,
+   "cases": 100,
+   "burst_s": 0.16448763250883394,
+   "tx_rel_rms_max": 9.810361410550885e-08,
+   "fer_py_py": 0.31000000000000005,
+   "fer_py_cpp": 0.31000000000000005,
+   "fer_cpp_py": 0.31000000000000005,
+   "fer_cpp_cpp": 0.31000000000000005,
+   "fer_py_pyfloat": 0.31000000000000005,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 2,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.5967,
+     "py_py": 18.94580191050779,
+     "py_cpp": 18.94580191050779,
+     "cpp_py": 18.94580191050779,
+     "cpp_cpp": 18.94580191050779,
+     "py_pyfloat": 18.94580191050779
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.2177,
+     "py_py": 51.92907671107027,
+     "py_cpp": 51.92907671107027,
+     "cpp_py": 51.92907671107027,
+     "cpp_cpp": 51.92907671107027,
+     "py_pyfloat": 51.92907671107027
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.8033855438944784e-05
+  },
+  {
+   "cell": "thr/64-QAM 5/6/7936B/ALPINE/21.8dB",
+   "set": "thr",
+   "mode": "64-QAM 5/6",
+   "size": 7936,
+   "scenario": "ALPINE",
+   "esn0_db": 21.8,
+   "cases": 100,
+   "burst_s": 0.5231448763250884,
+   "tx_rel_rms_max": 9.372683661067075e-08,
+   "fer_py_py": 0.32999999999999996,
+   "fer_py_cpp": 0.32999999999999996,
+   "fer_cpp_py": 0.32999999999999996,
+   "fer_cpp_cpp": 0.32999999999999996,
+   "fer_py_pyfloat": 0.32999999999999996,
+   "disagree_py_vs_cpp_rx": 0,
+   "disagree_same_rec_py_tx": 0,
+   "disagree_same_rec_cpp_tx": 0,
+   "disagree_tx_effect_py_rx": 0,
+   "disagree_int_vs_float_viterbi": 0,
+   "cw_pattern_differs_py_vs_cpp": 0,
+   "goodput_kbps": {
+    "sdr-dev": {
+     "exchange_s": 0.9553572438162545,
+     "py_py": 44.52466370598976,
+     "py_cpp": 44.52466370598976,
+     "cpp_py": 44.52466370598976,
+     "cpp_cpp": 44.52466370598976,
+     "py_pyfloat": 44.52466370598976
+    },
+    "h3_batch_neon": {
+     "exchange_s": 0.5763572438162545,
+     "py_py": 73.80311509290406,
+     "py_cpp": 73.80311509290406,
+     "cpp_py": 73.80311509290406,
+     "cpp_cpp": 73.80311509290406,
+     "py_pyfloat": 73.80311509290406
+    }
+   },
+   "sinr_pay_db_abs_diff_max": 4.874410680955066e-05
+  }
+ ],
+ "disagreements": [],
+ "totals": {
+  "cases": 4500,
+  "py_py": 3121,
+  "py_cpp": 3121,
+  "cpp_py": 3121,
+  "cpp_cpp": 3121,
+  "py_pyfloat": 3121,
+  "disagree_py_vs_cpp_rx": 0,
+  "disagree_cross": 0,
+  "disagree_tx_effect": 0,
+  "tx_rel_rms_max": 1.1449697498640914e-07
+ },
+ "note": "Task 0088: goodput columns recomputed from the stored burst times and FERs of analysis/results/loopback_0075 (no C++ loopback rerun); everything else unchanged."
+}

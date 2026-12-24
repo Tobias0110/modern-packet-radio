@@ -1,0 +1,17 @@
+#!/bin/bash
+# Fetch results from the container into the local repo. Never overwrites a newer local file.
+# Usage: sim-sync-down [REPO_DIR] [PATH ...]    PATHs relative to the repo, default: analysis/results sim
+set -euo pipefail
+REPO=.
+# the first argument is the repo folder only when it is one (CLAUDE.md and modem/ inside), so an existing results
+# folder given as PATH is never mistaken for the repo
+if [ $# -gt 0 ] && [ -f "$1/CLAUDE.md" ] && [ -d "$1/modem" ]; then REPO=$1; shift; fi
+[ -f "$REPO/CLAUDE.md" ] && [ -d "$REPO/modem" ] || { echo "not the modern-packet-radio repo: $REPO (run from the repo root)" >&2; exit 1; }
+PATHS=("$@"); [ ${#PATHS[@]} -gt 0 ] || PATHS=(analysis/results sim)
+for p in "${PATHS[@]}"; do
+    mkdir -p "$REPO/$p"
+    rsync -az --update --partial --human-readable \
+        --exclude '__pycache__/' --exclude '*.cf32' --exclude '*.cu8' --exclude '*.sigmf-data' \
+        "sim-box:/work/modern-packet-radio/$p/" "$REPO/$p/"
+done
+echo "done: ${PATHS[*]}"

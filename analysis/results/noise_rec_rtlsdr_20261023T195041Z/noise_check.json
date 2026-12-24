@@ -1,0 +1,65 @@
+{
+ "recording": "rec_rtlsdr_20261023T195041Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 19.7
+ },
+ "centre_hz": 144955030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 40.0,
+ "windows": 800,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -9.962882365012906,
+  "median": -9.856486943416982,
+  "p90": -8.240129232954443
+ },
+ "noise_dbm": {
+  "p10": -53.567920896265136,
+  "median": -53.461525474669216,
+  "p90": -51.84516776420668
+ },
+ "dbm_per_dbfs": -43.605038531252234,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -97.95915640609208,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=19.7",
+ "noise_gaps_dbfs": -9.66309838527338,
+ "noise_gaps_dbm": -53.26813691652561,
+ "bursts_detected": 0.0,
+ "noise_adjacent_dbfs": -46.25943455290365,
+ "noise_adjacent_dbm": -89.86447308415589,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": 1.0,
+ "noise_used": "adjacent band (signal without gaps in the channel)",
+ "noise_used_dbm": -89.86447308415589,
+ "dynamic_range_limited": 1.0,
+ "excess_db": 8.094683321936188,
+ "verdict": "no verdict: the signal is 36 dB above the noise estimate, which is then limited by the receiver's dynamic range (upper bound); repeat with the transmitter off or farther away",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842542.20703125,
+   145005017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": -15.262353512290527,
+  "floor_dbfs_per_bin_median": -74.40816497802734,
+  "dc_spike": {
+   "level_dbfs_bin": -68.00663757324219,
+   "above_floor_db": 6.259407043457031,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [],
+  "spurs_total": 0
+ },
+ "site": null,
+ "note": "",
+ "position": null,
+ "analysis_s": 2.8445143699645996
+}

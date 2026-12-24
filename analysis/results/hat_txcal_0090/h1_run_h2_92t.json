@@ -1,0 +1,180 @@
+{
+ "step": "h1_run",
+ "task": "0090 H1 (HAT group 6a)",
+ "start": "2026-12-13T12:28:35.557527+00:00",
+ "commit": "c434f6a",
+ "cabling": "J2 -> 40 dB -> J1 (as left by task 0089); no FSU; fan on",
+ "freq_mhz": 430.0,
+ "tx_offset_hz": 20000,
+ "board_id": "hat-4206e123",
+ "limits": {
+  "j1_limit_dbm": -30.0,
+  "j2_limit_dbm": 10.0,
+  "j2_target_dbm": 9.5,
+  "pads_db": 40.0,
+  "jump_margin_db": 2.0,
+  "rx_peak_target_dbfs": -12.0,
+  "temp_stop_mc": 75000
+ },
+ "conditions": {
+  "corr": {
+   "condition": "corr",
+   "gain": [
+    3,
+    4
+   ],
+   "rx": {
+    "rx": [
+     1,
+     8
+    ],
+    "path": "cable",
+    "peak_dbfs": -4.14232691490132,
+    "lines_dbfs": [
+     -13.367422231746163,
+     -9.126692998019353
+    ],
+    "bin_noise_dbfs": -134.0,
+    "burst_mean_rx_dbfs": -19.53566910950245,
+    "peak_dbfs_corrected": -12.14232691490132,
+    "rx_offset_db": -8.0
+   },
+   "modes": {
+    "10": {
+     "board_rc": 0,
+     "board_s": 78.4,
+     "args": [
+      "play",
+      "--file",
+      "bench/hat_0090_files/corr_m10.i2sf",
+      "--dac-gain",
+      "3",
+      "--mixer-gain",
+      "4",
+      "--rx-lna",
+      "1",
+      "--rx-pga",
+      "8",
+      "--pred-dbm",
+      "9.50",
+      "--loop-seconds",
+      "60"
+     ],
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "items": [
+      "PASS  stream: {\"frames\": 106420, \"seconds\": 0.7094666666666667, \"peak_comp_fs\": 0.26924045477062464, \"env_peak_fs\": 0.3594722334947364, \"env_peak_dbfs\": -8.886692998847714, \"mean_dbfs\": -17.181070541155304}",
+      "PASS  predict: {\"model_dbm\": 14.2, \"pc_dbm\": 9.5, \"used_dbm\": 9.5, \"limit_dbm\": 10.0, \"refused\": null}",
+      "PASS  pre_mode: MODE 0x03 before the burst",
+      "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+      "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+      "PASS  loopback_off: CK_SEL 2: no loopback bit",
+      "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+      "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+      "#temp_start 43329",
+      "#temp_end 43329 throttled 0x0",
+      "PASS  burst: tx on, stream played (exit 0), TX bits off again",
+      "PASS  thermal: Pi 43329 -> 43329 mC, throttled 0x0",
+      "PASS  loop: {\"exit\": 0, \"wall_s\": 60.338, \"cycles\": 85, \"mlock\": 1, \"fifo_ok\": 1, \"memory_mb\": 2.184, \"xruns_capture\": 0, \"xruns_playback\": 0, \"xrun_events_dropped\": 0, \"xrun_events\": [], \"snapshots\": 1}",
+      "#play_done loop 60 capdir /home/klaus/work/hat0088/playcap",
+      "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+      "PASS  loopback_off: CK_SEL 2: no loopback bit",
+      "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+      "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+      "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+      "SUMMARY txcal_play: OK (16 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_play_summary.json"
+     ],
+     "xrun_lines": [],
+     "loop_lines": [
+      "#play_file {\"frames\": 106420, \"seconds\": 0.7094666666666667, \"peak_comp_fs\": 0.26924045477062464, \"env_peak_fs\": 0.3594722334947364, \"env_peak_dbfs\": -8.886692998847714, \"mean_dbfs\": -17.181070541155304}",
+      "#loopstart temp 42355 seconds 60",
+      "#play started 1797164933.629222291 loop 60",
+      "#loop_t 60 s temp 41868",
+      "#loop_ps end   3  FF     70  0.0 bash",
+      "#loop_ps end   3  FF     70  116 a1_bench",
+      "#play done rc 0",
+      "#loop_summary {\"exit\": 0, \"wall_s\": 60.338, \"cycles\": 85, \"mlock\": 1, \"fifo_ok\": 1, \"memory_mb\": 2.184, \"xruns_capture\": 0, \"xruns_playback\": 0, \"xrun_events_dropped\": 0, \"xrun_events\": [], \"snapshots\": 1}",
+      "#play_done loop 60 capdir /home/klaus/work/hat0088/playcap"
+     ],
+     "captures": 1,
+     "loop": {
+      "exit": 0,
+      "wall_s": 60.338,
+      "cycles": 85,
+      "mlock": 1,
+      "fifo_ok": 1,
+      "memory_mb": 2.184,
+      "xruns_capture": 0,
+      "xruns_playback": 0,
+      "xrun_events_dropped": 0,
+      "xrun_events": [],
+      "snapshots": [
+       {
+        "index": 0,
+        "start_frame": 0,
+        "cycle": 0,
+        "xrun_inside": false,
+        "written": true
+       }
+      ],
+      "temp_c": 42.8
+     },
+     "xrun_snapshots": [],
+     "burst_mean_rx_dbfs": -20.57,
+     "burst_mean_j2_dbm_est": -4.27
+    }
+   },
+   "setups": [
+    {
+     "args": [
+      "setup",
+      "--freq-mhz",
+      "430.0",
+      "--tx-offset-hz",
+      "20000",
+      "--rx-lna",
+      "1",
+      "--rx-pga",
+      "8"
+     ],
+     "rc": 0,
+     "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; i2s_duplex (play --starts) on core 2, SCHED_FIFO 80; this script (control only) re-executed by board_placement.sh on cores 0-1 SCHED_FIFO 1 (task 0091; before: core 2 FIFO 80) (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+     "words": "#words tx 11741867 rx 11741321 delta 546",
+     "items": [
+      "PASS  pa_safe: hat_pa safe",
+      "INFO  devices: capture hw:1,0, playback hw:1,1",
+      "PASS  init: init-rx-b2 (TX off)",
+      "PASS  freq: TX LO 430.0 MHz (word 11741867), RX LO 429.980000 MHz (word 11741321): offset 546 words = 19995.1 Hz",
+      "INFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 8, 'rx_zin_200': 0}",
+      "PASS  pll_rx: RX PLL locked at 429.980000 MHz",
+      "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+      "PASS  loopback_off: CK_SEL 2: no loopback bit",
+      "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+      "PASS  txfe2_reset: TXFE2 = 0x1F (measured reset: tank cap 3, res 7)",
+      "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+      "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+      "SUMMARY txcal_setup: OK (10 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_setup_summary.json"
+     ]
+    }
+   ],
+   "board_id": "hat-4206e123",
+   "hat_uuid": null,
+   "delta_words": 546,
+   "end": {
+    "rc": 0,
+    "summary": [
+     "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+     "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+    ]
+   }
+  }
+ },
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY txcal_end: OK (6 pass, 0 fail) -> /home/klaus/work/hat0088_txcal_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

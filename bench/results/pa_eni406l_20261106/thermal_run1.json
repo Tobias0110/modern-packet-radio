@@ -1,0 +1,48 @@
+{
+ "start": "2026-11-06T16:33:05.188Z",
+ "chain_db": 28.0,
+ "gain": 44,
+ "rms_dbfs": -12.0,
+ "gap_ms": 300.0,
+ "minutes": 10,
+ "points": [
+  {
+   "t_s": 0.0,
+   "fc_burst_dbm": 24.675157240931384,
+   "fc_overload": 0,
+   "2f_burst_dbm": -22.36162207897443,
+   "2f_overload": 0,
+   "fc_drift_db": 0.0,
+   "2f_drift_db": 0.0
+  },
+  {
+   "t_s": 60.9,
+   "fc_burst_dbm": 24.722049379832917,
+   "fc_overload": 0,
+   "2f_burst_dbm": -23.248121266508647,
+   "2f_overload": 0,
+   "fc_drift_db": 0.04689213890153354,
+   "2f_drift_db": -0.8864991875342163
+  },
+  {
+   "t_s": 120.4,
+   "fc_burst_dbm": 24.60849887457558,
+   "fc_overload": 0,
+   "2f_burst_dbm": -23.445806542305327,
+   "2f_overload": 0,
+   "fc_drift_db": -0.06665836635580291,
+   "2f_drift_db": -1.084184463330896
+  }
+ ],
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "cf24d30-dirty"
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "stopped": "drift above 1 dB",
+ "stop": "2026-11-06T16:35:14.803Z"
+}

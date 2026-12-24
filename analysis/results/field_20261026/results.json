@@ -1,0 +1,7283 @@
+{
+ "rec_rtlsdr_20261026T085433Z": {
+  "label": "rec_rtlsdr_20261026T085433Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": -10.0,
+  "tx_gain": 52.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.961,
+   "fixes": 4499,
+   "speed_median_mps": 0.04,
+   "speed_p90_mps": 0.073,
+   "speed_max_mps": 0.184,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0204,
+    "p90": 0.0484
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1244,
+   "found": 1244,
+   "header_failed": 0,
+   "lost": 0,
+   "seq_range": [
+    5855,
+    7098
+   ],
+   "field_check_found": 1244,
+   "field_check_header_ok": 1244
+  },
+  "snr_db_median_found": 14.8188,
+  "noise_dbm_median": -115.2054,
+  "noise_gap_median_dbm": -115.3555,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 0.84,
+   "burst_k_factor_db": 14.5286,
+   "large_scale_1s_std_db": 0.95,
+   "large_scale_1s_range_db": [
+    -37.8803,
+    -35.1853
+   ],
+   "small_scale_std_db": 0.3461,
+   "small_scale_k_factor_db": 24.9105,
+   "small_scale_fade_depth_db": {
+    "1": 1.0613,
+    "5": 0.4812,
+    "10": 0.322
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 72823,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7867,
+    "sinr_pay_median_db": 14.9169,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7759,
+    "sinr_pay_median_db": 15.043,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7632,
+    "sinr_pay_median_db": 15.0422,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7419,
+    "sinr_pay_median_db": 15.0217,
+    "sinr_pilot_median_db_failed": 15.0445
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7324,
+    "sinr_pay_median_db": 15.135,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0003,
+    "snr_median_db": 14.7856,
+    "sinr_pay_median_db": 15.1851,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0052,
+    "snr_median_db": 14.7694,
+    "sinr_pay_median_db": 15.1776,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0707,
+    "snr_median_db": 14.7176,
+    "sinr_pay_median_db": 15.3051,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.65,
+    "per_of_sent": 0.65,
+    "per_awgn_predicted": 0.9964,
+    "snr_median_db": 14.7221,
+    "sinr_pay_median_db": 15.6404,
+    "sinr_pilot_median_db_failed": 14.8469
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9996,
+    "snr_median_db": 14.724,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 15.5502
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 14.7169,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 15.2413
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7793,
+    "sinr_pay_median_db": 17.7472,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7497,
+    "sinr_pay_median_db": 18.0343,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7276,
+    "sinr_pay_median_db": 18.3306,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8916,
+    "sinr_pay_median_db": 17.9178,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8266,
+    "sinr_pay_median_db": 18.1165,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 39,
+    "found": 38,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0256,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9901,
+    "sinr_pay_median_db": 18.2138,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9776,
+    "sinr_pay_median_db": 18.0069,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 14.8616,
+    "sinr_pay_median_db": 18.1658,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0667,
+    "per_of_sent": 0.0667,
+    "per_awgn_predicted": 0.335,
+    "snr_median_db": 14.8632,
+    "sinr_pay_median_db": 18.3337,
+    "sinr_pilot_median_db_failed": 17.6667
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.1333,
+    "per_of_sent": 0.1333,
+    "per_awgn_predicted": 0.7951,
+    "snr_median_db": 14.8558,
+    "sinr_pay_median_db": 18.3929,
+    "sinr_pilot_median_db_failed": 18.1021
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.5333,
+    "per_of_sent": 0.5333,
+    "per_awgn_predicted": 0.9984,
+    "snr_median_db": 14.9192,
+    "sinr_pay_median_db": 18.8816,
+    "sinr_pilot_median_db_failed": 18.5259
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9729,
+    "sinr_pay_median_db": 20.6128,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.6986,
+    "sinr_pay_median_db": 20.202,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 35,
+    "found": 35,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.512,
+    "sinr_pay_median_db": 20.5667,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9461,
+    "sinr_pay_median_db": 20.7992,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9186,
+    "sinr_pay_median_db": 21.2167,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9151,
+    "sinr_pay_median_db": 21.2972,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9179,
+    "sinr_pay_median_db": 21.073,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9494,
+    "sinr_pay_median_db": 21.2171,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0005,
+    "snr_median_db": 14.8436,
+    "sinr_pay_median_db": 21.0984,
+    "sinr_pilot_median_db_failed": 21.6494
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0119,
+    "snr_median_db": 14.8266,
+    "sinr_pay_median_db": 21.384,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.179,
+    "snr_median_db": 14.9172,
+    "sinr_pay_median_db": 21.2197,
+    "sinr_pilot_median_db_failed": null
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "13": {
+     "sent": 62,
+     "header_ok": 62,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 256,
+     "header_ok": 256,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 104,
+     "header_ok": 104,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 18,
+     "header_ok": 18,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    13.8194,
+    13.8882
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "13": {
+     "sent": 107,
+     "header_ok": 107,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 164,
+     "header_ok": 164,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 118,
+     "header_ok": 118,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    13.4864,
+    13.5619
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "13": {
+     "sent": 85,
+     "header_ok": 85,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 205,
+     "header_ok": 205,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 40,
+     "header_ok": 40,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 48,
+     "header_ok": 48,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 23,
+     "header_ok": 23,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 10,
+     "header_ok": 10,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 4,
+     "header_ok": 4,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    13.5554,
+    13.6764
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "all": {
+    "13": {
+     "sent": 254,
+     "header_ok": 254,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 625,
+     "header_ok": 625,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 262,
+     "header_ok": 262,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 66,
+     "header_ok": 66,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 23,
+     "header_ok": 23,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 10,
+     "header_ok": 10,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 4,
+     "header_ok": 4,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    13.5361,
+    13.6571
+   ],
+   "all_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 166,
+   "per_s": 0.9222,
+   "above_median_db_p50_p90": [
+    19.6592,
+    23.9525
+   ],
+   "interval_s_median": 0.644,
+   "period": {
+    "period_s": 0.0923,
+    "freq_hz": 10.8401,
+    "coherence": 0.8013
+   },
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 124,
+      "payload_fail": 3,
+      "per": 0.0242
+     },
+     "without_impulse": {
+      "bursts": 814,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 28,
+      "payload_fail": 2,
+      "per": 0.0714
+     },
+     "without_impulse": {
+      "bursts": 247,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 28,
+      "payload_fail": 0,
+      "per": 0.0
+     },
+     "without_impulse": {
+      "bursts": 270,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 68,
+      "payload_fail": 1,
+      "per": 0.0147
+     },
+     "without_impulse": {
+      "bursts": 297,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 0
+  },
+  "link_budget": {
+   "tx_port_dbm": -10.0,
+   "burst_power_dbm_median": -100.5777,
+   "loss_db": 90.5777,
+   "field_check_burst_power_dbm": -100.5441
+  },
+  "doppler": {
+   "bursts": 1244,
+   "expected_doppler_range_hz": [
+    -0.0577,
+    0.0568
+   ],
+   "fit_slope_cfo_per_expected_doppler": -409.3679,
+   "cfo_offset_hz": -284.2477,
+   "cfo_drift_hz_per_s": 0.9459,
+   "residual_rms_hz": 10.9868,
+   "residual_rms_without_doppler_hz": 12.2008,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -100.5441,
+   "noise_power_dbm": -114.8331,
+   "snr_db_34k_median": 14.1242,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T085842Z": {
+  "label": "rec_rtlsdr_20261026T085842Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": -10.0,
+  "tx_gain": 52.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.96,
+   "fixes": 4499,
+   "speed_median_mps": 0.042,
+   "speed_p90_mps": 0.076,
+   "speed_max_mps": 0.162,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0204,
+    "p90": 0.047
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1266,
+   "found": 1259,
+   "header_failed": 2,
+   "lost": 5,
+   "seq_range": [
+    7543,
+    8808
+   ],
+   "field_check_found": 1261,
+   "field_check_header_ok": 1259
+  },
+  "snr_db_median_found": 15.2024,
+  "noise_dbm_median": -116.0907,
+  "noise_gap_median_dbm": -115.81,
+  "loss_stretches": [
+   {
+    "t_start_s": 9.5547,
+    "t_end_s": 10.3083,
+    "bursts": 7,
+    "header_failed": 2,
+    "power_in_dbm": -98.999,
+    "power_around_dbm": -98.8818,
+    "noise_dbm": -113.9969,
+    "speed_mps": 0.0392,
+    "power_drop_db": 0.1173,
+    "snr_in_db": 14.8583,
+    "kind": "signal present, no power drop: interference or receiver"
+   }
+  ],
+  "fading": {
+   "burst_power_std_db": 0.8462,
+   "burst_k_factor_db": 14.3377,
+   "large_scale_1s_std_db": 0.8488,
+   "large_scale_1s_range_db": [
+    -37.8526,
+    -35.5861
+   ],
+   "small_scale_std_db": 0.3512,
+   "small_scale_k_factor_db": 24.6418,
+   "small_scale_fade_depth_db": {
+    "1": 1.0356,
+    "5": 0.4712,
+    "10": 0.3125
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 72239,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1659,
+    "sinr_pay_median_db": 15.7356,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.194,
+    "sinr_pay_median_db": 15.697,
+    "sinr_pilot_median_db_failed": 16.3115
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 33,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.175,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.2918,
+    "sinr_pay_median_db": 15.753,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1784,
+    "sinr_pay_median_db": 15.6224,
+    "sinr_pilot_median_db_failed": 12.2164
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.175,
+    "per_of_sent": 0.175,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.2644,
+    "sinr_pay_median_db": 15.9367,
+    "sinr_pilot_median_db_failed": 16.2114
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 15.3141,
+    "sinr_pay_median_db": 15.8918,
+    "sinr_pilot_median_db_failed": 15.4754
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.075,
+    "per_of_sent": 0.075,
+    "per_awgn_predicted": 0.001,
+    "snr_median_db": 15.2744,
+    "sinr_pay_median_db": 15.9337,
+    "sinr_pilot_median_db_failed": 15.9536
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0125,
+    "snr_median_db": 15.2328,
+    "sinr_pay_median_db": 15.9478,
+    "sinr_pilot_median_db_failed": 16.7456
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.2,
+    "per_of_sent": 0.2,
+    "per_awgn_predicted": 0.9898,
+    "snr_median_db": 15.2685,
+    "sinr_pay_median_db": 16.0293,
+    "sinr_pilot_median_db_failed": 16.306
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.925,
+    "per_of_sent": 0.925,
+    "per_awgn_predicted": 0.9991,
+    "snr_median_db": 15.259,
+    "sinr_pay_median_db": 16.229,
+    "sinr_pilot_median_db_failed": 15.9302
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 15.2048,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 16.2872
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.2721,
+    "sinr_pay_median_db": 18.5449,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1608,
+    "sinr_pay_median_db": 18.5232,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1167,
+    "sinr_pay_median_db": 18.2899,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1279,
+    "sinr_pay_median_db": 17.8382,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1181,
+    "sinr_pay_median_db": 18.4945,
+    "sinr_pilot_median_db_failed": 17.7324
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1404,
+    "sinr_pay_median_db": 18.4062,
+    "sinr_pilot_median_db_failed": 19.6591
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1525,
+    "sinr_pay_median_db": 18.684,
+    "sinr_pilot_median_db_failed": 18.1853
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.1,
+    "per_of_sent": 0.1,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1115,
+    "sinr_pay_median_db": 18.5016,
+    "sinr_pilot_median_db_failed": 18.626
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.1,
+    "per_of_sent": 0.1,
+    "per_awgn_predicted": 0.2304,
+    "snr_median_db": 15.0992,
+    "sinr_pay_median_db": 18.614,
+    "sinr_pilot_median_db_failed": 19.0838
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.15,
+    "per_of_sent": 0.15,
+    "per_awgn_predicted": 0.7624,
+    "snr_median_db": 15.056,
+    "sinr_pay_median_db": 18.8007,
+    "sinr_pilot_median_db_failed": 18.1854
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.575,
+    "per_of_sent": 0.575,
+    "per_awgn_predicted": 0.9982,
+    "snr_median_db": 15.016,
+    "sinr_pay_median_db": 18.9562,
+    "sinr_pilot_median_db_failed": 17.551
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 39,
+    "found": 38,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0256,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0914,
+    "sinr_pay_median_db": 20.5666,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9941,
+    "sinr_pay_median_db": 20.5146,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0752,
+    "sinr_pay_median_db": 20.4773,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.196,
+    "sinr_pay_median_db": 21.389,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1879,
+    "sinr_pay_median_db": 21.77,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3608,
+    "sinr_pay_median_db": 21.8092,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 37,
+    "found": 37,
+    "per_of_found": 0.027,
+    "per_of_sent": 0.027,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3454,
+    "sinr_pay_median_db": 21.7559,
+    "sinr_pilot_median_db_failed": 19.9429
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3885,
+    "sinr_pay_median_db": 21.7208,
+    "sinr_pilot_median_db_failed": 21.6336
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 15.4105,
+    "sinr_pay_median_db": 21.808,
+    "sinr_pilot_median_db_failed": 20.6867
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.075,
+    "per_of_sent": 0.075,
+    "per_awgn_predicted": 0.0024,
+    "snr_median_db": 15.3295,
+    "sinr_pay_median_db": 21.82,
+    "sinr_pilot_median_db_failed": 22.021
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.125,
+    "per_of_sent": 0.125,
+    "per_awgn_predicted": 0.027,
+    "snr_median_db": 15.2315,
+    "sinr_pay_median_db": 21.91,
+    "sinr_pilot_median_db_failed": 22.069
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "14": {
+     "sent": 112,
+     "header_ok": 105,
+     "lost_completely": 5
+    },
+    "15": {
+     "sent": 328,
+     "header_ok": 328,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    14.7438,
+    14.8588
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "13": {
+     "sent": 38,
+     "header_ok": 38,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 211,
+     "header_ok": 211,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 191,
+     "header_ok": 191,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    13.806,
+    13.9153
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "13": {
+     "sent": 18,
+     "header_ok": 18,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 130,
+     "header_ok": 130,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 224,
+     "header_ok": 224,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 7,
+     "header_ok": 7,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 6,
+     "header_ok": 6,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    13.7591,
+    14.012
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "all": {
+    "13": {
+     "sent": 56,
+     "header_ok": 56,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 453,
+     "header_ok": 446,
+     "lost_completely": 5
+    },
+    "15": {
+     "sent": 743,
+     "header_ok": 743,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 7,
+     "header_ok": 7,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 6,
+     "header_ok": 6,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    13.8078,
+    14.0218
+   ],
+   "all_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 759,
+   "per_s": 4.2167,
+   "above_median_db_p50_p90": [
+    19.1834,
+    25.3232
+   ],
+   "interval_s_median": 0.1833,
+   "period": {
+    "period_s": 0.0923,
+    "freq_hz": 10.8401,
+    "coherence": 0.4981
+   },
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 369,
+      "payload_fail": 33,
+      "per": 0.0894
+     },
+     "without_impulse": {
+      "bursts": 597,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 72,
+      "payload_fail": 16,
+      "per": 0.2222
+     },
+     "without_impulse": {
+      "bursts": 220,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 128,
+      "payload_fail": 8,
+      "per": 0.0625
+     },
+     "without_impulse": {
+      "bursts": 192,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 169,
+      "payload_fail": 9,
+      "per": 0.0533
+     },
+     "without_impulse": {
+      "bursts": 185,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 7,
+   "not_decoded": 7
+  },
+  "link_budget": {
+   "tx_port_dbm": -10.0,
+   "burst_power_dbm_median": -100.6222,
+   "loss_db": 90.6222,
+   "field_check_burst_power_dbm": -100.5904
+  },
+  "doppler": {
+   "bursts": 1259,
+   "expected_doppler_range_hz": [
+    -0.043,
+    0.0563
+   ],
+   "fit_slope_cfo_per_expected_doppler": 387.0666,
+   "cfo_offset_hz": -274.7276,
+   "cfo_drift_hz_per_s": 1.0863,
+   "residual_rms_hz": 9.2875,
+   "residual_rms_without_doppler_hz": 10.7178,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -100.5904,
+   "noise_power_dbm": -115.1625,
+   "snr_db_34k_median": 14.4178,
+   "header_crc_rate": 0.9984
+  }
+ },
+ "rec_rtlsdr_20261026T090352Z": {
+  "label": "rec_rtlsdr_20261026T090352Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": -10.0,
+  "tx_gain": 52.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.96,
+   "fixes": 4490,
+   "speed_median_mps": 0.04,
+   "speed_p90_mps": 0.074,
+   "speed_max_mps": 0.154,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0213,
+    "p90": 0.0515
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1196,
+   "found": 1196,
+   "header_failed": 0,
+   "lost": 0,
+   "seq_range": [
+    9691,
+    10886
+   ],
+   "field_check_found": 1196,
+   "field_check_header_ok": 1196
+  },
+  "snr_db_median_found": 14.3097,
+  "noise_dbm_median": -115.4322,
+  "noise_gap_median_dbm": -115.5146,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 0.4399,
+   "burst_k_factor_db": 21.4296,
+   "large_scale_1s_std_db": 0.4534,
+   "large_scale_1s_range_db": [
+    -38.1057,
+    -36.8837
+   ],
+   "small_scale_std_db": 0.3757,
+   "small_scale_k_factor_db": 23.9524,
+   "small_scale_fade_depth_db": {
+    "1": 1.0551,
+    "5": 0.5029,
+    "10": 0.3402
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 73464,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.2341,
+    "sinr_pay_median_db": 14.4723,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0667,
+    "per_of_sent": 0.0667,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.2625,
+    "sinr_pay_median_db": 14.5631,
+    "sinr_pilot_median_db_failed": 15.2357
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.1333,
+    "per_of_sent": 0.1333,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.2473,
+    "sinr_pay_median_db": 14.8562,
+    "sinr_pilot_median_db_failed": 15.1681
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.1667,
+    "per_of_sent": 0.1667,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.1733,
+    "sinr_pay_median_db": 13.4419,
+    "sinr_pilot_median_db_failed": 14.1164
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.1,
+    "per_of_sent": 0.1,
+    "per_awgn_predicted": 0.0002,
+    "snr_median_db": 14.291,
+    "sinr_pay_median_db": 14.93,
+    "sinr_pilot_median_db_failed": 15.8276
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.1,
+    "per_of_sent": 0.1,
+    "per_awgn_predicted": 0.0071,
+    "snr_median_db": 14.291,
+    "sinr_pay_median_db": 14.9546,
+    "sinr_pilot_median_db_failed": 13.8755
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.078,
+    "snr_median_db": 14.2478,
+    "sinr_pay_median_db": 14.9987,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.2667,
+    "per_of_sent": 0.2667,
+    "per_awgn_predicted": 0.3551,
+    "snr_median_db": 14.1793,
+    "sinr_pay_median_db": 15.1605,
+    "sinr_pilot_median_db_failed": 13.6238
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.7667,
+    "per_of_sent": 0.7667,
+    "per_awgn_predicted": 0.9983,
+    "snr_median_db": 14.1928,
+    "sinr_pay_median_db": 15.6257,
+    "sinr_pilot_median_db_failed": 14.3208
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9998,
+    "snr_median_db": 14.1765,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 15.1518
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 14.1952,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 15.19
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.2576,
+    "sinr_pay_median_db": 17.163,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 39,
+    "found": 39,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.544,
+    "sinr_pay_median_db": 17.125,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.6009,
+    "sinr_pay_median_db": 17.4271,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7236,
+    "sinr_pay_median_db": 17.9247,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8594,
+    "sinr_pay_median_db": 18.0707,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8756,
+    "sinr_pay_median_db": 18.1671,
+    "sinr_pilot_median_db_failed": 17.7104
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.175,
+    "per_of_sent": 0.175,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.936,
+    "sinr_pay_median_db": 18.2584,
+    "sinr_pilot_median_db_failed": 18.9026
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.075,
+    "per_of_sent": 0.075,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8663,
+    "sinr_pay_median_db": 18.3576,
+    "sinr_pilot_median_db_failed": 18.0499
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.125,
+    "per_of_sent": 0.125,
+    "per_awgn_predicted": 0.2175,
+    "snr_median_db": 14.8661,
+    "sinr_pay_median_db": 18.4028,
+    "sinr_pilot_median_db_failed": 18.0038
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.075,
+    "per_of_sent": 0.075,
+    "per_awgn_predicted": 0.7425,
+    "snr_median_db": 14.875,
+    "sinr_pay_median_db": 18.4764,
+    "sinr_pilot_median_db_failed": 19.4365
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.55,
+    "per_of_sent": 0.55,
+    "per_awgn_predicted": 0.9984,
+    "snr_median_db": 14.8616,
+    "sinr_pay_median_db": 19.0003,
+    "sinr_pilot_median_db_failed": 18.1845
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7286,
+    "sinr_pay_median_db": 20.1056,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 13.7804,
+    "sinr_pay_median_db": 19.5897,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 13.2331,
+    "sinr_pay_median_db": 19.2005,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 13.196,
+    "sinr_pay_median_db": 19.1513,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 13.1659,
+    "sinr_pay_median_db": 19.3695,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 13.3151,
+    "sinr_pay_median_db": 19.2479,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 13.4467,
+    "sinr_pay_median_db": 19.5189,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 13.5228,
+    "sinr_pay_median_db": 19.6739,
+    "sinr_pilot_median_db_failed": 20.6815
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.15,
+    "per_of_sent": 0.15,
+    "per_awgn_predicted": 0.0066,
+    "snr_median_db": 13.6466,
+    "sinr_pay_median_db": 20.051,
+    "sinr_pilot_median_db_failed": 19.9763
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.125,
+    "per_of_sent": 0.125,
+    "per_awgn_predicted": 0.0987,
+    "snr_median_db": 13.7144,
+    "sinr_pay_median_db": 19.8829,
+    "sinr_pilot_median_db_failed": 19.4511
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 37,
+    "found": 37,
+    "per_of_found": 0.2162,
+    "per_of_sent": 0.2162,
+    "per_awgn_predicted": 0.5375,
+    "snr_median_db": 14.2571,
+    "sinr_pay_median_db": 20.7064,
+    "sinr_pilot_median_db_failed": 20.9759
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "12": {
+     "sent": 94,
+     "header_ok": 94,
+     "lost_completely": 0
+    },
+    "13": {
+     "sent": 24,
+     "header_ok": 24,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 194,
+     "header_ok": 194,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 18,
+     "header_ok": 18,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    12.5141,
+    12.5988
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "12": {
+     "sent": 16,
+     "header_ok": 16,
+     "lost_completely": 0
+    },
+    "13": {
+     "sent": 38,
+     "header_ok": 38,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 267,
+     "header_ok": 267,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 97,
+     "header_ok": 97,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 10,
+     "header_ok": 10,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    12.5872,
+    13.4894
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "12": {
+     "sent": 143,
+     "header_ok": 143,
+     "lost_completely": 0
+    },
+    "13": {
+     "sent": 142,
+     "header_ok": 142,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 143,
+     "header_ok": 143,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 9,
+     "header_ok": 9,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    12.4665,
+    12.6133
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "all": {
+    "12": {
+     "sent": 253,
+     "header_ok": 253,
+     "lost_completely": 0
+    },
+    "13": {
+     "sent": 204,
+     "header_ok": 204,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 604,
+     "header_ok": 604,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 124,
+     "header_ok": 124,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 10,
+     "header_ok": 10,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    12.509,
+    12.6278
+   ],
+   "all_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 1058,
+   "per_s": 5.8778,
+   "above_median_db_p50_p90": [
+    21.4143,
+    25.7597
+   ],
+   "interval_s_median": 0.0937,
+   "period": {
+    "period_s": 0.0923,
+    "freq_hz": 10.8401,
+    "coherence": 0.671
+   },
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 562,
+      "payload_fail": 32,
+      "per": 0.0569
+     },
+     "without_impulse": {
+      "bursts": 288,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 98,
+      "payload_fail": 15,
+      "per": 0.1531
+     },
+     "without_impulse": {
+      "bursts": 86,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 193,
+      "payload_fail": 11,
+      "per": 0.057
+     },
+     "without_impulse": {
+      "bursts": 116,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 271,
+      "payload_fail": 6,
+      "per": 0.0221
+     },
+     "without_impulse": {
+      "bursts": 86,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 0
+  },
+  "link_budget": {
+   "tx_port_dbm": -10.0,
+   "burst_power_dbm_median": -100.9965,
+   "loss_db": 90.9965,
+   "field_check_burst_power_dbm": -100.9447
+  },
+  "doppler": {
+   "bursts": 1196,
+   "expected_doppler_range_hz": [
+    -0.0455,
+    0.0452
+   ],
+   "fit_slope_cfo_per_expected_doppler": 135.2641,
+   "cfo_offset_hz": -222.0671,
+   "cfo_drift_hz_per_s": 1.278,
+   "residual_rms_hz": 11.7546,
+   "residual_rms_without_doppler_hz": 11.8799,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -100.9447,
+   "noise_power_dbm": -114.3311,
+   "snr_db_34k_median": 13.1826,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T090921Z": {
+  "label": "rec_rtlsdr_20261026T090921Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": -10.0,
+  "tx_gain": 52.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.921,
+   "fixes": 4429,
+   "speed_median_mps": 0.039,
+   "speed_p90_mps": 0.072,
+   "speed_max_mps": 0.164,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0232,
+    "p90": 0.0533
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1224,
+   "found": 1224,
+   "header_failed": 0,
+   "lost": 0,
+   "seq_range": [
+    11918,
+    13141
+   ],
+   "field_check_found": 1224,
+   "field_check_header_ok": 1224
+  },
+  "snr_db_median_found": 15.4479,
+  "noise_dbm_median": -115.7954,
+  "noise_gap_median_dbm": -115.618,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 1.1607,
+   "burst_k_factor_db": 10.9818,
+   "large_scale_1s_std_db": 1.028,
+   "large_scale_1s_range_db": [
+    -37.7833,
+    -34.9945
+   ],
+   "small_scale_std_db": 0.3295,
+   "small_scale_k_factor_db": 25.3093,
+   "small_scale_fade_depth_db": {
+    "1": 0.988,
+    "5": 0.4515,
+    "10": 0.3052
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 73099,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.2919,
+    "sinr_pay_median_db": 15.4259,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3202,
+    "sinr_pay_median_db": 15.7363,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3113,
+    "sinr_pay_median_db": 15.8703,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 32,
+    "found": 32,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.353,
+    "sinr_pay_median_db": 15.7638,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.5376,
+    "sinr_pay_median_db": 16.207,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.075,
+    "per_of_sent": 0.075,
+    "per_awgn_predicted": 0.0005,
+    "snr_median_db": 15.5164,
+    "sinr_pay_median_db": 16.1322,
+    "sinr_pilot_median_db_failed": 15.2737
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0083,
+    "snr_median_db": 15.5742,
+    "sinr_pay_median_db": 16.2815,
+    "sinr_pilot_median_db_failed": 14.813
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0968,
+    "snr_median_db": 15.6125,
+    "sinr_pay_median_db": 16.1934,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.425,
+    "per_of_sent": 0.425,
+    "per_awgn_predicted": 0.841,
+    "snr_median_db": 15.639,
+    "sinr_pay_median_db": 16.7174,
+    "sinr_pilot_median_db_failed": 15.4147
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.7,
+    "per_of_sent": 0.7,
+    "per_awgn_predicted": 0.9848,
+    "snr_median_db": 15.577,
+    "sinr_pay_median_db": 17.85,
+    "sinr_pilot_median_db_failed": 15.5207
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.9,
+    "per_of_sent": 0.9,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 15.5803,
+    "sinr_pay_median_db": 18.2376,
+    "sinr_pilot_median_db_failed": 16.276
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.6109,
+    "sinr_pay_median_db": 18.8668,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.5405,
+    "sinr_pay_median_db": 18.8427,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.5097,
+    "sinr_pay_median_db": 18.8042,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.4744,
+    "sinr_pay_median_db": 18.8355,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.4763,
+    "sinr_pay_median_db": 18.9123,
+    "sinr_pilot_median_db_failed": 17.8036
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.453,
+    "sinr_pay_median_db": 18.9907,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.4329,
+    "sinr_pay_median_db": 19.1102,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.05,
+    "per_of_sent": 0.05,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 15.4528,
+    "sinr_pay_median_db": 18.9751,
+    "sinr_pilot_median_db_failed": 18.5554
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.075,
+    "per_of_sent": 0.075,
+    "per_awgn_predicted": 0.2413,
+    "snr_median_db": 15.4324,
+    "sinr_pay_median_db": 19.0536,
+    "sinr_pilot_median_db_failed": 19.6792
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.2,
+    "per_of_sent": 0.2,
+    "per_awgn_predicted": 0.5546,
+    "snr_median_db": 15.427,
+    "sinr_pay_median_db": 19.2346,
+    "sinr_pilot_median_db_failed": 18.1137
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.275,
+    "per_of_sent": 0.275,
+    "per_awgn_predicted": 0.9762,
+    "snr_median_db": 15.4036,
+    "sinr_pay_median_db": 19.4247,
+    "sinr_pilot_median_db_failed": 17.4454
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3925,
+    "sinr_pay_median_db": 21.6262,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.4029,
+    "sinr_pay_median_db": 21.4675,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3201,
+    "sinr_pay_median_db": 21.4638,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.126,
+    "sinr_pay_median_db": 21.39,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8402,
+    "sinr_pay_median_db": 20.597,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 32,
+    "found": 31,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0312,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.5097,
+    "sinr_pay_median_db": 21.7458,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.4998,
+    "sinr_pay_median_db": 21.577,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.4663,
+    "sinr_pay_median_db": 21.7566,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0333,
+    "per_of_sent": 0.0333,
+    "per_awgn_predicted": 0.001,
+    "snr_median_db": 15.442,
+    "sinr_pay_median_db": 21.5621,
+    "sinr_pilot_median_db_failed": 19.7322
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0189,
+    "snr_median_db": 15.454,
+    "sinr_pay_median_db": 21.3073,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0667,
+    "per_of_sent": 0.0667,
+    "per_awgn_predicted": 0.2384,
+    "snr_median_db": 15.3881,
+    "sinr_pay_median_db": 22.0019,
+    "sinr_pilot_median_db_failed": 21.1702
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "13": {
+     "sent": 110,
+     "header_ok": 110,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 220,
+     "header_ok": 220,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 6,
+     "header_ok": 6,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 38,
+     "header_ok": 38,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 20,
+     "header_ok": 20,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 8,
+     "header_ok": 8,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    13.4813,
+    13.5632
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "13": {
+     "sent": 110,
+     "header_ok": 110,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 11,
+     "header_ok": 11,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 211,
+     "header_ok": 211,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 103,
+     "header_ok": 103,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 5,
+     "header_ok": 5,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    13.1607,
+    13.2984
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "13": {
+     "sent": 122,
+     "header_ok": 122,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 24,
+     "header_ok": 24,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 205,
+     "header_ok": 205,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 31,
+     "header_ok": 31,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    13.1193,
+    13.2298
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "all": {
+    "13": {
+     "sent": 342,
+     "header_ok": 342,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 35,
+     "header_ok": 35,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 636,
+     "header_ok": 636,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 140,
+     "header_ok": 140,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 43,
+     "header_ok": 43,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 20,
+     "header_ok": 20,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 8,
+     "header_ok": 8,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    13.1597,
+    13.3146
+   ],
+   "all_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 648,
+   "per_s": 3.6,
+   "above_median_db_p50_p90": [
+    19.0784,
+    24.1246
+   ],
+   "interval_s_median": 0.2008,
+   "period": {
+    "period_s": 0.0506,
+    "freq_hz": 19.7628,
+    "coherence": 0.1776
+   },
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 359,
+      "payload_fail": 10,
+      "per": 0.0279
+     },
+     "without_impulse": {
+      "bursts": 587,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 67,
+      "payload_fail": 4,
+      "per": 0.0597
+     },
+     "without_impulse": {
+      "bursts": 195,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 126,
+      "payload_fail": 4,
+      "per": 0.0317
+     },
+     "without_impulse": {
+      "bursts": 204,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 166,
+      "payload_fail": 2,
+      "per": 0.012
+     },
+     "without_impulse": {
+      "bursts": 188,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 0
+  },
+  "link_budget": {
+   "tx_port_dbm": -10.0,
+   "burst_power_dbm_median": -100.5746,
+   "loss_db": 90.5746,
+   "field_check_burst_power_dbm": -100.5412
+  },
+  "doppler": {
+   "bursts": 1224,
+   "expected_doppler_range_hz": [
+    -0.0502,
+    -0.0001
+   ],
+   "fit_slope_cfo_per_expected_doppler": -976.4941,
+   "cfo_offset_hz": -351.7437,
+   "cfo_drift_hz_per_s": 1.3909,
+   "residual_rms_hz": 22.2048,
+   "residual_rms_without_doppler_hz": 23.8457,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -100.5412,
+   "noise_power_dbm": -114.9175,
+   "snr_db_34k_median": 14.2148,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T091702Z": {
+  "label": "rec_rtlsdr_20261026T091702Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": -10.0,
+  "tx_gain": 52.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.959,
+   "fixes": 4500,
+   "speed_median_mps": 0.044,
+   "speed_p90_mps": 0.08,
+   "speed_max_mps": 0.148,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.031,
+    "p90": 0.0868
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1230,
+   "found": 1230,
+   "header_failed": 0,
+   "lost": 0,
+   "seq_range": [
+    15084,
+    16313
+   ],
+   "field_check_found": 1230,
+   "field_check_header_ok": 1230
+  },
+  "snr_db_median_found": 14.8238,
+  "noise_dbm_median": -116.1807,
+  "noise_gap_median_dbm": -116.0394,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 0.4188,
+   "burst_k_factor_db": 21.4763,
+   "large_scale_1s_std_db": 0.5288,
+   "large_scale_1s_range_db": [
+    -38.1455,
+    -36.833
+   ],
+   "small_scale_std_db": 0.3398,
+   "small_scale_k_factor_db": 25.0942,
+   "small_scale_fade_depth_db": {
+    "1": 1.0491,
+    "5": 0.479,
+    "10": 0.3161
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 72916,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.946,
+    "sinr_pay_median_db": 15.6887,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.9537,
+    "sinr_pay_median_db": 15.622,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8403,
+    "sinr_pay_median_db": 15.6625,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7323,
+    "sinr_pay_median_db": 15.6278,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7317,
+    "sinr_pay_median_db": 15.6374,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0005,
+    "snr_median_db": 14.7495,
+    "sinr_pay_median_db": 15.6628,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0092,
+    "snr_median_db": 14.7481,
+    "sinr_pay_median_db": 15.4929,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.1169,
+    "snr_median_db": 14.8006,
+    "sinr_pay_median_db": 15.6591,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.45,
+    "per_of_sent": 0.45,
+    "per_awgn_predicted": 0.9971,
+    "snr_median_db": 14.7277,
+    "sinr_pay_median_db": 15.7785,
+    "sinr_pilot_median_db_failed": 15.2589
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9997,
+    "snr_median_db": 14.7776,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 15.7823
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 14.7957,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 14.9165
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.79,
+    "sinr_pay_median_db": 18.5032,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.796,
+    "sinr_pay_median_db": 18.4428,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8252,
+    "sinr_pay_median_db": 18.4984,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 34,
+    "found": 34,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8964,
+    "sinr_pay_median_db": 18.5917,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0209,
+    "sinr_pay_median_db": 18.7919,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8909,
+    "sinr_pay_median_db": 18.7094,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8172,
+    "sinr_pay_median_db": 18.858,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.805,
+    "sinr_pay_median_db": 18.7839,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.1975,
+    "snr_median_db": 14.8725,
+    "sinr_pay_median_db": 18.3779,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.1667,
+    "per_of_sent": 0.1667,
+    "per_awgn_predicted": 0.8224,
+    "snr_median_db": 14.808,
+    "sinr_pay_median_db": 17.5636,
+    "sinr_pilot_median_db_failed": 18.3083
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.5667,
+    "per_of_sent": 0.5667,
+    "per_awgn_predicted": 0.9994,
+    "snr_median_db": 14.7149,
+    "sinr_pay_median_db": 18.8441,
+    "sinr_pilot_median_db_failed": 18.3856
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.5143,
+    "sinr_pay_median_db": 21.2087,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 36,
+    "found": 36,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7637,
+    "sinr_pay_median_db": 21.1688,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.6696,
+    "sinr_pay_median_db": 21.2685,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7004,
+    "sinr_pay_median_db": 20.4234,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.719,
+    "sinr_pay_median_db": 21.0905,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.7544,
+    "sinr_pay_median_db": 21.4853,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 14.8868,
+    "sinr_pay_median_db": 21.5286,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0035,
+    "sinr_pay_median_db": 21.5966,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0003,
+    "snr_median_db": 15.0518,
+    "sinr_pay_median_db": 21.8139,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0059,
+    "snr_median_db": 15.0372,
+    "sinr_pay_median_db": 21.8566,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0497,
+    "snr_median_db": 15.072,
+    "sinr_pay_median_db": 21.9585,
+    "sinr_pilot_median_db_failed": null
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "13": {
+     "sent": 69,
+     "header_ok": 69,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 297,
+     "header_ok": 297,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 74,
+     "header_ok": 74,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    13.3134,
+    13.4312
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "13": {
+     "sent": 20,
+     "header_ok": 20,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 309,
+     "header_ok": 309,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 35,
+     "header_ok": 35,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    13.4773,
+    13.939
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "13": {
+     "sent": 85,
+     "header_ok": 85,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 243,
+     "header_ok": 243,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 72,
+     "header_ok": 72,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 19,
+     "header_ok": 19,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 6,
+     "header_ok": 6,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    13.3563,
+    13.4463
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "all": {
+    "13": {
+     "sent": 174,
+     "header_ok": 174,
+     "lost_completely": 0
+    },
+    "14": {
+     "sent": 849,
+     "header_ok": 849,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 181,
+     "header_ok": 181,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 19,
+     "header_ok": 19,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 6,
+     "header_ok": 6,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    13.3362,
+    13.4722
+   ],
+   "all_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 0,
+   "per_s": 0.0,
+   "above_median_db_p50_p90": null,
+   "interval_s_median": null,
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 930,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 270,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 274,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 386,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 0
+  },
+  "link_budget": {
+   "tx_port_dbm": -10.0,
+   "burst_power_dbm_median": -101.0655,
+   "loss_db": 91.0655,
+   "field_check_burst_power_dbm": -101.0212
+  },
+  "doppler": {
+   "bursts": 1230,
+   "expected_doppler_range_hz": [
+    -0.0358,
+    0.0622
+   ],
+   "fit_slope_cfo_per_expected_doppler": -187.0665,
+   "cfo_offset_hz": -142.2159,
+   "cfo_drift_hz_per_s": 1.0302,
+   "residual_rms_hz": 13.779,
+   "residual_rms_without_doppler_hz": 13.9871,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -101.0212,
+   "noise_power_dbm": -115.4676,
+   "snr_db_34k_median": 14.2875,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T092111Z": {
+  "label": "rec_rtlsdr_20261026T092111Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": -10.0,
+  "tx_gain": 52.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.961,
+   "fixes": 4499,
+   "speed_median_mps": 0.04,
+   "speed_p90_mps": 0.073,
+   "speed_max_mps": 0.149,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0231,
+    "p90": 0.07
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1265,
+   "found": 1265,
+   "header_failed": 0,
+   "lost": 0,
+   "seq_range": [
+    16761,
+    18025
+   ],
+   "field_check_found": 1265,
+   "field_check_header_ok": 1265
+  },
+  "snr_db_median_found": 15.1442,
+  "noise_dbm_median": -116.1664,
+  "noise_gap_median_dbm": -116.154,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 0.7088,
+   "burst_k_factor_db": 16.1162,
+   "large_scale_1s_std_db": 0.7693,
+   "large_scale_1s_range_db": [
+    -37.9515,
+    -36.0028
+   ],
+   "small_scale_std_db": 0.3402,
+   "small_scale_k_factor_db": 25.083,
+   "small_scale_fade_depth_db": {
+    "1": 1.0448,
+    "5": 0.4859,
+    "10": 0.3158
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 72479,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0989,
+    "sinr_pay_median_db": 15.7842,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1239,
+    "sinr_pay_median_db": 15.796,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1023,
+    "sinr_pay_median_db": 15.7369,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1224,
+    "sinr_pay_median_db": 15.7137,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1199,
+    "sinr_pay_median_db": 15.9914,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 15.0869,
+    "sinr_pay_median_db": 15.9934,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0011,
+    "snr_median_db": 15.0971,
+    "sinr_pay_median_db": 15.881,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0141,
+    "snr_median_db": 15.1763,
+    "sinr_pay_median_db": 15.9369,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.325,
+    "per_of_sent": 0.325,
+    "per_awgn_predicted": 0.9818,
+    "snr_median_db": 15.1434,
+    "sinr_pay_median_db": 16.0955,
+    "sinr_pilot_median_db_failed": 16.0234
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.875,
+    "per_of_sent": 0.875,
+    "per_awgn_predicted": 0.9985,
+    "snr_median_db": 15.144,
+    "sinr_pay_median_db": 16.8388,
+    "sinr_pilot_median_db_failed": 16.0038
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 15.1204,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 16.0239
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1025,
+    "sinr_pay_median_db": 18.7255,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1304,
+    "sinr_pay_median_db": 18.7605,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1555,
+    "sinr_pay_median_db": 18.849,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.134,
+    "sinr_pay_median_db": 18.7989,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.137,
+    "sinr_pay_median_db": 18.9632,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1145,
+    "sinr_pay_median_db": 18.8906,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1591,
+    "sinr_pay_median_db": 18.8778,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1482,
+    "sinr_pay_median_db": 18.8963,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.1123,
+    "snr_median_db": 15.144,
+    "sinr_pay_median_db": 19.0052,
+    "sinr_pilot_median_db_failed": 19.0563
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 36,
+    "found": 36,
+    "per_of_found": 0.0278,
+    "per_of_sent": 0.0278,
+    "per_awgn_predicted": 0.6613,
+    "snr_median_db": 15.1553,
+    "sinr_pay_median_db": 19.056,
+    "sinr_pilot_median_db_failed": 20.0147
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.3,
+    "per_of_sent": 0.3,
+    "per_awgn_predicted": 0.9958,
+    "snr_median_db": 15.1707,
+    "sinr_pay_median_db": 19.0457,
+    "sinr_pilot_median_db_failed": 19.7622
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0877,
+    "sinr_pay_median_db": 21.4935,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0918,
+    "sinr_pay_median_db": 21.507,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0901,
+    "sinr_pay_median_db": 21.5768,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1287,
+    "sinr_pay_median_db": 21.3928,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 39,
+    "found": 39,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1547,
+    "sinr_pay_median_db": 21.7155,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1808,
+    "sinr_pay_median_db": 21.8145,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1948,
+    "sinr_pay_median_db": 21.8387,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.2369,
+    "sinr_pay_median_db": 21.9203,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 15.2465,
+    "sinr_pay_median_db": 21.8327,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0023,
+    "snr_median_db": 15.2711,
+    "sinr_pay_median_db": 21.9692,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.028,
+    "snr_median_db": 15.195,
+    "sinr_pay_median_db": 22.0514,
+    "sinr_pilot_median_db_failed": null
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "14": {
+     "sent": 166,
+     "header_ok": 166,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 217,
+     "header_ok": 217,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 57,
+     "header_ok": 57,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    14.7403,
+    14.8049
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "14": {
+     "sent": 216,
+     "header_ok": 216,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 210,
+     "header_ok": 210,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    14.6721,
+    14.741
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "14": {
+     "sent": 208,
+     "header_ok": 208,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 122,
+     "header_ok": 122,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 47,
+     "header_ok": 47,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 14,
+     "header_ok": 14,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 5,
+     "header_ok": 5,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 3,
+     "header_ok": 3,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    14.5174,
+    14.6246
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "all": {
+    "14": {
+     "sent": 590,
+     "header_ok": 590,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 549,
+     "header_ok": 549,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 104,
+     "header_ok": 104,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 14,
+     "header_ok": 14,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 5,
+     "header_ok": 5,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 3,
+     "header_ok": 3,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    14.5849,
+    14.728
+   ],
+   "all_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 0,
+   "per_s": 0.0,
+   "above_median_db_p50_p90": null,
+   "interval_s_median": null,
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 980,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 291,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 320,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 369,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 0
+  },
+  "link_budget": {
+   "tx_port_dbm": -10.0,
+   "burst_power_dbm_median": -100.9161,
+   "loss_db": 90.9161,
+   "field_check_burst_power_dbm": -100.8749
+  },
+  "doppler": {
+   "bursts": 1265,
+   "expected_doppler_range_hz": [
+    -0.0582,
+    0.0607
+   ],
+   "fit_slope_cfo_per_expected_doppler": 596.0311,
+   "cfo_offset_hz": -251.4375,
+   "cfo_drift_hz_per_s": 1.3955,
+   "residual_rms_hz": 11.9008,
+   "residual_rms_without_doppler_hz": 14.4728,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -100.8749,
+   "noise_power_dbm": -115.8356,
+   "snr_db_34k_median": 14.8199,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T092516Z": {
+  "label": "rec_rtlsdr_20261026T092516Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": -10.0,
+  "tx_gain": 52.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.961,
+   "fixes": 4499,
+   "speed_median_mps": 0.039,
+   "speed_p90_mps": 0.073,
+   "speed_max_mps": 0.135,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0186,
+    "p90": 0.0649
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1267,
+   "found": 1267,
+   "header_failed": 0,
+   "lost": 0,
+   "seq_range": [
+    18431,
+    19697
+   ],
+   "field_check_found": 1267,
+   "field_check_header_ok": 1267
+  },
+  "snr_db_median_found": 15.1519,
+  "noise_dbm_median": -116.173,
+  "noise_gap_median_dbm": -116.1054,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 0.7889,
+   "burst_k_factor_db": 14.9287,
+   "large_scale_1s_std_db": 0.793,
+   "large_scale_1s_range_db": [
+    -37.9605,
+    -35.9436
+   ],
+   "small_scale_std_db": 0.3323,
+   "small_scale_k_factor_db": 25.2852,
+   "small_scale_fade_depth_db": {
+    "1": 1.0151,
+    "5": 0.4647,
+    "10": 0.3039
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 72510,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0949,
+    "sinr_pay_median_db": 15.8363,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0786,
+    "sinr_pay_median_db": 15.8625,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0651,
+    "sinr_pay_median_db": 15.8089,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1051,
+    "sinr_pay_median_db": 15.7323,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1241,
+    "sinr_pay_median_db": 15.9329,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 15.1274,
+    "sinr_pay_median_db": 16.0339,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.001,
+    "snr_median_db": 15.1383,
+    "sinr_pay_median_db": 16.1621,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0132,
+    "snr_median_db": 15.1136,
+    "sinr_pay_median_db": 16.0049,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.3,
+    "per_of_sent": 0.3,
+    "per_awgn_predicted": 0.9818,
+    "snr_median_db": 15.1409,
+    "sinr_pay_median_db": 16.1016,
+    "sinr_pilot_median_db_failed": 16.0428
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.85,
+    "per_of_sent": 0.85,
+    "per_awgn_predicted": 0.9983,
+    "snr_median_db": 15.1739,
+    "sinr_pay_median_db": 16.9178,
+    "sinr_pilot_median_db_failed": 16.4664
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 15.2268,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 16.7318
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1721,
+    "sinr_pay_median_db": 18.7688,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1335,
+    "sinr_pay_median_db": 18.7814,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1564,
+    "sinr_pay_median_db": 18.7606,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1061,
+    "sinr_pay_median_db": 18.6705,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0798,
+    "sinr_pay_median_db": 18.8206,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0794,
+    "sinr_pay_median_db": 18.9918,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.0738,
+    "sinr_pay_median_db": 18.893,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1796,
+    "sinr_pay_median_db": 18.7273,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.1148,
+    "snr_median_db": 15.1695,
+    "sinr_pay_median_db": 18.8856,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.025,
+    "per_of_sent": 0.025,
+    "per_awgn_predicted": 0.6613,
+    "snr_median_db": 15.1484,
+    "sinr_pay_median_db": 18.8895,
+    "sinr_pilot_median_db_failed": 18.5916
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.175,
+    "per_of_sent": 0.175,
+    "per_awgn_predicted": 0.9962,
+    "snr_median_db": 15.1758,
+    "sinr_pay_median_db": 19.1529,
+    "sinr_pilot_median_db_failed": 19.4478
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 38,
+    "found": 37,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0263,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1835,
+    "sinr_pay_median_db": 21.6174,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1227,
+    "sinr_pay_median_db": 21.5708,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1303,
+    "sinr_pay_median_db": 21.6653,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1361,
+    "sinr_pay_median_db": 21.6484,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.1262,
+    "sinr_pay_median_db": 21.7381,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.255,
+    "sinr_pay_median_db": 21.8121,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 39,
+    "found": 39,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.2375,
+    "sinr_pay_median_db": 21.7285,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0,
+    "snr_median_db": 15.3192,
+    "sinr_pay_median_db": 21.8005,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 15.3329,
+    "sinr_pay_median_db": 22.0306,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0025,
+    "snr_median_db": 15.3276,
+    "sinr_pay_median_db": 22.196,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.025,
+    "snr_median_db": 15.2537,
+    "sinr_pay_median_db": 22.0897,
+    "sinr_pilot_median_db_failed": null
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "14": {
+     "sent": 144,
+     "header_ok": 144,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 234,
+     "header_ok": 234,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 62,
+     "header_ok": 62,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    14.7726,
+    14.8376
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "14": {
+     "sent": 225,
+     "header_ok": 225,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 215,
+     "header_ok": 215,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    14.6323,
+    14.6972
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "14": {
+     "sent": 168,
+     "header_ok": 168,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 170,
+     "header_ok": 170,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 25,
+     "header_ok": 25,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 14,
+     "header_ok": 14,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 7,
+     "header_ok": 7,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 3,
+     "header_ok": 3,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    14.5325,
+    14.6696
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   },
+   "all": {
+    "14": {
+     "sent": 537,
+     "header_ok": 537,
+     "lost_completely": 0
+    },
+    "15": {
+     "sent": 619,
+     "header_ok": 619,
+     "lost_completely": 0
+    },
+    "16": {
+     "sent": 87,
+     "header_ok": 87,
+     "lost_completely": 0
+    },
+    "17": {
+     "sent": 14,
+     "header_ok": 14,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 7,
+     "header_ok": 7,
+     "lost_completely": 0
+    },
+    "19": {
+     "sent": 3,
+     "header_ok": 3,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    14.6102,
+    14.7154
+   ],
+   "all_snr_0_6_db": {
+    "sent": 0,
+    "header_ok": 0,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 4,
+   "per_s": 0.0222,
+   "above_median_db_p50_p90": [
+    18.9806,
+    20.3934
+   ],
+   "interval_s_median": 1.3592,
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 4,
+      "payload_fail": 0,
+      "per": 0.0
+     },
+     "without_impulse": {
+      "bursts": 962,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 290,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 1,
+      "payload_fail": 0,
+      "per": 0.0
+     },
+     "without_impulse": {
+      "bursts": 319,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 3,
+      "payload_fail": 0,
+      "per": 0.0
+     },
+     "without_impulse": {
+      "bursts": 353,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 0
+  },
+  "link_budget": {
+   "tx_port_dbm": -10.0,
+   "burst_power_dbm_median": -100.8521,
+   "loss_db": 90.8521,
+   "field_check_burst_power_dbm": -100.8197
+  },
+  "doppler": {
+   "bursts": 1267,
+   "expected_doppler_range_hz": [
+    -0.0499,
+    0.0573
+   ],
+   "fit_slope_cfo_per_expected_doppler": -518.8504,
+   "cfo_offset_hz": -233.0905,
+   "cfo_drift_hz_per_s": 1.1937,
+   "residual_rms_hz": 14.058,
+   "residual_rms_without_doppler_hz": 15.1823,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -100.8197,
+   "noise_power_dbm": -115.7621,
+   "snr_db_34k_median": 14.8009,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T100025Z": {
+  "label": "rec_rtlsdr_20261026T100025Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": 0.0,
+  "tx_gain": 64.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.999,
+   "fixes": 4501,
+   "speed_median_mps": 0.037,
+   "speed_p90_mps": 0.07,
+   "speed_max_mps": 0.161,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.027,
+    "p90": 0.0825
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1192,
+   "found": 1192,
+   "header_failed": 0,
+   "lost": 0,
+   "seq_range": [
+    106,
+    1297
+   ],
+   "field_check_found": 1192,
+   "field_check_header_ok": 1192
+  },
+  "snr_db_median_found": 0.7411,
+  "noise_dbm_median": -116.1679,
+  "noise_gap_median_dbm": -115.982,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 0.8855,
+   "burst_k_factor_db": 13.8634,
+   "large_scale_1s_std_db": 0.9036,
+   "large_scale_1s_range_db": [
+    -52.4332,
+    -50.0751
+   ],
+   "small_scale_std_db": 0.9872,
+   "small_scale_k_factor_db": 14.5435,
+   "small_scale_fade_depth_db": {
+    "1": 0.696,
+    "5": 0.6454,
+    "10": 0.5816
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 73545,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.9667,
+    "per_of_sent": 0.9667,
+    "per_awgn_predicted": 0.999,
+    "snr_median_db": 0.845,
+    "sinr_pay_median_db": 1.7019,
+    "sinr_pilot_median_db_failed": 1.5754
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7546,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.8651
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6079,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.6495
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6905,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.8122
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.8098,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.6902
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7989,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.9422
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7663,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.2421
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7084,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.8268
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6646,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.4629
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6551,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.1258
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 34,
+    "found": 34,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.5843,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.2832
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.4595,
+    "snr_median_db": 0.6413,
+    "sinr_pay_median_db": 4.2543,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.275,
+    "per_of_sent": 0.275,
+    "per_awgn_predicted": 0.8032,
+    "snr_median_db": 0.6491,
+    "sinr_pay_median_db": 4.2916,
+    "sinr_pilot_median_db_failed": 5.0954
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.75,
+    "per_of_sent": 0.75,
+    "per_awgn_predicted": 0.9749,
+    "snr_median_db": 0.7296,
+    "sinr_pay_median_db": 5.9905,
+    "sinr_pilot_median_db_failed": 4.6302
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.9,
+    "per_of_sent": 0.9,
+    "per_awgn_predicted": 0.9998,
+    "snr_median_db": 0.5933,
+    "sinr_pay_median_db": 5.7255,
+    "sinr_pilot_median_db_failed": 4.9391
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9999,
+    "snr_median_db": 0.6664,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.6624
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6165,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.5891
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7192,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.9102
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.5743,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.7802
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6523,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.6268
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6124,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.6879
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.8535,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.8952
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0007,
+    "snr_median_db": 0.8281,
+    "sinr_pay_median_db": 7.102,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0496,
+    "snr_median_db": 0.7229,
+    "sinr_pay_median_db": 7.1008,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.2722,
+    "snr_median_db": 0.9242,
+    "sinr_pay_median_db": 7.1457,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.125,
+    "per_of_sent": 0.125,
+    "per_awgn_predicted": 0.887,
+    "snr_median_db": 0.7799,
+    "sinr_pay_median_db": 7.0767,
+    "sinr_pilot_median_db_failed": 7.1854
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.925,
+    "per_of_sent": 0.925,
+    "per_awgn_predicted": 0.9849,
+    "snr_median_db": 0.8338,
+    "sinr_pay_median_db": 7.3293,
+    "sinr_pilot_median_db_failed": 7.5915
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.8558,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.3514
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6714,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.7265
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7374,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.6889
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 38,
+    "found": 37,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.8043,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.8778
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.8788,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.8218
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.9399,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 8.1549
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "-1": {
+     "sent": 4,
+     "header_ok": 4,
+     "lost_completely": 0
+    },
+    "0": {
+     "sent": 268,
+     "header_ok": 268,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 59,
+     "header_ok": 59,
+     "lost_completely": 0
+    },
+    "4": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    },
+    "5": {
+     "sent": 2,
+     "header_ok": 2,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    -0.0147,
+    0.1574
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 330,
+    "header_ok": 330,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "-1": {
+     "sent": 28,
+     "header_ok": 28,
+     "lost_completely": 0
+    },
+    "0": {
+     "sent": 296,
+     "header_ok": 296,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 63,
+     "header_ok": 63,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 37,
+     "header_ok": 37,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 11,
+     "header_ok": 11,
+     "lost_completely": 0
+    },
+    "4": {
+     "sent": 4,
+     "header_ok": 4,
+     "lost_completely": 0
+    },
+    "5": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    -0.1411,
+    -0.025
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 412,
+    "header_ok": 412,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "-1": {
+     "sent": 16,
+     "header_ok": 16,
+     "lost_completely": 0
+    },
+    "0": {
+     "sent": 347,
+     "header_ok": 347,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 52,
+     "header_ok": 52,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 3,
+     "header_ok": 3,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    -0.2056,
+    0.0671
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 402,
+    "header_ok": 402,
+    "lost_completely": 0
+   },
+   "all": {
+    "-1": {
+     "sent": 48,
+     "header_ok": 48,
+     "lost_completely": 0
+    },
+    "0": {
+     "sent": 911,
+     "header_ok": 911,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 174,
+     "header_ok": 174,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 40,
+     "header_ok": 40,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 11,
+     "header_ok": 11,
+     "lost_completely": 0
+    },
+    "4": {
+     "sent": 5,
+     "header_ok": 5,
+     "lost_completely": 0
+    },
+    "5": {
+     "sent": 3,
+     "header_ok": 3,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    -0.1554,
+    0.0483
+   ],
+   "all_snr_0_6_db": {
+    "sent": 1144,
+    "header_ok": 1144,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 0,
+   "per_s": 0.0,
+   "above_median_db_p50_p90": null,
+   "interval_s_median": null,
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 52,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 10,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 42,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 0
+  },
+  "link_budget": {
+   "tx_port_dbm": 0.0,
+   "burst_power_dbm_median": -112.6843,
+   "loss_db": 112.6843,
+   "field_check_burst_power_dbm": -112.6603
+  },
+  "doppler": {
+   "bursts": 1192,
+   "expected_doppler_range_hz": [
+    -0.0573,
+    0.0386
+   ],
+   "fit_slope_cfo_per_expected_doppler": 537.0234,
+   "cfo_offset_hz": -270.5849,
+   "cfo_drift_hz_per_s": 1.8133,
+   "residual_rms_hz": 15.4566,
+   "residual_rms_without_doppler_hz": 16.844,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -112.6603,
+   "noise_power_dbm": -115.5524,
+   "snr_db_34k_median": -0.2397,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T100524Z": {
+  "label": "rec_rtlsdr_20261026T100524Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": 0.0,
+  "tx_gain": 64.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.959,
+   "fixes": 4500,
+   "speed_median_mps": 0.036,
+   "speed_p90_mps": 0.066,
+   "speed_max_mps": 0.137,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0246,
+    "p90": 0.0688
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1213,
+   "found": 1199,
+   "header_failed": 13,
+   "lost": 1,
+   "seq_range": [
+    2145,
+    3357
+   ],
+   "field_check_found": 1212,
+   "field_check_header_ok": 1199
+  },
+  "snr_db_median_found": 0.5537,
+  "noise_dbm_median": -115.5231,
+  "noise_gap_median_dbm": -115.4555,
+  "loss_stretches": [],
+  "fading": {
+   "burst_power_std_db": 1.1566,
+   "burst_k_factor_db": 11.3877,
+   "large_scale_1s_std_db": 0.9872,
+   "large_scale_1s_range_db": [
+    -52.7365,
+    -49.9273
+   ],
+   "small_scale_std_db": null,
+   "small_scale_k_factor_db": null,
+   "small_scale_fade_depth_db": null,
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 72601,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9993,
+    "snr_median_db": -0.0123,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.7132
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 39,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.3589,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.5103
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 39,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6574,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.3961
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 38,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.816,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.2966
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.2446,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.6407
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 38,
+    "found": 36,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.2341,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.5808
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.3085,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.7508
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 28,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.2843,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.9703
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.4923,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.899
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.3684,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.6598
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.3594,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 1.8555
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 29,
+    "per_of_found": 0.1379,
+    "per_of_sent": 0.1667,
+    "per_awgn_predicted": 0.5694,
+    "snr_median_db": 0.4989,
+    "sinr_pay_median_db": 4.1804,
+    "sinr_pilot_median_db_failed": 3.4067
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.5333,
+    "per_of_sent": 0.5333,
+    "per_awgn_predicted": 0.9958,
+    "snr_median_db": 0.6011,
+    "sinr_pay_median_db": 4.4426,
+    "sinr_pilot_median_db_failed": 4.3918
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.8,
+    "per_of_sent": 0.8,
+    "per_awgn_predicted": 0.9993,
+    "snr_median_db": 0.6654,
+    "sinr_pay_median_db": 4.6953,
+    "sinr_pilot_median_db_failed": 4.6512
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.637,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.5643
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6911,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.7898
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 35,
+    "found": 35,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.4191,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.5835
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 38,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7286,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.3238
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.5764,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.0384
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7578,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 4.7289
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.7498,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.2407
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.5564,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.0018
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0094,
+    "snr_median_db": 0.5582,
+    "sinr_pay_median_db": 7.1463,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.075,
+    "per_of_sent": 0.075,
+    "per_awgn_predicted": 0.2177,
+    "snr_median_db": 0.5287,
+    "sinr_pay_median_db": 7.141,
+    "sinr_pilot_median_db_failed": 5.9027
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.225,
+    "per_of_sent": 0.225,
+    "per_awgn_predicted": 0.4333,
+    "snr_median_db": 0.6474,
+    "sinr_pay_median_db": 7.2498,
+    "sinr_pilot_median_db_failed": 5.4519
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.225,
+    "per_of_sent": 0.225,
+    "per_awgn_predicted": 0.9177,
+    "snr_median_db": 0.5613,
+    "sinr_pay_median_db": 7.2217,
+    "sinr_pilot_median_db_failed": 5.9565
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 39,
+    "per_of_found": 0.8718,
+    "per_of_sent": 0.875,
+    "per_awgn_predicted": 0.9748,
+    "snr_median_db": 0.6434,
+    "sinr_pay_median_db": 7.5175,
+    "sinr_pilot_median_db_failed": 7.2364
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9999,
+    "snr_median_db": 0.8903,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.4292
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.4955,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.5165
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6188,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.7464
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.8644,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 6.8743
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 39,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.6907,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.1601
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 39,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 0.3958,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 7.2782
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "-4": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    },
+    "-3": {
+     "sent": 20,
+     "header_ok": 20,
+     "lost_completely": 0
+    },
+    "-2": {
+     "sent": 27,
+     "header_ok": 27,
+     "lost_completely": 0
+    },
+    "-1": {
+     "sent": 93,
+     "header_ok": 90,
+     "lost_completely": 1
+    },
+    "0": {
+     "sent": 191,
+     "header_ok": 189,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 42,
+     "header_ok": 40,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 12,
+     "header_ok": 11,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 2,
+     "header_ok": 2,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    -2.6565,
+    -2.0545
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 247,
+    "header_ok": 242,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "-4": {
+     "sent": 9,
+     "header_ok": 9,
+     "lost_completely": 0
+    },
+    "-3": {
+     "sent": 30,
+     "header_ok": 30,
+     "lost_completely": 0
+    },
+    "-2": {
+     "sent": 24,
+     "header_ok": 23,
+     "lost_completely": 0
+    },
+    "-1": {
+     "sent": 44,
+     "header_ok": 42,
+     "lost_completely": 0
+    },
+    "0": {
+     "sent": 199,
+     "header_ok": 199,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 50,
+     "header_ok": 50,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 18,
+     "header_ok": 18,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 7,
+     "header_ok": 7,
+     "lost_completely": 0
+    },
+    "4": {
+     "sent": 4,
+     "header_ok": 4,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    -3.232,
+    -2.7313
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 278,
+    "header_ok": 278,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "-4": {
+     "sent": 1,
+     "header_ok": 1,
+     "lost_completely": 0
+    },
+    "-3": {
+     "sent": 13,
+     "header_ok": 13,
+     "lost_completely": 0
+    },
+    "-2": {
+     "sent": 23,
+     "header_ok": 23,
+     "lost_completely": 0
+    },
+    "-1": {
+     "sent": 85,
+     "header_ok": 84,
+     "lost_completely": 0
+    },
+    "0": {
+     "sent": 234,
+     "header_ok": 232,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 76,
+     "header_ok": 76,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 8,
+     "header_ok": 8,
+     "lost_completely": 0
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    -2.3567,
+    -1.6367
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 318,
+    "header_ok": 316,
+    "lost_completely": 0
+   },
+   "all": {
+    "-4": {
+     "sent": 11,
+     "header_ok": 11,
+     "lost_completely": 0
+    },
+    "-3": {
+     "sent": 63,
+     "header_ok": 63,
+     "lost_completely": 0
+    },
+    "-2": {
+     "sent": 74,
+     "header_ok": 73,
+     "lost_completely": 0
+    },
+    "-1": {
+     "sent": 222,
+     "header_ok": 216,
+     "lost_completely": 1
+    },
+    "0": {
+     "sent": 624,
+     "header_ok": 620,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 168,
+     "header_ok": 166,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 38,
+     "header_ok": 37,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 9,
+     "header_ok": 9,
+     "lost_completely": 0
+    },
+    "4": {
+     "sent": 4,
+     "header_ok": 4,
+     "lost_completely": 0
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    -2.9588,
+    -2.1341
+   ],
+   "all_snr_0_6_db": {
+    "sent": 843,
+    "header_ok": 836,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 3,
+   "per_s": 0.0167,
+   "above_median_db_p50_p90": [
+    16.1051,
+    17.3885
+   ],
+   "interval_s_median": 16.4699,
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 42,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 42,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 0,
+   "not_decoded": 14
+  },
+  "link_budget": {
+   "tx_port_dbm": 0.0,
+   "burst_power_dbm_median": -112.2632,
+   "loss_db": 112.2632,
+   "field_check_burst_power_dbm": -112.2337
+  },
+  "doppler": {
+   "bursts": 1199,
+   "expected_doppler_range_hz": [
+    -0.0386,
+    0.0484
+   ],
+   "fit_slope_cfo_per_expected_doppler": -242.1345,
+   "cfo_offset_hz": -291.4672,
+   "cfo_drift_hz_per_s": 1.7959,
+   "residual_rms_hz": 14.4758,
+   "residual_rms_without_doppler_hz": 14.8043,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -112.2337,
+   "noise_power_dbm": -114.7897,
+   "snr_db_34k_median": -0.9616,
+   "header_crc_rate": 0.9893
+  }
+ },
+ "rec_rtlsdr_20261026T101104Z": {
+  "label": "rec_rtlsdr_20261026T101104Z",
+  "recording_duration_s": 180.0,
+  "tx_port_dbm": 0.0,
+  "tx_gain": 64.0,
+  "tx_run_cover": "inside",
+  "motion": {
+   "gps_duration_s": 179.959,
+   "fixes": 4500,
+   "speed_median_mps": 0.033,
+   "speed_p90_mps": 0.061,
+   "speed_max_mps": 0.13,
+   "moving_fraction": 0.0,
+   "speed_vs_displacement_abs_err_mps": {
+    "median": 0.0216,
+    "p90": 0.0644
+   }
+  },
+  "bursts": {
+   "sent_in_recording": 1218,
+   "found": 1212,
+   "header_failed": 0,
+   "lost": 6,
+   "seq_range": [
+    4469,
+    5686
+   ],
+   "field_check_found": 1212,
+   "field_check_header_ok": 1212
+  },
+  "snr_db_median_found": 1.5093,
+  "noise_dbm_median": -115.7846,
+  "noise_gap_median_dbm": -115.7603,
+  "loss_stretches": [
+   {
+    "t_start_s": 168.7309,
+    "t_end_s": 169.5469,
+    "bursts": 6,
+    "header_failed": 0,
+    "power_in_dbm": -97.3144,
+    "power_around_dbm": -112.3626,
+    "noise_dbm": -116.0118,
+    "speed_mps": 0.033,
+    "power_drop_db": -15.0481,
+    "snr_in_db": 18.6383,
+    "kind": "signal present, no power drop: interference or receiver"
+   }
+  ],
+  "fading": {
+   "burst_power_std_db": 1.0433,
+   "burst_k_factor_db": 11.4074,
+   "large_scale_1s_std_db": 1.0005,
+   "large_scale_1s_range_db": [
+    -51.5326,
+    -48.6981
+   ],
+   "small_scale_std_db": 0.6853,
+   "small_scale_k_factor_db": 17.0471,
+   "small_scale_fade_depth_db": {
+    "1": 1.0935,
+    "5": 0.9365,
+    "10": 0.7418
+   },
+   "rayleigh_fade_depth_db": {
+    "1": 18.3864,
+    "5": 11.3076,
+    "10": 8.1815
+   },
+   "blocks": 72838,
+   "blocks_below_noise_fraction": 0.0,
+   "note": "block level: 2 ms blocks inside decoded bursts, noise subtracted; small scale = blocks / their 1 s mean (only blocks with SNR > 3 dB, so deep fades are under-represented); large scale = 1 s means. Fade depth: percentiles of power relative to the median, Rayleigh for comparison",
+   "burst_lcr_afd": {
+    "-3.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-6.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    },
+    "-10.0": {
+     "lcr_per_s": 0.0,
+     "crossings": 0,
+     "fraction_below": 0.0,
+     "afd_s": null
+    }
+   }
+  },
+  "modes": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.675,
+    "per_of_sent": 0.675,
+    "per_awgn_predicted": 0.9877,
+    "snr_median_db": 1.3704,
+    "sinr_pay_median_db": 2.5093,
+    "sinr_pilot_median_db_failed": 2.6407
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.404,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.7689
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.5426,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.6782
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.4929,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.6828
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.3239,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.4376
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.2545,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.5463
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.4582,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.34
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 37,
+    "found": 37,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.5819,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.4203
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.5644,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.4217
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.4398,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.5393
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.6276,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 2.7811
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.1555,
+    "snr_median_db": 1.5038,
+    "sinr_pay_median_db": 4.9687,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.1,
+    "per_of_sent": 0.1,
+    "per_awgn_predicted": 0.9273,
+    "snr_median_db": 1.7278,
+    "sinr_pay_median_db": 5.026,
+    "sinr_pilot_median_db_failed": 5.3565
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.3333,
+    "per_of_sent": 0.3333,
+    "per_awgn_predicted": 0.9875,
+    "snr_median_db": 1.5609,
+    "sinr_pay_median_db": 5.4011,
+    "sinr_pilot_median_db_failed": 5.423
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 0.8333,
+    "per_of_sent": 0.8333,
+    "per_awgn_predicted": 0.9999,
+    "snr_median_db": 1.4027,
+    "sinr_pay_median_db": 5.7529,
+    "sinr_pilot_median_db_failed": 5.8115
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9998,
+    "snr_median_db": 1.5447,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.3606
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 30,
+    "found": 30,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.3938,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.1899
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 31,
+    "found": 31,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.3845,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.2331
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.6721,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.8305
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.703,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 6.0327
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.6514,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.4706
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.5243,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 5.4852
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0001,
+    "snr_median_db": 1.7975,
+    "sinr_pay_median_db": 8.1166,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.007,
+    "snr_median_db": 1.6162,
+    "sinr_pay_median_db": 7.9119,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.0577,
+    "snr_median_db": 1.7359,
+    "sinr_pay_median_db": 7.8833,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.0,
+    "per_of_sent": 0.0,
+    "per_awgn_predicted": 0.3921,
+    "snr_median_db": 1.6621,
+    "sinr_pay_median_db": 8.1016,
+    "sinr_pilot_median_db_failed": null
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.35,
+    "per_of_sent": 0.35,
+    "per_awgn_predicted": 0.8596,
+    "snr_median_db": 1.7508,
+    "sinr_pay_median_db": 8.6016,
+    "sinr_pilot_median_db_failed": 8.2296
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 0.975,
+    "per_of_sent": 0.975,
+    "per_awgn_predicted": 0.9992,
+    "snr_median_db": 1.6875,
+    "sinr_pay_median_db": 9.6643,
+    "sinr_pilot_median_db_failed": 8.7662
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 0.9999,
+    "snr_median_db": 1.568,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 8.7395
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.5324,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 8.7789
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 35,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.7648,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 8.6993
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 39,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.6632,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 8.5835
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "sent": 40,
+    "found": 40,
+    "per_of_found": 1.0,
+    "per_of_sent": 1.0,
+    "per_awgn_predicted": 1.0,
+    "snr_median_db": 1.4115,
+    "sinr_pay_median_db": null,
+    "sinr_pilot_median_db_failed": 8.6965
+   }
+  ],
+  "header_limit": {
+   "28.3k": {
+    "0": {
+     "sent": 101,
+     "header_ok": 101,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 210,
+     "header_ok": 210,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 96,
+     "header_ok": 96,
+     "lost_completely": 0
+    }
+   },
+   "28.3k_header_ok_snr_p1_p5_db": [
+    0.4701,
+    0.6457
+   ],
+   "28.3k_snr_0_6_db": {
+    "sent": 407,
+    "header_ok": 407,
+    "lost_completely": 0
+   },
+   "14.15k": {
+    "0": {
+     "sent": 83,
+     "header_ok": 83,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 207,
+     "header_ok": 207,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 42,
+     "header_ok": 42,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 17,
+     "header_ok": 17,
+     "lost_completely": 0
+    },
+    "4": {
+     "sent": 12,
+     "header_ok": 12,
+     "lost_completely": 0
+    },
+    "5": {
+     "sent": 10,
+     "header_ok": 10,
+     "lost_completely": 0
+    }
+   },
+   "14.15k_header_ok_snr_p1_p5_db": [
+    0.4776,
+    0.7084
+   ],
+   "14.15k_snr_0_6_db": {
+    "sent": 371,
+    "header_ok": 371,
+    "lost_completely": 0
+   },
+   "7.08k": {
+    "0": {
+     "sent": 111,
+     "header_ok": 111,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 202,
+     "header_ok": 202,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 107,
+     "header_ok": 107,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 14,
+     "header_ok": 14,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 6,
+     "header_ok": 0,
+     "lost_completely": 6
+    }
+   },
+   "7.08k_header_ok_snr_p1_p5_db": [
+    0.4346,
+    0.5859
+   ],
+   "7.08k_snr_0_6_db": {
+    "sent": 434,
+    "header_ok": 434,
+    "lost_completely": 0
+   },
+   "all": {
+    "0": {
+     "sent": 295,
+     "header_ok": 295,
+     "lost_completely": 0
+    },
+    "1": {
+     "sent": 619,
+     "header_ok": 619,
+     "lost_completely": 0
+    },
+    "2": {
+     "sent": 245,
+     "header_ok": 245,
+     "lost_completely": 0
+    },
+    "3": {
+     "sent": 31,
+     "header_ok": 31,
+     "lost_completely": 0
+    },
+    "4": {
+     "sent": 12,
+     "header_ok": 12,
+     "lost_completely": 0
+    },
+    "5": {
+     "sent": 10,
+     "header_ok": 10,
+     "lost_completely": 0
+    },
+    "18": {
+     "sent": 6,
+     "header_ok": 0,
+     "lost_completely": 6
+    }
+   },
+   "all_header_ok_snr_p1_p5_db": [
+    0.4366,
+    0.6324
+   ],
+   "all_snr_0_6_db": {
+    "sent": 1212,
+    "header_ok": 1212,
+    "lost_completely": 0
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "impulses": {
+   "count": 1709,
+   "per_s": 9.4944,
+   "above_median_db_p50_p90": [
+    14.6356,
+    15.5544
+   ],
+   "interval_s_median": 0.0004,
+   "period": {
+    "period_s": 0.1654,
+    "freq_hz": 6.0478,
+    "coherence": 0.0735
+   },
+   "awgn_clean_modes": {
+    "all": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 88,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    },
+    "28.3k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     }
+    },
+    "14.15k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     }
+    },
+    "7.08k": {
+     "with_impulse": {
+      "bursts": 0,
+      "payload_fail": 0,
+      "per": null
+     },
+     "without_impulse": {
+      "bursts": 88,
+      "payload_fail": 0,
+      "per": 0.0
+     }
+    }
+   },
+   "not_decoded_with_impulse": 6,
+   "not_decoded": 6
+  },
+  "link_budget": {
+   "tx_port_dbm": 0.0,
+   "burst_power_dbm_median": -111.9336,
+   "loss_db": 111.9336,
+   "field_check_burst_power_dbm": -111.9027
+  },
+  "doppler": {
+   "bursts": 1212,
+   "expected_doppler_range_hz": [
+    -0.0391,
+    0.0189
+   ],
+   "fit_slope_cfo_per_expected_doppler": 383.0252,
+   "cfo_offset_hz": -319.4794,
+   "cfo_drift_hz_per_s": 1.7475,
+   "residual_rms_hz": 11.7476,
+   "residual_rms_without_doppler_hz": 12.0947,
+   "note": "CFO of every decoded header = RTL-SDR offset + slow drift + radial Doppler (v/lambda cos(heading - bearing to TX)); slope 1 means the CFO follows the GPS Doppler. analysis.doppler_check needs sounder v0 main taps and does not apply to frame v1 bursts"
+  },
+  "field_check": {
+   "burst_power_dbm": -111.9027,
+   "noise_power_dbm": -115.3655,
+   "snr_db_34k_median": 0.8623,
+   "header_crc_rate": 1.0
+  }
+ },
+ "rec_rtlsdr_20261026T093020Z": {
+  "label": "noise check (TX off)",
+  "recording_duration_s": 20.0,
+  "impulses": {
+   "count": 0,
+   "per_s": 0.0,
+   "above_median_db_p50_p90": null,
+   "interval_s_median": null
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "tx": "no TX run"
+ },
+ "rec_rtlsdr_20261026T093104Z": {
+  "label": "noise check (TX off)",
+  "recording_duration_s": 20.0,
+  "impulses": {
+   "count": 94,
+   "per_s": 4.7,
+   "above_median_db_p50_p90": [
+    21.9495,
+    24.9398
+   ],
+   "interval_s_median": 0.1846,
+   "period": {
+    "period_s": 0.0923,
+    "freq_hz": 10.8342,
+    "coherence": 0.9456
+   }
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "tx": "no TX run"
+ },
+ "rec_rtlsdr_20261026T095829Z": {
+  "label": "noise check (TX off)",
+  "recording_duration_s": 20.0,
+  "impulses": {
+   "count": 0,
+   "per_s": 0.0,
+   "above_median_db_p50_p90": null,
+   "interval_s_median": null
+  },
+  "spurs": {
+   "bin_hz": 55.2734,
+   "lines": [],
+   "note": "median-Welch spectrum per second, median over the run, lines >= 8 dB above a 3 kHz median floor; the wanted signal is inside +-17 kHz, so in-channel lines must exceed the signal spectrum to show"
+  },
+  "tx": "no TX run"
+ }
+}

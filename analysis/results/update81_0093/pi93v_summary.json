@@ -1,0 +1,49 @@
+{
+"label": "",
+"log": "analysis/results/update81_0093/pi93v_tol0.log",
+"options": "--span 8 --tx-core 2 --tx-fifo 70 --io-fifo 80 --load-cores 0,1 --load-duty 0.5 --worker-core 2 --worker-policy other --monitor-core 1 --block 1024",
+"results": 36,
+"passes": 2,
+"rt_second_max": 0.25399,
+"rt_second_max_case": "10:1:0",
+"a1_limit": 0.95,
+"all_pass": true,
+"core_load_max": {
+"0": 0.50037,
+"1": 0.5004,
+"2": 0.13644,
+"3": 0.22972
+},
+"core_load_mean": {
+"0": 0.4997961111111111,
+"1": 0.4998866666666666,
+"2": 0.09507694444444444,
+"3": 0.1129302777777778
+},
+"decode_frac_max": 0.14665,
+"decode_frac_mean": 0.12375588235294117,
+"idle_frac_max": 0.13928,
+"occupancy": "100 % (exchanges back to back: burst + 14.2 ms turn-around + 39.05 ms ACK slot)",
+"burst_frac_range": [
+0.2801167975377816,
+0.9787731900407395
+],
+"data_ok": 1098,
+"data_sent": 1098,
+"hand_over_ms_mean": 15.735294117647058,
+"hand_over_ms_range": [
+6.199999999999999,
+59.4
+],
+"hand_over_cases": 34,
+"io_late_max_ms": 0.069,
+"lag_max_s": 0.0239,
+"hand_over": {
+"mean_ms": 7.399999999999999,
+"median_ms": 7.000000000000007,
+"min_ms": 6.199999999999999,
+"max_ms": 10.199999999999989,
+"n": 24,
+"min_air_ms": 100.0
+}
+}

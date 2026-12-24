@@ -1,0 +1,1443 @@
+{
+ "kind": "v1",
+ "bursts_found": 4106,
+ "header_ok": 3687,
+ "header_crc_rate": 0.8979542133463224,
+ "snr_db_34k_median": 12.158450734725221,
+ "cfo_hz_median": -2.142287223126119,
+ "callsigns": [
+  "OE3TEC"
+ ],
+ "modes": [
+  {
+   "mode": "QPSK 1/2",
+   "rate": "28.3k",
+   "bursts": 113,
+   "payload_ok": 83,
+   "per": 0.2654867256637168,
+   "sinr_db": 7.396524066799158,
+   "goodput_kbps": 12.787896440305637
+  },
+  {
+   "mode": "QPSK 1/2",
+   "rate": "14.15k",
+   "bursts": 106,
+   "payload_ok": 100,
+   "per": 0.05660377358490565,
+   "sinr_db": 12.223353143952478,
+   "goodput_kbps": 9.775947714224522
+  },
+  {
+   "mode": "QPSK 1/2",
+   "rate": "7.08k",
+   "bursts": 116,
+   "payload_ok": 112,
+   "per": 0.03448275862068961,
+   "sinr_db": 14.504211230240898,
+   "goodput_kbps": 5.528963563544007
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 79,
+   "per": 0.28181818181818186,
+   "sinr_db": 9.000273358972583,
+   "goodput_kbps": 15.010742580905063
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "14.15k",
+   "bursts": 103,
+   "payload_ok": 82,
+   "per": 0.2038834951456311,
+   "sinr_db": 12.652883677745994,
+   "goodput_kbps": 10.297119326955503
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "7.08k",
+   "bursts": 111,
+   "payload_ok": 100,
+   "per": 0.09909909909909909,
+   "sinr_db": 15.27888856466091,
+   "goodput_kbps": 6.611902358790325
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "28.3k",
+   "bursts": 107,
+   "payload_ok": 80,
+   "per": 0.25233644859813087,
+   "sinr_db": 8.670010882627901,
+   "goodput_kbps": 16.74624337528524
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "14.15k",
+   "bursts": 99,
+   "payload_ok": 73,
+   "per": 0.26262626262626265,
+   "sinr_db": 11.422282899167886,
+   "goodput_kbps": 10.397447318224597
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "7.08k",
+   "bursts": 115,
+   "payload_ok": 108,
+   "per": 0.060869565217391286,
+   "sinr_db": 14.097099232989915,
+   "goodput_kbps": 7.60658022448421
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "28.3k",
+   "bursts": 109,
+   "payload_ok": 69,
+   "per": 0.3669724770642202,
+   "sinr_db": 11.267812621511919,
+   "goodput_kbps": 15.041711921983685
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "14.15k",
+   "bursts": 102,
+   "payload_ok": 77,
+   "per": 0.2450980392156863,
+   "sinr_db": 12.325329347158585,
+   "goodput_kbps": 11.473536783134307
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "7.08k",
+   "bursts": 121,
+   "payload_ok": 96,
+   "per": 0.20661157024793386,
+   "sinr_db": 13.459823711441796,
+   "goodput_kbps": 7.007769214102208
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "28.3k",
+   "bursts": 112,
+   "payload_ok": 61,
+   "per": 0.4553571428571429,
+   "sinr_db": 9.517047017582641,
+   "goodput_kbps": 14.245279904937945
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "14.15k",
+   "bursts": 99,
+   "payload_ok": 71,
+   "per": 0.2828282828282829,
+   "sinr_db": 12.382921037851489,
+   "goodput_kbps": 12.345474206788072
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "7.08k",
+   "bursts": 114,
+   "payload_ok": 88,
+   "per": 0.22807017543859653,
+   "sinr_db": 13.603801139131285,
+   "goodput_kbps": 7.892201602271574
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 109,
+   "payload_ok": 52,
+   "per": 0.5229357798165137,
+   "sinr_db": 9.744583328337379,
+   "goodput_kbps": 14.264043773050883
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "14.15k",
+   "bursts": 115,
+   "payload_ok": 70,
+   "per": 0.3913043478260869,
+   "sinr_db": 13.05873581277975,
+   "goodput_kbps": 12.54631242281263
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "7.08k",
+   "bursts": 111,
+   "payload_ok": 72,
+   "per": 0.3513513513513513,
+   "sinr_db": 14.745519937814443,
+   "goodput_kbps": 8.246521454068624
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 112,
+   "payload_ok": 51,
+   "per": 0.5446428571428572,
+   "sinr_db": 10.349303644041765,
+   "goodput_kbps": 14.294628000950794
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "14.15k",
+   "bursts": 116,
+   "payload_ok": 70,
+   "per": 0.39655172413793105,
+   "sinr_db": 15.270056707952964,
+   "goodput_kbps": 13.310667347542129
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "7.08k",
+   "bursts": 119,
+   "payload_ok": 71,
+   "per": 0.40336134453781514,
+   "sinr_db": 13.431264164026066,
+   "goodput_kbps": 8.25262656382201
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 116,
+   "payload_ok": 60,
+   "per": 0.48275862068965514,
+   "sinr_db": 12.601941612088336,
+   "goodput_kbps": 16.92246362367949
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "14.15k",
+   "bursts": 105,
+   "payload_ok": 53,
+   "per": 0.49523809523809526,
+   "sinr_db": 13.897438454412928,
+   "goodput_kbps": 11.805588351042896
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "7.08k",
+   "bursts": 114,
+   "payload_ok": 65,
+   "per": 0.4298245614035088,
+   "sinr_db": 14.528627446261119,
+   "goodput_kbps": 8.492613111726685
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 102,
+   "payload_ok": 40,
+   "per": 0.607843137254902,
+   "sinr_db": 13.790780958548016,
+   "goodput_kbps": 13.692830617749875
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "14.15k",
+   "bursts": 121,
+   "payload_ok": 48,
+   "per": 0.6033057851239669,
+   "sinr_db": 13.925813883464123,
+   "goodput_kbps": 10.196590627603756
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "7.08k",
+   "bursts": 112,
+   "payload_ok": 49,
+   "per": 0.5625,
+   "sinr_db": 15.224455776227188,
+   "goodput_kbps": 7.361028537455409
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 101,
+   "payload_ok": 34,
+   "per": 0.6633663366336633,
+   "sinr_db": 14.919117412213382,
+   "goodput_kbps": 12.205935519881267
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "14.15k",
+   "bursts": 126,
+   "payload_ok": 33,
+   "per": 0.7380952380952381,
+   "sinr_db": 13.826505936995625,
+   "goodput_kbps": 7.11998536206029
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "7.08k",
+   "bursts": 122,
+   "payload_ok": 47,
+   "per": 0.6147540983606558,
+   "sinr_db": 14.988639072035532,
+   "goodput_kbps": 6.979807308830629
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 105,
+   "payload_ok": 26,
+   "per": 0.7523809523809524,
+   "sinr_db": 13.101831734528611,
+   "goodput_kbps": 9.263210902338464
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "14.15k",
+   "bursts": 122,
+   "payload_ok": 34,
+   "per": 0.7213114754098361,
+   "sinr_db": 14.10236069188982,
+   "goodput_kbps": 7.942482624271539
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "7.08k",
+   "bursts": 117,
+   "payload_ok": 41,
+   "per": 0.6495726495726496,
+   "sinr_db": 14.996298357766356,
+   "goodput_kbps": 6.764729888877228
+  }
+ ],
+ "best": {
+  "mode": "QPSK 1/2",
+  "rate": "14.15k",
+  "bursts": 106,
+  "payload_ok": 100,
+  "per": 0.05660377358490565,
+  "sinr_db": 12.223353143952478,
+  "goodput_kbps": 9.775947714224522
+ },
+ "decode_s": 1159.5376057624817,
+ "burst_power_db": -37.396980270285795,
+ "noise_power_db": -49.73777741949294,
+ "burst_power_dbm": -100.71119115937059,
+ "noise_power_dbm": -113.05198830857773,
+ "modes_incl_overloaded": [
+  {
+   "mode": "QPSK 1/2",
+   "rate": "28.3k",
+   "bursts": 113,
+   "payload_ok": 83,
+   "per": 0.2654867256637168,
+   "sinr_db": 7.396524066799158,
+   "goodput_kbps": 12.787896440305637
+  },
+  {
+   "mode": "QPSK 1/2",
+   "rate": "14.15k",
+   "bursts": 106,
+   "payload_ok": 100,
+   "per": 0.05660377358490565,
+   "sinr_db": 12.223353143952478,
+   "goodput_kbps": 9.775947714224522
+  },
+  {
+   "mode": "QPSK 1/2",
+   "rate": "7.08k",
+   "bursts": 116,
+   "payload_ok": 112,
+   "per": 0.03448275862068961,
+   "sinr_db": 14.504211230240898,
+   "goodput_kbps": 5.528963563544007
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "28.3k",
+   "bursts": 110,
+   "payload_ok": 79,
+   "per": 0.28181818181818186,
+   "sinr_db": 9.000273358972583,
+   "goodput_kbps": 15.010742580905063
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "14.15k",
+   "bursts": 103,
+   "payload_ok": 82,
+   "per": 0.2038834951456311,
+   "sinr_db": 12.652883677745994,
+   "goodput_kbps": 10.297119326955503
+  },
+  {
+   "mode": "QPSK 2/3",
+   "rate": "7.08k",
+   "bursts": 111,
+   "payload_ok": 100,
+   "per": 0.09909909909909909,
+   "sinr_db": 15.27888856466091,
+   "goodput_kbps": 6.611902358790325
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "28.3k",
+   "bursts": 107,
+   "payload_ok": 80,
+   "per": 0.25233644859813087,
+   "sinr_db": 8.670010882627901,
+   "goodput_kbps": 16.74624337528524
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "14.15k",
+   "bursts": 101,
+   "payload_ok": 75,
+   "per": 0.25742574257425743,
+   "sinr_db": 11.54910498585721,
+   "goodput_kbps": 10.470778019505985
+  },
+  {
+   "mode": "QPSK 3/4",
+   "rate": "7.08k",
+   "bursts": 115,
+   "payload_ok": 108,
+   "per": 0.060869565217391286,
+   "sinr_db": 14.097099232989915,
+   "goodput_kbps": 7.60658022448421
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "28.3k",
+   "bursts": 109,
+   "payload_ok": 69,
+   "per": 0.3669724770642202,
+   "sinr_db": 11.267812621511919,
+   "goodput_kbps": 15.041711921983685
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "14.15k",
+   "bursts": 103,
+   "payload_ok": 78,
+   "per": 0.24271844660194175,
+   "sinr_db": 12.460527277734668,
+   "goodput_kbps": 11.509703523719145
+  },
+  {
+   "mode": "QPSK 5/6",
+   "rate": "7.08k",
+   "bursts": 121,
+   "payload_ok": 96,
+   "per": 0.20661157024793386,
+   "sinr_db": 13.459823711441796,
+   "goodput_kbps": 7.007769214102208
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "28.3k",
+   "bursts": 112,
+   "payload_ok": 61,
+   "per": 0.4553571428571429,
+   "sinr_db": 9.517047017582641,
+   "goodput_kbps": 14.245279904937945
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "14.15k",
+   "bursts": 101,
+   "payload_ok": 73,
+   "per": 0.27722772277227725,
+   "sinr_db": 12.432525348193428,
+   "goodput_kbps": 12.441882874418827
+  },
+  {
+   "mode": "16-QAM 1/2",
+   "rate": "7.08k",
+   "bursts": 114,
+   "payload_ok": 88,
+   "per": 0.22807017543859653,
+   "sinr_db": 13.603801139131285,
+   "goodput_kbps": 7.892201602271574
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 109,
+   "payload_ok": 52,
+   "per": 0.5229357798165137,
+   "sinr_db": 9.744583328337379,
+   "goodput_kbps": 14.264043773050883
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "14.15k",
+   "bursts": 115,
+   "payload_ok": 70,
+   "per": 0.3913043478260869,
+   "sinr_db": 13.05873581277975,
+   "goodput_kbps": 12.54631242281263
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "rate": "7.08k",
+   "bursts": 111,
+   "payload_ok": 72,
+   "per": 0.3513513513513513,
+   "sinr_db": 14.745519937814443,
+   "goodput_kbps": 8.246521454068624
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 112,
+   "payload_ok": 51,
+   "per": 0.5446428571428572,
+   "sinr_db": 10.349303644041765,
+   "goodput_kbps": 14.294628000950794
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "14.15k",
+   "bursts": 116,
+   "payload_ok": 70,
+   "per": 0.39655172413793105,
+   "sinr_db": 15.270056707952964,
+   "goodput_kbps": 13.310667347542129
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "rate": "7.08k",
+   "bursts": 119,
+   "payload_ok": 71,
+   "per": 0.40336134453781514,
+   "sinr_db": 13.431264164026066,
+   "goodput_kbps": 8.25262656382201
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 116,
+   "payload_ok": 60,
+   "per": 0.48275862068965514,
+   "sinr_db": 12.601941612088336,
+   "goodput_kbps": 16.92246362367949
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "14.15k",
+   "bursts": 105,
+   "payload_ok": 53,
+   "per": 0.49523809523809526,
+   "sinr_db": 13.897438454412928,
+   "goodput_kbps": 11.805588351042896
+  },
+  {
+   "mode": "16-QAM 5/6",
+   "rate": "7.08k",
+   "bursts": 114,
+   "payload_ok": 65,
+   "per": 0.4298245614035088,
+   "sinr_db": 14.528627446261119,
+   "goodput_kbps": 8.492613111726685
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "28.3k",
+   "bursts": 102,
+   "payload_ok": 40,
+   "per": 0.607843137254902,
+   "sinr_db": 13.790780958548016,
+   "goodput_kbps": 13.692830617749875
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "14.15k",
+   "bursts": 121,
+   "payload_ok": 48,
+   "per": 0.6033057851239669,
+   "sinr_db": 13.925813883464123,
+   "goodput_kbps": 10.196590627603756
+  },
+  {
+   "mode": "64-QAM 2/3",
+   "rate": "7.08k",
+   "bursts": 112,
+   "payload_ok": 49,
+   "per": 0.5625,
+   "sinr_db": 15.224455776227188,
+   "goodput_kbps": 7.361028537455409
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "28.3k",
+   "bursts": 101,
+   "payload_ok": 34,
+   "per": 0.6633663366336633,
+   "sinr_db": 14.919117412213382,
+   "goodput_kbps": 12.205935519881267
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "14.15k",
+   "bursts": 126,
+   "payload_ok": 33,
+   "per": 0.7380952380952381,
+   "sinr_db": 13.826505936995625,
+   "goodput_kbps": 7.11998536206029
+  },
+  {
+   "mode": "64-QAM 3/4",
+   "rate": "7.08k",
+   "bursts": 122,
+   "payload_ok": 47,
+   "per": 0.6147540983606558,
+   "sinr_db": 14.988639072035532,
+   "goodput_kbps": 6.979807308830629
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "28.3k",
+   "bursts": 105,
+   "payload_ok": 26,
+   "per": 0.7523809523809524,
+   "sinr_db": 13.101831734528611,
+   "goodput_kbps": 9.263210902338464
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "14.15k",
+   "bursts": 122,
+   "payload_ok": 34,
+   "per": 0.7213114754098361,
+   "sinr_db": 14.10236069188982,
+   "goodput_kbps": 7.942482624271539
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "rate": "7.08k",
+   "bursts": 117,
+   "payload_ok": 41,
+   "per": 0.6495726495726496,
+   "sinr_db": 14.996298357766356,
+   "goodput_kbps": 6.764729888877228
+  }
+ ],
+ "overload": {
+  "bursts": 5,
+  "failed": 0,
+  "times_s": [
+   147.43078731736088,
+   147.59432667875984,
+   149.9551488005144,
+   150.1084341161102,
+   150.38419887635285
+  ],
+  "events": [
+   {
+    "start_s": 125.979,
+    "end_s": 125.982,
+    "duration_s": 0.0030000000000001137
+   },
+   {
+    "start_s": 126.053,
+    "end_s": 126.065,
+    "duration_s": 0.012000000000000455
+   },
+   {
+    "start_s": 147.472,
+    "end_s": 147.774,
+    "duration_s": 0.3019999999999925
+   },
+   {
+    "start_s": 148.349,
+    "end_s": 148.359,
+    "duration_s": 0.010000000000019327
+   },
+   {
+    "start_s": 149.677,
+    "end_s": 149.831,
+    "duration_s": 0.15399999999999636
+   },
+   {
+    "start_s": 149.89600000000002,
+    "end_s": 150.19,
+    "duration_s": 0.2939999999999827
+   },
+   {
+    "start_s": 150.352,
+    "end_s": 150.578,
+    "duration_s": 0.2259999999999991
+   },
+   {
+    "start_s": 150.734,
+    "end_s": 150.814,
+    "duration_s": 0.07999999999998408
+   },
+   {
+    "start_s": 150.949,
+    "end_s": 150.97,
+    "duration_s": 0.020999999999986585
+   },
+   {
+    "start_s": 151.031,
+    "end_s": 151.052,
+    "duration_s": 0.020999999999986585
+   },
+   {
+    "start_s": 151.127,
+    "end_s": 151.149,
+    "duration_s": 0.02199999999999136
+   },
+   {
+    "start_s": 151.272,
+    "end_s": 151.273,
+    "duration_s": 0.0010000000000047748
+   },
+   {
+    "start_s": 151.554,
+    "end_s": 151.556,
+    "duration_s": 0.0020000000000095497
+   },
+   {
+    "start_s": 151.661,
+    "end_s": 151.669,
+    "duration_s": 0.008000000000009777
+   },
+   {
+    "start_s": 151.765,
+    "end_s": 151.814,
+    "duration_s": 0.049000000000006594
+   },
+   {
+    "start_s": 151.905,
+    "end_s": 151.914,
+    "duration_s": 0.00899999999998613
+   },
+   {
+    "start_s": 154.812,
+    "end_s": 154.813,
+    "duration_s": 0.0009999999999763531
+   },
+   {
+    "start_s": 155.14,
+    "end_s": 155.141,
+    "duration_s": 0.0010000000000047748
+   },
+   {
+    "start_s": 155.331,
+    "end_s": 155.332,
+    "duration_s": 0.0010000000000047748
+   },
+   {
+    "start_s": 156.221,
+    "end_s": 156.222,
+    "duration_s": 0.0010000000000047748
+   },
+   {
+    "start_s": 156.48,
+    "end_s": 156.503,
+    "duration_s": 0.022999999999996135
+   },
+   {
+    "start_s": 156.576,
+    "end_s": 156.577,
+    "duration_s": 0.0010000000000047748
+   },
+   {
+    "start_s": 157.92,
+    "end_s": 157.933,
+    "duration_s": 0.01300000000000523
+   },
+   {
+    "start_s": 158.065,
+    "end_s": 158.137,
+    "duration_s": 0.07200000000000273
+   },
+   {
+    "start_s": 682.567,
+    "end_s": 682.757,
+    "duration_s": 0.18999999999994088
+   },
+   {
+    "start_s": 682.812,
+    "end_s": 683.112,
+    "duration_s": 0.2999999999999545
+   },
+   {
+    "start_s": 683.164,
+    "end_s": 683.31,
+    "duration_s": 0.14599999999995816
+   }
+  ],
+  "event_s": 1.9629999999998091
+ },
+ "payload_ok": {
+  "excl_overloaded": 2195,
+  "incl_overloaded": 2200
+ },
+ "blanker": {
+  "enabled": true,
+  "layout": "r226_o-75_n12",
+  "events": 3240,
+  "impulses_per_s": 4.628571428571429,
+  "blanked_fraction": 0.0007068589096415951,
+  "compared": true,
+  "best_without": {
+   "mode": "QPSK 1/2",
+   "rate": "14.15k",
+   "bursts": 106,
+   "payload_ok": 100,
+   "per": 0.05660377358490565,
+   "sinr_db": 12.22361848172948,
+   "goodput_kbps": 9.775947714224522
+  },
+  "modes_without": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "bursts": 113,
+    "payload_ok": 83,
+    "per": 0.2654867256637168,
+    "sinr_db": 7.397734562857568,
+    "goodput_kbps": 12.787896440305637
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "bursts": 106,
+    "payload_ok": 100,
+    "per": 0.05660377358490565,
+    "sinr_db": 12.22361848172948,
+    "goodput_kbps": 9.775947714224522
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "bursts": 116,
+    "payload_ok": 112,
+    "per": 0.03448275862068961,
+    "sinr_db": 14.50434439482953,
+    "goodput_kbps": 5.528963563544007
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "bursts": 109,
+    "payload_ok": 78,
+    "per": 0.2844036697247706,
+    "sinr_db": 9.150989485845248,
+    "goodput_kbps": 14.956703210331607
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "bursts": 102,
+    "payload_ok": 80,
+    "per": 0.21568627450980393,
+    "sinr_db": 12.932407496702817,
+    "goodput_kbps": 10.144459977775389
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "bursts": 112,
+    "payload_ok": 99,
+    "per": 0.1160714285714286,
+    "sinr_db": 15.172079847517036,
+    "goodput_kbps": 6.487338841138114
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "bursts": 107,
+    "payload_ok": 73,
+    "per": 0.31775700934579443,
+    "sinr_db": 9.335787738947989,
+    "goodput_kbps": 15.28094707994778
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "bursts": 97,
+    "payload_ok": 71,
+    "per": 0.2680412371134021,
+    "sinr_db": 11.609772125068424,
+    "goodput_kbps": 10.321092670498613
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "bursts": 114,
+    "payload_ok": 104,
+    "per": 0.08771929824561409,
+    "sinr_db": 14.211390715839261,
+    "goodput_kbps": 7.389108145291678
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "bursts": 109,
+    "payload_ok": 66,
+    "per": 0.39449541284403666,
+    "sinr_db": 11.266383740013593,
+    "goodput_kbps": 14.38772444711483
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "bursts": 101,
+    "payload_ok": 76,
+    "per": 0.24752475247524752,
+    "sinr_db": 12.459835262650952,
+    "goodput_kbps": 11.436653869468579
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "bursts": 117,
+    "payload_ok": 94,
+    "per": 0.19658119658119655,
+    "sinr_db": 13.459833155317241,
+    "goodput_kbps": 7.096364587001292
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "bursts": 111,
+    "payload_ok": 59,
+    "per": 0.46846846846846846,
+    "sinr_db": 10.226365788818367,
+    "goodput_kbps": 13.902349669447636
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "bursts": 99,
+    "payload_ok": 70,
+    "per": 0.29292929292929293,
+    "sinr_db": 12.432732198168377,
+    "goodput_kbps": 12.17159428838261
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "bursts": 114,
+    "payload_ok": 88,
+    "per": 0.22807017543859653,
+    "sinr_db": 13.605462454302627,
+    "goodput_kbps": 7.892201602271574
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "bursts": 109,
+    "payload_ok": 52,
+    "per": 0.5229357798165137,
+    "sinr_db": 10.806260488464401,
+    "goodput_kbps": 14.264043773050883
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "bursts": 113,
+    "payload_ok": 70,
+    "per": 0.38053097345132747,
+    "sinr_db": 13.255474825128319,
+    "goodput_kbps": 12.768371049765063
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "bursts": 110,
+    "payload_ok": 70,
+    "per": 0.36363636363636365,
+    "sinr_db": 14.79147286206376,
+    "goodput_kbps": 8.090337335620356
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "bursts": 110,
+    "payload_ok": 51,
+    "per": 0.5363636363636364,
+    "sinr_db": 10.945431425560173,
+    "goodput_kbps": 14.55453032824081
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "bursts": 116,
+    "payload_ok": 70,
+    "per": 0.39655172413793105,
+    "sinr_db": 15.272348342721621,
+    "goodput_kbps": 13.310667347542129
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "bursts": 116,
+    "payload_ok": 69,
+    "per": 0.4051724137931034,
+    "sinr_db": 14.029711094587178,
+    "goodput_kbps": 8.227576094650622
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "bursts": 114,
+    "payload_ok": 57,
+    "per": 0.5,
+    "sinr_db": 13.545682500634406,
+    "goodput_kbps": 16.358381502890175
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "bursts": 105,
+    "payload_ok": 52,
+    "per": 0.5047619047619047,
+    "sinr_db": 13.897184497858522,
+    "goodput_kbps": 11.58284140102322
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "bursts": 113,
+    "payload_ok": 59,
+    "per": 0.47787610619469023,
+    "sinr_db": 14.803410352215568,
+    "goodput_kbps": 7.776897997205402
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "bursts": 102,
+    "payload_ok": 40,
+    "per": 0.607843137254902,
+    "sinr_db": 13.781387120288183,
+    "goodput_kbps": 13.692830617749875
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "bursts": 120,
+    "payload_ok": 48,
+    "per": 0.6,
+    "sinr_db": 13.98496396238395,
+    "goodput_kbps": 10.281562216167123
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "bursts": 112,
+    "payload_ok": 48,
+    "per": 0.5714285714285714,
+    "sinr_db": 15.311465559562112,
+    "goodput_kbps": 7.210803465262443
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "bursts": 100,
+    "payload_ok": 33,
+    "per": 0.6699999999999999,
+    "sinr_db": 14.930376708585634,
+    "goodput_kbps": 11.965406790518898
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "bursts": 126,
+    "payload_ok": 32,
+    "per": 0.746031746031746,
+    "sinr_db": 13.943840188143806,
+    "goodput_kbps": 6.904228229876645
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "bursts": 122,
+    "payload_ok": 47,
+    "per": 0.6147540983606558,
+    "sinr_db": 14.988482438744073,
+    "goodput_kbps": 6.979807308830629
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "bursts": 104,
+    "payload_ok": 26,
+    "per": 0.75,
+    "sinr_db": 13.128589233601858,
+    "goodput_kbps": 9.352280237937872
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "bursts": 121,
+    "payload_ok": 32,
+    "per": 0.7355371900826446,
+    "sinr_db": 14.105453634772442,
+    "goodput_kbps": 7.5370569190948205
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "bursts": 117,
+    "payload_ok": 39,
+    "per": 0.6666666666666667,
+    "sinr_db": 14.99642791261584,
+    "goodput_kbps": 6.434743065029557
+   }
+  ],
+  "header_ok_without": 3662,
+  "payload_ok_with": 2194,
+  "payload_ok_without": 2148
+ },
+ "channel_filter": {
+  "enabled": true,
+  "taps": 125,
+  "compared": true,
+  "best_without": {
+   "mode": "QPSK 1/2",
+   "rate": "14.15k",
+   "bursts": 106,
+   "payload_ok": 100,
+   "per": 0.05660377358490565,
+   "sinr_db": 12.223744934195368,
+   "goodput_kbps": 9.775947714224522
+  },
+  "modes_without": [
+   {
+    "mode": "QPSK 1/2",
+    "rate": "28.3k",
+    "bursts": 113,
+    "payload_ok": 83,
+    "per": 0.2654867256637168,
+    "sinr_db": 7.397839148610813,
+    "goodput_kbps": 12.787896440305637
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "14.15k",
+    "bursts": 106,
+    "payload_ok": 100,
+    "per": 0.05660377358490565,
+    "sinr_db": 12.223744934195368,
+    "goodput_kbps": 9.775947714224522
+   },
+   {
+    "mode": "QPSK 1/2",
+    "rate": "7.08k",
+    "bursts": 116,
+    "payload_ok": 112,
+    "per": 0.03448275862068961,
+    "sinr_db": 14.504222189505937,
+    "goodput_kbps": 5.528963563544007
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "28.3k",
+    "bursts": 110,
+    "payload_ok": 79,
+    "per": 0.28181818181818186,
+    "sinr_db": 9.000350000230156,
+    "goodput_kbps": 15.010742580905063
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "14.15k",
+    "bursts": 102,
+    "payload_ok": 81,
+    "per": 0.20588235294117652,
+    "sinr_db": 12.932791280894293,
+    "goodput_kbps": 10.271265727497578
+   },
+   {
+    "mode": "QPSK 2/3",
+    "rate": "7.08k",
+    "bursts": 112,
+    "payload_ok": 100,
+    "per": 0.1071428571428571,
+    "sinr_db": 15.279850795317103,
+    "goodput_kbps": 6.552867516301125
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "28.3k",
+    "bursts": 107,
+    "payload_ok": 80,
+    "per": 0.25233644859813087,
+    "sinr_db": 8.670623361291277,
+    "goodput_kbps": 16.74624337528524
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "14.15k",
+    "bursts": 97,
+    "payload_ok": 73,
+    "per": 0.24742268041237114,
+    "sinr_db": 11.560820541548836,
+    "goodput_kbps": 10.611827675301392
+   },
+   {
+    "mode": "QPSK 3/4",
+    "rate": "7.08k",
+    "bursts": 115,
+    "payload_ok": 108,
+    "per": 0.060869565217391286,
+    "sinr_db": 14.095666994771797,
+    "goodput_kbps": 7.60658022448421
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "28.3k",
+    "bursts": 109,
+    "payload_ok": 69,
+    "per": 0.3669724770642202,
+    "sinr_db": 11.407729043333532,
+    "goodput_kbps": 15.041711921983685
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "14.15k",
+    "bursts": 102,
+    "payload_ok": 77,
+    "per": 0.2450980392156863,
+    "sinr_db": 12.325087719895572,
+    "goodput_kbps": 11.473536783134307
+   },
+   {
+    "mode": "QPSK 5/6",
+    "rate": "7.08k",
+    "bursts": 119,
+    "payload_ok": 96,
+    "per": 0.19327731092436973,
+    "sinr_db": 13.745228588679591,
+    "goodput_kbps": 7.125546847952665
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "28.3k",
+    "bursts": 111,
+    "payload_ok": 61,
+    "per": 0.4504504504504504,
+    "sinr_db": 9.684837843494284,
+    "goodput_kbps": 14.373615759937387
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "14.15k",
+    "bursts": 99,
+    "payload_ok": 71,
+    "per": 0.2828282828282829,
+    "sinr_db": 12.382921263009552,
+    "goodput_kbps": 12.345474206788072
+   },
+   {
+    "mode": "16-QAM 1/2",
+    "rate": "7.08k",
+    "bursts": 114,
+    "payload_ok": 88,
+    "per": 0.22807017543859653,
+    "sinr_db": 13.602855463691037,
+    "goodput_kbps": 7.892201602271574
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "28.3k",
+    "bursts": 109,
+    "payload_ok": 52,
+    "per": 0.5229357798165137,
+    "sinr_db": 9.748690635109103,
+    "goodput_kbps": 14.264043773050883
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "14.15k",
+    "bursts": 114,
+    "payload_ok": 70,
+    "per": 0.38596491228070173,
+    "sinr_db": 13.157128805010741,
+    "goodput_kbps": 12.656367794942565
+   },
+   {
+    "mode": "16-QAM 2/3",
+    "rate": "7.08k",
+    "bursts": 111,
+    "payload_ok": 72,
+    "per": 0.3513513513513513,
+    "sinr_db": 14.744130285218379,
+    "goodput_kbps": 8.246521454068624
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "28.3k",
+    "bursts": 112,
+    "payload_ok": 51,
+    "per": 0.5446428571428572,
+    "sinr_db": 10.35042770269638,
+    "goodput_kbps": 14.294628000950794
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "14.15k",
+    "bursts": 116,
+    "payload_ok": 70,
+    "per": 0.39655172413793105,
+    "sinr_db": 15.269812247344003,
+    "goodput_kbps": 13.310667347542129
+   },
+   {
+    "mode": "16-QAM 3/4",
+    "rate": "7.08k",
+    "bursts": 118,
+    "payload_ok": 71,
+    "per": 0.39830508474576276,
+    "sinr_db": 13.519612801735999,
+    "goodput_kbps": 8.322564077074738
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "28.3k",
+    "bursts": 115,
+    "payload_ok": 60,
+    "per": 0.4782608695652174,
+    "sinr_db": 12.623095694809214,
+    "goodput_kbps": 17.069615481276703
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "14.15k",
+    "bursts": 105,
+    "payload_ok": 53,
+    "per": 0.49523809523809526,
+    "sinr_db": 13.897030508271433,
+    "goodput_kbps": 11.805588351042896
+   },
+   {
+    "mode": "16-QAM 5/6",
+    "rate": "7.08k",
+    "bursts": 114,
+    "payload_ok": 65,
+    "per": 0.4298245614035088,
+    "sinr_db": 14.528167328318542,
+    "goodput_kbps": 8.492613111726685
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "28.3k",
+    "bursts": 102,
+    "payload_ok": 40,
+    "per": 0.607843137254902,
+    "sinr_db": 13.787291098352705,
+    "goodput_kbps": 13.692830617749875
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "14.15k",
+    "bursts": 120,
+    "payload_ok": 48,
+    "per": 0.6,
+    "sinr_db": 13.982803950422076,
+    "goodput_kbps": 10.281562216167123
+   },
+   {
+    "mode": "64-QAM 2/3",
+    "rate": "7.08k",
+    "bursts": 112,
+    "payload_ok": 49,
+    "per": 0.5625,
+    "sinr_db": 15.224669557418602,
+    "goodput_kbps": 7.361028537455409
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "28.3k",
+    "bursts": 101,
+    "payload_ok": 34,
+    "per": 0.6633663366336633,
+    "sinr_db": 14.920116796420974,
+    "goodput_kbps": 12.205935519881267
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "bursts": 126,
+    "payload_ok": 33,
+    "per": 0.7380952380952381,
+    "sinr_db": 13.824995344926023,
+    "goodput_kbps": 7.11998536206029
+   },
+   {
+    "mode": "64-QAM 3/4",
+    "rate": "7.08k",
+    "bursts": 122,
+    "payload_ok": 47,
+    "per": 0.6147540983606558,
+    "sinr_db": 14.988250795159392,
+    "goodput_kbps": 6.979807308830629
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "28.3k",
+    "bursts": 105,
+    "payload_ok": 26,
+    "per": 0.7523809523809524,
+    "sinr_db": 13.09712130085103,
+    "goodput_kbps": 9.263210902338464
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "bursts": 121,
+    "payload_ok": 34,
+    "per": 0.71900826446281,
+    "sinr_db": 14.104539821924252,
+    "goodput_kbps": 8.008122976538246
+   },
+   {
+    "mode": "64-QAM 5/6",
+    "rate": "7.08k",
+    "bursts": 117,
+    "payload_ok": 41,
+    "per": 0.6495726495726496,
+    "sinr_db": 14.996041299425837,
+    "goodput_kbps": 6.764729888877228
+   }
+  ],
+  "header_ok_with": 3687,
+  "header_ok_without": 3677,
+  "payload_ok_with": 2195,
+  "payload_ok_without": 2194
+ },
+ "recording": "rec_rtlsdr_20261107T140214Z.cf32",
+ "site": "Site B to Site E",
+ "note": "22.8dBm, includes highway, town and country road",
+ "position": {
+  "available": true,
+  "reason": null,
+  "log": "rec_rtlsdr_20261107T140214Z.gps.jsonl",
+  "fixes": 17531,
+  "spread_m": 10047.75850724464,
+  "speed_mps": 23.06,
+  "speed_max_mps": 29.443,
+  "speed_p90_mps": 28.949,
+  "moving_fraction": 0.9660601220694769,
+  "duration_s": 701.3599998950958,
+  "h_acc_m": 0.298,
+  "satellites": 11,
+  "stationary": false,
+  "state": "moving"
+ },
+ "window_s": 10.0,
+ "jobs": 8,
+ "search": "v2",
+ "sfo_grid": "full",
+ "receiver": {
+  "device": "rtlsdr",
+  "gain_elements": {
+   "TUNER": 49.6
+  },
+  "ppm": 30.0,
+  "rate": 250000.0
+ }
+}

@@ -1,0 +1,859 @@
+{
+ "what": "task 0049 item 5: ARQ stream of the ARDOP profile against native messages, fixed modes, virtual clock",
+ "channels": {
+  "64-QAM 5/6": {
+   "lossless": null,
+   "design+1dB": 21.8,
+   "10%cwPER": 17.21
+  },
+  "16-QAM 3/4": {
+   "lossless": null,
+   "design+1dB": 14.7,
+   "10%cwPER": 10.93
+  }
+ },
+ "rows": [
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 256,
+   "runs": 1,
+   "session": {
+    "kbps": 17.091377698616075,
+    "kbps_table": 13.079941955591057,
+    "span_s": 0.1198265017667845,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 17.121671801931413,
+    "kbps_table": 13.097677109392126,
+    "span_s": 0.11961448763250881,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.17693426007570068,
+   "doc_table_kbps": 14.4
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "design+1dB",
+   "snr_db": 21.8,
+   "write": 256,
+   "runs": 5,
+   "session": {
+    "kbps": 17.091377698616075,
+    "kbps_table": 13.079941955591057,
+    "span_s": 0.11982650176678451,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 17.121671801931413,
+    "kbps_table": 13.097677109392126,
+    "span_s": 0.11961448763250881,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.17693426007570068,
+   "doc_table_kbps": 14.4
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "10%cwPER",
+   "snr_db": 17.21,
+   "write": 256,
+   "runs": 600,
+   "session": {
+    "kbps": 16.143556253679797,
+    "kbps_table": 12.449469238737818,
+    "span_s": 0.1335556819787986,
+    "exchanges": 1.0,
+    "retries": 72,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 16.32113410543123,
+    "kbps_table": 12.566111029717488,
+    "span_s": 0.13104260306242638,
+    "exchanges": 1.0,
+    "retries": 60,
+    "failed": 0
+   },
+   "loss_pct": 1.0880239731155705,
+   "doc_table_kbps": 14.4
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 1024,
+   "runs": 1,
+   "session": {
+    "kbps": 49.04361880141906,
+    "kbps_table": 40.19940732674538,
+    "span_s": 0.16703498233215547,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 49.13717203359833,
+    "kbps_table": 40.2622397357457,
+    "span_s": 0.16671696113074208,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.19039197476669045,
+   "doc_table_kbps": 43.4
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "design+1dB",
+   "snr_db": 21.8,
+   "write": 1024,
+   "runs": 5,
+   "session": {
+    "kbps": 49.04361880141906,
+    "kbps_table": 40.19940732674538,
+    "span_s": 0.16703498233215547,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 49.13717203359833,
+    "kbps_table": 40.2622397357457,
+    "span_s": 0.16671696113074208,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.19039197476669045,
+   "doc_table_kbps": 43.4
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "10%cwPER",
+   "snr_db": 17.21,
+   "write": 1024,
+   "runs": 600,
+   "session": {
+    "kbps": 43.067467176478345,
+    "kbps_table": 35.839150111203104,
+    "span_s": 0.2039751531213192,
+    "exchanges": 1.0,
+    "retries": 190,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 42.88060904626989,
+    "kbps_table": 35.69479159612074,
+    "span_s": 0.20581226030624267,
+    "exchanges": 1.0,
+    "retries": 202,
+    "failed": 0
+   },
+   "loss_pct": -0.4357637038383322,
+   "doc_table_kbps": 43.4
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 7898,
+   "runs": 1,
+   "session": {
+    "kbps": 107.58709489539469,
+    "kbps_table": 101.25130732629337,
+    "span_s": 0.587282332155477,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 107.64538630517326,
+    "kbps_table": 101.30293369984521,
+    "span_s": 0.5869643109540634,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.054151331310492434,
+   "doc_table_kbps": 104.1
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "design+1dB",
+   "snr_db": 21.8,
+   "write": 7898,
+   "runs": 5,
+   "session": {
+    "kbps": 107.5870948953947,
+    "kbps_table": 101.25130732629337,
+    "span_s": 0.587282332155477,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 107.64538630517328,
+    "kbps_table": 101.30293369984521,
+    "span_s": 0.5869643109540634,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.054151331310492434,
+   "doc_table_kbps": 104.1
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "10%cwPER",
+   "snr_db": 17.21,
+   "write": 7898,
+   "runs": 300,
+   "session": {
+    "kbps": 87.02729387033546,
+    "kbps_table": 82.7761626613622,
+    "span_s": 0.7370862826855122,
+    "exchanges": 1.0,
+    "retries": 306,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 88.03404451580037,
+    "kbps_table": 83.68116422069076,
+    "span_s": 0.7297298115429914,
+    "exchanges": 1.0,
+    "retries": 290,
+    "failed": 0
+   },
+   "loss_pct": 1.1435924033732503,
+   "doc_table_kbps": 104.1
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 65536,
+   "runs": 1,
+   "session": {
+    "kbps": 107.7412507957684,
+    "kbps_table": 100.8843878076444,
+    "span_s": 4.86617703180212,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 107.78821296855473,
+    "kbps_table": 100.92556152079537,
+    "span_s": 4.864056890459364,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.04356893160483155,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "design+1dB",
+   "snr_db": 21.8,
+   "write": 65536,
+   "runs": 5,
+   "session": {
+    "kbps": 107.74125079576838,
+    "kbps_table": 100.8843878076444,
+    "span_s": 4.86617703180212,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 107.78821296855475,
+    "kbps_table": 100.92556152079537,
+    "span_s": 4.864056890459364,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.043568931604853756,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "10%cwPER",
+   "snr_db": 17.21,
+   "write": 65536,
+   "runs": 60,
+   "session": {
+    "kbps": 85.3802141644849,
+    "kbps_table": 81.00976944756854,
+    "span_s": 6.151468056537103,
+    "exchanges": 9.0,
+    "retries": 524,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 85.48360197125459,
+    "kbps_table": 81.10327622082443,
+    "span_s": 6.143175147232039,
+    "exchanges": 9.0,
+    "retries": 520,
+    "failed": 0
+   },
+   "loss_pct": 0.1209446073697884,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 1048576,
+   "runs": 1,
+   "session": {
+    "kbps": 109.40486182872296,
+    "kbps_table": 102.84877935615475,
+    "span_s": 76.67491060070668,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 109.45106542212025,
+    "kbps_table": 102.88961033599752,
+    "span_s": 76.6425431095406,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.042213927492706915,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "design+1dB",
+   "snr_db": 21.8,
+   "write": 1048576,
+   "runs": 5,
+   "session": {
+    "kbps": 109.40486182872296,
+    "kbps_table": 102.84877935615475,
+    "span_s": 76.67491060070668,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 109.45106542212025,
+    "kbps_table": 102.8896103359975,
+    "span_s": 76.6425431095406,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.042213927492706915,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "channel": "10%cwPER",
+   "snr_db": 17.21,
+   "write": 1048576,
+   "runs": 12,
+   "session": {
+    "kbps": 87.40506209047878,
+    "kbps_table": 83.16129198731647,
+    "span_s": 95.99278842756165,
+    "exchanges": 133.25,
+    "retries": 1556,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 87.44569902682257,
+    "kbps_table": 83.20281984072977,
+    "span_s": 95.95291501766764,
+    "exchanges": 133.08333333333334,
+    "retries": 1569,
+    "failed": 0
+   },
+   "loss_pct": 0.04647105208835933,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 256,
+   "runs": 1,
+   "session": {
+    "kbps": 15.676761993892491,
+    "kbps_table": 12.235021922741597,
+    "span_s": 0.130639222614841,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 15.723544460390276,
+    "kbps_table": 12.263499002346547,
+    "span_s": 0.1302505300353357,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.29753130164534847,
+   "doc_table_kbps": 13.4
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "design+1dB",
+   "snr_db": 14.7,
+   "write": 256,
+   "runs": 5,
+   "session": {
+    "kbps": 15.67676199389249,
+    "kbps_table": 12.235021922741597,
+    "span_s": 0.130639222614841,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 15.723544460390276,
+    "kbps_table": 12.263499002346547,
+    "span_s": 0.1302505300353357,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.29753130164535957,
+   "doc_table_kbps": 13.4
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "10%cwPER",
+   "snr_db": 10.93,
+   "write": 256,
+   "runs": 600,
+   "session": {
+    "kbps": 14.844211722017208,
+    "kbps_table": 11.663817913780766,
+    "span_s": 0.1450377332155477,
+    "exchanges": 1.0,
+    "retries": 69,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 14.987036974547475,
+    "kbps_table": 11.75933823178045,
+    "span_s": 0.14274224970553595,
+    "exchanges": 1.0,
+    "retries": 60,
+    "failed": 0
+   },
+   "loss_pct": 0.952991927442548,
+   "doc_table_kbps": 13.4
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 1024,
+   "runs": 1,
+   "session": {
+    "kbps": 39.15387200667443,
+    "kbps_table": 33.30420954189645,
+    "span_s": 0.2092257950530036,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 39.24002511810077,
+    "kbps_table": 33.3665223104479,
+    "span_s": 0.20876643109540638,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.21955416992481824,
+   "doc_table_kbps": 35.5
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "design+1dB",
+   "snr_db": 14.7,
+   "write": 1024,
+   "runs": 5,
+   "session": {
+    "kbps": 39.15387200667443,
+    "kbps_table": 33.30420954189645,
+    "span_s": 0.2092257950530036,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 39.24002511810077,
+    "kbps_table": 33.3665223104479,
+    "span_s": 0.20876643109540635,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.21955416992481824,
+   "doc_table_kbps": 35.5
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "10%cwPER",
+   "snr_db": 10.93,
+   "write": 1024,
+   "runs": 600,
+   "session": {
+    "kbps": 34.80979134520517,
+    "kbps_table": 29.9550139899226,
+    "span_s": 0.2493038504122498,
+    "exchanges": 1.0,
+    "retries": 182,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 34.59272041683055,
+    "kbps_table": 29.78121628886133,
+    "span_s": 0.2522567084805654,
+    "exchanges": 1.0,
+    "retries": 199,
+    "failed": 0
+   },
+   "loss_pct": -0.6275046476801771,
+   "doc_table_kbps": 35.5
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 7898,
+   "runs": 1,
+   "session": {
+    "kbps": 69.48398797082005,
+    "kbps_table": 66.784985035906,
+    "span_s": 0.9093318021201411,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 69.51910669415645,
+    "kbps_table": 66.81742784019637,
+    "span_s": 0.9088724381625439,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.05051664931613464,
+   "doc_table_kbps": 68.1
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "design+1dB",
+   "snr_db": 14.7,
+   "write": 7898,
+   "runs": 5,
+   "session": {
+    "kbps": 69.48398797082005,
+    "kbps_table": 66.784985035906,
+    "span_s": 0.9093318021201411,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 69.51910669415645,
+    "kbps_table": 66.81742784019637,
+    "span_s": 0.9088724381625439,
+    "exchanges": 1.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.05051664931613464,
+   "doc_table_kbps": 68.1
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "10%cwPER",
+   "snr_db": 10.93,
+   "write": 7898,
+   "runs": 300,
+   "session": {
+    "kbps": 58.433321703770574,
+    "kbps_table": 56.49285228275637,
+    "span_s": 1.0933485700824497,
+    "exchanges": 1.0,
+    "retries": 304,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 58.94307338613678,
+    "kbps_table": 56.967690889431736,
+    "span_s": 1.0848162449941103,
+    "exchanges": 1.0,
+    "retries": 288,
+    "failed": 0
+   },
+   "loss_pct": 0.8648203310112734,
+   "doc_table_kbps": 68.1
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 65536,
+   "runs": 1,
+   "session": {
+    "kbps": 69.54601264491673,
+    "kbps_table": 66.62309528431253,
+    "span_s": 7.538721201413427,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 69.57927829182945,
+    "kbps_table": 66.65362286476591,
+    "span_s": 7.53511696113074,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.04780970387936456,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "design+1dB",
+   "snr_db": 14.7,
+   "write": 65536,
+   "runs": 5,
+   "session": {
+    "kbps": 69.54601264491673,
+    "kbps_table": 66.62309528431253,
+    "span_s": 7.538721201413426,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 69.57927829182945,
+    "kbps_table": 66.65362286476591,
+    "span_s": 7.53511696113074,
+    "exchanges": 9.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.04780970387936456,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "10%cwPER",
+   "snr_db": 10.93,
+   "write": 65536,
+   "runs": 60,
+   "session": {
+    "kbps": 57.53016819552546,
+    "kbps_table": 55.51302228913103,
+    "span_s": 9.124975017667841,
+    "exchanges": 9.0,
+    "retries": 522,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 57.55113534246353,
+    "kbps_table": 55.532728483627785,
+    "span_s": 9.12060747349823,
+    "exchanges": 9.0,
+    "retries": 521,
+    "failed": 0
+   },
+   "loss_pct": 0.03643220383630075,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "lossless",
+   "snr_db": null,
+   "write": 1048576,
+   "runs": 1,
+   "session": {
+    "kbps": 70.23755815430366,
+    "kbps_table": 67.47616379770272,
+    "span_s": 119.4319424028269,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 70.2693879924809,
+    "kbps_table": 67.50553952658807,
+    "span_s": 119.37784346289757,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.04529687689986961,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "design+1dB",
+   "snr_db": 14.7,
+   "write": 1048576,
+   "runs": 5,
+   "session": {
+    "kbps": 70.23755815430366,
+    "kbps_table": 67.47616379770272,
+    "span_s": 119.43194240282692,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 70.2693879924809,
+    "kbps_table": 67.50553952658807,
+    "span_s": 119.37784346289757,
+    "exchanges": 133.0,
+    "retries": 0,
+    "failed": 0
+   },
+   "loss_pct": 0.04529687689986961,
+   "doc_table_kbps": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "channel": "10%cwPER",
+   "snr_db": 10.93,
+   "write": 1048576,
+   "runs": 12,
+   "session": {
+    "kbps": 58.621846514251295,
+    "kbps_table": 56.6831393971903,
+    "span_s": 143.1157307126031,
+    "exchanges": 133.16666666666666,
+    "retries": 1537,
+    "failed": 0
+   },
+   "native": {
+    "kbps": 58.660498974290476,
+    "kbps_table": 56.71922968971496,
+    "span_s": 143.02950117785633,
+    "exchanges": 133.16666666666666,
+    "retries": 1542,
+    "failed": 0
+   },
+   "loss_pct": 0.0658918023457633,
+   "doc_table_kbps": null
+  }
+ ],
+ "small_writes": [
+  {
+   "mode": "64-QAM 5/6",
+   "writes": "100 x 256 B",
+   "session_kbps": 103.15936960694415,
+   "native_kbps": 104.29545003037536,
+   "session_exchanges": 4,
+   "native_exchanges": 4
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "writes": "100 x 256 B",
+   "session_kbps": 67.10450205371379,
+   "native_kbps": 67.9311237215094,
+   "session_exchanges": 4,
+   "native_exchanges": 4
+  }
+ ],
+ "automatic_mode_28dB": [
+  {
+   "write": 65536,
+   "session_kbps": 107.59748829577708,
+   "native_kbps": 105.78092167035375
+  },
+  {
+   "write": 1048576,
+   "session_kbps": 107.67801002136837,
+   "native_kbps": 109.31941292986143
+  }
+ ],
+ "handshake": [
+  {
+   "mode": 10,
+   "auto": false,
+   "snr": null,
+   "seed": 1,
+   "caller_ms": 202.23250883392225,
+   "called_ms": 101.16925795053002,
+   "exchanges": 2
+  },
+  {
+   "mode": 6,
+   "auto": false,
+   "snr": null,
+   "seed": 1,
+   "caller_ms": 203.11590106007066,
+   "called_ms": 101.66395759717314,
+   "exchanges": 2
+  },
+  {
+   "mode": null,
+   "auto": true,
+   "snr": 28.0,
+   "seed": 1,
+   "caller_ms": 236.96749116607774,
+   "called_ms": 119.6851590106007,
+   "exchanges": 2
+  },
+  {
+   "mode": null,
+   "auto": true,
+   "snr": 28.0,
+   "seed": 2,
+   "caller_ms": 236.96749116607774,
+   "called_ms": 119.6851590106007,
+   "exchanges": 2
+  },
+  {
+   "mode": null,
+   "auto": true,
+   "snr": 15.0,
+   "seed": 1,
+   "caller_ms": 236.96749116607774,
+   "called_ms": 119.6851590106007,
+   "exchanges": 2
+  },
+  {
+   "mode": null,
+   "auto": true,
+   "snr": 15.0,
+   "seed": 2,
+   "caller_ms": 236.96749116607774,
+   "called_ms": 119.6851590106007,
+   "exchanges": 2
+  }
+ ],
+ "seconds": 7.128413438796997,
+ "constants": {
+  "header_s": 0.03674911660777385,
+  "data_item_header_bytes": 4,
+  "max_frame_fixed_mode": 7902
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "start": "2026-10-30T22:52:43.305Z",
+ "args": {
+  "steps": "path",
+  "states": "open,rx,tx_idle",
+  "att": "10.0",
+  "att_pad": "0.0",
+  "path_name": "lime_tx_to_hackrf",
+  "path_desc": "C3: combiner port 1 (HackRF) -> port 2 -> pad A -> FSU; port 3 -> pad B -> 50 ohm (reciprocal: Lime TX -> HackRF)",
+  "out": "bench/results/hackrf_c3_20261031",
+  "ip": "192.168.10.10"
+ },
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "1cf8718"
+ },
+ "cabling": "HackRF -> 0 dB attenuator -> FSU (C1, owner 2026-10-30); readings at the HackRF port",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "radio": {
+  "driver": "HackRF",
+  "hardware": "HackRF One",
+  "hardware_info": {
+   "clock source": "external",
+   "part id": "a000cb3c00664757",
+   "serial": "0000000000000000088869dc3357ac1b",
+   "version": "git-6738085"
+  },
+  "device_rate": 2943200.0,
+  "block_rate": 226400.0,
+  "frequency": 144925000.0,
+  "bandwidth": 1750000.0,
+  "gain_elements": {
+   "VGA": 0.0,
+   "AMP": 0.0
+  },
+  "antenna": "TX/RX"
+ },
+ "path": {
+  "name": "lime_tx_to_hackrf",
+  "rows": [
+   {
+    "vga": 0,
+    "fsu_dbm": -91.17127005424814,
+    "port_dbm_c1": -54.85340049171392,
+    "loss_db": 36.31786956253422,
+    "overload": 0
+   },
+   {
+    "vga": 10,
+    "fsu_dbm": -92.31279476177559,
+    "port_dbm_c1": -45.431922290339955,
+    "loss_db": 46.88087247143564,
+    "overload": 0
+   },
+   {
+    "vga": 20,
+    "fsu_dbm": -89.5572945819586,
+    "port_dbm_c1": -34.44865985764717,
+    "loss_db": 55.10863472431143,
+    "overload": 0
+   }
+  ],
+  "loss_db": 46.1024589194271,
+  "spread_db": 18.79076516177721
+ },
+ "stop": "2026-10-30T22:52:50.298Z"
+}

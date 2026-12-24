@@ -1,0 +1,482 @@
+{
+ "campaign": {
+  "runs": 2,
+  "note": "WARNING: no on-air sounder runs; the distributions below use bench runs and only demonstrate the method.",
+  "quantities": {
+   "delay_us": {
+    "n": 2,
+    "median": 1.8474094122401732,
+    "p95": 2.077746453868258,
+    "target_lo": 3.116619680802387,
+    "target_hi": 4.155492907736516
+   },
+   "doppler_hz": {
+    "n": 1,
+    "median": 3.780150668899739,
+    "p95": 3.780150668899739,
+    "target_lo": 5.670226003349608,
+    "target_hi": 7.560301337799478
+   },
+   "fade_depth_db": {
+    "n": 2,
+    "median": 0.23598939996947008,
+    "p95": 0.26587754508438205,
+    "target_lo": 0.3988163176265731,
+    "target_hi": 0.5317550901687641
+   }
+  },
+  "frame_delay_pooled_us": {
+   "median": 0.0,
+   "p95": 1.825175745031247
+  },
+  "delay_verdict": "at or below ALPINE (5.7 us): the equalizer can stay short",
+  "delay_target_vs_scenarios": {
+   "alpine_us": 5.7,
+   "stress_us": 14.2,
+   "target_hi_above_stress": false
+  },
+  "speed_kmh_at_p95_fd": 39.82344937555563
+ },
+ "sounder": {
+  "sounder_ppm0": {
+   "site": "Bench phase 0 RTL-SDR sounder_ppm0",
+   "bench": true,
+   "frames": 1501,
+   "duration_s": 29.947954946996468,
+   "snr_db": {
+    "5": 40.7558423626676,
+    "50": 42.138666779827716,
+    "95": 42.44274549645769,
+    "mean": 41.952473396886816,
+    "std": 0.5685523596101588
+   },
+   "sinr_eq15_db": {
+    "5": 32.65400370985783,
+    "50": 33.751884631992844,
+    "95": 34.25191226918295
+   },
+   "sinr_1tap_db": {
+    "5": 19.96266465674288,
+    "50": 25.834158785482213,
+    "95": 33.311049543671345
+   },
+   "delay_frame_us": {
+    "50": 0.0,
+    "95": 1.088947702365599
+   },
+   "delay_run_us": 2.103339458493601,
+   "delay_run_raw_us": 14.761029910490128,
+   "kernel_us": 15.144262787440065,
+   "k_db": 26.276508488463918,
+   "k_lin": 424.2783281320197,
+   "k_capped": false,
+   "fade_depth_db": {
+    "1": 0.26919845009715004,
+    "5": 0.22457098175989282,
+    "10": 0.1973024043418983
+   },
+   "doppler_rms_hz": 15.077460336382007,
+   "doppler_floor": true,
+   "fd_hz": NaN,
+   "frame_rate_hz": 50.088495575219994,
+   "fading": {
+    "fd_hz": 0.0,
+    "rows": [
+     {
+      "threshold_db": -10.0,
+      "lcr_emp": 6.907837425677431,
+      "afd_emp_s": 0.0029849554457365562,
+      "crossings": 207,
+      "fraction_below": 0.02061958694203864,
+      "lcr_theory": null,
+      "afd_theory_s": null,
+      "fraction_theory": 0.09516258196404048
+     },
+     {
+      "threshold_db": -20.0,
+      "lcr_emp": 2.1357564987601716,
+      "afd_emp_s": 0.0009981999632753913,
+      "crossings": 64,
+      "fraction_below": 0.0021319120586275817,
+      "lcr_theory": null,
+      "afd_theory_s": null,
+      "fraction_theory": 0.009950166250831893
+     },
+     {
+      "threshold_db": -30.0,
+      "lcr_emp": 0.4671967341037876,
+      "afd_emp_s": 0.0009981999632753913,
+      "crossings": 14,
+      "fraction_below": 0.0004663557628247835,
+      "lcr_theory": null,
+      "afd_theory_s": null,
+      "fraction_theory": 0.000999500166624978
+     }
+    ]
+   },
+   "fading_resampled": true,
+   "gaps": {
+    "gaps": [],
+    "missing": 0,
+    "bridged_slots": 0,
+    "frames": 1501,
+    "crc_failed": 0,
+    "frame_period_s": 0.01996466431095456
+   },
+   "offsets": {
+    "cfo_hz_mean": -4612.028572447864,
+    "cfo_hz_std": 36.04555093128961,
+    "cfo_drift_hz_per_s": 3.7664394888176935,
+    "sfo_ppm": 32.090459671785254
+   },
+   "absolute": {
+    "p_rx_dbm": -68.84990690363252,
+    "path_loss_db": null,
+    "fspl_db": null,
+    "excess_db": null,
+    "distance_m": null,
+    "ptx_dbm": null,
+    "uncertainty_db": 0.38035758395956587
+   },
+   "absolute_note": "path loss omitted: the site card lacks antenna_port_dbm or distance_to_tx_m",
+   "prediction": {
+    "mean_esn0_db": 43.29477907718285,
+    "snr34_avg_db": 42.4978542620032,
+    "snr_peak_db": 47.9078542620032,
+    "duration_s": 29.946,
+    "availability": {
+     "QPSK 1/2@28300": 1.0,
+     "QPSK 1/2@14150": 1.0,
+     "QPSK 1/2@7075": 1.0,
+     "QPSK 2/3@28300": 1.0,
+     "QPSK 2/3@14150": 1.0,
+     "QPSK 2/3@7075": 1.0,
+     "QPSK 3/4@28300": 1.0,
+     "QPSK 3/4@14150": 1.0,
+     "QPSK 3/4@7075": 1.0,
+     "QPSK 5/6@28300": 1.0,
+     "QPSK 5/6@14150": 1.0,
+     "QPSK 5/6@7075": 1.0,
+     "16QAM 1/2@28300": 1.0,
+     "16QAM 1/2@14150": 1.0,
+     "16QAM 1/2@7075": 1.0,
+     "16QAM 2/3@28300": 1.0,
+     "16QAM 2/3@14150": 1.0,
+     "16QAM 2/3@7075": 1.0,
+     "16QAM 3/4@28300": 1.0,
+     "16QAM 3/4@14150": 1.0,
+     "16QAM 3/4@7075": 1.0,
+     "16QAM 5/6@28300": 1.0,
+     "16QAM 5/6@14150": 1.0,
+     "16QAM 5/6@7075": 1.0,
+     "64QAM 2/3@28300": 1.0,
+     "64QAM 2/3@14150": 1.0,
+     "64QAM 2/3@7075": 1.0,
+     "64QAM 3/4@28300": 1.0,
+     "64QAM 3/4@14150": 1.0,
+     "64QAM 3/4@7075": 1.0,
+     "64QAM 5/6@28300": 1.0,
+     "64QAM 5/6@14150": 1.0,
+     "64QAM 5/6@7075": 1.0
+    },
+    "goodput": {
+     "2048": {
+      "base": {
+       "kbps": 5.666880318267216,
+       "cw_per": 0.12727272727272726
+      },
+      "olla": {
+       "kbps": 61.36003804279833,
+       "cw_per": 0.05436893203883495
+      },
+      "genie": {
+       "kbps": 68.39715953097073,
+       "cw_per": 0.014285714285714285
+      }
+     }
+    }
+   }
+  },
+  "sounder_ppm30": {
+   "site": "Bench phase 0 RTL-SDR sounder_ppm30",
+   "bench": true,
+   "frames": 1501,
+   "duration_s": 29.947535335689047,
+   "snr_db": {
+    "5": 41.26215281081293,
+    "50": 42.80094902574632,
+    "95": 43.03772763592872,
+    "mean": 42.57211596091932,
+    "std": 0.6258364338778032
+   },
+   "sinr_eq15_db": {
+    "5": 34.124970004251495,
+    "50": 35.695785438393514,
+    "95": 36.244327956689
+   },
+   "sinr_1tap_db": {
+    "5": 20.43316179366624,
+    "50": 25.887424022329167,
+    "95": 34.33288525999898
+   },
+   "delay_frame_us": {
+    "50": 0.0,
+    "95": 2.235772345053349
+   },
+   "delay_run_us": 1.5914793659867454,
+   "delay_run_raw_us": 14.885341610089345,
+   "kernel_us": 15.144262787440065,
+   "k_db": 28.587123733805555,
+   "k_lin": 722.2912826477763,
+   "k_capped": false,
+   "fade_depth_db": {
+    "1": 0.2027803498417901,
+    "5": 0.16694995813060415,
+    "10": 0.1400106528582999
+   },
+   "doppler_rms_hz": 3.780150668899739,
+   "doppler_floor": false,
+   "fd_hz": 5.345940343771739,
+   "frame_rate_hz": 50.088495575219994,
+   "fading": {
+    "fd_hz": 5.345940343771739,
+    "rows": [
+     {
+      "threshold_db": -10.0,
+      "lcr_emp": 0.03337119529312768,
+      "afd_emp_s": 0.004990999816376957,
+      "crossings": 1,
+      "fraction_below": 0.00016655562958027982,
+      "lcr_theory": 3.8342867966045264,
+      "afd_theory_s": 0.0248188482010037,
+      "fraction_theory": 0.09516258196404048
+     },
+     {
+      "threshold_db": -20.0,
+      "lcr_emp": 0.03337119529312768,
+      "afd_emp_s": 0.0009981999632753913,
+      "crossings": 1,
+      "fraction_below": 3.331112591605596e-05,
+      "lcr_theory": 1.3266950154439365,
+      "afd_theory_s": 0.007499965052256061,
+      "fraction_theory": 0.009950166250831893
+     },
+     {
+      "threshold_db": -30.0,
+      "lcr_emp": 0.0,
+      "afd_emp_s": null,
+      "crossings": 0,
+      "fraction_below": 0.0,
+      "lcr_theory": 0.4233306834974639,
+      "afd_theory_s": 0.0023610387944653652,
+      "fraction_theory": 0.000999500166624978
+     }
+    ]
+   },
+   "fading_resampled": true,
+   "gaps": {
+    "gaps": [],
+    "missing": 0,
+    "bridged_slots": 0,
+    "frames": 1501,
+    "crc_failed": 0,
+    "frame_period_s": 0.01996466431095456
+   },
+   "offsets": {
+    "cfo_hz_mean": -103.19925539863623,
+    "cfo_hz_std": 7.423064302076161,
+    "cfo_drift_hz_per_s": 0.572223123660426,
+    "sfo_ppm": 17.942621892474975
+   },
+   "absolute": {
+    "p_rx_dbm": -69.11489995580249,
+    "path_loss_db": null,
+    "fspl_db": null,
+    "excess_db": null,
+    "distance_m": null,
+    "ptx_dbm": null,
+    "uncertainty_db": 0.38035758395956587
+   },
+   "absolute_note": "path loss omitted: the site card lacks antenna_port_dbm or distance_to_tx_m",
+   "prediction": {
+    "mean_esn0_db": 43.940587469700844,
+    "snr34_avg_db": 43.143662654521194,
+    "snr_peak_db": 48.55366265452119,
+    "duration_s": 29.946,
+    "availability": {
+     "QPSK 1/2@28300": 1.0,
+     "QPSK 1/2@14150": 1.0,
+     "QPSK 1/2@7075": 1.0,
+     "QPSK 2/3@28300": 1.0,
+     "QPSK 2/3@14150": 1.0,
+     "QPSK 2/3@7075": 1.0,
+     "QPSK 3/4@28300": 1.0,
+     "QPSK 3/4@14150": 1.0,
+     "QPSK 3/4@7075": 1.0,
+     "QPSK 5/6@28300": 1.0,
+     "QPSK 5/6@14150": 1.0,
+     "QPSK 5/6@7075": 1.0,
+     "16QAM 1/2@28300": 1.0,
+     "16QAM 1/2@14150": 1.0,
+     "16QAM 1/2@7075": 1.0,
+     "16QAM 2/3@28300": 1.0,
+     "16QAM 2/3@14150": 1.0,
+     "16QAM 2/3@7075": 1.0,
+     "16QAM 3/4@28300": 1.0,
+     "16QAM 3/4@14150": 1.0,
+     "16QAM 3/4@7075": 1.0,
+     "16QAM 5/6@28300": 1.0,
+     "16QAM 5/6@14150": 1.0,
+     "16QAM 5/6@7075": 1.0,
+     "64QAM 2/3@28300": 1.0,
+     "64QAM 2/3@14150": 1.0,
+     "64QAM 2/3@7075": 1.0,
+     "64QAM 3/4@28300": 1.0,
+     "64QAM 3/4@14150": 1.0,
+     "64QAM 3/4@7075": 1.0,
+     "64QAM 5/6@28300": 1.0,
+     "64QAM 5/6@14150": 1.0,
+     "64QAM 5/6@7075": 1.0
+    },
+    "goodput": {
+     "2048": {
+      "base": {
+       "kbps": 6.404950823295397,
+       "cw_per": 0.0
+      },
+      "olla": {
+       "kbps": 69.42458520080307,
+       "cw_per": 0.0
+      },
+      "genie": {
+       "kbps": 76.01219426835411,
+       "cw_per": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "v1": {
+  "v1_qpsk7k": {
+   "site": "Bench phase 0 RTL-SDR v1_qpsk7k",
+   "bursts": 80,
+   "summary": {
+    "bursts_found": 80,
+    "header_ok": 80,
+    "header_decode_rate": 1.0,
+    "payload_bursts": 79,
+    "payload_ok": 79,
+    "per": 0.0,
+    "codewords": 79,
+    "codewords_ok": 79,
+    "median_sinr_hdr_db": 35.53276987508982,
+    "median_sinr_pay_db": 36.65309553813964,
+    "median_cfo_hz": -4466.987665509932,
+    "bit_errors": 0,
+    "seq_first": 11,
+    "seq_last": 90,
+    "seq_missing_in_range": 0
+   },
+   "modes": [
+    {
+     "mode": "QPSK 1/2",
+     "rate": "7.08k",
+     "bursts": 79,
+     "per": 0.0,
+     "sinr_median_db": 36.65309553813964,
+     "length_median": 254.0,
+     "predicted_per": 0.0,
+     "basis": "flat channel at the measured SINR",
+     "within_20pct": true,
+     "cw_per": 0.0,
+     "cw_index_per": {
+      "0": 0.0
+     }
+    }
+   ],
+   "missing_seq": [],
+   "duration_s": 29.35094711239072
+  },
+  "v1_16qam34": {
+   "site": "Bench phase 0 RTL-SDR v1_16qam34",
+   "bursts": 352,
+   "summary": {
+    "bursts_found": 352,
+    "header_ok": 352,
+    "header_decode_rate": 1.0,
+    "payload_bursts": 352,
+    "payload_ok": 352,
+    "per": 0.0,
+    "codewords": 352,
+    "codewords_ok": 352,
+    "median_sinr_hdr_db": 35.14327607814178,
+    "median_sinr_pay_db": 34.60966846034971,
+    "median_cfo_hz": -4445.346073316294,
+    "bit_errors": 0,
+    "seq_first": 45,
+    "seq_last": 396,
+    "seq_missing_in_range": 0
+   },
+   "modes": [
+    {
+     "mode": "16-QAM 3/4",
+     "rate": "28.3k",
+     "bursts": 352,
+     "per": 0.0,
+     "sinr_median_db": 34.60966846034971,
+     "length_median": 254.0,
+     "predicted_per": 0.0,
+     "basis": "flat channel at the measured SINR",
+     "within_20pct": true,
+     "cw_per": 0.0,
+     "cw_index_per": {
+      "0": 0.0
+     }
+    }
+   ],
+   "missing_seq": [],
+   "duration_s": 29.879330806795455
+  },
+  "v1_64qam56": {
+   "site": "Bench phase 0 RTL-SDR v1_64qam56",
+   "bursts": 400,
+   "summary": {
+    "bursts_found": 400,
+    "header_ok": 400,
+    "header_decode_rate": 1.0,
+    "payload_bursts": 400,
+    "payload_ok": 400,
+    "per": 0.0,
+    "codewords": 400,
+    "codewords_ok": 400,
+    "median_sinr_hdr_db": 35.07090056157706,
+    "median_sinr_pay_db": 33.41556157550431,
+    "median_cfo_hz": -4391.022271479073,
+    "bit_errors": 0,
+    "seq_first": 39,
+    "seq_last": 438,
+    "seq_missing_in_range": 0
+   },
+   "modes": [
+    {
+     "mode": "64-QAM 5/6",
+     "rate": "28.3k",
+     "bursts": 400,
+     "per": 0.0,
+     "sinr_median_db": 33.41556157550431,
+     "length_median": 254.0,
+     "predicted_per": 0.0,
+     "basis": "flat channel at the measured SINR",
+     "within_20pct": true,
+     "cw_per": 0.0,
+     "cw_index_per": {
+      "0": 0.0
+     }
+    }
+   ],
+   "missing_seq": [],
+   "duration_s": 29.87656185867638
+  }
+ }
+}

@@ -1,0 +1,331 @@
+#### build armhf-neon
+#info host nanopineo
+#info date_start 2026-11-19T15:22:16+01:00
+#info governor performance
+#info freq_start_kHz 1296000
+#info temp_start_mC 32807
+#info load_start 0.03 0.33 0.32
+#info noise_file cpp/build-board/idle_noise_226k.iq32 (6362944 bytes)
+input synthetic_noise_12_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel neon: fir; scalar: gate_row, max_norm, window_sums; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                          87.712     87.822     87.684
+fused_filter                     32.003     31.831     32.006
+power_edges                       7.023      7.049      7.013
+ranking                          10.234      9.996     10.155
+gate                              0.007     40.651     40.714
+search_on_passing_edges         176.912      0.000     11.216
+merge                             0.007      0.000      0.001
+total                           314.122    177.451    188.742   (median of the pass totals)
+total / 1000                     0.3141     0.1775     0.1887   (core fractions of one core; criterion 0.25)
+per second of input: edges 12.0; ranked 12.0; gate passes 0.00 / 1.00 (B / D); full searches 12.00 / 0.00 / 1.00 (off / B / D); coarse maps 30.00 / 0.00 / 2.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 87.7119, "fused_filter": 32.0034, "power_edges": 7.0229, "ranking": 10.2340, "gate": 0.0073, "search_on_passing_edges": 176.9123, "merge": 0.0072}, "total_ms": 314.1219, "core_fraction": 0.31412, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 12.000, "coarse_maps_per_s": 30.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 87.8224, "fused_filter": 31.8308, "power_edges": 7.0494, "ranking": 9.9961, "gate": 40.6515, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 177.4514, "core_fraction": 0.17745, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 87.6844, "fused_filter": 32.0056, "power_edges": 7.0128, "ranking": 10.1545, "gate": 40.7139, "search_on_passing_edges": 11.2157, "merge": 0.0007}, "total_ms": 188.7419, "core_fraction": 0.18874, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 1.000, "searches_per_s": 1.000, "coarse_maps_per_s": 2.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+input synthetic_noise_27_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel neon: fir; scalar: gate_row, max_norm, window_sums; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                          88.321     88.336     88.417
+fused_filter                     31.873     31.892     31.906
+power_edges                       7.057      7.038      7.035
+ranking                          21.864     21.421     21.659
+gate                              0.014     88.140     88.242
+search_on_passing_edges         378.019      0.000     66.018
+merge                             0.013      0.000      0.003
+total                           527.119    237.005    303.428   (median of the pass totals)
+total / 1000                     0.5271     0.2370     0.3034   (core fractions of one core; criterion 0.25)
+per second of input: edges 27.0; ranked 27.0; gate passes 0.00 / 5.00 (B / D); full searches 27.00 / 0.00 / 5.00 (off / B / D); coarse maps 65.00 / 0.00 / 12.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 88.3206, "fused_filter": 31.8727, "power_edges": 7.0565, "ranking": 21.8640, "gate": 0.0142, "search_on_passing_edges": 378.0191, "merge": 0.0133}, "total_ms": 527.1185, "core_fraction": 0.52712, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 27.000, "coarse_maps_per_s": 65.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 88.3362, "fused_filter": 31.8919, "power_edges": 7.0381, "ranking": 21.4210, "gate": 88.1401, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 237.0047, "core_fraction": 0.23700, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 88.4169, "fused_filter": 31.9060, "power_edges": 7.0352, "ranking": 21.6588, "gate": 88.2421, "search_on_passing_edges": 66.0181, "merge": 0.0033}, "total_ms": 303.4276, "core_fraction": 0.30343, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 5.000, "searches_per_s": 5.000, "coarse_maps_per_s": 12.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+input recorded_rtlsdr_noise: 3.513 s (795368 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel neon: fir; scalar: gate_row, max_norm, window_sums; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                          88.090     88.042     87.957
+fused_filter                     31.842     31.871     31.828
+power_edges                       7.959      7.945      7.930
+ranking                          18.283     17.852     17.879
+gate                              0.010     73.242     73.258
+search_on_passing_edges         323.431     15.792     30.225
+merge                             0.010      0.001      0.002
+total                           469.795    234.840    249.288   (median of the pass totals)
+total / 1000                     0.4698     0.2348     0.2493   (core fractions of one core; criterion 0.25)
+per second of input: edges 23.1; ranked 23.1; gate passes 1.14 / 2.28 (B / D); full searches 23.06 / 1.42 / 2.56 (off / B / D); coarse maps 54.94 / 3.70 / 6.26; candidates 0
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 88.0902, "fused_filter": 31.8423, "power_edges": 7.9590, "ranking": 18.2826, "gate": 0.0097, "search_on_passing_edges": 323.4315, "merge": 0.0097}, "total_ms": 469.7953, "core_fraction": 0.46980, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 0.000, "searches_per_s": 23.056, "coarse_maps_per_s": 54.937, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 88.0419, "fused_filter": 31.8711, "power_edges": 7.9448, "ranking": 17.8525, "gate": 73.2418, "search_on_passing_edges": 15.7915, "merge": 0.0009}, "total_ms": 234.8399, "core_fraction": 0.23484, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 1.139, "searches_per_s": 1.423, "coarse_maps_per_s": 3.700, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 87.9575, "fused_filter": 31.8285, "power_edges": 7.9300, "ranking": 17.8792, "gate": 73.2575, "search_on_passing_edges": 30.2252, "merge": 0.0016}, "total_ms": 249.2880, "core_fraction": 0.24929, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 2.277, "searches_per_s": 2.562, "coarse_maps_per_s": 6.262, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+#info temp_after_pass1_mC 42859
+#info freq_after_pass1_kHz 1296000
+input synthetic_noise_12_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel neon: fir; scalar: gate_row, max_norm, window_sums; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                          87.816     87.735     87.679
+fused_filter                     31.872     31.873     31.810
+power_edges                       7.061      7.013      7.027
+ranking                          10.481     10.368     10.473
+gate                              0.007     40.653     40.521
+search_on_passing_edges         175.195      0.000     11.030
+merge                             0.006      0.000      0.001
+total                           312.551    177.698    188.777   (median of the pass totals)
+total / 1000                     0.3126     0.1777     0.1888   (core fractions of one core; criterion 0.25)
+per second of input: edges 12.0; ranked 12.0; gate passes 0.00 / 1.00 (B / D); full searches 12.00 / 0.00 / 1.00 (off / B / D); coarse maps 30.00 / 0.00 / 2.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 87.8157, "fused_filter": 31.8722, "power_edges": 7.0608, "ranking": 10.4807, "gate": 0.0070, "search_on_passing_edges": 175.1953, "merge": 0.0059}, "total_ms": 312.5514, "core_fraction": 0.31255, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 12.000, "coarse_maps_per_s": 30.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 87.7354, "fused_filter": 31.8731, "power_edges": 7.0126, "ranking": 10.3681, "gate": 40.6535, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 177.6980, "core_fraction": 0.17770, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 87.6790, "fused_filter": 31.8097, "power_edges": 7.0273, "ranking": 10.4727, "gate": 40.5207, "search_on_passing_edges": 11.0296, "merge": 0.0007}, "total_ms": 188.7769, "core_fraction": 0.18878, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 1.000, "searches_per_s": 1.000, "coarse_maps_per_s": 2.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+input synthetic_noise_27_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel neon: fir; scalar: gate_row, max_norm, window_sums; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                          88.342     88.311     88.400
+fused_filter                     31.913     31.887     31.918
+power_edges                       7.059      7.036      7.059
+ranking                          22.574     22.016     22.412
+gate                              0.014     88.147     88.164
+search_on_passing_edges         380.618      0.000     66.383
+merge                             0.017      0.000      0.004
+total                           530.848    237.549    304.490   (median of the pass totals)
+total / 1000                     0.5308     0.2375     0.3045   (core fractions of one core; criterion 0.25)
+per second of input: edges 27.0; ranked 27.0; gate passes 0.00 / 5.00 (B / D); full searches 27.00 / 0.00 / 5.00 (off / B / D); coarse maps 65.00 / 0.00 / 12.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 88.3422, "fused_filter": 31.9127, "power_edges": 7.0594, "ranking": 22.5736, "gate": 0.0140, "search_on_passing_edges": 380.6182, "merge": 0.0170}, "total_ms": 530.8481, "core_fraction": 0.53085, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 27.000, "coarse_maps_per_s": 65.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 88.3106, "fused_filter": 31.8866, "power_edges": 7.0363, "ranking": 22.0160, "gate": 88.1471, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 237.5493, "core_fraction": 0.23755, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 88.4002, "fused_filter": 31.9178, "power_edges": 7.0593, "ranking": 22.4124, "gate": 88.1641, "search_on_passing_edges": 66.3827, "merge": 0.0041}, "total_ms": 304.4898, "core_fraction": 0.30449, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 5.000, "searches_per_s": 5.000, "coarse_maps_per_s": 12.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+input recorded_rtlsdr_noise: 3.513 s (795368 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel neon: fir; scalar: gate_row, max_norm, window_sums; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                          88.206     88.147     88.153
+fused_filter                     31.824     31.844     31.837
+power_edges                       7.965      7.958      7.959
+ranking                          19.108     18.429     18.485
+gate                              0.013     73.249     73.239
+search_on_passing_edges         318.626     15.498     29.611
+merge                             0.011      0.001      0.001
+total                           465.865    235.315    249.642   (median of the pass totals)
+total / 1000                     0.4659     0.2353     0.2496   (core fractions of one core; criterion 0.25)
+per second of input: edges 23.1; ranked 23.1; gate passes 1.14 / 2.28 (B / D); full searches 23.06 / 1.42 / 2.56 (off / B / D); coarse maps 54.94 / 3.70 / 6.26; candidates 0
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 88.2060, "fused_filter": 31.8237, "power_edges": 7.9655, "ranking": 19.1085, "gate": 0.0129, "search_on_passing_edges": 318.6264, "merge": 0.0115}, "total_ms": 465.8652, "core_fraction": 0.46587, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 0.000, "searches_per_s": 23.056, "coarse_maps_per_s": 54.937, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 88.1473, "fused_filter": 31.8441, "power_edges": 7.9580, "ranking": 18.4294, "gate": 73.2495, "search_on_passing_edges": 15.4979, "merge": 0.0009}, "total_ms": 235.3152, "core_fraction": 0.23532, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 1.139, "searches_per_s": 1.423, "coarse_maps_per_s": 3.700, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 88.1527, "fused_filter": 31.8366, "power_edges": 7.9591, "ranking": 18.4849, "gate": 73.2390, "search_on_passing_edges": 29.6107, "merge": 0.0015}, "total_ms": 249.6419, "core_fraction": 0.24964, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 2.277, "searches_per_s": 2.562, "coarse_maps_per_s": 6.262, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "neon: fir; scalar: gate_row, max_norm, window_sums"}
+#info temp_after_pass2_mC 43706
+#info freq_after_pass2_kHz 1296000
+#info load_end 0.99 0.67 0.45
+#info date_end 2026-11-19T15:25:02+01:00
+#exit 0
+#### build armhf-none
+#info host nanopineo
+#info date_start 2026-11-19T15:29:42+01:00
+#info governor performance
+#info freq_start_kHz 1296000
+#info temp_start_mC 32686
+#info load_start 0.11 0.40 0.40
+#info noise_file cpp/build-board/idle_noise_226k.iq32 (6362944 bytes)
+input synthetic_noise_12_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-scalar, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.164    133.932    134.103
+fused_filter                     54.047     54.187     54.102
+power_edges                       6.914      6.947      6.866
+ranking                          10.412     10.204     10.281
+gate                              0.007     46.169     46.077
+search_on_passing_edges         193.459      0.000     12.220
+merge                             0.005      0.000      0.001
+total                           399.331    251.386    263.741   (median of the pass totals)
+total / 1000                     0.3993     0.2514     0.2637   (core fractions of one core; criterion 0.25)
+per second of input: edges 12.0; ranked 12.0; gate passes 0.00 / 1.00 (B / D); full searches 12.00 / 0.00 / 1.00 (off / B / D); coarse maps 30.00 / 0.00 / 2.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.1645, "fused_filter": 54.0472, "power_edges": 6.9139, "ranking": 10.4119, "gate": 0.0075, "search_on_passing_edges": 193.4587, "merge": 0.0053}, "total_ms": 399.3310, "core_fraction": 0.39933, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 12.000, "coarse_maps_per_s": 30.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 133.9321, "fused_filter": 54.1872, "power_edges": 6.9473, "ranking": 10.2040, "gate": 46.1688, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 251.3863, "core_fraction": 0.25139, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 134.1026, "fused_filter": 54.1015, "power_edges": 6.8658, "ranking": 10.2812, "gate": 46.0768, "search_on_passing_edges": 12.2198, "merge": 0.0009}, "total_ms": 263.7409, "core_fraction": 0.26374, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 1.000, "searches_per_s": 1.000, "coarse_maps_per_s": 2.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+input synthetic_noise_27_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-scalar, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.406    134.303    134.288
+fused_filter                     53.879     53.871     53.842
+power_edges                       6.969      6.959      6.961
+ranking                          23.489     22.132     22.559
+gate                              0.015     99.838     99.726
+search_on_passing_edges         421.680      0.000     73.640
+merge                             0.011      0.000      0.003
+total                           640.687    317.234    391.219   (median of the pass totals)
+total / 1000                     0.6407     0.3172     0.3912   (core fractions of one core; criterion 0.25)
+per second of input: edges 27.0; ranked 27.0; gate passes 0.00 / 5.00 (B / D); full searches 27.00 / 0.00 / 5.00 (off / B / D); coarse maps 65.00 / 0.00 / 12.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.4061, "fused_filter": 53.8786, "power_edges": 6.9692, "ranking": 23.4895, "gate": 0.0146, "search_on_passing_edges": 421.6798, "merge": 0.0111}, "total_ms": 640.6867, "core_fraction": 0.64069, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 27.000, "coarse_maps_per_s": 65.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 134.3027, "fused_filter": 53.8708, "power_edges": 6.9590, "ranking": 22.1323, "gate": 99.8383, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 317.2341, "core_fraction": 0.31723, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 134.2877, "fused_filter": 53.8421, "power_edges": 6.9607, "ranking": 22.5592, "gate": 99.7264, "search_on_passing_edges": 73.6404, "merge": 0.0029}, "total_ms": 391.2191, "core_fraction": 0.39122, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 5.000, "searches_per_s": 5.000, "coarse_maps_per_s": 12.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+input recorded_rtlsdr_noise: 3.513 s (795368 samples at 226.4 kS/s); fft kernel pffft-scalar, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         133.936    133.861    133.860
+fused_filter                     53.612     53.677     53.690
+power_edges                       7.963      7.992      7.958
+ranking                          19.110     18.787     18.587
+gate                              0.011     83.100     83.085
+search_on_passing_edges         354.995     17.381     33.244
+merge                             0.008      0.001      0.001
+total                           569.659    314.794    330.674   (median of the pass totals)
+total / 1000                     0.5697     0.3148     0.3307   (core fractions of one core; criterion 0.25)
+per second of input: edges 23.1; ranked 23.1; gate passes 1.14 / 2.28 (B / D); full searches 23.06 / 1.42 / 2.56 (off / B / D); coarse maps 54.94 / 3.70 / 6.26; candidates 0
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 133.9361, "fused_filter": 53.6115, "power_edges": 7.9632, "ranking": 19.1100, "gate": 0.0115, "search_on_passing_edges": 354.9955, "merge": 0.0083}, "total_ms": 569.6592, "core_fraction": 0.56966, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 0.000, "searches_per_s": 23.056, "coarse_maps_per_s": 54.937, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 133.8611, "fused_filter": 53.6769, "power_edges": 7.9916, "ranking": 18.7873, "gate": 83.0998, "search_on_passing_edges": 17.3814, "merge": 0.0008}, "total_ms": 314.7943, "core_fraction": 0.31479, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 1.139, "searches_per_s": 1.423, "coarse_maps_per_s": 3.700, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 133.8597, "fused_filter": 53.6897, "power_edges": 7.9580, "ranking": 18.5867, "gate": 83.0851, "search_on_passing_edges": 33.2436, "merge": 0.0015}, "total_ms": 330.6743, "core_fraction": 0.33067, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 2.277, "searches_per_s": 2.562, "coarse_maps_per_s": 6.262, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+#info temp_after_pass1_mC 46613
+#info freq_after_pass1_kHz 1296000
+input synthetic_noise_12_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-scalar, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.134    134.010    134.006
+fused_filter                     53.827     53.747     53.746
+power_edges                       6.960      6.909      6.929
+ranking                          10.414     10.123     10.289
+gate                              0.007     46.055     46.035
+search_on_passing_edges         193.627      0.000     12.229
+merge                             0.005      0.000      0.001
+total                           399.051    250.843    263.326   (median of the pass totals)
+total / 1000                     0.3991     0.2508     0.2633   (core fractions of one core; criterion 0.25)
+per second of input: edges 12.0; ranked 12.0; gate passes 0.00 / 1.00 (B / D); full searches 12.00 / 0.00 / 1.00 (off / B / D); coarse maps 30.00 / 0.00 / 2.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.1343, "fused_filter": 53.8266, "power_edges": 6.9596, "ranking": 10.4142, "gate": 0.0070, "search_on_passing_edges": 193.6268, "merge": 0.0055}, "total_ms": 399.0514, "core_fraction": 0.39905, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 12.000, "coarse_maps_per_s": 30.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 134.0101, "fused_filter": 53.7470, "power_edges": 6.9091, "ranking": 10.1227, "gate": 46.0547, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 250.8429, "core_fraction": 0.25084, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 134.0063, "fused_filter": 53.7464, "power_edges": 6.9293, "ranking": 10.2892, "gate": 46.0353, "search_on_passing_edges": 12.2293, "merge": 0.0008}, "total_ms": 263.3261, "core_fraction": 0.26333, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 1.000, "searches_per_s": 1.000, "coarse_maps_per_s": 2.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+input synthetic_noise_27_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-scalar, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.214    134.317    134.748
+fused_filter                     53.947     53.862     54.100
+power_edges                       6.960      6.964      7.006
+ranking                          22.323     21.892     22.170
+gate                              0.015     99.655     99.979
+search_on_passing_edges         418.428      0.000     73.254
+merge                             0.011      0.000      0.003
+total                           635.904    316.721    391.563   (median of the pass totals)
+total / 1000                     0.6359     0.3167     0.3916   (core fractions of one core; criterion 0.25)
+per second of input: edges 27.0; ranked 27.0; gate passes 0.00 / 5.00 (B / D); full searches 27.00 / 0.00 / 5.00 (off / B / D); coarse maps 65.00 / 0.00 / 12.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.2138, "fused_filter": 53.9473, "power_edges": 6.9605, "ranking": 22.3231, "gate": 0.0150, "search_on_passing_edges": 418.4277, "merge": 0.0107}, "total_ms": 635.9042, "core_fraction": 0.63590, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 27.000, "coarse_maps_per_s": 65.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 134.3167, "fused_filter": 53.8617, "power_edges": 6.9640, "ranking": 21.8924, "gate": 99.6547, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 316.7207, "core_fraction": 0.31672, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 134.7484, "fused_filter": 54.1003, "power_edges": 7.0058, "ranking": 22.1697, "gate": 99.9785, "search_on_passing_edges": 73.2545, "merge": 0.0033}, "total_ms": 391.5630, "core_fraction": 0.39156, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 5.000, "searches_per_s": 5.000, "coarse_maps_per_s": 12.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+input recorded_rtlsdr_noise: 3.513 s (795368 samples at 226.4 kS/s); fft kernel pffft-scalar, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         133.953    134.004    133.906
+fused_filter                     53.772     53.780     53.747
+power_edges                       7.952      7.932      7.982
+ranking                          18.864     18.333     18.392
+gate                              0.012     82.996     83.009
+search_on_passing_edges         354.485     17.332     33.128
+merge                             0.010      0.001      0.002
+total                           569.073    314.575    330.375   (median of the pass totals)
+total / 1000                     0.5691     0.3146     0.3304   (core fractions of one core; criterion 0.25)
+per second of input: edges 23.1; ranked 23.1; gate passes 1.14 / 2.28 (B / D); full searches 23.06 / 1.42 / 2.56 (off / B / D); coarse maps 54.94 / 3.70 / 6.26; candidates 0
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 133.9532, "fused_filter": 53.7718, "power_edges": 7.9523, "ranking": 18.8640, "gate": 0.0117, "search_on_passing_edges": 354.4850, "merge": 0.0097}, "total_ms": 569.0730, "core_fraction": 0.56907, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 0.000, "searches_per_s": 23.056, "coarse_maps_per_s": 54.937, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 134.0038, "fused_filter": 53.7802, "power_edges": 7.9324, "ranking": 18.3328, "gate": 82.9962, "search_on_passing_edges": 17.3315, "merge": 0.0009}, "total_ms": 314.5749, "core_fraction": 0.31457, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 1.139, "searches_per_s": 1.423, "coarse_maps_per_s": 3.700, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 133.9059, "fused_filter": 53.7475, "power_edges": 7.9821, "ranking": 18.3916, "gate": 83.0094, "search_on_passing_edges": 33.1285, "merge": 0.0017}, "total_ms": 330.3754, "core_fraction": 0.33038, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 2.277, "searches_per_s": 2.562, "coarse_maps_per_s": 6.262, "candidates": 0, "reps": 15, "fft_kernel": "pffft-scalar", "idle_kernel": "scalar"}
+#info temp_after_pass2_mC 46613
+#info freq_after_pass2_kHz 1296000
+#info load_end 1.12 0.81 0.57
+#info date_end 2026-11-19T15:33:15+01:00
+#exit 0
+#### build armhf-neon-scalarkernels
+#info host nanopineo
+#info date_start 2026-11-19T15:37:55+01:00
+#info governor performance
+#info freq_start_kHz 1296000
+#info temp_start_mC 32928
+#info load_start 0.33 0.46 0.48
+#info noise_file cpp/build-board/idle_noise_226k.iq32 (6362944 bytes)
+#warning load average 0.33 >= 0.3: the board is not idle, the timing is not valid (idle check)
+input synthetic_noise_12_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.284    134.081    134.140
+fused_filter                     59.267     59.135     59.124
+power_edges                       6.946      6.892      6.875
+ranking                          10.200      9.891     10.002
+gate                              0.010     46.028     46.072
+search_on_passing_edges         188.600      0.000     11.895
+merge                             0.006      0.000      0.001
+total                           399.431    256.137    268.394   (median of the pass totals)
+total / 1000                     0.3994     0.2561     0.2684   (core fractions of one core; criterion 0.25)
+per second of input: edges 12.0; ranked 12.0; gate passes 0.00 / 1.00 (B / D); full searches 12.00 / 0.00 / 1.00 (off / B / D); coarse maps 30.00 / 0.00 / 2.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.2842, "fused_filter": 59.2673, "power_edges": 6.9456, "ranking": 10.2003, "gate": 0.0102, "search_on_passing_edges": 188.6001, "merge": 0.0059}, "total_ms": 399.4312, "core_fraction": 0.39943, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 12.000, "coarse_maps_per_s": 30.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 134.0807, "fused_filter": 59.1354, "power_edges": 6.8920, "ranking": 9.8915, "gate": 46.0284, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 256.1370, "core_fraction": 0.25614, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 134.1404, "fused_filter": 59.1238, "power_edges": 6.8754, "ranking": 10.0021, "gate": 46.0723, "search_on_passing_edges": 11.8955, "merge": 0.0006}, "total_ms": 268.3942, "core_fraction": 0.26839, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 1.000, "searches_per_s": 1.000, "coarse_maps_per_s": 2.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+input synthetic_noise_27_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.044    133.929    134.065
+fused_filter                     59.068     59.134     59.098
+power_edges                       6.985      6.985      6.995
+ranking                          22.908     22.003     22.349
+gate                              0.018    100.016     99.898
+search_on_passing_edges         405.158      0.000     70.894
+merge                             0.010      0.000      0.002
+total                           628.953    322.158    393.418   (median of the pass totals)
+total / 1000                     0.6290     0.3222     0.3934   (core fractions of one core; criterion 0.25)
+per second of input: edges 27.0; ranked 27.0; gate passes 0.00 / 5.00 (B / D); full searches 27.00 / 0.00 / 5.00 (off / B / D); coarse maps 65.00 / 0.00 / 12.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.0441, "fused_filter": 59.0681, "power_edges": 6.9853, "ranking": 22.9078, "gate": 0.0185, "search_on_passing_edges": 405.1577, "merge": 0.0095}, "total_ms": 628.9527, "core_fraction": 0.62895, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 27.000, "coarse_maps_per_s": 65.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 133.9290, "fused_filter": 59.1337, "power_edges": 6.9846, "ranking": 22.0028, "gate": 100.0157, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 322.1578, "core_fraction": 0.32216, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 134.0654, "fused_filter": 59.0977, "power_edges": 6.9954, "ranking": 22.3490, "gate": 99.8980, "search_on_passing_edges": 70.8937, "merge": 0.0023}, "total_ms": 393.4177, "core_fraction": 0.39342, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 5.000, "searches_per_s": 5.000, "coarse_maps_per_s": 12.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+input recorded_rtlsdr_noise: 3.513 s (795368 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         133.887    133.769    133.797
+fused_filter                     59.063     59.063     59.048
+power_edges                       7.955      7.958      7.950
+ranking                          19.032     18.488     18.503
+gate                              0.014     83.099     83.109
+search_on_passing_edges         339.846     16.628     31.786
+merge                             0.008      0.001      0.001
+total                           560.039    319.372    334.513   (median of the pass totals)
+total / 1000                     0.5600     0.3194     0.3345   (core fractions of one core; criterion 0.25)
+per second of input: edges 23.1; ranked 23.1; gate passes 1.14 / 2.28 (B / D); full searches 23.06 / 1.42 / 2.56 (off / B / D); coarse maps 54.94 / 3.70 / 6.26; candidates 0
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 133.8871, "fused_filter": 59.0630, "power_edges": 7.9554, "ranking": 19.0324, "gate": 0.0140, "search_on_passing_edges": 339.8462, "merge": 0.0076}, "total_ms": 560.0388, "core_fraction": 0.56004, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 0.000, "searches_per_s": 23.056, "coarse_maps_per_s": 54.937, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 133.7695, "fused_filter": 59.0629, "power_edges": 7.9582, "ranking": 18.4885, "gate": 83.0989, "search_on_passing_edges": 16.6279, "merge": 0.0007}, "total_ms": 319.3720, "core_fraction": 0.31937, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 1.139, "searches_per_s": 1.423, "coarse_maps_per_s": 3.700, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 133.7974, "fused_filter": 59.0475, "power_edges": 7.9501, "ranking": 18.5033, "gate": 83.1091, "search_on_passing_edges": 31.7858, "merge": 0.0010}, "total_ms": 334.5129, "core_fraction": 0.33451, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 2.277, "searches_per_s": 2.562, "coarse_maps_per_s": 6.262, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+#info temp_after_pass1_mC 43706
+#info freq_after_pass1_kHz 1296000
+input synthetic_noise_12_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         136.352    136.227    136.975
+fused_filter                     60.365     59.361     60.617
+power_edges                       7.189      7.008      6.984
+ranking                          10.782     10.380     10.374
+gate                              0.010     46.225     46.506
+search_on_passing_edges         188.904      0.000     12.021
+merge                             0.005      0.000      0.001
+total                           408.551    264.011    276.464   (median of the pass totals)
+total / 1000                     0.4086     0.2640     0.2765   (core fractions of one core; criterion 0.25)
+per second of input: edges 12.0; ranked 12.0; gate passes 0.00 / 1.00 (B / D); full searches 12.00 / 0.00 / 1.00 (off / B / D); coarse maps 30.00 / 0.00 / 2.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 136.3519, "fused_filter": 60.3650, "power_edges": 7.1892, "ranking": 10.7817, "gate": 0.0098, "search_on_passing_edges": 188.9039, "merge": 0.0054}, "total_ms": 408.5507, "core_fraction": 0.40855, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 12.000, "coarse_maps_per_s": 30.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 136.2272, "fused_filter": 59.3609, "power_edges": 7.0079, "ranking": 10.3802, "gate": 46.2245, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 264.0114, "core_fraction": 0.26401, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_12_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 136.9750, "fused_filter": 60.6172, "power_edges": 6.9841, "ranking": 10.3738, "gate": 46.5063, "search_on_passing_edges": 12.0209, "merge": 0.0007}, "total_ms": 276.4641, "core_fraction": 0.27646, "edges_per_s": 12.00, "ranked_per_s": 12.00, "gate_passes_per_s": 1.000, "searches_per_s": 1.000, "coarse_maps_per_s": 2.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+input synthetic_noise_27_edges_per_s: 1.000 s (226400 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.267    134.221    134.230
+fused_filter                     59.116     59.089     59.201
+power_edges                       6.958      6.912      6.974
+ranking                          22.757     22.008     22.402
+gate                              0.022    100.015    100.000
+search_on_passing_edges         408.787      0.000     71.657
+merge                             0.011      0.000      0.003
+total                           632.136    322.292    394.580   (median of the pass totals)
+total / 1000                     0.6321     0.3223     0.3946   (core fractions of one core; criterion 0.25)
+per second of input: edges 27.0; ranked 27.0; gate passes 0.00 / 5.00 (B / D); full searches 27.00 / 0.00 / 5.00 (off / B / D); coarse maps 65.00 / 0.00 / 12.00; candidates 0
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.2674, "fused_filter": 59.1158, "power_edges": 6.9576, "ranking": 22.7568, "gate": 0.0220, "search_on_passing_edges": 408.7868, "merge": 0.0109}, "total_ms": 632.1362, "core_fraction": 0.63214, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 27.000, "coarse_maps_per_s": 65.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 134.2214, "fused_filter": 59.0893, "power_edges": 6.9125, "ranking": 22.0085, "gate": 100.0150, "search_on_passing_edges": 0.0000, "merge": 0.0000}, "total_ms": 322.2925, "core_fraction": 0.32229, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 0.000, "searches_per_s": 0.000, "coarse_maps_per_s": 0.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "synthetic_noise_27_edges_per_s", "seconds": 1.0000, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 134.2296, "fused_filter": 59.2009, "power_edges": 6.9742, "ranking": 22.4021, "gate": 100.0000, "search_on_passing_edges": 71.6565, "merge": 0.0028}, "total_ms": 394.5805, "core_fraction": 0.39458, "edges_per_s": 27.00, "ranked_per_s": 27.00, "gate_passes_per_s": 5.000, "searches_per_s": 5.000, "coarse_maps_per_s": 12.000, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+input recorded_rtlsdr_noise: 3.513 s (795368 samples at 226.4 kS/s); fft kernel pffft-neon, idle kernel scalar; median of 15 passes (+ 1 warm-up); ms of CPU per second of input (= core fraction x 1000)
+module                         gate off     gate B     gate D
+blanker                         134.021    133.776    133.852
+fused_filter                     58.995     58.942     59.030
+power_edges                       7.973      7.943      7.938
+ranking                          18.869     18.271     18.340
+gate                              0.018     83.165     83.167
+search_on_passing_edges         342.095     16.769     31.968
+merge                             0.009      0.001      0.001
+total                           561.882    319.342    334.668   (median of the pass totals)
+total / 1000                     0.5619     0.3193     0.3347   (core fractions of one core; criterion 0.25)
+per second of input: edges 23.1; ranked 23.1; gate passes 1.14 / 2.28 (B / D); full searches 23.06 / 1.42 / 2.56 (off / B / D); coarse maps 54.94 / 3.70 / 6.26; candidates 0
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "off", "unit": "ms per second of input", "modules": {"blanker": 134.0214, "fused_filter": 58.9946, "power_edges": 7.9727, "ranking": 18.8690, "gate": 0.0177, "search_on_passing_edges": 342.0949, "merge": 0.0091}, "total_ms": 561.8817, "core_fraction": 0.56188, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 0.000, "searches_per_s": 23.056, "coarse_maps_per_s": 54.937, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "B", "unit": "ms per second of input", "modules": {"blanker": 133.7756, "fused_filter": 58.9424, "power_edges": 7.9427, "ranking": 18.2706, "gate": 83.1648, "search_on_passing_edges": 16.7690, "merge": 0.0008}, "total_ms": 319.3419, "core_fraction": 0.31934, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 1.139, "searches_per_s": 1.423, "coarse_maps_per_s": 3.700, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+RESULT {"op": "idle", "input": "recorded_rtlsdr_noise", "seconds": 3.5131, "gate": "D", "unit": "ms per second of input", "modules": {"blanker": 133.8516, "fused_filter": 59.0296, "power_edges": 7.9378, "ranking": 18.3395, "gate": 83.1669, "search_on_passing_edges": 31.9676, "merge": 0.0013}, "total_ms": 334.6679, "core_fraction": 0.33467, "edges_per_s": 23.06, "ranked_per_s": 23.06, "gate_passes_per_s": 2.277, "searches_per_s": 2.562, "coarse_maps_per_s": 6.262, "candidates": 0, "reps": 15, "fft_kernel": "pffft-neon", "idle_kernel": "scalar"}
+#info temp_after_pass2_mC 44917
+#info freq_after_pass2_kHz 1296000
+#info load_end 1.28 0.94 0.67
+#info date_end 2026-11-19T15:41:29+01:00
+#exit 0
+#### kernels (neon build)
+kernels: idle kernel variant neon: fir; scalar: gate_row, max_norm, window_sums, blanker kernel variant neon; median of 21 repetitions; us per call (calls per second of input in brackets)
+kernel (call size)                       scalar         neon   production   neon/sc   prod/sc
+idle_fir 125 taps step 4 x 1024 (55/s)      907.459      507.844      507.746     0.560     0.560
+RESULT {"op": "kernel", "kernel": "idle_fir 125 taps step 4 x 1024 (55/s)", "scalar_us": 907.4592, "neon_us": 507.8438, "production_us": 507.7459}
+idle_fir 129 taps step 4 x 367          334.783      188.735      188.781     0.564     0.564
+RESULT {"op": "kernel", "kernel": "idle_fir 129 taps step 4 x 367", "scalar_us": 334.7828, "neon_us": 188.7350, "production_us": 188.7806}
+idle_gate_row 64 points stride 2          1.011            -        1.014         -     1.003
+RESULT {"op": "kernel", "kernel": "idle_gate_row 64 points stride 2", "scalar_us": 1.0110, "neon_us": -1.0000, "production_us": 1.0136}
+idle_max_norm 64                          0.913            -        0.914         -     1.001
+RESULT {"op": "kernel", "kernel": "idle_max_norm 64", "scalar_us": 0.9130, "neon_us": -1.0000, "production_us": 0.9137}
+idle_window_sums 56600 w 452 (1/s)     2336.863            -     2342.000         -     1.002
+RESULT {"op": "kernel", "kernel": "idle_window_sums 56600 w 452 (1/s)", "scalar_us": 2336.8628, "neon_us": -1.0000, "production_us": 2342.0001}
+blanker_block_power 112 blocks (225/s)      393.335      190.730      190.730     0.485     0.485
+RESULT {"op": "kernel", "kernel": "blanker_block_power 112 blocks (225/s)", "scalar_us": 393.3353, "neon_us": 190.7303, "production_us": 190.7303}

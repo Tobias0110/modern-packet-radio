@@ -1,0 +1,887 @@
+{
+ "loopback_0075": [
+  {
+   "cell": "main/QPSK 1/2/256B/clean/18dB",
+   "burst_s": 0.11812720848056536,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5871272084805653,
+    "exchange_s_new": 0.5503395759717314,
+    "kbps_old": 3.488170826387092,
+    "kbps_new": 3.7213387686754276
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.20812720848056537,
+    "exchange_s_new": 0.17133957597173144,
+    "kbps_old": 9.840135823429542,
+    "kbps_new": 11.9528718825468
+   }
+  },
+  {
+   "cell": "main/QPSK 1/2/256B/ALPINE/18dB",
+   "burst_s": 0.11812720848056536,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5871272084805653,
+    "exchange_s_new": 0.5503395759717314,
+    "kbps_old": 3.4707299722551563,
+    "kbps_new": 3.7027320748320505
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.20812720848056537,
+    "exchange_s_new": 0.17133957597173144,
+    "kbps_old": 9.790935144312394,
+    "kbps_new": 11.893107523134066
+   }
+  },
+  {
+   "cell": "main/QPSK 1/2/2048B/clean/18dB",
+   "burst_s": 0.6641696113074204,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 1.1331696113074203,
+    "exchange_s_new": 1.0963819787985865,
+    "kbps_old": 14.458559280544582,
+    "kbps_new": 14.943696920259086
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.7541696113074203,
+    "exchange_s_new": 0.7173819787985865,
+    "kbps_old": 21.724556060535075,
+    "kbps_new": 22.838599914983373
+   }
+  },
+  {
+   "cell": "main/QPSK 1/2/2048B/ALPINE/18dB",
+   "burst_s": 0.6641696113074204,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 1.1331696113074203,
+    "exchange_s_new": 1.0963819787985865,
+    "kbps_old": 14.38626648414186,
+    "kbps_new": 14.868978435657791
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.7541696113074203,
+    "exchange_s_new": 0.7173819787985865,
+    "kbps_old": 21.615933280232397,
+    "kbps_new": 22.72440691540846
+   }
+  },
+  {
+   "cell": "main/QPSK 1/2/7936B/clean/18dB",
+   "burst_s": 2.455371024734983,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 2.924371024734983,
+    "exchange_s_new": 2.887583392226149,
+    "kbps_old": 21.709967532506763,
+    "kbps_new": 21.986551166252088
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 2.545371024734983,
+    "exchange_s_new": 2.508583392226149,
+    "kbps_old": 24.942532692895018,
+    "kbps_new": 25.308307547894564
+   }
+  },
+  {
+   "cell": "main/QPSK 1/2/7936B/ALPINE/18dB",
+   "burst_s": 2.455371024734983,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 2.924371024734983,
+    "exchange_s_new": 2.887583392226149,
+    "kbps_old": 21.709967532506763,
+    "kbps_new": 21.986551166252088
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 2.545371024734983,
+    "exchange_s_new": 2.508583392226149,
+    "kbps_old": 24.942532692895018,
+    "kbps_new": 25.308307547894564
+   }
+  },
+  {
+   "cell": "main/16-QAM 3/4/256B/clean/18dB",
+   "burst_s": 0.0657243816254417,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5347243816254417,
+    "exchange_s_new": 0.4979367491166078,
+    "kbps_old": 3.830010507047652,
+    "kbps_new": 4.112972186996376
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.1557243816254417,
+    "exchange_s_new": 0.11893674911660776,
+    "kbps_old": 13.151440889493989,
+    "kbps_new": 17.21923640263703
+   }
+  },
+  {
+   "cell": "main/16-QAM 3/4/256B/ALPINE/18dB",
+   "burst_s": 0.0657243816254417,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5347243816254417,
+    "exchange_s_new": 0.4979367491166078,
+    "kbps_old": 3.4087093512724103,
+    "kbps_new": 3.6605452464267745
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.1557243816254417,
+    "exchange_s_new": 0.11893674911660776,
+    "kbps_old": 11.70478239164965,
+    "kbps_new": 15.325120398346957
+   }
+  },
+  {
+   "cell": "main/16-QAM 3/4/2048B/clean/18dB",
+   "burst_s": 0.24777385159010598,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 0.716773851590106,
+    "exchange_s_new": 0.6799862190812721,
+    "kbps_old": 22.857976701651985,
+    "kbps_new": 24.094605949715255
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.337773851590106,
+    "exchange_s_new": 0.30098621908127204,
+    "kbps_old": 48.50582696934826,
+    "kbps_new": 54.43438589982755
+   }
+  },
+  {
+   "cell": "main/16-QAM 3/4/2048B/ALPINE/18dB",
+   "burst_s": 0.24777385159010598,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 0.716773851590106,
+    "exchange_s_new": 0.6799862190812721,
+    "kbps_old": 19.086410545879406,
+    "kbps_new": 20.118995968012236
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.337773851590106,
+    "exchange_s_new": 0.30098621908127204,
+    "kbps_old": 40.50236551940579,
+    "kbps_new": 45.452712226356
+   }
+  },
+  {
+   "cell": "main/16-QAM 3/4/7936B/clean/18dB",
+   "burst_s": 0.8451943462897527,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 1.3141943462897525,
+    "exchange_s_new": 1.2774067137809189,
+    "kbps_old": 48.309445387008395,
+    "kbps_new": 49.70069384721309
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.9351943462897526,
+    "exchange_s_new": 0.8984067137809187,
+    "kbps_old": 67.88749338774277,
+    "kbps_new": 70.66732586270709
+   }
+  },
+  {
+   "cell": "main/16-QAM 3/4/7936B/ALPINE/18dB",
+   "burst_s": 0.8451943462897527,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 1.3141943462897525,
+    "exchange_s_new": 1.2774067137809189,
+    "kbps_old": 41.787670259762265,
+    "kbps_new": 42.99110017783932
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.9351943462897526,
+    "exchange_s_new": 0.8984067137809187,
+    "kbps_old": 58.7226817803975,
+    "kbps_new": 61.12723687124163
+   }
+  },
+  {
+   "cell": "main/64-QAM 5/6/256B/clean/18dB",
+   "burst_s": 0.05522968197879859,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5242296819787986,
+    "exchange_s_new": 0.48744204946996467,
+    "kbps_old": 1.1329385199215407,
+    "kbps_new": 1.2184422756424431
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.1452296819787986,
+    "exchange_s_new": 0.10844204946996466,
+    "kbps_old": 4.089522141119222,
+    "kbps_new": 5.476842266472461
+   }
+  },
+  {
+   "cell": "main/64-QAM 5/6/256B/ALPINE/18dB",
+   "burst_s": 0.05522968197879859,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5242296819787986,
+    "exchange_s_new": 0.48744204946996467,
+    "kbps_old": 1.3478061702514879,
+    "kbps_new": 1.4495261555056647
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.1452296819787986,
+    "exchange_s_new": 0.10844204946996466,
+    "kbps_old": 4.865121167883211,
+    "kbps_new": 6.515553730803444
+   }
+  },
+  {
+   "cell": "main/64-QAM 5/6/2048B/clean/18dB",
+   "burst_s": 0.16448763250883394,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 0.6334876325088339,
+    "exchange_s_new": 0.5967,
+    "kbps_old": 0.0,
+    "kbps_new": 0.0
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.25448763250883394,
+    "exchange_s_new": 0.2177,
+    "kbps_old": 0.0,
+    "kbps_new": 0.0
+   }
+  },
+  {
+   "cell": "main/64-QAM 5/6/2048B/ALPINE/18dB",
+   "burst_s": 0.16448763250883394,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 0.6334876325088339,
+    "exchange_s_new": 0.5967,
+    "kbps_old": 5.30195038962053,
+    "kbps_new": 5.628825205295792
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.25448763250883394,
+    "exchange_s_new": 0.2177,
+    "kbps_old": 13.197969452929737,
+    "kbps_new": 15.428203950390442
+   }
+  },
+  {
+   "cell": "main/64-QAM 5/6/7936B/clean/18dB",
+   "burst_s": 0.5231448763250883,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 0.9921448763250883,
+    "exchange_s_new": 0.9553572438162544,
+    "kbps_old": 0.0,
+    "kbps_new": 0.0
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.6131448763250883,
+    "exchange_s_new": 0.5763572438162544,
+    "kbps_old": 0.0,
+    "kbps_new": 0.0
+   }
+  },
+  {
+   "cell": "main/64-QAM 5/6/7936B/ALPINE/18dB",
+   "burst_s": 0.5231448763250883,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 0.9921448763250883,
+    "exchange_s_new": 0.9553572438162544,
+    "kbps_old": 8.318785085672973,
+    "kbps_new": 8.639113853401001
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.6131448763250883,
+    "exchange_s_new": 0.5763572438162544,
+    "kbps_old": 13.460831719686494,
+    "kbps_new": 14.320007406085866
+   }
+  },
+  {
+   "cell": "thr/QPSK 1/2/256B/ALPINE/5.6dB",
+   "burst_s": 0.11812720848056538,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5871272084805653,
+    "exchange_s_new": 0.5503395759717314,
+    "kbps_old": 2.4766012867348355,
+    "kbps_new": 2.6421505257595537
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.20812720848056537,
+    "exchange_s_new": 0.17133957597173144,
+    "kbps_old": 6.986496434634974,
+    "kbps_new": 8.486539036608228
+   }
+  },
+  {
+   "cell": "thr/QPSK 1/2/2048B/ALPINE/5.6dB",
+   "burst_s": 0.6641696113074201,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 1.13316961130742,
+    "exchange_s_new": 1.0963819787985862,
+    "kbps_old": 9.976405903575763,
+    "kbps_new": 10.311150874978772
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.7541696113074201,
+    "exchange_s_new": 0.7173819787985862,
+    "kbps_old": 14.989943681769203,
+    "kbps_new": 15.75863394133853
+   }
+  },
+  {
+   "cell": "thr/QPSK 1/2/7936B/ALPINE/5.6dB",
+   "burst_s": 2.4553710247349825,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 2.9243710247349823,
+    "exchange_s_new": 2.8875833922261487,
+    "kbps_old": 13.025980519504056,
+    "kbps_new": 13.191930699751254
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 2.5453710247349823,
+    "exchange_s_new": 2.5085833922261487,
+    "kbps_old": 14.965519615737012,
+    "kbps_new": 15.184984528736738
+   }
+  },
+  {
+   "cell": "thr/16-QAM 3/4/256B/ALPINE/14.7dB",
+   "burst_s": 0.0657243816254417,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5347243816254417,
+    "exchange_s_new": 0.4979367491166078,
+    "kbps_old": 2.4895068295809737,
+    "kbps_new": 2.6734319215476443
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.1557243816254417,
+    "exchange_s_new": 0.11893674911660776,
+    "kbps_old": 8.548436578171092,
+    "kbps_new": 11.19250366171407
+   }
+  },
+  {
+   "cell": "thr/16-QAM 3/4/2048B/ALPINE/14.7dB",
+   "burst_s": 0.24777385159010606,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 0.7167738515901061,
+    "exchange_s_new": 0.6799862190812722,
+    "kbps_old": 15.772003924139867,
+    "kbps_new": 16.625278105303522
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.3377738515901061,
+    "exchange_s_new": 0.30098621908127215,
+    "kbps_old": 33.469020608850286,
+    "kbps_new": 37.559726270880994
+   }
+  },
+  {
+   "cell": "thr/16-QAM 3/4/7936B/ALPINE/14.7dB",
+   "burst_s": 0.8451943462897529,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 1.314194346289753,
+    "exchange_s_new": 1.2774067137809189,
+    "kbps_old": 31.401139501555452,
+    "kbps_new": 32.30545100068851
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.9351943462897528,
+    "exchange_s_new": 0.898406713780919,
+    "kbps_old": 44.12687070203279,
+    "kbps_new": 45.9337618107596
+   }
+  },
+  {
+   "cell": "thr/64-QAM 5/6/256B/ALPINE/21.8dB",
+   "burst_s": 0.05522968197879859,
+   "size": 256,
+   "sdr-dev": {
+    "exchange_s_old": 0.5242296819787986,
+    "exchange_s_new": 0.48744204946996467,
+    "kbps_old": 2.9690802591047274,
+    "kbps_new": 3.193159067200885
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.1452296819787986,
+    "exchange_s_new": 0.10844204946996466,
+    "kbps_old": 10.717368369829682,
+    "kbps_new": 14.353103870755415
+   }
+  },
+  {
+   "cell": "thr/64-QAM 5/6/2048B/ALPINE/21.8dB",
+   "burst_s": 0.16448763250883394,
+   "size": 2048,
+   "sdr-dev": {
+    "exchange_s_old": 0.6334876325088339,
+    "exchange_s_new": 0.5967,
+    "kbps_old": 17.84558911628374,
+    "kbps_new": 18.94580191050779
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.25448763250883394,
+    "exchange_s_new": 0.2177,
+    "kbps_old": 44.42243376839766,
+    "kbps_new": 51.92907671107027
+   }
+  },
+  {
+   "cell": "thr/64-QAM 5/6/7936B/ALPINE/21.8dB",
+   "burst_s": 0.5231448763250884,
+   "size": 7936,
+   "sdr-dev": {
+    "exchange_s_old": 0.9921448763250884,
+    "exchange_s_new": 0.9553572438162545,
+    "kbps_old": 42.873738518468386,
+    "kbps_new": 44.52466370598976
+   },
+   "h3_batch_neon": {
+    "exchange_s_old": 0.6131448763250884,
+    "exchange_s_new": 0.5763572438162545,
+    "kbps_old": 69.37505578607653,
+    "kbps_new": 73.80311509290406
+   }
+  }
+ ],
+ "blanker_sim": [
+  {
+   "mode": "QPSK 1/2",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 1,
+   "gp_A_stored": 9.641545669604254,
+   "gp_B_stored": 9.641545669604254,
+   "gp_A_new": 11.784513363811287,
+   "gp_B_new": 11.784513363811287,
+   "diff_B_minus_A_stored": 0.0,
+   "diff_B_minus_A_new": 0.0,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 4,
+   "gp_A_stored": 9.634305460090157,
+   "gp_B_stored": 9.634305460090157,
+   "gp_A_new": 11.77566391697989,
+   "gp_B_new": 11.77566391697989,
+   "diff_B_minus_A_stored": 0.0,
+   "diff_B_minus_A_new": 0.0,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 16,
+   "gp_A_stored": 9.629478653747427,
+   "gp_B_stored": 9.631892056918792,
+   "gp_A_new": 11.769764285758958,
+   "gp_B_new": 11.772714101369424,
+   "diff_B_minus_A_stored": 0.0024134031713654025,
+   "diff_B_minus_A_new": 0.0029498156104654782,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 1,
+   "gp_A_stored": 9.605344622033774,
+   "gp_B_stored": 9.605344622033774,
+   "gp_A_new": 11.7402661296543,
+   "gp_B_new": 11.7402661296543,
+   "diff_B_minus_A_stored": 0.0,
+   "diff_B_minus_A_new": 0.0,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 4,
+   "gp_A_stored": 9.530529123721452,
+   "gp_B_stored": 9.518462107864625,
+   "gp_A_new": 11.648821845729856,
+   "gp_B_new": 11.634072767677527,
+   "diff_B_minus_A_stored": -0.012067015856827012,
+   "diff_B_minus_A_new": -0.014749078052329168,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "QPSK 1/2",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 16,
+   "gp_A_stored": 9.472607447608684,
+   "gp_B_stored": 9.455713625409128,
+   "gp_A_new": 11.578026271078674,
+   "gp_B_new": 11.557377561805414,
+   "diff_B_minus_A_stored": -0.01689382219955604,
+   "diff_B_minus_A_new": -0.020648709273260124,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 1,
+   "gp_A_stored": 12.491326477384469,
+   "gp_B_stored": 12.485044693890687,
+   "gp_A_new": 16.36406593949827,
+   "gp_B_new": 16.355836587756006,
+   "diff_B_minus_A_stored": -0.00628178349378139,
+   "diff_B_minus_A_new": -0.008229351742265578,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 4,
+   "gp_A_stored": 12.459917559915562,
+   "gp_B_stored": 12.456776668168672,
+   "gp_A_new": 16.322919180786936,
+   "gp_B_new": 16.318804504915803,
+   "diff_B_minus_A_stored": -0.0031408917468898068,
+   "diff_B_minus_A_new": -0.004114675871132789,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 16,
+   "gp_A_stored": 12.428508642446655,
+   "gp_B_stored": 12.428508642446655,
+   "gp_A_new": 16.2817724220756,
+   "gp_B_new": 16.2817724220756,
+   "diff_B_minus_A_stored": 0.0,
+   "diff_B_minus_A_new": 0.0,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 1,
+   "gp_A_stored": 12.133264818238926,
+   "gp_B_stored": 12.095574117276238,
+   "gp_A_new": 15.894992890189043,
+   "gp_B_new": 15.84561677973544,
+   "diff_B_minus_A_stored": -0.03769070096268834,
+   "diff_B_minus_A_new": -0.04937611045360235,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 4,
+   "gp_A_stored": 11.712385324155566,
+   "gp_B_stored": 11.718667107649347,
+   "gp_A_new": 15.343626323457144,
+   "gp_B_new": 15.351855675199412,
+   "diff_B_minus_A_stored": 0.00628178349378139,
+   "diff_B_minus_A_new": 0.008229351742267355,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "16-QAM 2/3",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 16,
+   "gp_A_stored": 11.611876788255064,
+   "gp_B_stored": 11.571045195545484,
+   "gp_A_new": 15.211956695580868,
+   "gp_B_new": 15.158465909256133,
+   "diff_B_minus_A_stored": -0.04083159270957992,
+   "diff_B_minus_A_new": -0.05349078632473514,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 1,
+   "gp_A_stored": 13.559692030961749,
+   "gp_B_stored": 13.552831574583829,
+   "gp_A_new": 18.285909032956184,
+   "gp_B_new": 18.27665737141662,
+   "diff_B_minus_A_stored": -0.006860456377919988,
+   "diff_B_minus_A_new": -0.009251661539565248,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 4,
+   "gp_A_stored": 13.552831574583829,
+   "gp_B_stored": 13.539110661827985,
+   "gp_A_new": 18.27665737141662,
+   "gp_B_new": 18.25815404833748,
+   "diff_B_minus_A_stored": -0.013720912755843528,
+   "diff_B_minus_A_new": -0.0185033230791376,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "bytes": 250,
+   "imp_rate": 5,
+   "width": 16,
+   "gp_A_stored": 13.539110661827985,
+   "gp_B_stored": 13.528819977261103,
+   "gp_A_new": 18.25815404833748,
+   "gp_B_new": 18.24427655602813,
+   "diff_B_minus_A_stored": -0.010290684566882646,
+   "diff_B_minus_A_new": -0.013877492309351425,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 1,
+   "gp_A_stored": 12.791320916634547,
+   "gp_B_stored": 12.743297721989096,
+   "gp_A_new": 17.249722940524567,
+   "gp_B_new": 17.184961309747592,
+   "diff_B_minus_A_stored": -0.04802319464545057,
+   "diff_B_minus_A_new": -0.0647616307769745,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 4,
+   "gp_A_stored": 12.139577560732008,
+   "gp_B_stored": 12.088124137897598,
+   "gp_A_new": 16.370815094265605,
+   "gp_B_new": 16.301427632718845,
+   "diff_B_minus_A_stored": -0.05145342283440968,
+   "diff_B_minus_A_new": -0.06938746154676068,
+   "stored_vs_reconstructed_A": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "bytes": 250,
+   "imp_rate": 50,
+   "width": 16,
+   "gp_A_stored": 11.875449990182032,
+   "gp_B_stored": 11.810275654591779,
+   "gp_A_new": 16.014626124992237,
+   "gp_B_new": 15.926735340366342,
+   "diff_B_minus_A_stored": -0.06517433559025321,
+   "diff_B_minus_A_new": -0.08789078462589472,
+   "stored_vs_reconstructed_A": 0.0
+  }
+ ],
+ "blanker_field": [
+  {
+   "rec": "20261107T134912Z",
+   "chain": "ref",
+   "payload_bursts": 1741,
+   "agg_kbps": 13.745688888917638,
+   "e2e_old": 8.001274926351037,
+   "e2e_new": 9.649622864380603
+  },
+  {
+   "rec": "20261107T134912Z",
+   "chain": "c0",
+   "payload_bursts": 1741,
+   "agg_kbps": 13.764016474102862,
+   "e2e_old": 8.011943292919506,
+   "e2e_new": 9.66248902819978
+  },
+  {
+   "rec": "20261107T134912Z",
+   "chain": "c1",
+   "payload_bursts": 1741,
+   "agg_kbps": 13.727361303732414,
+   "e2e_old": 7.990606559782569,
+   "e2e_new": 9.636756700561431
+  },
+  {
+   "rec": "20261107T131010Z",
+   "chain": "ref",
+   "payload_bursts": 1174,
+   "agg_kbps": 16.261084171796558,
+   "e2e_old": 9.389978666076505,
+   "e2e_new": 11.350390157234822
+  },
+  {
+   "rec": "20261107T131010Z",
+   "chain": "c0",
+   "payload_bursts": 1174,
+   "agg_kbps": 16.261084171796558,
+   "e2e_old": 9.389978666076505,
+   "e2e_new": 11.350390157234822
+  },
+  {
+   "rec": "20261107T131010Z",
+   "chain": "c1",
+   "payload_bursts": 1174,
+   "agg_kbps": 16.261084171796558,
+   "e2e_old": 9.389978666076505,
+   "e2e_new": 11.350390157234822
+  }
+ ],
+ "filexfer": [
+  {
+   "mode": "QPSK 1/2",
+   "block": 256,
+   "frame_ms_old": 213.6042402826855,
+   "frame_ms_new": 180.06749116607773,
+   "ceiling_old_kbps": 9.58782464846981,
+   "ceiling_new_kbps": 11.373513268483942,
+   "rate_hint_old_kbps": 8.149650951199337,
+   "rate_hint_new_kbps": 9.667486278211351
+  },
+  {
+   "mode": "QPSK 1/2",
+   "block": 1000,
+   "frame_ms_old": 440.8127208480566,
+   "frame_ms_new": 407.27597173144875,
+   "ceiling_old_kbps": 18.148296593186373,
+   "ceiling_new_kbps": 19.64270066311467,
+   "rate_hint_old_kbps": 15.426052104208416,
+   "rate_hint_new_kbps": 16.696295563647467
+  },
+  {
+   "mode": "QPSK 1/2",
+   "block": 7875,
+   "frame_ms_old": 2532.4381625441692,
+   "frame_ms_new": 2498.901413427562,
+   "ceiling_old_kbps": 24.87721158676118,
+   "ceiling_new_kbps": 25.211078620979876,
+   "rate_hint_old_kbps": 21.145629848747006,
+   "rate_hint_new_kbps": 21.429416827832895
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "block": 256,
+   "frame_ms_old": 155.3710247349823,
+   "frame_ms_new": 121.83427561837453,
+   "ceiling_old_kbps": 13.181350921082558,
+   "ceiling_new_kbps": 16.809719511240147,
+   "rate_hint_old_kbps": 11.204148282920174,
+   "rate_hint_new_kbps": 14.288261584554125
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "block": 1000,
+   "frame_ms_old": 231.16607773851592,
+   "frame_ms_new": 197.62932862190812,
+   "ceiling_old_kbps": 34.607153775603784,
+   "ceiling_new_kbps": 40.4798217743536,
+   "rate_hint_old_kbps": 29.41608070926322,
+   "rate_hint_new_kbps": 34.40784850820056
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "block": 7875,
+   "frame_ms_old": 928.303886925795,
+   "frame_ms_new": 894.7671378091873,
+   "ceiling_old_kbps": 67.86570743405277,
+   "ceiling_new_kbps": 70.40938065098565,
+   "rate_hint_old_kbps": 57.68585131894485,
+   "rate_hint_new_kbps": 59.8479735533378
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "block": 256,
+   "frame_ms_old": 143.71024734982333,
+   "frame_ms_new": 110.17349823321554,
+   "ceiling_old_kbps": 14.250897467420703,
+   "ceiling_new_kbps": 18.588862411038164,
+   "rate_hint_old_kbps": 12.113262847307597,
+   "rate_hint_new_kbps": 15.800533049382441
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "block": 1000,
+   "frame_ms_old": 189.2226148409894,
+   "frame_ms_new": 155.6858657243816,
+   "ceiling_old_kbps": 42.27824463118581,
+   "ceiling_new_kbps": 51.385525351176035,
+   "rate_hint_old_kbps": 35.93650793650794,
+   "rate_hint_new_kbps": 43.67769654849963
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "block": 7875,
+   "frame_ms_old": 607.4911660777384,
+   "frame_ms_new": 573.9544169611308,
+   "ceiling_old_kbps": 103.70521172638436,
+   "ceiling_new_kbps": 109.76481430975113,
+   "rate_hint_old_kbps": 88.14942996742673,
+   "rate_hint_new_kbps": 93.30009216328847
+  }
+ ],
+ "tnc_design_13": {
+  "ax25": {
+   "QPSK 1/2": {
+    "w7_unaggregated": 12.810267694686505,
+    "w7_aggregated": 16.29757104373696,
+    "w127_aggregated": 21.72882616807313,
+    "w127_frames": 28
+   },
+   "16-QAM 3/4": {
+    "w7_unaggregated": 19.94086680679528,
+    "w7_aggregated": 29.64879690028077,
+    "w127_aggregated": 53.58399409360552,
+    "w127_frames": 28
+   },
+   "64-QAM 5/6": {
+    "w7_unaggregated": 22.435185039257956,
+    "w7_aggregated": 35.45531608467144,
+    "w127_aggregated": 75.8057195921864,
+    "w127_frames": 28
+   }
+  },
+  "ping": {
+   "2048": {
+    "without": 75.25953146531924,
+    "with_probe": 52.86474924807487,
+    "probe_s": 0.09222296819787984
+   },
+   "7936": {
+    "without": 110.15390312373744,
+    "with_probe": 94.95943621893767,
+    "probe_s": 0.09222296819787984
+   }
+  },
+  "adr26": {
+   "2048": {
+    "frames": 7,
+    "user_bytes": 1926,
+    "kbps": 72.5100295883369
+   },
+   "7936": {
+    "frames": 28,
+    "user_bytes": 7704,
+    "kbps": 108.3766281518877
+   }
+  }
+ }
+}

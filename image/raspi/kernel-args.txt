@@ -1,0 +1,15 @@
+# Kernel arguments the image needs, one per line (comment lines start with #).
+# apply.sh makes sure each token is in /boot/firmware/cmdline.txt, which is ONE line (the firmware passes the file to the kernel;
+# a second line breaks the boot arguments). A token KEY=VALUE replaces an existing token with the same KEY, it is never added twice.
+# verify.sh checks /proc/cmdline. Removing a line here does NOT remove it from the board: revert by hand as written in README.md
+# (put the file /boot/firmware/cmdline.txt.orig-0078 back, reboot).
+#
+# 2026-11-26 (task 0078): the product configuration of the NanoPi (docs/raspi-board-procedure.md): cores 2 and 3 for the real-time
+# threads (RX core thread on core 3 alone, TX build and I/O on core 2), device interrupts on cores 0-1.
+isolcpus=2-3
+irqaffinity=0-1
+#
+# NOT added: rt_group_sched=0. The NanoPi kernel has CONFIG_RT_GROUP_SCHED=y and needed it for SCHED_FIFO of a normal user; the
+# Raspberry Pi OS kernel 6.18.50+rpt-rpi-v8 has CONFIG_RT_GROUP_SCHED not set (/boot/config-6.18.50+rpt-rpi-v8, read 2026-11-26),
+# so user sessions have no RT budget limit beyond kernel.sched_rt_runtime_us (950000) and the argument would do nothing.
+# If a later kernel package sets CONFIG_RT_GROUP_SCHED=y, verify.sh fails on "SCHED_FIFO 80 allowed" and the argument is added here.

@@ -1,0 +1,6 @@
+{"RX_DC_FIT_TOL": {"before": 0.1, "after": 0.0},
+ "tolerance_rows_cpp_penalty_db": {"Ct": {"0.1": [0.20, 0.15], "0": [0.10, "<0.05 (-0.00..0.10)"]}, "static": {"0.1": ["<0.05", "<0.05"], "0": ["<0.05", "<0.05"]},
+   "dc_free_decodes_of_1600_on_vs_off": {"0.1": {"qpsk": [1066, 1068], "64qam": [1010, 1005]}, "0": {"qpsk": [1068, 1068], "64qam": [1004, 1005]}}},
+ "checker": {"fit1_3000": "PASS", "fit1_line15_3000": "PASS", "asan_300": "PASS"},
+ "a1_asan_worker": {"cases": 18, "data_ack_all_decoded": true, "sanitizer_lines": 0},
+ "pi_a1": {"highest_rt_second": 0.2545, "reference_0092": 0.2532, "decode_frac_mean": 0.1237, "hand_over_ms": 7.42, "data_ok": "1098/1098"}}

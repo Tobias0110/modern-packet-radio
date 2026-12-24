@@ -1,0 +1,78 @@
+{
+ "fs": 226400.0,
+ "n_samples": 27000,
+ "format": "interleaved float32 I/Q, little endian, <name>.cf32",
+ "seed": 20261103,
+ "noise": "complex Gaussian, unit power per sample",
+ "bursts": [
+  {
+   "start_sample": 6000,
+   "cfo_hz": 1500.0,
+   "snr_db": 15.0,
+   "seq": 12,
+   "length": 8832,
+   "true_n0": 6256
+  },
+  {
+   "start_sample": 17832,
+   "cfo_hz": -2500.0,
+   "snr_db": 12.0,
+   "seq": 13,
+   "length": 8832,
+   "true_n0": 18088
+  }
+ ],
+ "shaping": "plain RRC (F.PLAIN)",
+ "burst": "frame v1 ACK burst at the base rate (build_burst(header, None, None, BASE_RATE, None, 4, shaping=<shaping>)), scaled to unit RMS then sqrt(10^(snr/10) * 34e3 / 226400); n0 of preamble symbol 0 = start + 256",
+ "options": "default (ratio 1.15, win_ms 8, coh_threshold 0.3, top_k 2, nfft 128, n_fine 3, rank_after 2048, rank_before 1024, no progressive)",
+ "decimated_length": 6750,
+ "edges": [
+  3276,
+  6208,
+  18068
+ ],
+ "candidates": [
+  {
+   "edge": 6208,
+   "stage": 2,
+   "cells": [
+    {
+     "n0": 6256,
+     "cfo_hz": 1500.7080078125,
+     "rho": 0.8966750084451433
+    },
+    {
+     "n0": 6288,
+     "cfo_hz": 1611.2548828125,
+     "rho": 0.8512213483785863
+    },
+    {
+     "n0": 6224,
+     "cfo_hz": 1390.1611328125,
+     "rho": 0.8411506560608714
+    }
+   ]
+  },
+  {
+   "edge": 18068,
+   "stage": 2,
+   "cells": [
+    {
+     "n0": 18088,
+     "cfo_hz": -2502.5390625,
+     "rho": 0.9830277833147018
+    },
+    {
+     "n0": 18120,
+     "cfo_hz": -2391.9921875,
+     "rho": 0.9285682140724255
+    },
+    {
+     "n0": 18056,
+     "cfo_hz": -2613.0859375,
+     "rho": 0.9233605773296251
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "step": "cal",
+ "start": "2026-12-06T17:40:09.348763+00:00",
+ "cabling": "lime-pads-fsu",
+ "pads_db": 40.0,
+ "offset_hz": 10000.0,
+ "rms_dbfs": -12.0,
+ "limit_dbm": -30.0,
+ "fsu_att_db": 0.0,
+ "fsu_rbw_hz": 100.0,
+ "fsu_ref_dbm": -50.0,
+ "commit": "9de1445",
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "radio": {
+  "driver": "FT601",
+  "hardware": "LimeSDR-Mini_v2",
+  "hardware_info": {
+   "boardSerialNumber": "0x1dbb79bb097f95",
+   "firmwareVersion": "10",
+   "gatewareVersion": "2.6",
+   "hardwareVersion": "7",
+   "protocolVersion": "1"
+  },
+  "sample_rate": 226399.99787012738,
+  "frequency": 430000000.0,
+  "frequency_components": {
+   "RF": 430000000.0,
+   "BB": 0.0
+  },
+  "antenna": "BAND2",
+  "bandwidth": -1.0,
+  "gain": -6.020599913279624,
+  "gain_elements": {
+   "PAD": 0.0,
+   "IAMP": -6.020599913279624
+  },
+  "clock_source": "internal",
+  "lo_locked": "true",
+  "calibration_mode": "stored",
+  "calibration": "no stored correction for 0x1dbb79bb097f95 at this frequency/gain: uncorrected",
+  "calibration_log": [],
+  "dc_offset": "0j",
+  "iq_balance": "(1+0j)"
+ },
+ "lin_tone_dbm": -111.7347488,
+ "fsu_settings": {
+  "center": "430000000",
+  "span": "40000",
+  "rbw": "100",
+  "vbw": "300",
+  "points": "801",
+  "sweep_time": "4.8",
+  "att": "0",
+  "ref": "-50",
+  "level_offset": "0",
+  "detector": "POS",
+  "trace_mode": "WRIT",
+  "count": "1",
+  "ref_osc": "INT"
+ },
+ "rows": [
+  {
+   "freq_hz": 430000000.0,
+   "lo_hz": 430000000.0,
+   "tone_dbm": -101.678543,
+   "image_dbm": -123.9348297,
+   "lo_dbm": -114.4845123,
+   "peak_hz_from_lo": 9500.0,
+   "floor_dbm": -131.1519928,
+   "overload": 0
+  },
+  {
+   "freq_hz": 424000000.0,
+   "lo_hz": 423999996.18530273,
+   "tone_dbm": -101.6081695,
+   "image_dbm": -125.1103897,
+   "lo_dbm": -113.8478775,
+   "peak_hz_from_lo": 9499.814697265625,
+   "floor_dbm": -130.9236755,
+   "overload": 0
+  },
+  {
+   "freq_hz": 424500000.0,
+   "lo_hz": 424499998.09265137,
+   "tone_dbm": -101.4491195,
+   "image_dbm": -123.8709335,
+   "lo_dbm": -115.0851059,
+   "peak_hz_from_lo": 9499.907348632812,
+   "floor_dbm": -130.8828125,
+   "overload": 0
+  },
+  {
+   "freq_hz": 425000000.0,
+   "lo_hz": 425000000.0,
+   "tone_dbm": -101.3417434,
+   "image_dbm": -123.3673859,
+   "lo_dbm": -114.3436737,
+   "peak_hz_from_lo": 9500.0,
+   "floor_dbm": -131.4081116,
+   "overload": 0
+  },
+  {
+   "freq_hz": 425500000.0,
+   "lo_hz": 425499997.13897705,
+   "tone_dbm": -101.7295761,
+   "image_dbm": -125.2265549,
+   "lo_dbm": -114.6057357,
+   "peak_hz_from_lo": 9499.861022949219,
+   "floor_dbm": -131.3864746,
+   "overload": 0
+  },
+  {
+   "freq_hz": 426000000.0,
+   "lo_hz": 425999999.0463257,
+   "tone_dbm": -101.5829696,
+   "image_dbm": -123.6464767,
+   "lo_dbm": -114.265068,
+   "peak_hz_from_lo": 9499.953674316406,
+   "floor_dbm": -131.3433685,
+   "overload": 0
+  },
+  {
+   "freq_hz": 426500000.0,
+   "lo_hz": 426499996.18530273,
+   "tone_dbm": -101.870018,
+   "image_dbm": -126.3364182,
+   "lo_dbm": -114.1306839,
+   "peak_hz_from_lo": 9499.814697265625,
+   "floor_dbm": -131.2577972,
+   "overload": 0
+  },
+  {
+   "freq_hz": 427000000.0,
+   "lo_hz": 426999998.09265137,
+   "tone_dbm": -101.6074676,
+   "image_dbm": -124.1669617,
+   "lo_dbm": -113.7878494,
+   "peak_hz_from_lo": 9499.907348632812,
+   "floor_dbm": -131.0267181,
+   "overload": 0
+  },
+  {
+   "freq_hz": 427500000.0,
+   "lo_hz": 427500000.0,
+   "tone_dbm": -101.5008926,
+   "image_dbm": -124.1952438,
+   "lo_dbm": -114.885643,
+   "peak_hz_from_lo": 9500.0,
+   "floor_dbm": -130.7012177,
+   "overload": 0
+  },
+  {
+   "freq_hz": 428000000.0,
+   "lo_hz": 427999997.13897705,
+   "tone_dbm": -101.3696517,
+   "image_dbm": -125.0894394,
+   "lo_dbm": -113.621376,
+   "peak_hz_from_lo": 9499.861022949219,
+   "floor_dbm": -131.0474701,
+   "overload": 0
+  },
+  {
+   "freq_hz": 428500000.0,
+   "lo_hz": 428499999.0463257,
+   "tone_dbm": -101.4326248,
+   "image_dbm": -122.7224655,
+   "lo_dbm": -115.6240921,
+   "peak_hz_from_lo": 9499.953674316406,
+   "floor_dbm": -131.1730499,
+   "overload": 0
+  },
+  {
+   "freq_hz": 429000000.0,
+   "lo_hz": 428999996.18530273,
+   "tone_dbm": -101.6735992,
+   "image_dbm": -124.532135,
+   "lo_dbm": -113.88237,
+   "peak_hz_from_lo": 9499.814697265625,
+   "floor_dbm": -131.2365265,
+   "overload": 0
+  },
+  {
+   "freq_hz": 429500000.0,
+   "lo_hz": 429499998.09265137,
+   "tone_dbm": -101.7174987,
+   "image_dbm": -124.3958054,
+   "lo_dbm": -113.6577835,
+   "peak_hz_from_lo": 9499.907348632812,
+   "floor_dbm": -130.9853516,
+   "overload": 0
+  },
+  {
+   "freq_hz": 430500000.0,
+   "lo_hz": 430499997.13897705,
+   "tone_dbm": -101.479454,
+   "image_dbm": -123.2819824,
+   "lo_dbm": -114.4383392,
+   "peak_hz_from_lo": 9499.861022949219,
+   "floor_dbm": -130.9853516,
+   "overload": 0
+  },
+  {
+   "freq_hz": 431000000.0,
+   "lo_hz": 430999999.0463257,
+   "tone_dbm": -101.2983474,
+   "image_dbm": -126.0863647,
+   "lo_dbm": -114.7604827,
+   "peak_hz_from_lo": 9499.953674316406,
+   "floor_dbm": -131.0474701,
+   "overload": 0
+  },
+  {
+   "freq_hz": 431500000.0,
+   "lo_hz": 431499996.18530273,
+   "tone_dbm": -101.7182083,
+   "image_dbm": -125.7524719,
+   "lo_dbm": -115.98703,
+   "peak_hz_from_lo": 9499.814697265625,
+   "floor_dbm": -130.601944,
+   "overload": 0
+  },
+  {
+   "freq_hz": 432000000.0,
+   "lo_hz": 431999998.09265137,
+   "tone_dbm": -101.576683,
+   "image_dbm": -125.0164871,
+   "lo_dbm": -115.3845901,
+   "peak_hz_from_lo": 9499.907348632812,
+   "floor_dbm": -130.8828125,
+   "overload": 0
+  },
+  {
+   "freq_hz": 432500000.0,
+   "lo_hz": 432500000.0,
+   "tone_dbm": -101.6404724,
+   "image_dbm": -124.0547638,
+   "lo_dbm": -115.4326553,
+   "peak_hz_from_lo": 9500.0,
+   "floor_dbm": -131.4081116,
+   "overload": 0
+  },
+  {
+   "freq_hz": 433000000.0,
+   "lo_hz": 432999997.13897705,
+   "tone_dbm": -101.7780456,
+   "image_dbm": -124.3861465,
+   "lo_dbm": -112.1163559,
+   "peak_hz_from_lo": 9499.861022949219,
+   "floor_dbm": -131.1519928,
+   "overload": 0
+  },
+  {
+   "freq_hz": 433500000.0,
+   "lo_hz": 433499999.0463257,
+   "tone_dbm": -101.4649658,
+   "image_dbm": -124.1481628,
+   "lo_dbm": -114.6276779,
+   "peak_hz_from_lo": 9499.953674316406,
+   "floor_dbm": -130.7814484,
+   "overload": 0
+  },
+  {
+   "freq_hz": 434000000.0,
+   "lo_hz": 433999996.18530273,
+   "tone_dbm": -101.8231887,
+   "image_dbm": -125.8433075,
+   "lo_dbm": -113.6437606,
+   "peak_hz_from_lo": 9499.814697265625,
+   "floor_dbm": -131.006012,
+   "overload": 0
+  },
+  {
+   "freq_hz": 434500000.0,
+   "lo_hz": 434499998.09265137,
+   "tone_dbm": -101.678543,
+   "image_dbm": -124.4345398,
+   "lo_dbm": -114.2560501,
+   "peak_hz_from_lo": 9499.907348632812,
+   "floor_dbm": -130.9236755,
+   "overload": 0
+  },
+  {
+   "freq_hz": 435000000.0,
+   "lo_hz": 435000000.0,
+   "tone_dbm": -101.5251541,
+   "image_dbm": -124.8215256,
+   "lo_dbm": -115.0159225,
+   "peak_hz_from_lo": 9500.0,
+   "floor_dbm": -131.3004761,
+   "overload": 0
+  },
+  {
+   "freq_hz": 435500000.0,
+   "lo_hz": 435499997.13897705,
+   "tone_dbm": -101.9294586,
+   "image_dbm": -125.1103897,
+   "lo_dbm": -115.5087204,
+   "peak_hz_from_lo": 9499.861022949219,
+   "floor_dbm": -131.2153168,
+   "overload": 0
+  },
+  {
+   "freq_hz": 436000000.0,
+   "lo_hz": 435999999.0463257,
+   "tone_dbm": -101.6229019,
+   "image_dbm": -124.8826218,
+   "lo_dbm": -114.2771148,
+   "peak_hz_from_lo": 9499.953674316406,
+   "floor_dbm": -131.2791138,
+   "overload": 0
+  },
+  {
+   "freq_hz": 436500000.0,
+   "lo_hz": 436499996.18530273,
+   "tone_dbm": -101.6587829,
+   "image_dbm": -126.2283707,
+   "lo_dbm": -113.1667709,
+   "peak_hz_from_lo": 9499.814697265625,
+   "floor_dbm": -131.1309967,
+   "overload": 0
+  },
+  {
+   "freq_hz": 437000000.0,
+   "lo_hz": 436999998.09265137,
+   "tone_dbm": -102.0164413,
+   "image_dbm": -123.7984695,
+   "lo_dbm": -115.5017776,
+   "peak_hz_from_lo": 9499.907348632812,
+   "floor_dbm": -130.9853516,
+   "overload": 0
+  },
+  {
+   "freq_hz": 437500000.0,
+   "lo_hz": 437500000.0,
+   "tone_dbm": -101.786621,
+   "image_dbm": -122.9730759,
+   "lo_dbm": -114.6528167,
+   "peak_hz_from_lo": 9500.0,
+   "floor_dbm": -130.9647522,
+   "overload": 0
+  },
+  {
+   "freq_hz": 437700000.0,
+   "lo_hz": 437699999.80926514,
+   "tone_dbm": -101.5022735,
+   "image_dbm": -125.7186508,
+   "lo_dbm": -114.7191543,
+   "peak_hz_from_lo": 9500.190734863281,
+   "floor_dbm": -130.862442,
+   "overload": 0
+  },
+  {
+   "freq_hz": 438000000.0,
+   "lo_hz": 437999997.13897705,
+   "tone_dbm": -101.7594757,
+   "image_dbm": -124.9750748,
+   "lo_dbm": -113.5795593,
+   "peak_hz_from_lo": 9499.861022949219,
+   "floor_dbm": -131.006012,
+   "overload": 0
+  },
+  {
+   "freq_hz": 438500000.0,
+   "lo_hz": 438499999.0463257,
+   "tone_dbm": -101.7502136,
+   "image_dbm": -124.0920029,
+   "lo_dbm": -114.2921981,
+   "peak_hz_from_lo": 9499.953674316406,
+   "floor_dbm": -131.3004761,
+   "overload": 0
+  },
+  {
+   "freq_hz": 439000000.0,
+   "lo_hz": 438999996.18530273,
+   "tone_dbm": -101.666542,
+   "image_dbm": -125.1208878,
+   "lo_dbm": -115.7374496,
+   "peak_hz_from_lo": 9499.814697265625,
+   "floor_dbm": -130.9236755,
+   "overload": 0
+  },
+  {
+   "freq_hz": 439500000.0,
+   "lo_hz": 439499998.09265137,
+   "tone_dbm": -101.8303756,
+   "image_dbm": -125.8776169,
+   "lo_dbm": -113.5573349,
+   "peak_hz_from_lo": 9499.907348632812,
+   "floor_dbm": -131.0891266,
+   "overload": 0
+  },
+  {
+   "freq_hz": 440000000.0,
+   "lo_hz": 440000000.0,
+   "tone_dbm": -101.7238922,
+   "image_dbm": -125.912056,
+   "lo_dbm": -116.2553405,
+   "peak_hz_from_lo": 9500.0,
+   "floor_dbm": -131.4081116,
+   "overload": 0
+  },
+  {
+   "freq_hz": 440500000.0,
+   "lo_hz": 440499997.13897705,
+   "tone_dbm": -101.3458175,
+   "image_dbm": -126.8720627,
+   "lo_dbm": -115.1116027,
+   "peak_hz_from_lo": 9499.861022949219,
+   "floor_dbm": -131.006012,
+   "overload": 0
+  },
+  {
+   "freq_hz": 441000000.0,
+   "lo_hz": 440999999.0463257,
+   "tone_dbm": -102.0680236,
+   "image_dbm": -126.2642365,
+   "lo_dbm": -114.2080764,
+   "peak_hz_from_lo": 9499.953674316406,
+   "floor_dbm": -131.9211578,
+   "overload": 0
+  }
+ ],
+ "level_ok": true,
+ "max_tone_dbm": -101.2983474,
+ "lime_tone_at_plus_offset": true,
+ "lime_image_dbc_at_430": -22.25628669999999,
+ "stop": "2026-12-06T17:43:25.128555+00:00"
+}

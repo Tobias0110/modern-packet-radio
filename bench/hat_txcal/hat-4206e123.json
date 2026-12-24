@@ -1,0 +1,948 @@
+{
+ "board_id": "hat-4206e123",
+ "identity": {
+  "hat_uuid": null
+ },
+ "entries": [
+  {
+   "method": "fsu",
+   "board_id": "hat-4206e123",
+   "date": "2026-12-07T22:21:44+00:00",
+   "commit": "496f2b9",
+   "freq_hz": 430000000.0,
+   "tx_dac_gain": 0,
+   "tx_mixer_gain": 0,
+   "txfe1": 0,
+   "correction": [
+    0.535127609564273,
+    0.4838453348143106
+   ],
+   "uncorrected_level": -3.063497543,
+   "residual_level": -44.34062958,
+   "suppression_db": 41.277132037,
+   "floor_level": -65.61882019,
+   "level_unit": "dBm at J2",
+   "n_readings": 32,
+   "seconds": 500.0,
+   "converged": false,
+   "feasible": true,
+   "stop_reason": "max_readings",
+   "residual_dbc_fullscale": -44.000629579999995,
+   "uncorrected_dbc_fullscale": -2.723497543,
+   "with_tone": {
+    "tone_dbm": -20.62565613,
+    "tone_off_hz": 10250.0,
+    "image_dbm": -57.20602417,
+    "lo_dbm": -37.9401207,
+    "floor_dbm": -65.31210327,
+    "max_dbm": -20.62565613,
+    "c": [
+     0.535127609564273,
+     0.4838453348143106
+    ],
+    "dbfs": -20.0,
+    "gain": [
+     0,
+     0
+    ],
+    "rfloop": false,
+    "mode_bits": "tx-driver",
+    "rx": null,
+    "predicted_dbm": 3.034604584008814,
+    "overload": 0,
+    "freq_mhz": 430.0,
+    "stop": null,
+    "rc": 0,
+    "temp_end_mc": 37972,
+    "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+    "loop": null
+   },
+   "readings": [
+    {
+     "c": [
+      0.0,
+      0.0
+     ],
+     "phase": "start",
+     "lo_dbm": -3.150478363,
+     "floor_dbm": -66.69779968
+    },
+    {
+     "c": [
+      0.25,
+      0.0
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -5.207714081,
+     "floor_dbm": -66.02982712
+    },
+    {
+     "c": [
+      -0.25,
+      0.0
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -1.01517868,
+     "floor_dbm": -65.36608124
+    },
+    {
+     "c": [
+      0.49096945332409087,
+      0.0
+     ],
+     "phase": "vertex",
+     "lo_dbm": -6.350959778,
+     "floor_dbm": -65.70289993
+    },
+    {
+     "c": [
+      0.49096945332409087,
+      0.25
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -12.30400085,
+     "floor_dbm": -65.948349
+    },
+    {
+     "c": [
+      0.49096945332409087,
+      -0.25
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -2.877536774,
+     "floor_dbm": -65.57433319
+    },
+    {
+     "c": [
+      0.49096945332409087,
+      0.5144092342275995
+     ],
+     "phase": "vertex",
+     "lo_dbm": -27.61618042,
+     "floor_dbm": -67.31240845
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.5144092342275995
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -32.62797546,
+     "floor_dbm": -66.36957931500001
+    },
+    {
+     "c": [
+      0.4468112970839088,
+      0.5144092342275995
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -21.42494202,
+     "floor_dbm": -66.201034545
+    },
+    {
+     "c": [
+      0.525260210826464,
+      0.5144092342275995
+     ],
+     "phase": "vertex",
+     "lo_dbm": -31.5425148,
+     "floor_dbm": -66.63491058
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.5366937984393108
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -26.43333817,
+     "floor_dbm": -64.71944046
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.4921246700158884
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -39.109375,
+     "floor_dbm": -65.91949081499999
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.49603433374534667
+     ],
+     "phase": "vertex",
+     "lo_dbm": -34.78313828,
+     "floor_dbm": -66.33918762
+    },
+    {
+     "c": [
+      0.5447878048352953,
+      0.4921246700158884
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -34.73618698,
+     "floor_dbm": -66.430576325
+    },
+    {
+     "c": [
+      0.5254674142932506,
+      0.4921246700158884
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -37.39949036,
+     "floor_dbm": -66.082611085
+    },
+    {
+     "c": [
+      0.5323972194736436,
+      0.4921246700158884
+     ],
+     "phase": "vertex",
+     "lo_dbm": -36.15442657,
+     "floor_dbm": -65.73104858
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.5012842395258318
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -33.99531937,
+     "floor_dbm": -65.18392181499999
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.48296510050594504
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -41.10083008,
+     "floor_dbm": -65.59657669
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.4857516124546155
+     ],
+     "phase": "vertex",
+     "lo_dbm": -40.37937164,
+     "floor_dbm": -65.11013030999999
+    },
+    {
+     "c": [
+      0.5426271171220276,
+      0.48296510050594504
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -35.68470383,
+     "floor_dbm": -66.36957931500001
+    },
+    {
+     "c": [
+      0.5276281020065183,
+      0.48296510050594504
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -39.3044281,
+     "floor_dbm": -64.93821335000001
+    },
+    {
+     "c": [
+      0.5326617186692961,
+      0.48296510050594504
+     ],
+     "phase": "vertex",
+     "lo_dbm": -31.60781479,
+     "floor_dbm": -66.309005735
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.48908676707701565
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -39.11675262,
+     "floor_dbm": -65.89063263
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.47684343393487444
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -37.99047089,
+     "floor_dbm": -65.36608124
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.4838453348143106
+     ],
+     "phase": "vertex",
+     "lo_dbm": -44.34062958,
+     "floor_dbm": -65.97739791999999
+    },
+    {
+     "c": [
+      0.53978753311405,
+      0.4838453348143106
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -32.00515366,
+     "floor_dbm": -66.430576325
+    },
+    {
+     "c": [
+      0.5304676860144959,
+      0.4838453348143106
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -29.82673645,
+     "floor_dbm": -66.082611085
+    },
+    {
+     "c": [
+      0.5357263920004354,
+      0.4838453348143106
+     ],
+     "phase": "vertex",
+     "lo_dbm": -37.47381973,
+     "floor_dbm": -65.8105011
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.48484215333697517
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -40.88352585,
+     "floor_dbm": -65.61882019
+    },
+    {
+     "c": [
+      0.535127609564273,
+      0.482848516291646
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -36.34743881,
+     "floor_dbm": -65.61882019
+    }
+   ],
+   "fullscale_dbm_model": -0.34
+  },
+  {
+   "method": "fsu",
+   "board_id": "hat-4206e123",
+   "date": "2026-12-07T22:35:05+00:00",
+   "commit": "a79bd65",
+   "freq_hz": 430000000.0,
+   "tx_dac_gain": 3,
+   "tx_mixer_gain": 0,
+   "txfe1": 48,
+   "correction": [
+    0.1894145029315837,
+    0.1743245686147462
+   ],
+   "uncorrected_level": -3.134784698,
+   "residual_level": -47.9504776,
+   "suppression_db": 44.815692902,
+   "floor_level": -65.38779831,
+   "level_unit": "dBm at J2",
+   "n_readings": 32,
+   "seconds": 499.8,
+   "converged": false,
+   "feasible": true,
+   "stop_reason": "max_readings",
+   "residual_dbc_fullscale": -56.610477599999996,
+   "uncorrected_dbc_fullscale": -11.794784698,
+   "with_tone": {
+    "tone_dbm": -11.70876121,
+    "tone_off_hz": 10250.0,
+    "image_dbm": -58.71882629,
+    "lo_dbm": -35.40399933,
+    "floor_dbm": -65.40951538,
+    "max_dbm": -11.70876121,
+    "c": [
+     0.1894145029315837,
+     0.1743245686147462
+    ],
+    "dbfs": -20.0,
+    "gain": [
+     3,
+     0
+    ],
+    "rfloop": false,
+    "mode_bits": "tx-driver",
+    "rx": null,
+    "predicted_dbm": 8.753125603745007,
+    "overload": 0,
+    "freq_mhz": 430.0,
+    "stop": null,
+    "rc": 0,
+    "temp_end_mc": 37972,
+    "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (--rec, rxfloor) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa, stream generation and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+    "loop": null
+   },
+   "readings": [
+    {
+     "c": [
+      0.0,
+      0.0
+     ],
+     "phase": "start",
+     "lo_dbm": -3.068908691,
+     "floor_dbm": -65.83329773
+    },
+    {
+     "c": [
+      0.25,
+      0.0
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -5.716993332,
+     "floor_dbm": -66.201034545
+    },
+    {
+     "c": [
+      -0.25,
+      0.0
+     ],
+     "phase": "quadratic",
+     "lo_dbm": 2.073030472,
+     "floor_dbm": -66.46118164
+    },
+    {
+     "c": [
+      0.1880250793752837,
+      0.0
+     ],
+     "phase": "vertex",
+     "lo_dbm": -6.503955841,
+     "floor_dbm": -65.89063263
+    },
+    {
+     "c": [
+      0.1880250793752837,
+      0.17691470582474306
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -33.94283295,
+     "floor_dbm": -65.70289993
+    },
+    {
+     "c": [
+      0.1880250793752837,
+      -0.17691470582474306
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -0.4288711548,
+     "floor_dbm": -65.86196518
+    },
+    {
+     "c": [
+      0.1880250793752837,
+      0.1745049472866495
+     ],
+     "phase": "vertex",
+     "lo_dbm": -38.58484268,
+     "floor_dbm": -66.11201477
+    },
+    {
+     "c": [
+      0.19236747997018955,
+      0.1745049472866495
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -34.32255554,
+     "floor_dbm": -65.23179245
+    },
+    {
+     "c": [
+      0.18368267878037786,
+      0.1745049472866495
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -29.24079132,
+     "floor_dbm": -65.8105011
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.1745049472866495
+     ],
+     "phase": "vertex",
+     "lo_dbm": -46.02044678,
+     "floor_dbm": -66.201034545
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.17535788182340256
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -34.25930786,
+     "floor_dbm": -65.40951538
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.17365201274989644
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -42.9262619,
+     "floor_dbm": -65.78770447
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.17413740399102173
+     ],
+     "phase": "vertex",
+     "lo_dbm": -36.76693344,
+     "floor_dbm": -65.20513153
+    },
+    {
+     "c": [
+      0.1897236563163534,
+      0.1745049472866495
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -41.65358734,
+     "floor_dbm": -65.8105011
+    },
+    {
+     "c": [
+      0.18910534954681402,
+      0.1745049472866495
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -38.96046448,
+     "floor_dbm": -65.491580965
+    },
+    {
+     "c": [
+      0.18947692737195376,
+      0.1745049472866495
+     ],
+     "phase": "vertex",
+     "lo_dbm": -43.66858673,
+     "floor_dbm": -65.91949081499999
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.1746853259585528
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -32.38210678,
+     "floor_dbm": -65.86196518
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.1743245686147462
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -47.9504776,
+     "floor_dbm": -66.33918762
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.17441178277901626
+     ],
+     "phase": "vertex",
+     "lo_dbm": -44.92272186,
+     "floor_dbm": -65.70289993
+    },
+    {
+     "c": [
+      0.1894579304020533,
+      0.1743245686147462
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -39.41999054,
+     "floor_dbm": -66.201034545
+    },
+    {
+     "c": [
+      0.18937107546111412,
+      0.1743245686147462
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -36.31834793,
+     "floor_dbm": -66.02982712
+    },
+    {
+     "c": [
+      0.1894226987914416,
+      0.1743245686147462
+     ],
+     "phase": "vertex",
+     "lo_dbm": -40.24140167,
+     "floor_dbm": -65.97739791999999
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.1743445686147462
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -42.52435303,
+     "floor_dbm": -65.86196518
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.17430456861474622
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -32.51353836,
+     "floor_dbm": -65.05754852
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.1743332036036908
+     ],
+     "phase": "vertex",
+     "lo_dbm": -39.16223145,
+     "floor_dbm": -65.40951538
+    },
+    {
+     "c": [
+      0.1894345029315837,
+      0.1743245686147462
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -40.33313751,
+     "floor_dbm": -65.40951538
+    },
+    {
+     "c": [
+      0.18939450293158372,
+      0.1743245686147462
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -34.75883102,
+     "floor_dbm": -65.759376525
+    },
+    {
+     "c": [
+      0.18942062361737064,
+      0.1743245686147462
+     ],
+     "phase": "vertex",
+     "lo_dbm": -34.79980469,
+     "floor_dbm": -66.27882385
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.1743445686147462
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -40.77623749,
+     "floor_dbm": -65.339092255
+    },
+    {
+     "c": [
+      0.1894145029315837,
+      0.17430456861474622
+     ],
+     "phase": "quadratic",
+     "lo_dbm": -33.82616806,
+     "floor_dbm": -65.38779831
+    }
+   ],
+   "fullscale_dbm_model": 8.66
+  },
+  {
+   "method": "loopback",
+   "board_id": "hat-4206e123",
+   "date": "2026-12-07T22:40:22+00:00",
+   "commit": null,
+   "freq_hz": 430000000.0,
+   "tx_dac_gain": 0,
+   "tx_mixer_gain": 0,
+   "txfe1": 0,
+   "correction": [
+    0.5443568910543375,
+    0.49172920551829574
+   ],
+   "uncorrected_level": -62.658695043088926,
+   "residual_level": -116.65988322049954,
+   "suppression_db": 54.00118817741061,
+   "floor_level": -126.98663345876184,
+   "level_unit": "dBFS at the RX (line at +offset, loopback)",
+   "n_readings": 4,
+   "seconds": 8.64,
+   "converged": false,
+   "feasible": true,
+   "stop_reason": "iterations used",
+   "tx_offset_hz": 19995.1171875,
+   "rx_lna_gain": 6,
+   "rx_pga_gain": 8,
+   "mode_bits": "tx-driver",
+   "steps": [
+    {
+     "iteration": 1,
+     "c": [
+      0.0,
+      0.0
+     ],
+     "d": 0.1,
+     "r_dbfs": [
+      -62.641096842112916,
+      -63.48189394009049,
+      -63.39391268265507
+     ],
+     "stderr_dbfs": -125.07854412626455,
+     "gI_dbfs_per_fs": -60.14400383327694,
+     "gQ_dbfs_per_fs": -59.97606735168172,
+     "gQ_over_gI_deg": 92.5761474935783,
+     "delta": [
+      0.5684093887344465,
+      0.5058577502242713
+     ],
+     "c_new": [
+      0.5684093887344465,
+      0.5058577502242713
+     ],
+     "drift_db_rel": -48.94493793048912,
+     "periods": 3,
+     "peak_fs": 0.0013494491577148438
+    },
+    {
+     "iteration": 2,
+     "c": [
+      0.5684093887344465,
+      0.5058577502242713
+     ],
+     "d": 0.1,
+     "r_dbfs": [
+      -88.834095109438,
+      -77.3381627321031,
+      -78.65117081129574
+     ],
+     "stderr_dbfs": -124.71305773597183,
+     "gI_dbfs_per_fs": -59.965599395897314,
+     "gQ_dbfs_per_fs": -59.67788481933931,
+     "gQ_over_gI_deg": 91.15300675544925,
+     "delta": [
+      -0.035238847044965604,
+      -0.00794840072696491
+     ],
+     "c_new": [
+      0.5331705416894809,
+      0.49790934949730636
+     ],
+     "drift_db_rel": -17.368956530165875,
+     "periods": 3,
+     "peak_fs": 0.0007610321044921875
+    },
+    {
+     "iteration": 3,
+     "c": [
+      0.5331705416894809,
+      0.49790934949730636
+     ],
+     "d": 0.0722482779081937,
+     "r_dbfs": [
+      -97.86718945995808,
+      -84.24666520999955,
+      -82.06214419911268
+     ],
+     "stderr_dbfs": -125.12979170618183,
+     "gI_dbfs_per_fs": -60.00247513899232,
+     "gQ_dbfs_per_fs": -60.044759594153156,
+     "gQ_over_gI_deg": 90.22717073793805,
+     "delta": [
+      0.011186349364856638,
+      -0.006180143979010611
+     ],
+     "c_new": [
+      0.5443568910543375,
+      0.49172920551829574
+     ],
+     "drift_db_rel": -13.90661204208449,
+     "periods": 3,
+     "peak_fs": 0.00074005126953125
+    }
+   ],
+   "sign": {
+    "plus_dbfs": -63.10041988367001,
+    "minus_dbfs": -114.93682151217382,
+    "noise_dbfs": -131.57318627131468,
+    "sign": 1
+   },
+   "end_ok": true,
+   "error": null,
+   "fake": false
+  },
+  {
+   "method": "loopback",
+   "board_id": "hat-4206e123",
+   "date": "2026-12-07T22:41:51+00:00",
+   "commit": null,
+   "freq_hz": 430000000.0,
+   "tx_dac_gain": 3,
+   "tx_mixer_gain": 0,
+   "txfe1": 48,
+   "correction": [
+    0.19213259684657086,
+    0.18032642444211847
+   ],
+   "uncorrected_level": -62.53491237755086,
+   "residual_level": -113.16601503317597,
+   "suppression_db": 50.63110265562511,
+   "floor_level": -126.89615645373834,
+   "level_unit": "dBFS at the RX (line at +offset, loopback)",
+   "n_readings": 4,
+   "seconds": 8.62,
+   "converged": true,
+   "feasible": true,
+   "stop_reason": "converged",
+   "tx_offset_hz": 19995.1171875,
+   "rx_lna_gain": 6,
+   "rx_pga_gain": 8,
+   "mode_bits": "tx-driver",
+   "steps": [
+    {
+     "iteration": 1,
+     "c": [
+      0.0,
+      0.0
+     ],
+     "d": 0.1,
+     "r_dbfs": [
+      -62.67037147804909,
+      -64.88080806767006,
+      -64.68501206483334
+     ],
+     "stderr_dbfs": -124.74639019537773,
+     "gI_dbfs_per_fs": -50.9984175768809,
+     "gQ_dbfs_per_fs": -51.04930166070226,
+     "gQ_over_gI_deg": 91.95808106139177,
+     "delta": [
+      0.19197662072701724,
+      0.18436877440739116
+     ],
+     "c_new": [
+      0.19197662072701724,
+      0.18436877440739116
+     ],
+     "drift_db_rel": -44.49618201081638,
+     "periods": 3,
+     "peak_fs": 0.0013380050659179688
+    },
+    {
+     "iteration": 2,
+     "c": [
+      0.19197662072701724,
+      0.18436877440739116
+     ],
+     "d": 0.1,
+     "r_dbfs": [
+      -96.2268146564068,
+      -71.00241984911334,
+      -71.40842810965613
+     ],
+     "stderr_dbfs": -124.7487855101967,
+     "gI_dbfs_per_fs": -51.09533072704282,
+     "gQ_dbfs_per_fs": -50.93080806534697,
+     "gQ_over_gI_deg": 89.794907180677,
+     "delta": [
+      0.0009473482360255915,
+      -0.005358245427867192
+     ],
+     "c_new": [
+      0.19292396896304284,
+      0.17901052897952396
+     ],
+     "drift_db_rel": -9.792084892588647,
+     "periods": 3,
+     "peak_fs": 0.0009002685546875
+    },
+    {
+     "iteration": 3,
+     "c": [
+      0.19292396896304284,
+      0.17901052897952396
+     ],
+     "d": 0.01088269502385516,
+     "r_dbfs": [
+      -107.2702428035001,
+      -89.16140961599407,
+      -91.76689810522291
+     ],
+     "stderr_dbfs": -125.19979583002467,
+     "gI_dbfs_per_fs": -50.58825613835544,
+     "gQ_dbfs_per_fs": -51.385083265074186,
+     "gQ_over_gI_deg": 92.39061277640937,
+     "delta": [
+      -0.0007913721164719964,
+      0.0013158954625945012
+     ],
+     "c_new": [
+      0.19213259684657086,
+      0.18032642444211847
+     ],
+     "drift_db_rel": -1.8613480654710912,
+     "periods": 3,
+     "peak_fs": 0.000698089599609375
+    }
+   ],
+   "sign": {
+    "plus_dbfs": -64.05366313079904,
+    "minus_dbfs": -114.72074530062969,
+    "noise_dbfs": -132.62969153264905,
+    "sign": 1
+   },
+   "end_ok": true,
+   "error": null,
+   "fake": false
+  }
+ ],
+ "repeats": [
+  {
+   "date": "2026-12-07T22:48:42+00:00",
+   "condition": "second power-up",
+   "freq_hz": 430000000.0,
+   "gain": [
+    0,
+    0
+   ],
+   "correction": [
+    0.535127609564273,
+    0.4838453348143106
+   ],
+   "uncorrected_dbm": -2.919820786,
+   "corrected_dbm": -35.82257462,
+   "floor_dbm": -66.02982712,
+   "suppression_db": 32.902753833999995,
+   "pi_temp_end_mc": 37485,
+   "board_id": "hat-4206e123"
+  },
+  {
+   "date": "2026-12-07T22:52:40+00:00",
+   "condition": "fan off, Pi 45-48 degC",
+   "freq_hz": 430000000.0,
+   "gain": [
+    0,
+    0
+   ],
+   "correction": [
+    0.535127609564273,
+    0.4838453348143106
+   ],
+   "uncorrected_dbm": -3.390542984,
+   "corrected_dbm": -37.94242477,
+   "floor_dbm": -66.23084259,
+   "suppression_db": 34.551881786,
+   "pi_temp_end_mc": 46738,
+   "board_id": "hat-4206e123"
+  }
+ ]
+}

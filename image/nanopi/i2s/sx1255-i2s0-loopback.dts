@@ -1,0 +1,87 @@
+// H3 master, loopback only, NOT the SX1255 configuration.
+// NOT APPLIED YET. apply.sh installs it only with --with-i2s-loopback (exclusive with --with-i2s,
+// the SX1255 overlay sx1255-i2s0). Task 0063 item 2(b) (owner, 2026-11-10).
+// Purpose: wired loopback test of the DMA / xrun path at 192 kHz with one duplex ALSA handle.
+// The owner wires J2 pin 19 (SDOUT, PA20) to J2 pin 21 (SDIN, PA21), nothing else.
+// The H3 drives BCLK (J2-17, PA19) and LRCK (J2-15, PA18) itself. The real case is the opposite
+// (SX1255 = master, H3 = slave): this overlay does not prove slave-mode timing (task 0063 item 2c).
+//
+// Slot width: 32 bit, NOT 24 (checked in sun4i-i2s.c v6.18, master mode):
+//   sun4i_i2s_get_bclk_div() computes div = 24576000 / rate / slot_width / slots with INTEGER divisions
+//   (lines 288-306). At 192 kHz, 2 slots: 128 / 24 = 5, 5 / 2 = 2 -> table entry 2 (sun8i_i2s_clk_div,
+//   lines 260-276) is found and the check passes, but the hardware divider 2 gives BCLK = 12.288 MHz
+//   while sun8i_i2s_set_chan_cfg() sets LRCK_PERIOD = slot_width = 24 (I2S format): LRCK would be
+//   12.288 MHz / 48 = 256 kHz, not 192 kHz (silent error). With 32-bit slots: 128 / 32 = 4, 4 / 2 = 2,
+//   BCLK = 12.288 MHz = 64 x 192 kHz and LRCK_PERIOD = 32: exact. 16-bit slots would also work
+//   (div 4, 6.144 MHz) but do not carry 24-bit samples. So: 2 slots x 32 bit, 24-bit samples inside
+//   (ALSA S24_LE or S32_LE, 32-bit words in memory). The SX1255 mode B2 slave overlay keeps 24.
+// mclk-fs = 128: the oversample check (24.576 MHz / 192 kHz = 128, line 379) and the MCLK divider 1.
+//
+// Dummy codec: compatible "test-codec" (sound/soc/generic/test-component.c v6.18, module
+// snd-soc-test-component, CONFIG_SND_TEST_COMPONENT=m on the board): one DAI with playback AND
+// capture, rates SNDRV_PCM_RATE_CONTINUOUS (STUB_RATES, line 238; rate_min/rate_max stay 0, which
+// soc_pcm_hw_update_rate() treats as "no limit", soc-pcm.c lines 583-594), 1..384 channels, formats
+// S8 ... S24_LE, S32_LE (lines 239-247), set_fmt accepts every format and master/slave (line 64 ff.).
+// It needs an OF-graph port with one endpoint (probe counts endpoints, line 542); the endpoint stays
+// unconnected. Alternatives rejected: linux,spdif-dit / -dir are one-direction each (playback-only /
+// capture-only) and simple-card handles one codec per link (snd_soc_link_to_codec(dai_link, 0),
+// simple-card.c line 160); snd-soc-dummy has the duplex DAI (soc-utils.c lines 221-242) but a
+// device-tree card cannot name it (snd_soc_get_dlc() needs a component with an of_node);
+// bt-sco is 8/16 kHz S16 mono, ak4554 8-48 kHz S16, ac97 needs an AC97 bus.
+// The test component is a kernel test aid; for the shipped image it is a dev-only dependency.
+//
+// Open (checked when applied): that the test-component module autoloads from the "test-codec" alias
+// (modules.alias has the family of:N*T*Ctest-codec*); else the owner runs modprobe snd-soc-test-component.
+// PA18/PA19 are shared with TWI1: do not enable the i2c1 overlay together with this one.
+// Load: /boot/overlay-user/sx1255-i2s0-loopback.dtbo plus "user_overlays=sx1255-i2s0-loopback".
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "allwinner,sun8i-h3";
+
+	fragment@0 {
+		target = <&i2s0>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&i2s0_pins>;
+			status = "okay";
+		};
+	};
+
+	fragment@1 {
+		target-path = "/";
+		__overlay__ {
+			loop_codec: loopback-codec {
+				#sound-dai-cells = <0>;
+				compatible = "test-codec";
+				status = "okay";
+
+				port {
+					loop_codec_ep: endpoint {
+					};
+				};
+			};
+
+			sound_loopback {
+				compatible = "simple-audio-card";
+				simple-audio-card,name = "loopback";
+				simple-audio-card,format = "i2s";
+				simple-audio-card,mclk-fs = <128>;
+				simple-audio-card,bitclock-master = <&loop_cpu_dai>;
+				simple-audio-card,frame-master = <&loop_cpu_dai>;
+				status = "okay";
+
+				loop_cpu_dai: simple-audio-card,cpu {
+					sound-dai = <&i2s0>;
+					dai-tdm-slot-num = <2>;
+					dai-tdm-slot-width = <32>;
+				};
+
+				simple-audio-card,codec {
+					sound-dai = <&loop_codec>;
+				};
+			};
+		};
+	};
+};

@@ -1,0 +1,106 @@
+{
+ "step": "rfloop",
+ "start": "2026-12-07T10:52:38.324200+00:00",
+ "cabling": "j2-pads-fsu",
+ "pads_db": 20.0,
+ "pads_watt": 1.0,
+ "fsu_att_db": 20.0,
+ "commit": "410b9f6",
+ "f_lo_hz": 430000000.0,
+ "offset_hz": 10000.0,
+ "limits": {
+  "j2_bound_dbm": 25.0,
+  "idle_limit_dbm": -30.0,
+  "tx_limit_dbm": 10.0,
+  "step_db": 3.0,
+  "jump_margin_db": 2.0,
+  "j1_limit_dbm": -30.0,
+  "j1_margin_db": 3.0
+ },
+ "dbfs": -12.0,
+ "idle_ref_dbm": -83.23243713,
+ "gpio22": "low throughout (hat_pa run without --tx)",
+ "setup": {
+  "rc": 0,
+  "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (second process, loop / rfloop only) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: bookkeeping cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa and the analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+  "items": [
+   "PASS  pa_safe: hat_pa safe (GPIO23 low read back, GPIO22 low read back, released in order)",
+   "INFO  devices: capture hw:1,0, playback hw:1,1 (1 playback entries of card sx1255)",
+   "PASS  init: init-rx-b2 (TX off)",
+   "PASS  freq: RX and TX LO 430.0 MHz (FRF words [179, 42, 171], actual 430000012.20703125 Hz)",
+   "PASS  pll_rx: RX PLL locked at 430.0 MHz",
+   "INFO  pll_tx: TX PLL lock now 0 (MODE.tx_enable is 0: the TX synthesiser runs only in a burst; _burst reads it after tx_enable and aborts without lock)",
+   "INFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 15, 'rx_zin_200': 0}",
+   "PASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0",
+   "PASS  loopback_off: CK_SEL 2: no loopback bit",
+   "PASS  txfe1_zero: TXFE1 bits 6-0 = 0 (lowest TX gain)",
+   "PASS  mode_03: MODE 0x03 (ref + rx) read back",
+   "PASS  pa_row1: GPIO22 low, GPIO23 low (row 1): {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY group4_setup: OK (9 pass, 0 fail) -> /home/klaus/work/hat0084_group4_setup_summary.json"
+  ]
+ },
+ "fsu": "Rohde&Schwarz,FSU-26,100029/026,4.71",
+ "baseline": {
+  "max_dbm": -83.7201767,
+  "overload": 0
+ },
+ "during": {
+  "max_dbm": -72.99440002,
+  "max_hz_from_lo": 200.0,
+  "overload": 0,
+  "tx_off_seen_at_sweep_end": false
+ },
+ "pass_reference_dbm": -83.23243713,
+ "nothing_on_air": false,
+ "rc": 0,
+ "placement": "Placement: i2s_play (I/O thread) on core 2, SCHED_FIFO 80; i2s_rec (second process, loop / rfloop only) on core 3, SCHED_FIFO 80; this script re-executed by board_placement.sh on core 2 FIFO 80 (_burst: bookkeeping cores 0-1 SCHED_OTHER as the child of hat_pa, the I/O processes pinned explicitly); SPI tool, hat_pa and the analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the level measurements do not depend on the placement.",
+ "temp_end_mc": 37972,
+ "chip_metrics": {
+  "phase": 1,
+  "tone_hz": 9166.717529296875,
+  "tone_dbfs": -112.45215971447158,
+  "image_dbfs": -122.6908205187143,
+  "image_db": 10.238660804242727,
+  "level_plus_dbfs": -112.45215971447158,
+  "level_minus_dbfs": -111.84385322306349,
+  "floor_dbfs_hz": -136.6972599560739,
+  "spurs": [
+   [
+    -17516,
+    -109.0
+   ],
+   [
+    17519,
+    -108.8
+   ],
+   [
+    -17722,
+    -108.3
+   ],
+   [
+    17757,
+    -110.5
+   ],
+   [
+    -17757,
+    -110.2
+   ]
+  ],
+  "dc_dbfs": -55.07393195449336,
+  "peak_abs_fs": 0.0017747879028320312,
+  "frames": 1125000,
+  "frames_analysed": 1123976,
+  "rate": 150000,
+  "flags": 1
+ },
+ "log_tail": "ff\"}\n#info vcgencmd_throttled_end 0x0\n#info vcgencmd_temp_end temp=38.4'C\n#info vcgencmd_arm_clock_end vc_gencmd_read_response returned -1\nerror=1 error_msg=\"Command not registered\"\nSUMMARY group4_rfloop: OK (11 pass, 0 fail) -> /home/klaus/work/hat0084_group4_rfloop_summary.json\n#ctl read MODE -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 3, \"fields\": {\"driver_enable\": 0, \"tx_enable\": 0, \"rx_enable\": 1, \"ref_enable\": 1}}]}\n#ctl read CK_SEL -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 16, \"name\": \"CK_SEL\", \"value\": 2, \"fields\": {\"dig_loopback_en\": 0, \"rf_loopback_en\": 0, \"ckout_enable\": 1, \"ck_select_tx_dac\": 0}}]}\n#ctl read MODE -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 3, \"fields\": {\"driver_enable\": 0, \"tx_enable\": 0, \"rx_enable\": 1, \"ref_enable\": 1}}]}\n#trap TX bits off (MODE 3)\n{\"t\": 1796640787.608354, \"event\": \"read\", \"state\": \"rx23\", \"line\": 22, \"level\": 0}\n{\"t\": 1796640787.608469, \"event\": \"release\", \"state\": \"rx23\", \"line\": 23}\n{\"t\": 1796640787.608512, \"event\": \"state\", \"state\": \"idle\"}\nConnection to 10.66.1.113 closed.",
+ "end": {
+  "rc": 0,
+  "summary": [
+   "#pa_status {\"gpio22_allow_tx\": 0, \"gpio23_allow_rx\": 0, \"row\": 1, \"tx_supply\": \"off\"}",
+   "SUMMARY group4_end: OK (5 pass, 0 fail) -> /home/klaus/work/hat0084_group4_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true
+}

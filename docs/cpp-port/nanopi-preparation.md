@@ -1,0 +1,21 @@
+# Preparing the NanoPi NEO Core for the feasibility spike (task 0035)
+For the owner. Goal: Claude Code (or you) can build and run small benchmark programs on the board and read the results. About one hour. The board is the target decided on 2026-10-17: Allwinner H3, 4 x Cortex-A7 (up to 1.2 GHz), NEON, 256 or 512 MB DDR3, 100 Mbit Ethernet, USB 2.0 host (ADR 0017).
+1. **Image.** Use a current Armbian or other mainline-kernel image with a recent GCC (version 9 or newer; the spike prints the compiler version). FriendlyElec's own UbuntuCore images are old *(from memory, unverified)* and may ship GCC 5, which cannot build C++17. I have not checked which Armbian images exist for the NEO Core in 2026: check the Armbian download page and note the exact image name and kernel in the results. A minimal image without desktop is enough.
+2. **Power and cooling.** A stable 5 V supply (at least 2 A) and a small heat sink; the H3 throttles when hot. The spike records the temperature before and after.
+3. **Network.** Ethernet to the router with a fixed address or a name; ssh enabled; an ssh key from the PC that Claude Code runs on, so that `ssh nanopi 'echo ok'` works without a password. If the PC cannot reach the board, say so: the spike then produces a script and a results file that you copy back by hand.
+4. **Packages.** `sudo apt install build-essential git python3 python3-dev python3-numpy cpufrequtils linux-perf` (names may differ by distribution). No cross-compiler is needed for the first run; the spike also records the native compile time and peak memory, which decides whether cross-compiling is necessary.
+5. **Free space and memory.** At least 500 MB free on the card; note `free -m` (256 or 512 MB board?).
+6. **Governor.** For the benchmark set `performance` (`sudo cpupower frequency-set -g performance` or `echo performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`); the spike notes the frequency it actually ran at.
+7. **Tell Claude Code:** the host name or address, the user, and whether ssh from the PC works. Nothing else is needed: no radio, no USB device, no internet access on the board beyond the package repository.
+8. **Not part of this step:** USB throughput with the Lime (USB 3.0 chip on a USB 2.0 port) and the radio hardware decision; they come later (`docs/hardware/`).
+
+## Owner's answers and notes of 2026-10-30
+* **The board has another use.** The spike uses a **separate SD card** with a current Armbian (NanoPi NEO) image: the H3 boots from SD before eMMC, so the station on the eMMC is not touched. Remove the SD card to return to the station. Do not touch the radio, the audio codec settings stored on the eMMC or the PTT line (PA6) during the spike: it needs neither.
+* The image of the notes is Armbian trixie, kernel 6.18 (Debian's current GCC): the spike prints the compiler version. The board has 512 MB (484 MB usable) and no wired network without external magnetics: use the USB Ethernet adapter (Realtek r8152) on the USB3 port (header J3), as in the notes, or the magnetics.
+* **Cross-compiling:** the owner has Docker on another PC and will install it for Claude Code. The spike may use a small Docker image with `g++-arm-linux-gnueabihf` instead of building on the board; run the tests on the board over ssh (QEMU/binfmt did not work on the owner's host). Record the compile time of both routes.
+
+## Optional: standing ssh access (update 45)
+If you want Claude Code to run measurements itself during the port: `docs/nanopi-board-procedure.md` (separate SD card, user `klaus`, host name `nano`, key only, LAN only). Task 0054 item 6 writes the helpers once `ssh nano 'echo ok'` works.
+
+## Status 2026-11-08 (owner)
+The spike SD card is a **fresh Armbian install** (no BBS, no Direwolf: a free test board for our modem; the packet station stays on the eMMC and is not touched). `ssh nano` works from the PC that runs Claude Code. The packages of step 4 are installed, **except `cpufrequtils` (not available): `linux-cpupower` is installed instead**, so the governor command is `cpupower frequency-set -g performance` (root needed). Claude Code has no sudo on the board: for any further package it tells the owner which one to install.

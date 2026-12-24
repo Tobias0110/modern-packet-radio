@@ -1,0 +1,408 @@
+{
+  "start_utc": "2026-10-15T19:07:16.289Z",
+  "end_utc": "2026-10-15T19:22:16.491Z",
+  "time_of_day": {
+    "utc": "19:07:16",
+    "local": "2026-10-15T21:07:16+02:00",
+    "weekday": "Thursday"
+  },
+  "device": "rtlsdr",
+  "hardware_info": {
+    "index": "0",
+    "origin": "https://github.com/pothosware/SoapyRTLSDR"
+  },
+  "driver_key": "RTLSDR",
+  "hardware_key": "R820T",
+  "stream_format": "CS8",
+  "sample_rate": 1024000.0,
+  "center_hz": 144925000.0,
+  "gain_db": 36.4,
+  "gain_elements": {
+    "TUNER": 36.4
+  },
+  "agc": false,
+  "ppm_driver": 0.0,
+  "calibration": null,
+  "overflows": 0,
+  "threshold_db": 10.0,
+  "bin_hz": 1000.0,
+  "span_hz": [
+    144413000.0,
+    145436000.0
+  ],
+  "raw_snippets": {
+    "start": {
+      "file": "/home/tobias/modern-packet-radio/recordings/listen_20261015T190715Z_start.cs8",
+      "start_second": 0
+    },
+    "end": {
+      "file": "/home/tobias/modern-packet-radio/recordings/listen_20261015T190715Z_end.cs8",
+      "start_second": 890
+    }
+  },
+  "triggers_s": [],
+  "command": "python3 -m analysis.listen",
+  "seconds": 900,
+  "clipping": {
+    "mean_fraction": 2.2786458333333336e-08,
+    "max_fraction": 1.66015625e-05,
+    "seconds_with_clipping": 4,
+    "level": 0.99
+  },
+  "floor": {
+    "median_dbfs_per_hz": -101.18322639465332,
+    "rule": "p10 over time, 101-bin running median over frequency"
+  },
+  "percentile_curves_dbfs_per_hz": {
+    "p5": {
+      "median_over_span": -101.21744022369384
+    },
+    "p10": {
+      "median_over_span": -101.16524772644043
+    },
+    "p50": {
+      "median_over_span": -100.90660285949707
+    },
+    "p90": {
+      "median_over_span": -100.46976470947266
+    },
+    "p99": {
+      "median_over_span": -99.88772285461425
+    }
+  },
+  "planned_channel": {
+    "lo_hz": 144908000.0,
+    "hi_hz": 144942000.0,
+    "n_bins": 34,
+    "occupancy_power": 0.0,
+    "occupancy_peak": 0.005555555555555556,
+    "max_power_over_floor_db": 4.394737243652344,
+    "max_peak_over_floor_db": 23.912377166748044,
+    "mean_power_over_floor_db": 0.5052984356880188,
+    "floor_dbfs": -55.580391023596874,
+    "edge": false,
+    "free": true
+  },
+  "planned_channel_free": true,
+  "planned_channel_free_rule": "occupancy_power and occupancy_peak <= 0.01 (threshold 10.0 dB over floor)",
+  "neighbours": {
+    "lower": {
+      "lo_hz": 144874000.0,
+      "hi_hz": 144908000.0,
+      "n_bins": 34,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.0077777777777777776,
+      "max_power_over_floor_db": 4.283424377441406,
+      "max_peak_over_floor_db": 25.822647094726562,
+      "mean_power_over_floor_db": 0.9063886404037476,
+      "floor_dbfs": -55.58578505194477,
+      "edge": false
+    },
+    "upper": {
+      "lo_hz": 144942000.0,
+      "hi_hz": 144976000.0,
+      "n_bins": 34,
+      "occupancy_power": 0.0077777777777777776,
+      "occupancy_peak": 0.06666666666666667,
+      "max_power_over_floor_db": 30.67196273803711,
+      "max_peak_over_floor_db": 44.4825424194336,
+      "mean_power_over_floor_db": 1.1365257501602173,
+      "floor_dbfs": -55.61728472420352,
+      "edge": false
+    }
+  },
+  "carriers": [
+    {
+      "freq_hz": 144701000.0,
+      "bw_khz": 1.0,
+      "fraction": 0.8133333333333334,
+      "persistent": true,
+      "mean_excess_db": 10.27686157226563,
+      "max_excess_db": 12.297075653076178,
+      "label": ""
+    },
+    {
+      "freq_hz": 145251000.0,
+      "bw_khz": 1.0,
+      "fraction": 0.6088888888888889,
+      "persistent": true,
+      "mean_excess_db": 10.14683647155762,
+      "max_excess_db": 11.244563293457034,
+      "label": ""
+    },
+    {
+      "freq_hz": 144795611.76602387,
+      "bw_khz": 20.0,
+      "fraction": 0.23333333333333334,
+      "persistent": false,
+      "mean_excess_db": 19.770368576049805,
+      "max_excess_db": 33.06516723632812,
+      "label": "APRS 144.800"
+    }
+  ],
+  "dc_flatten_bins": 3,
+  "occupancy_12k5_top": [
+    {
+      "centre_hz": 144800000.0,
+      "lo_hz": 144793750.0,
+      "hi_hz": 144806250.0,
+      "n_bins": 13,
+      "occupancy_power": 0.18777777777777777,
+      "occupancy_peak": 0.2877777777777778,
+      "max_power_over_floor_db": 28.356822967529297,
+      "max_peak_over_floor_db": 34.13326644897461,
+      "mean_power_over_floor_db": 5.44971227645874,
+      "floor_dbfs": -60.159830564698275,
+      "edge": false
+    },
+    {
+      "centre_hz": 144787500.0,
+      "lo_hz": 144781250.0,
+      "hi_hz": 144793750.0,
+      "n_bins": 12,
+      "occupancy_power": 0.18666666666666668,
+      "occupancy_peak": 0.27,
+      "max_power_over_floor_db": 27.22766876220703,
+      "max_peak_over_floor_db": 34.499691772460935,
+      "mean_power_over_floor_db": 5.06907320022583,
+      "floor_dbfs": -60.54322191217644,
+      "edge": false
+    },
+    {
+      "centre_hz": 144962500.0,
+      "lo_hz": 144956250.0,
+      "hi_hz": 144968750.0,
+      "n_bins": 12,
+      "occupancy_power": 0.022222222222222223,
+      "occupancy_peak": 0.06555555555555556,
+      "max_power_over_floor_db": 33.81787109375,
+      "max_peak_over_floor_db": 44.4825424194336,
+      "mean_power_over_floor_db": 0.7288501262664795,
+      "floor_dbfs": -60.142856416827215,
+      "edge": false
+    },
+    {
+      "centre_hz": 144950000.0,
+      "lo_hz": 144943750.0,
+      "hi_hz": 144956250.0,
+      "n_bins": 13,
+      "occupancy_power": 0.011111111111111112,
+      "occupancy_peak": 0.06555555555555556,
+      "max_power_over_floor_db": 29.16488265991211,
+      "max_peak_over_floor_db": 43.79049911499024,
+      "mean_power_over_floor_db": 1.8259090185165405,
+      "floor_dbfs": -59.766013819353454,
+      "edge": false
+    },
+    {
+      "centre_hz": 144425000.0,
+      "lo_hz": 144418750.0,
+      "hi_hz": 144431250.0,
+      "n_bins": 13,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 2.8824729919433594,
+      "max_peak_over_floor_db": 21.556290435791013,
+      "mean_power_over_floor_db": -0.31192395091056824,
+      "floor_dbfs": -61.93100181018359,
+      "edge": true
+    },
+    {
+      "centre_hz": 144437500.0,
+      "lo_hz": 144431250.0,
+      "hi_hz": 144443750.0,
+      "n_bins": 12,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.006666666666666667,
+      "max_power_over_floor_db": 2.7308197021484375,
+      "max_peak_over_floor_db": 19.82824783325195,
+      "mean_power_over_floor_db": 0.041619397699832916,
+      "floor_dbfs": -62.278622872775706,
+      "edge": true
+    },
+    {
+      "centre_hz": 144450000.0,
+      "lo_hz": 144443750.0,
+      "hi_hz": 144456250.0,
+      "n_bins": 13,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 1.8997039794921875,
+      "max_peak_over_floor_db": 20.38625640869141,
+      "mean_power_over_floor_db": 0.37486517429351807,
+      "floor_dbfs": -61.7399986406556,
+      "edge": true
+    },
+    {
+      "centre_hz": 144462500.0,
+      "lo_hz": 144456250.0,
+      "hi_hz": 144468750.0,
+      "n_bins": 12,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 2.9043426513671875,
+      "max_peak_over_floor_db": 18.28668975830078,
+      "mean_power_over_floor_db": 1.142030954360962,
+      "floor_dbfs": -61.714242904768746,
+      "edge": true
+    },
+    {
+      "centre_hz": 144475000.0,
+      "lo_hz": 144468750.0,
+      "hi_hz": 144481250.0,
+      "n_bins": 13,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 2.666706085205078,
+      "max_peak_over_floor_db": 20.2467056274414,
+      "mean_power_over_floor_db": 0.12681496143341064,
+      "floor_dbfs": -61.131590825215724,
+      "edge": false
+    },
+    {
+      "centre_hz": 144487500.0,
+      "lo_hz": 144481250.0,
+      "hi_hz": 144493750.0,
+      "n_bins": 12,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 2.5305938720703125,
+      "max_peak_over_floor_db": 20.98004150390625,
+      "mean_power_over_floor_db": 0.1639937162399292,
+      "floor_dbfs": -61.20989076265257,
+      "edge": false
+    }
+  ],
+  "occupancy_25k_top": [
+    {
+      "centre_hz": 144800000.0,
+      "lo_hz": 144787500.0,
+      "hi_hz": 144812500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.18666666666666668,
+      "occupancy_peak": 0.2877777777777778,
+      "max_power_over_floor_db": 27.799697875976562,
+      "max_peak_over_floor_db": 34.499691772460935,
+      "mean_power_over_floor_db": 5.184767246246338,
+      "floor_dbfs": -57.31541252577991,
+      "edge": false
+    },
+    {
+      "centre_hz": 144950000.0,
+      "lo_hz": 144937500.0,
+      "hi_hz": 144962500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.011111111111111112,
+      "occupancy_peak": 0.06555555555555556,
+      "max_power_over_floor_db": 31.93224334716797,
+      "max_peak_over_floor_db": 44.4825424194336,
+      "mean_power_over_floor_db": 1.3370521068572998,
+      "floor_dbfs": -56.92915729994578,
+      "edge": false
+    },
+    {
+      "centre_hz": 144975000.0,
+      "lo_hz": 144962500.0,
+      "hi_hz": 144987500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0022222222222222222,
+      "occupancy_peak": 0.06666666666666667,
+      "max_power_over_floor_db": 12.969959259033203,
+      "max_peak_over_floor_db": 30.16927642822266,
+      "mean_power_over_floor_db": 0.6371628642082214,
+      "floor_dbfs": -57.01550229773896,
+      "edge": false
+    },
+    {
+      "centre_hz": 144425000.0,
+      "lo_hz": 144412500.0,
+      "hi_hz": 144437500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 2.5312652587890625,
+      "max_peak_over_floor_db": 21.556290435791013,
+      "mean_power_over_floor_db": -0.15269078314304352,
+      "floor_dbfs": -59.09103524653158,
+      "edge": true
+    },
+    {
+      "centre_hz": 144450000.0,
+      "lo_hz": 144437500.0,
+      "hi_hz": 144462500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.006666666666666667,
+      "max_power_over_floor_db": 2.0245742797851562,
+      "max_peak_over_floor_db": 20.38625640869141,
+      "mean_power_over_floor_db": 0.783207893371582,
+      "floor_dbfs": -58.869415276622014,
+      "edge": true
+    },
+    {
+      "centre_hz": 144475000.0,
+      "lo_hz": 144462500.0,
+      "hi_hz": 144487500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.006666666666666667,
+      "max_power_over_floor_db": 2.2078628540039062,
+      "max_peak_over_floor_db": 20.2467056274414,
+      "mean_power_over_floor_db": 0.1412515640258789,
+      "floor_dbfs": -58.28249504540508,
+      "edge": true
+    },
+    {
+      "centre_hz": 144500000.0,
+      "lo_hz": 144487500.0,
+      "hi_hz": 144512500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 4.107341766357422,
+      "max_peak_over_floor_db": 26.25826568603516,
+      "mean_power_over_floor_db": 0.19074103236198425,
+      "floor_dbfs": -57.61760667296164,
+      "edge": false
+    },
+    {
+      "centre_hz": 144525000.0,
+      "lo_hz": 144512500.0,
+      "hi_hz": 144537500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 3.2537918090820312,
+      "max_peak_over_floor_db": 21.458357238769537,
+      "mean_power_over_floor_db": 0.6199724674224854,
+      "floor_dbfs": -57.09675763310101,
+      "edge": false
+    },
+    {
+      "centre_hz": 144550000.0,
+      "lo_hz": 144537500.0,
+      "hi_hz": 144562500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.005555555555555556,
+      "max_power_over_floor_db": 2.9619674682617188,
+      "max_peak_over_floor_db": 21.851174163818357,
+      "mean_power_over_floor_db": 0.20949921011924744,
+      "floor_dbfs": -56.860106002170454,
+      "edge": false
+    },
+    {
+      "centre_hz": 144575000.0,
+      "lo_hz": 144562500.0,
+      "hi_hz": 144587500.0,
+      "n_bins": 25,
+      "occupancy_power": 0.0,
+      "occupancy_peak": 0.01888888888888889,
+      "max_power_over_floor_db": 3.6401214599609375,
+      "max_peak_over_floor_db": 21.051890563964847,
+      "mean_power_over_floor_db": 1.8195137977600098,
+      "floor_dbfs": -56.63717770277561,
+      "edge": false
+    }
+  ]
+}

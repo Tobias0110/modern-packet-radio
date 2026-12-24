@@ -1,0 +1,80 @@
+{
+ "recording": "rec_rtlsdr_20261101T133646Z.cf32",
+ "device": "rtlsdr",
+ "gain_elements": {
+  "TUNER": 49.6
+ },
+ "centre_hz": 144925030.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144850030.0,
+ "sample_rate": 250000.0,
+ "duration_s": 20.0,
+ "windows": 400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -51.28581324810299,
+  "median": -50.9617528724333,
+  "p90": -50.35274067064113
+ },
+ "noise_dbm": {
+  "p10": -114.60002413718777,
+  "median": -114.27596376151808,
+  "p90": -113.66695155972593
+ },
+ "dbm_per_dbfs": -63.31421088908479,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -116.47711062313314,
+ "receiver_floor_note": "rx_calibration_rtlsdr.json TUNER=49.6",
+ "noise_gaps_dbfs": -50.99965475868347,
+ "noise_gaps_dbm": -114.31386564776827,
+ "bursts_detected": false,
+ "noise_adjacent_dbfs": -51.24198171652061,
+ "noise_adjacent_dbm": -114.5561926056054,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": false,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -114.31386564776827,
+ "dynamic_range_limited": false,
+ "excess_db": 2.1632449753648757,
+ "verdict": "receiver-limited",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144812542.20703125,
+   144975017.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": -0.11052946528754182,
+  "floor_dbfs_per_bin_median": -78.63323974609375,
+  "dc_spike": {
+   "level_dbfs_bin": -68.68144226074219,
+   "above_floor_db": 9.72265625,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [],
+  "spurs_total": 0
+ },
+ "site": "Site A",
+ "note": "engine off",
+ "position": {
+  "available": true,
+  "reason": null,
+  "log": "rec_rtlsdr_20261101T133646Z.gps.jsonl",
+  "fixes": 545,
+  "spread_m": 0.5788948781935646,
+  "speed_mps": 0.046,
+  "speed_max_mps": 0.138,
+  "speed_p90_mps": 0.083,
+  "moving_fraction": 0.0,
+  "duration_s": 21.920000076293945,
+  "h_acc_m": 0.194,
+  "satellites": 14,
+  "stationary": true,
+  "state": "stationary"
+ },
+ "analysis_s": 0.9090824127197266
+}

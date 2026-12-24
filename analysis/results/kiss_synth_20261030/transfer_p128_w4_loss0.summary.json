@@ -1,0 +1,220 @@
+{
+ "duration_s": 105.39,
+ "events": 201,
+ "connections": 1,
+ "run_gap_s": 0.1,
+ "frames": {
+  "tx": 159,
+  "rx": 42
+ },
+ "by_type": {
+  "rx S:RR": 40,
+  "rx U:UA": 2,
+  "tx I": 157,
+  "tx U:DISC": 1,
+  "tx U:SABM": 1
+ },
+ "size_bytes": {
+  "I": {
+   "len": {
+    "n": 157,
+    "min": 48,
+    "mean": 143.3885,
+    "p50": 144,
+    "p90": 144,
+    "max": 144
+   },
+   "info_len": {
+    "n": 157,
+    "min": 32,
+    "mean": 127.3885,
+    "p50": 128,
+    "p90": 128,
+    "max": 128
+   }
+  },
+  "S": {
+   "len": {
+    "n": 40,
+    "min": 15,
+    "mean": 15.0,
+    "p50": 15,
+    "p90": 15,
+    "max": 15
+   },
+   "info_len": {
+    "n": 40,
+    "min": 0,
+    "mean": 0.0,
+    "p50": 0,
+    "p90": 0,
+    "max": 0
+   }
+  },
+  "U": {
+   "len": {
+    "n": 4,
+    "min": 15,
+    "mean": 15.0,
+    "p50": 15,
+    "p90": 15,
+    "max": 15
+   },
+   "info_len": {
+    "n": 4,
+    "min": 0,
+    "mean": 0.0,
+    "p50": 0,
+    "p90": 0,
+    "max": 0
+   }
+  }
+ },
+ "inter_frame_gap_s": {
+  "tx": {
+   "n": 158,
+   "min": 0.0,
+   "mean": 0.663,
+   "p50": 0.0,
+   "p90": 2.614166999999995,
+   "max": 2.614167000000009
+  },
+  "rx": {
+   "n": 41,
+   "min": 0.6366670000000028,
+   "mean": 2.5551,
+   "p50": 2.614166999999995,
+   "p90": 2.614167000000009,
+   "max": 2.619166
+  }
+ },
+ "runs": {
+  "tx": {
+   "runs": 42,
+   "length_hist": {
+    "1": 3,
+    "4": 39
+   },
+   "frames_per_run": {
+    "n": 42,
+    "min": 1,
+    "mean": 3.7857,
+    "p50": 4,
+    "p90": 4,
+    "max": 4
+   },
+   "bytes_per_run": {
+    "n": 42,
+    "min": 15,
+    "mean": 536.7143,
+    "p50": 576,
+    "p90": 576,
+    "max": 576
+   },
+   "duration_s": {
+    "n": 39,
+    "min": 0.0,
+    "mean": 0.0,
+    "p50": 0.0,
+    "p90": 0.0,
+    "max": 0.0
+   },
+   "multi_frame_runs": 39,
+   "multi_same_hop_share": 1.0,
+   "multi_with_I_share": 1.0
+  },
+  "rx": {
+   "runs": 42,
+   "length_hist": {
+    "1": 42
+   },
+   "frames_per_run": {
+    "n": 42,
+    "min": 1,
+    "mean": 1.0,
+    "p50": 1,
+    "p90": 1,
+    "max": 1
+   },
+   "bytes_per_run": {
+    "n": 42,
+    "min": 15,
+    "mean": 15.0,
+    "p50": 15,
+    "p90": 15,
+    "max": 15
+   },
+   "duration_s": {
+    "n": 0
+   },
+   "multi_frame_runs": 0,
+   "multi_same_hop_share": null,
+   "multi_with_I_share": null
+  }
+ },
+ "ack_time_s": {
+  "rx_I_to_our_ack": {
+   "all": {
+    "n": 0
+   },
+   "pure_ack_S": {
+    "n": 0
+   },
+   "piggyback_I": {
+    "n": 0
+   }
+  },
+  "tx_I_to_peer_ack": {
+   "all": {
+    "n": 157,
+    "min": 2.159166,
+    "mean": 2.6063,
+    "p50": 2.609167,
+    "p90": 2.609167,
+    "max": 2.609167
+   },
+   "pure_ack_S": {
+    "n": 157,
+    "min": 2.159166,
+    "mean": 2.6063,
+    "p50": 2.609167,
+    "p90": 2.609167,
+    "max": 2.609167
+   },
+   "piggyback_I": {
+    "n": 0
+   }
+  }
+ },
+ "next_hop": {
+  "tx": {
+   "hops": 1,
+   "top": [
+    {
+     "hop": "7ee0c506",
+     "frames": 159,
+     "bytes": 22542,
+     "U": 2,
+     "I": 157
+    }
+   ]
+  },
+  "rx": {
+   "hops": 1,
+   "top": [
+    {
+     "hop": "3038fd97",
+     "frames": 42,
+     "bytes": 630,
+     "U": 2,
+     "S": 40
+    }
+   ]
+  }
+ },
+ "digipeater_count_hist": {
+  "0": 201
+ },
+ "paths_with_digipeaters": [],
+ "kiss_commands": {}
+}

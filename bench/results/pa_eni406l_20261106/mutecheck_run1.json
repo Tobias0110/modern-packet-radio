@@ -1,0 +1,116 @@
+{
+ "start": "2026-11-06T16:30:44.964Z",
+ "chain_db": 28.0,
+ "sweep_s": 40.0,
+ "points": 30001,
+ "rbw_hz": 100000.0,
+ "detector": "POS",
+ "power_dbm": 24.5,
+ "phases": [
+  [
+   "closed",
+   0.0
+  ],
+  [
+   "open_lowest_gain",
+   3.0
+  ],
+  [
+   "configure_lowest",
+   3.568
+  ],
+  [
+   "mute",
+   4.268
+  ],
+  [
+   "close",
+   7.272
+  ],
+  [
+   "tx_normal_start",
+   9.303
+  ],
+  [
+   "tx_normal_end",
+   15.265
+  ],
+  [
+   "tx_sigint_start",
+   18.266
+  ],
+  [
+   "tx_sigint_streaming",
+   40.494
+  ],
+  [
+   "sigint",
+   42.496
+  ],
+  [
+   "tx_sigint_end",
+   42.496
+  ]
+ ],
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "cf24d30-dirty"
+ },
+ "sigint_tail": [],
+ "overload": 0,
+ "windows": {
+  "closed": {
+   "from_s": 0.0,
+   "to_s": 3.0,
+   "max_dbm": -35.57237244,
+   "median_dbm": -38.85920715
+  },
+  "open_lowest_gain": {
+   "from_s": 3.0,
+   "to_s": 3.568,
+   "max_dbm": -35.68387222,
+   "median_dbm": -38.77870941
+  },
+  "configure_lowest": {
+   "from_s": 3.568,
+   "to_s": 4.268,
+   "max_dbm": -31.82454681,
+   "median_dbm": -38.76269531
+  },
+  "mute": {
+   "from_s": 4.268,
+   "to_s": 7.272,
+   "max_dbm": -35.24620438,
+   "median_dbm": -38.85920715
+  },
+  "close": {
+   "from_s": 7.272,
+   "to_s": 9.303,
+   "max_dbm": -35.21425247,
+   "median_dbm": -38.82691956
+  },
+  "tx_normal_start": {
+   "from_s": 9.303,
+   "to_s": 15.265,
+   "max_dbm": 28.94910049,
+   "median_dbm": -18.35491943
+  },
+  "tx_normal_end": {
+   "from_s": 15.265,
+   "to_s": 18.266,
+   "max_dbm": -35.60567093,
+   "median_dbm": -38.85920715
+  },
+  "tx_sigint_start": {
+   "from_s": 18.266,
+   "to_s": 40.494,
+   "max_dbm": 30.53062439,
+   "median_dbm": -16.44331741
+  }
+ },
+ "stop": "2026-11-06T16:31:30.236Z"
+}

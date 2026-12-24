@@ -1,0 +1,17 @@
+#step 3a
+#temp 39226 freq 1296000 gov performance
+{"bench":"jitter","variant":"sched_fifo_80","param":"period_1000us","mode":"single","wakeups":599999,"median_us":87,"p999_us":157,"p9999_us":175,"max_us":191.8,"late_ge_1ms":0,"late_ge_3ms":0,"core":3,"mlock":1,"fifo_errno":0}
+{"bench":"jitter","variant":"memload","param":"copies","value":5348,"unit":"16MB"}
+#temp 61266 freq 1296000 gov performance
+ 31:       6127          0          0          0    GICv2 114 Level     end0
+139:       4508          0          0          0    GICv2  92 Level     sunxi-mmc
+150:          0          0          0          0    GICv2 103 Level     musb-hdrc.2.auto
+#step 3b
+#temp 61266 freq 1296000 gov performance
+{"bench":"jitter","thread":"tx_core2","variant":"sched_fifo_80","param":"period_1000us","mode":"single","wakeups":599999,"median_us":133,"p999_us":234,"p9999_us":783,"max_us":1600.4,"late_ge_1ms":38,"late_ge_3ms":0,"core":2,"mlock":1,"fifo_errno":0}
+{"bench":"jitter","thread":"rx_core3","variant":"sched_fifo_80","param":"period_1000us","mode":"single","wakeups":599999,"median_us":54,"p999_us":145,"p9999_us":196,"max_us":338.9,"late_ge_1ms":0,"late_ge_3ms":0,"core":3,"mlock":1,"fifo_errno":0}
+{"bench":"jitter","variant":"memload","param":"copies","value":4626,"unit":"16MB"}
+#temp 73134 freq 1296000 gov performance
+ 31:      11249          0          0          0    GICv2 114 Level     end0
+139:       5272          0          0          0    GICv2  92 Level     sunxi-mmc
+150:          0          0          0          0    GICv2 103 Level     musb-hdrc.2.auto

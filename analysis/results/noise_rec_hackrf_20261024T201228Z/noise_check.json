@@ -1,0 +1,140 @@
+{
+ "recording": "rec_hackrf_20261024T201228Z.cf32",
+ "device": "hackrf",
+ "gain_elements": {
+  "LNA": 40.0,
+  "AMP": 14.0,
+  "VGA": 20.0
+ },
+ "centre_hz": 144955000.0,
+ "offset_hz": -75000.0,
+ "channel_rf_hz": 144880000.0,
+ "sample_rate": 250000.0,
+ "duration_s": 120.0,
+ "windows": 2400,
+ "window_s": 0.05,
+ "band_hz": 34000.0,
+ "noise_dbfs": {
+  "p10": -33.32596454760729,
+  "median": -32.822978037635394,
+  "p90": -32.41567994825921
+ },
+ "noise_dbm": {
+  "p10": -90.69010184004509,
+  "median": -90.1871153300732,
+  "p90": -89.77981724069701
+ },
+ "dbm_per_dbfs": -57.364137292437796,
+ "calibration_note": "calibration of the recording",
+ "receiver_floor_dbm": -114.33730906295847,
+ "receiver_floor_note": "rx_calibration.json AMP=14,LNA=40,VGA=20",
+ "noise_gaps_dbfs": -34.844186623603264,
+ "noise_gaps_dbm": -92.20832391604105,
+ "bursts_detected": 0.0,
+ "noise_adjacent_dbfs": -29.241373403790867,
+ "noise_adjacent_dbm": -86.60551069622866,
+ "adjacent_offset_hz": -40000.0,
+ "continuous_signal": 0.0,
+ "noise_used": "gaps (2 ms windows)",
+ "noise_used_dbm": -92.20832391604105,
+ "dynamic_range_limited": 0.0,
+ "excess_db": 22.128985146917415,
+ "verdict": "site noise dominates (+22.1 dB): reduce it before range tests",
+ "whiteness": {
+  "range_rel_hz": [
+   -112487.79296875,
+   49987.79296875
+  ],
+  "range_rf_hz": [
+   144842512.20703125,
+   145004987.79296875
+  ],
+  "bin_hz": 61.03515625,
+  "slope_db_per_100khz": 4.217788781431772,
+  "floor_dbfs_per_bin_median": -61.634132385253906,
+  "dc_spike": {
+   "level_dbfs_bin": -26.448776245117188,
+   "above_floor_db": 34.45242691040039,
+   "note": "receiver DC spike, expected"
+  },
+  "spurs": [
+   {
+    "rel_hz": 45715.33203125,
+    "rf_hz": 145000715.33203125,
+    "level_dbfs": -35.46543502807617,
+    "level_dbm": -92.82957232051396,
+    "above_floor_db": 20.187332153320312,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -67626.953125,
+    "rf_hz": 144887373.046875,
+    "level_dbfs": -39.50303649902344,
+    "level_dbm": -96.86717379146123,
+    "above_floor_db": 18.514266967773438,
+    "width_bins": 2,
+    "in_channel": true
+   },
+   {
+    "rel_hz": 44738.76953125,
+    "rf_hz": 144999738.76953125,
+    "level_dbfs": -36.814300537109375,
+    "level_dbm": -94.17843782954716,
+    "above_floor_db": 18.384933471679688,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -2319.3359375,
+    "rf_hz": 144952680.6640625,
+    "level_dbfs": -37.297569274902344,
+    "level_dbm": -94.66170656734013,
+    "above_floor_db": 17.747089385986328,
+    "width_bins": 1,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -36376.953125,
+    "rf_hz": 144918623.046875,
+    "level_dbfs": -39.53261947631836,
+    "level_dbm": -96.89675676875615,
+    "above_floor_db": 17.35895538330078,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -97106.93359375,
+    "rf_hz": 144857893.06640625,
+    "level_dbfs": -41.89487075805664,
+    "level_dbm": -99.25900805049443,
+    "above_floor_db": 16.21768569946289,
+    "width_bins": 2,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -96862.79296875,
+    "rf_hz": 144858137.20703125,
+    "level_dbfs": -41.8800048828125,
+    "level_dbm": -99.24414217525029,
+    "above_floor_db": 15.568115234375,
+    "width_bins": 1,
+    "in_channel": false
+   },
+   {
+    "rel_hz": -3234.86328125,
+    "rf_hz": 144951765.13671875,
+    "level_dbfs": -39.28270721435547,
+    "level_dbm": -96.64684450679326,
+    "above_floor_db": 15.209842681884766,
+    "width_bins": 2,
+    "in_channel": false
+   }
+  ],
+  "spurs_total": 18
+ },
+ "site": null,
+ "note": "",
+ "position": null,
+ "analysis_s": 6.063836574554443
+}

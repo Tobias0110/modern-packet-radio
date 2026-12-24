@@ -1,0 +1,106 @@
+{
+ "task": "0092 H.3",
+ "cabling": "Lime TX -> 40 dB -> J1 (Lime idle, muted); J2 -> pads 20 dB (>= 1 W) -> FSU RF input (input attenuation 20 dB, level offset = pads); 430.000 MHz; fan on",
+ "board_id": "hat-4206e123",
+ "order": [
+  "A",
+  "Bt",
+  "B",
+  "Ct",
+  "C"
+ ],
+ "states": [
+  {
+   "state": "A",
+   "what": "chip TX bits 0, VBAT3 off",
+   "mode_bits": null,
+   "gain": null,
+   "idle_file": null,
+   "pred_j2_dbm": null,
+   "fsu_mixer_dbm": null,
+   "board": "txcal.sh setup only (TX bits 0, GPIO22 low)"
+  },
+  {
+   "state": "Bt",
+   "what": "(3,4) tx_enable, driver off, uncorrected",
+   "mode_bits": "tx-only",
+   "gain": [
+    3,
+    4
+   ],
+   "idle_file": "idle_zeros.i2sf",
+   "pred_j2_dbm": -3.1,
+   "fsu_mixer_dbm": -43.1,
+   "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+  },
+  {
+   "state": "B",
+   "what": "(3,4) enabled-idle, uncorrected",
+   "mode_bits": "tx-driver",
+   "gain": [
+    3,
+    4
+   ],
+   "idle_file": "idle_zeros.i2sf",
+   "pred_j2_dbm": -3.1,
+   "fsu_mixer_dbm": -43.1,
+   "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+  },
+  {
+   "state": "Ct",
+   "what": "(3,4) tx_enable, driver off, corrected",
+   "mode_bits": "tx-only",
+   "gain": [
+    3,
+    4
+   ],
+   "idle_file": "idle_c_d3m4.i2sf",
+   "pred_j2_dbm": 2.93,
+   "fsu_mixer_dbm": -37.1,
+   "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+  },
+  {
+   "state": "C",
+   "what": "(3,4) enabled-idle, corrected (the product's idle)",
+   "mode_bits": "tx-driver",
+   "gain": [
+    3,
+    4
+   ],
+   "idle_file": "idle_c_d3m4.i2sf",
+   "pred_j2_dbm": 2.93,
+   "fsu_mixer_dbm": -37.1,
+   "board": "txcal.sh play --file --fsu-cabling --j2-limit-dbm 22, two bursts of 10 s"
+  }
+ ],
+ "limits": {
+  "j2_limit_play_dbm": 22.0,
+  "state_a_limit_dbm": -30.0,
+  "standby_limit_dbm": -57.0,
+  "standby_note": "at J2, not the antenna port; the PA stage later adds gain",
+  "fsu_mixer_at_limit_dbm": -18.0,
+  "pads_db": 20.0,
+  "pads_watt": 1.0,
+  "fsu_att_db": 20.0,
+  "min_pads_db": 20.0,
+  "min_pads_watt": 1.0,
+  "min_fsu_att_db": 20.0,
+  "temp_stop_mc": 75000
+ },
+ "readings": [
+  {
+   "name": "lo",
+   "setup": "430.000 MHz, span 50 kHz, RBW 300 Hz, POS, 1001 points, 5 sweeps (linear-power mean of the line window +-1.5 kHz)"
+  },
+  {
+   "name": "channel",
+   "setup": "same span / RBW, RMS, 5 sweeps linear mean: power in 34 kHz without +-1 kHz around the line, density dBm/Hz"
+  },
+  {
+   "name": "standby",
+   "setup": "span 2 MHz, RBW 100 kHz, RMS, 401 points, 3 sweeps: max and value at 430 MHz against -57 dBm (at J2, not the antenna port; the PA stage later adds gain)"
+  }
+ ],
+ "differences": "B-Bt and C-Ct (driver on minus driver off), in dB, from the states' own readings",
+ "estimate_s": 210
+}

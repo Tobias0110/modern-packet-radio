@@ -1,0 +1,116 @@
+{
+ "summary": {
+  "awgn/causal": {
+   "cells": 2,
+   "with_thr": 1,
+   "max": 0.3022781067853426,
+   "mean": 0.3022781067853426,
+   "over_0.1": 1
+  },
+  "awgn/early": {
+   "cells": 2,
+   "with_thr": 1,
+   "max": 0.3022781067853426,
+   "mean": 0.3022781067853426,
+   "over_0.1": 1
+  }
+ },
+ "cells": [
+  {
+   "part": "awgn",
+   "channel": "awgn",
+   "mode": "16-QAM 3/4",
+   "bytes": 4096,
+   "sfo_ppm": 50.0,
+   "thr_batch": 13.21771248297321,
+   "per_batch": [
+    0.2333,
+    0.0333,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_batch": 30,
+   "t_cpu_batch": 0.19378668100416682,
+   "thr_causal": 13.519990589758553,
+   "per_causal": [
+    0.2333,
+    0.1333,
+    0.0,
+    0.0333,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_causal": 30,
+   "t_cpu_causal": 0.7914254051083334,
+   "thr_early": 13.519990589758553,
+   "per_early": [
+    0.2333,
+    0.1333,
+    0.0,
+    0.0333,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_early": 30,
+   "t_cpu_early": 0.8105648418124999,
+   "loss_causal": 0.3022781067853426,
+   "loss_early": 0.3022781067853426
+  },
+  {
+   "part": "awgn",
+   "channel": "awgn",
+   "mode": "64-QAM 5/6",
+   "bytes": 4096,
+   "sfo_ppm": 50.0,
+   "thr_batch": null,
+   "per_batch": [
+    0.0333,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_batch": 30,
+   "t_cpu_batch": 0.1426421103541665,
+   "thr_causal": null,
+   "per_causal": [
+    0.0667,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_causal": 30,
+   "t_cpu_causal": 0.7618511427791669,
+   "thr_early": null,
+   "per_early": [
+    0.1,
+    0.0667,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_early": 30,
+   "t_cpu_early": 0.7801555968999992,
+   "loss_causal": null,
+   "loss_early": null
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "global": {
+  "core:datatype": "ci16_le",
+  "core:sample_rate": 250000.0,
+  "core:version": "1.0.0",
+  "core:description": "test excerpt (grid): 64-QAM 3/4|14.15k; own transmission and noise only",
+  "core:dataset": "grid_rtlsdr_261101_1344_03508.cs16",
+  "core:recorder": "tools/make_excerpts.py",
+  "excerpt:format_version": 1,
+  "excerpt:category": "grid",
+  "excerpt:tag": "64-QAM 3/4|14.15k",
+  "excerpt:scale": 0.0078125,
+  "excerpt:offset": -0.003125011920928955,
+  "excerpt:samples": 70601,
+  "excerpt:signal_offset_hz": -75000.0,
+  "excerpt:centre_frequency_hz": 144925030.0,
+  "excerpt:source_recording": "rec_rtlsdr_20261101T134449Z.cf32",
+  "excerpt:source_start_sample": 21424375,
+  "excerpt:source_datetime_utc": "2026-11-01T13:44:50.632Z",
+  "excerpt:site": "Site A",
+  "excerpt:site_state": "stationary",
+  "excerpt:engine": "off",
+  "excerpt:receiver": {
+   "device": "rtlsdr",
+   "gain": {
+    "TUNER": 49.6
+   },
+   "ppm_setting": 30.0,
+   "sample_rate": 250000.0,
+   "hardware": "rtlsdr (R820T)"
+  },
+  "excerpt:clock_offset_ppm": {
+   "value": null,
+   "field_range_ppm": [
+    16,
+    19
+   ],
+   "source": "analysis/results/sclock_field_20261031 (median of the burst estimates with 1000+ symbols, grid step 15 ppm); RTL-SDR field value +16 .. +19 ppm (docs/field-results-20261101.md)"
+  },
+  "excerpt:noise_power_run": 9.528261716374151e-06,
+  "excerpt:tolerance_db": 0.05,
+  "excerpt:impulses_per_s": 0.0,
+  "excerpt:target": {
+   "seq": 3508,
+   "length": 254,
+   "mode": "64-QAM 3/4",
+   "rate": "14.15k",
+   "payload_sha256": "e681160952b116b57cac4ff051bcf5d0df31834abce4b984eb789d38c73eff55",
+   "payload_bytes": 250,
+   "payload_source": "sounder.frame_v1.test_payload(seq, payload_bytes)",
+   "snr_db": 24.5577,
+   "sinr_db": 28.931
+  },
+  "excerpt:expected": [
+   {
+    "start": 2456,
+    "t_s": 0.010848,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 3508,
+    "length": 254,
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "e681160952b116b57cac4ff051bcf5d0df31834abce4b984eb789d38c73eff55",
+    "sinr_pay_db": 28.931,
+    "sinr_pay_pilot_db": 29.6995,
+    "sinr_hdr_db": 29.9055,
+    "cfo_hz": -72.0294,
+    "snr_db": 24.5577
+   },
+   {
+    "start": 24023,
+    "t_s": 0.106109,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 3509,
+    "length": 254,
+    "mode": "64-QAM 3/4",
+    "rate": "14.15k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "c1b271e6dd28a61e588f48fa01c55605ad2ab0dfa92741acee7d19d07dcd5f1a",
+    "sinr_pay_db": 27.1952,
+    "sinr_pay_pilot_db": 27.8756,
+    "sinr_hdr_db": 29.9537,
+    "cfo_hz": -71.5927,
+    "snr_db": 24.5449
+   },
+   {
+    "start": 45592,
+    "t_s": 0.201378,
+    "hdr_ok": true,
+    "status": "ok",
+    "type": 0,
+    "source": "OE3TEC",
+    "seq": 3510,
+    "length": 254,
+    "mode": "64-QAM 5/6",
+    "rate": "14.15k",
+    "pay_ok": true,
+    "cw_bitmap": 1,
+    "is_test": true,
+    "bit_errors": 0,
+    "payload_sha256": "42126ac02bca26cf7519c1634ead924ce09a036bebf01f01c3c78fc21a48235b",
+    "sinr_pay_db": 28.3721,
+    "sinr_pay_pilot_db": 29.0253,
+    "sinr_hdr_db": 29.3914,
+    "cfo_hz": -71.6169,
+    "snr_db": 24.5576
+   }
+  ],
+  "excerpt:bursts": 3
+ },
+ "captures": [
+  {
+   "core:sample_start": 0,
+   "core:frequency": 144925030.0,
+   "core:datetime": "2026-11-01T13:44:50.632Z"
+  }
+ ],
+ "annotations": [
+  {
+   "core:sample_start": 2712,
+   "core:sample_count": 0,
+   "core:label": "64-QAM 3/4 14.15k seq 3508"
+  },
+  {
+   "core:sample_start": 26527,
+   "core:sample_count": 0,
+   "core:label": "64-QAM 3/4 14.15k seq 3509"
+  },
+  {
+   "core:sample_start": 50345,
+   "core:sample_count": 0,
+   "core:label": "64-QAM 5/6 14.15k seq 3510"
+  }
+ ]
+}

@@ -1,0 +1,2838 @@
+{
+ "step": "h3_droop_alias",
+ "start": "2026-12-09T22:12:35.818763+00:00",
+ "cabling": "lime-pads-j1 (group 3), pads 40 dB",
+ "pads_db": 40.0,
+ "commit": "06dad0f",
+ "lime_lo_hz": 430000000.0,
+ "tone_rf_hz": 430010000.0,
+ "plan": {
+  "limits": [
+   {
+    "name": "J1 level",
+    "value_dbm": -30.0,
+    "reason": "group 3 / hat-datasheet-notes: J1 at most -30 dBm (X1 and the LNA); predicted -101.3 dBm"
+   },
+   {
+    "name": "Lime",
+    "value": "minimum TX gain",
+    "reason": "CLAUDE.md: set first thing after opening; the tone level is the group 3 calibration's (-101.3 dBm at the pad output)"
+   },
+   {
+    "name": "pads",
+    "value_db": 40.0,
+    "reason": "at least 40 dB (task 0090 H3)"
+   },
+   {
+    "name": "stop: level rise",
+    "value_db": 3.0,
+    "reason": "an in-band reading more than 3 dB above the first: the Lime or the cabling changed"
+   },
+   {
+    "name": "stop: J1 estimate",
+    "value_dbm": -33.0,
+    "reason": "reading (dBFS) minus the group 3 chip gain 37.4 dB"
+   },
+   {
+    "name": "stop: RX peak",
+    "value_fs": 0.5,
+    "reason": "the RX must not near full scale"
+   }
+  ],
+  "predicted_j1_dbm": -101.2983474,
+  "points": {
+   "total": 58,
+   "centre": 2,
+   "inband": 24,
+   "transition": 12,
+   "alias": 20
+  },
+  "repeats": 3
+ },
+ "setup": {
+  "rc": 0,
+  "log": "art 2026-12-09T23:12:37+01:00 step setup freq  label  mode plain n 500\n#info governor performance  temp_start_mC 36998  load 0.00 0.14 0.30\n#info vcgencmd_throttled_start 0x0\n#info vcgencmd_temp_start temp=37.0'C\n#info vcgencmd_arm_clock_start vc_gencmd_read_response returned -1\nerror=1 error_msg=\"Command not registered\"\nPlacement: i2s_rec (I/O thread) on core 2, SCHED_FIFO 80 (this script re-executed by board_placement.sh); SPI tool and analysis on cores 0-1 SCHED_OTHER; kernel arguments from the board: isolcpus=2-3 irqaffinity=0-1; neighbours: none (idle board). Nothing here is a timing number; the placement is the product's I/O placement.\n#ctl reset -> rc 0: {\"cmd\": \"reset\", \"dry_run\": false, \"ok\": true}\n#ctl init-rx-b2 -> rc 0: {\"cmd\": \"init-rx-b2\", \"dry_run\": false, \"ok\": true, \"writes\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 1}, {\"addr\": 8, \"name\": \"TXFE1\", \"value\": 0}, {\"addr\": 18, \"name\": \"IISM\", \"value\": 34}, {\"addr\": 19, \"name\": \"DIG_BRIDGE\", \"value\": 44}, {\"addr\": 12, \"name\": \"RXFE1\", \"value\": 62}, {\"addr\": 0, \"name\": \"MODE\", \"value\": 3}]}\nPASS  init: init-rx-b2 (TX off)\n#ctl read RXFE1 -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 12, \"name\": \"RXFE1\", \"value\": 62, \"fields\": {\"rx_lna_gain\": 1, \"rx_pga_gain\": 15, \"rx_zin_200\": 0}}]}\nINFO  rx_gains: RXFE1: {'rx_lna_gain': 1, 'rx_pga_gain': 15, 'rx_zin_200': 0}\n#ctl read RXFE2 -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 13, \"name\": \"RXFE2\", \"value\": 253, \"fields\": {\"rx_adc_bw\": 7, \"rx_adc_trim\": 7, \"rx_pga_bw\": 1}}]}\nINFO  rx_filters: RXFE2: {'rx_adc_bw': 7, 'rx_adc_trim': 7, 'rx_pga_bw': 1}\n#ctl read MODE -> rc 0: {\"cmd\": \"read\", \"dry_run\": false, \"ok\": true, \"registers\": [{\"addr\": 0, \"name\": \"MODE\", \"value\": 3, \"fields\": {\"driver_enable\": 0, \"tx_enable\": 0, \"rx_enable\": 1, \"ref_enable\": 1}}]}\nPASS  mode_tx_off: MODE 3: tx_enable 0, driver_enable 0\nSUMMARY group3_setup: OK (2 pass, 0 fail) -> /home/klaus/work/hat0084_group3_setup_summary.json\n"
+ },
+ "radio": {
+  "driver": "FT601",
+  "hardware": "LimeSDR-Mini_v2",
+  "hardware_info": {
+   "boardSerialNumber": "0x1dbb79bb097f95",
+   "firmwareVersion": "10",
+   "gatewareVersion": "2.6",
+   "hardwareVersion": "7",
+   "protocolVersion": "1"
+  },
+  "sample_rate": 226399.99787012738,
+  "frequency": 430000000.0,
+  "frequency_components": {
+   "RF": 430000000.0,
+   "BB": 0.0
+  },
+  "antenna": "BAND2",
+  "bandwidth": -1.0,
+  "gain": -6.020599913279624,
+  "gain_elements": {
+   "PAD": 0.0,
+   "IAMP": -6.020599913279624
+  },
+  "clock_source": "internal",
+  "lo_locked": "true",
+  "calibration_mode": "stored",
+  "calibration": "no stored correction for 0x1dbb79bb097f95 at this frequency/gain: uncorrected",
+  "calibration_log": [],
+  "dc_offset": "0j",
+  "iq_balance": "(1+0j)"
+ },
+ "points": [
+  {
+   "kind": "centre",
+   "d_hz": 10000.0,
+   "b_hz": 10000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 9249.114990234375,
+     "level_dbfs": -64.34384111950283,
+     "floor_dbfs_hz": -134.24832986689623,
+     "peak_abs_fs": 0.0025310516357421875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -105.66591495839228
+    },
+    {
+     "tone_hz": 10018.157958984375,
+     "level_dbfs": -64.4242853113221,
+     "floor_dbfs_hz": -134.2257777686344,
+     "peak_abs_fs": 0.0025691986083984375,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -104.33844686517496
+    },
+    {
+     "tone_hz": 10018.157958984375,
+     "level_dbfs": -64.41488759567494,
+     "floor_dbfs_hz": -134.0984128619574,
+     "peak_abs_fs": 0.0025262832641601562,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -104.18103247568148
+    }
+   ],
+   "chip_lo_mhz": 429.9992491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": 5000.0,
+   "b_hz": 5000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 5001.068115234375,
+     "level_dbfs": -64.10423116666425,
+     "floor_dbfs_hz": -133.5246987373567,
+     "peak_abs_fs": 0.0026702880859375,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -77.28583043615731
+    },
+    {
+     "tone_hz": 5001.068115234375,
+     "level_dbfs": -64.09666273171696,
+     "floor_dbfs_hz": -133.51953762315625,
+     "peak_abs_fs": 0.0026044845581054688,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -77.18693792708355
+    },
+    {
+     "tone_hz": 5003.35693359375,
+     "level_dbfs": -64.1036916126364,
+     "floor_dbfs_hz": -133.49039909515565,
+     "peak_abs_fs": 0.00260162353515625,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -77.17440624025987
+    }
+   ],
+   "chip_lo_mhz": 430.0042491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": -5000.0,
+   "b_hz": -5000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -4994.20166015625,
+     "level_dbfs": -64.09752938760808,
+     "floor_dbfs_hz": -133.52604150657424,
+     "peak_abs_fs": 0.002559661865234375,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -110.36062654251543
+    },
+    {
+     "tone_hz": -4994.20166015625,
+     "level_dbfs": -64.11629551360183,
+     "floor_dbfs_hz": -133.6087817712437,
+     "peak_abs_fs": 0.00260162353515625,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -108.54076545419035
+    },
+    {
+     "tone_hz": -4991.912841796875,
+     "level_dbfs": -64.09616611042276,
+     "floor_dbfs_hz": -133.49356193349243,
+     "peak_abs_fs": 0.0026216506958007812,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -109.83582323189351
+    }
+   ],
+   "chip_lo_mhz": 430.0142491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": 10000.0,
+   "b_hz": 10000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 10022.735595703125,
+     "level_dbfs": -64.43163900637619,
+     "floor_dbfs_hz": -134.20971281190222,
+     "peak_abs_fs": 0.0026197433471679688,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -104.14348572038774
+    },
+    {
+     "tone_hz": 10022.735595703125,
+     "level_dbfs": -64.41859845738432,
+     "floor_dbfs_hz": -134.14220726573856,
+     "peak_abs_fs": 0.0025777816772460938,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -104.35875752253274
+    },
+    {
+     "tone_hz": 10025.0244140625,
+     "level_dbfs": -64.45196093963304,
+     "floor_dbfs_hz": -134.1358484320495,
+     "peak_abs_fs": 0.0025539398193359375,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -105.56203447976316
+    }
+   ],
+   "chip_lo_mhz": 429.9992491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": -10000.0,
+   "b_hz": -10000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -9970.0927734375,
+     "level_dbfs": -64.41703863937191,
+     "floor_dbfs_hz": -134.18287322135606,
+     "peak_abs_fs": 0.002544403076171875,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -110.12659740827698
+    },
+    {
+     "tone_hz": -9970.0927734375,
+     "level_dbfs": -64.43279298750357,
+     "floor_dbfs_hz": -134.19556891845207,
+     "peak_abs_fs": 0.0025482177734375,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -109.33706521026876
+    },
+    {
+     "tone_hz": -9970.0927734375,
+     "level_dbfs": -64.43137056515376,
+     "floor_dbfs_hz": -134.27010751526117,
+     "peak_abs_fs": 0.0025196075439453125,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -111.26737862763063
+    }
+   ],
+   "chip_lo_mhz": 430.01924911499026
+  },
+  {
+   "kind": "inband",
+   "d_hz": 14000.0,
+   "b_hz": 14000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 14019.012451171875,
+     "level_dbfs": -64.84097922596538,
+     "floor_dbfs_hz": -134.44401771251123,
+     "peak_abs_fs": 0.0025434494018554688,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -109.40995978619952
+    },
+    {
+     "tone_hz": 14019.012451171875,
+     "level_dbfs": -64.84360848105749,
+     "floor_dbfs_hz": -134.40354339037506,
+     "peak_abs_fs": 0.0025424957275390625,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -112.34033556982206
+    },
+    {
+     "tone_hz": 14019.012451171875,
+     "level_dbfs": -64.8124051361277,
+     "floor_dbfs_hz": -134.47866746600116,
+     "peak_abs_fs": 0.0025529861450195312,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -109.38930511373952
+    }
+   ],
+   "chip_lo_mhz": 429.99524911499026
+  },
+  {
+   "kind": "inband",
+   "d_hz": -14000.0,
+   "b_hz": -14000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -13996.124267578125,
+     "level_dbfs": -64.83298535435081,
+     "floor_dbfs_hz": -134.41341926596644,
+     "peak_abs_fs": 0.0025529861450195312,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -110.01678137649735
+    },
+    {
+     "tone_hz": -13993.83544921875,
+     "level_dbfs": -64.84100617025524,
+     "floor_dbfs_hz": -134.40581891950316,
+     "peak_abs_fs": 0.002536773681640625,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -111.27630081292295
+    },
+    {
+     "tone_hz": -13993.83544921875,
+     "level_dbfs": -64.83748324637799,
+     "floor_dbfs_hz": -134.39341435556858,
+     "peak_abs_fs": 0.002544403076171875,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -110.60920032829432
+    }
+   ],
+   "chip_lo_mhz": 430.0232491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": 17000.0,
+   "b_hz": 17000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 17024.23095703125,
+     "level_dbfs": -65.20959763902702,
+     "floor_dbfs_hz": -134.38700643025,
+     "peak_abs_fs": 0.002536773681640625,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -109.98017246515026
+    },
+    {
+     "tone_hz": 17024.23095703125,
+     "level_dbfs": -65.19338928258118,
+     "floor_dbfs_hz": -134.40387878010958,
+     "peak_abs_fs": 0.0025320053100585938,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -108.89485742773316
+    },
+    {
+     "tone_hz": 17026.519775390625,
+     "level_dbfs": -65.20978691382129,
+     "floor_dbfs_hz": -134.297319217533,
+     "peak_abs_fs": 0.0025014877319335938,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -112.1116914626343
+    }
+   ],
+   "chip_lo_mhz": 429.9922491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": -17000.0,
+   "b_hz": -17000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -16957.855224609375,
+     "level_dbfs": -65.19218494224872,
+     "floor_dbfs_hz": -134.40571512355362,
+     "peak_abs_fs": 0.002460479736328125,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -110.39380255312857
+    },
+    {
+     "tone_hz": -16957.855224609375,
+     "level_dbfs": -65.22261041914993,
+     "floor_dbfs_hz": -134.34885080178256,
+     "peak_abs_fs": 0.0024623870849609375,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -109.18074792424044
+    },
+    {
+     "tone_hz": -16957.855224609375,
+     "level_dbfs": -65.21480990156897,
+     "floor_dbfs_hz": -134.40345748258156,
+     "peak_abs_fs": 0.0024671554565429688,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -108.46883086879143
+    }
+   ],
+   "chip_lo_mhz": 430.0262491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": 20000.0,
+   "b_hz": 20000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 20029.449462890625,
+     "level_dbfs": -65.70234552558657,
+     "floor_dbfs_hz": -134.35243418835356,
+     "peak_abs_fs": 0.0025453567504882812,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -110.80855167851398
+    },
+    {
+     "tone_hz": 20031.73828125,
+     "level_dbfs": -65.69655315014958,
+     "floor_dbfs_hz": -134.24573321298178,
+     "peak_abs_fs": 0.00249481201171875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -110.71359656386095
+    },
+    {
+     "tone_hz": 20031.73828125,
+     "level_dbfs": -65.70993254007797,
+     "floor_dbfs_hz": -134.32110185065568,
+     "peak_abs_fs": 0.0025310516357421875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -109.87550965549629
+    }
+   ],
+   "chip_lo_mhz": 429.98924911499023
+  },
+  {
+   "kind": "inband",
+   "d_hz": -20000.0,
+   "b_hz": -20000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -19958.49609375,
+     "level_dbfs": -65.6907425761478,
+     "floor_dbfs_hz": -134.26894267676474,
+     "peak_abs_fs": 0.0024518966674804688,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -110.35996825392944
+    },
+    {
+     "tone_hz": -19958.49609375,
+     "level_dbfs": -65.69262912901753,
+     "floor_dbfs_hz": -134.40451971117744,
+     "peak_abs_fs": 0.0024309158325195312,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -109.91132628166497
+    },
+    {
+     "tone_hz": -19958.49609375,
+     "level_dbfs": -65.68762336988443,
+     "floor_dbfs_hz": -134.31578341061416,
+     "peak_abs_fs": 0.0024499893188476562,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -109.41949425682226
+    }
+   ],
+   "chip_lo_mhz": 430.02924911499025
+  },
+  {
+   "kind": "inband",
+   "d_hz": 25000.0,
+   "b_hz": 25000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 25014.495849609375,
+     "level_dbfs": -66.61720525814965,
+     "floor_dbfs_hz": -134.19412967042345,
+     "peak_abs_fs": 0.0024633407592773438,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -114.25619192614846
+    },
+    {
+     "tone_hz": 25014.495849609375,
+     "level_dbfs": -66.64090211925857,
+     "floor_dbfs_hz": -134.1202434923391,
+     "peak_abs_fs": 0.0023908615112304688,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -112.3946663085706
+    },
+    {
+     "tone_hz": 25014.495849609375,
+     "level_dbfs": -66.64078331562936,
+     "floor_dbfs_hz": -134.05686427297204,
+     "peak_abs_fs": 0.0024242401123046875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -112.20239065956747
+    }
+   ],
+   "chip_lo_mhz": 429.98424911499023
+  },
+  {
+   "kind": "inband",
+   "d_hz": -25000.0,
+   "b_hz": -25000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -24973.297119140625,
+     "level_dbfs": -66.60864322275869,
+     "floor_dbfs_hz": -134.03964150775047,
+     "peak_abs_fs": 0.0023756027221679688,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -112.78585639840897
+    },
+    {
+     "tone_hz": -24973.297119140625,
+     "level_dbfs": -66.62017347013492,
+     "floor_dbfs_hz": -134.05898573736036,
+     "peak_abs_fs": 0.0023603439331054688,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -112.69607887951938
+    },
+    {
+     "tone_hz": -24973.297119140625,
+     "level_dbfs": -66.62791678641297,
+     "floor_dbfs_hz": -134.0594074050418,
+     "peak_abs_fs": 0.0023622512817382812,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -112.76298381514013
+    }
+   ],
+   "chip_lo_mhz": 430.03424911499025
+  },
+  {
+   "kind": "inband",
+   "d_hz": 30000.0,
+   "b_hz": 30000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 30031.585693359375,
+     "level_dbfs": -67.76178368521863,
+     "floor_dbfs_hz": -133.81869925612838,
+     "peak_abs_fs": 0.002338409423828125,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -109.96496477506847
+    },
+    {
+     "tone_hz": 30033.87451171875,
+     "level_dbfs": -67.79168785004596,
+     "floor_dbfs_hz": -133.7955362308822,
+     "peak_abs_fs": 0.0023784637451171875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -113.33454907055298
+    },
+    {
+     "tone_hz": 30033.87451171875,
+     "level_dbfs": -67.78562147886299,
+     "floor_dbfs_hz": -133.8387203925013,
+     "peak_abs_fs": 0.0023593902587890625,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -108.80749129175956
+    }
+   ],
+   "chip_lo_mhz": 429.97924911499024
+  },
+  {
+   "kind": "inband",
+   "d_hz": -30000.0,
+   "b_hz": -30000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -29951.47705078125,
+     "level_dbfs": -67.74747574229957,
+     "floor_dbfs_hz": -133.74950387173246,
+     "peak_abs_fs": 0.0023174285888671875,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -113.89703141218186
+    },
+    {
+     "tone_hz": -29951.47705078125,
+     "level_dbfs": -67.76446371681172,
+     "floor_dbfs_hz": -133.78427273642725,
+     "peak_abs_fs": 0.0023183822631835938,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -113.9339995864829
+    },
+    {
+     "tone_hz": -29951.47705078125,
+     "level_dbfs": -67.75579377834157,
+     "floor_dbfs_hz": -133.70319931722454,
+     "peak_abs_fs": 0.002315521240234375,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -112.05257008696854
+    }
+   ],
+   "chip_lo_mhz": 430.03924911499024
+  },
+  {
+   "kind": "inband",
+   "d_hz": 35000.0,
+   "b_hz": 35000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 35050.96435546875,
+     "level_dbfs": -69.2040656910593,
+     "floor_dbfs_hz": -133.16233335928655,
+     "peak_abs_fs": 0.0023107528686523438,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -113.95427521209278
+    },
+    {
+     "tone_hz": 35053.253173828125,
+     "level_dbfs": -69.1907314738894,
+     "floor_dbfs_hz": -133.2448256626008,
+     "peak_abs_fs": 0.0022716522216796875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -115.45565536183057
+    },
+    {
+     "tone_hz": 35053.253173828125,
+     "level_dbfs": -69.17374045939438,
+     "floor_dbfs_hz": -133.19918641854977,
+     "peak_abs_fs": 0.0023021697998046875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -114.80621021773123
+    }
+   ],
+   "chip_lo_mhz": 429.97424911499024
+  },
+  {
+   "kind": "inband",
+   "d_hz": -35000.0,
+   "b_hz": -35000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -34966.278076171875,
+     "level_dbfs": -69.1544461469445,
+     "floor_dbfs_hz": -133.21446777112024,
+     "peak_abs_fs": 0.0022306442260742188,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -115.69169856969677
+    },
+    {
+     "tone_hz": -34966.278076171875,
+     "level_dbfs": -69.16408542536801,
+     "floor_dbfs_hz": -133.24988763730346,
+     "peak_abs_fs": 0.0022706985473632812,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -114.77863293791566
+    },
+    {
+     "tone_hz": -34966.278076171875,
+     "level_dbfs": -69.16582683395107,
+     "floor_dbfs_hz": -133.2084689343865,
+     "peak_abs_fs": 0.0022497177124023438,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -115.40587222125555
+    }
+   ],
+   "chip_lo_mhz": 430.04424911499024
+  },
+  {
+   "kind": "inband",
+   "d_hz": 40000.0,
+   "b_hz": 40000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 40033.721923828125,
+     "level_dbfs": -70.78327937981227,
+     "floor_dbfs_hz": -132.3108600725966,
+     "peak_abs_fs": 0.0022182464599609375,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -116.90557933946545
+    },
+    {
+     "tone_hz": 40033.721923828125,
+     "level_dbfs": -70.8102779539848,
+     "floor_dbfs_hz": -132.3573358115391,
+     "peak_abs_fs": 0.0022249221801757812,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -116.95970561288121
+    },
+    {
+     "tone_hz": 40033.721923828125,
+     "level_dbfs": -70.79091053259147,
+     "floor_dbfs_hz": -132.29620438056347,
+     "peak_abs_fs": 0.0022249221801757812,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -116.2162546036393
+    }
+   ],
+   "chip_lo_mhz": 429.96924911499025
+  },
+  {
+   "kind": "inband",
+   "d_hz": -40000.0,
+   "b_hz": -40000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -39944.4580078125,
+     "level_dbfs": -70.77824165476846,
+     "floor_dbfs_hz": -132.3113479618833,
+     "peak_abs_fs": 0.0021886825561523438,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -117.31705844348593
+    },
+    {
+     "tone_hz": -39944.4580078125,
+     "level_dbfs": -70.75718773384227,
+     "floor_dbfs_hz": -132.340730834776,
+     "peak_abs_fs": 0.0021886825561523438,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -115.6243003507511
+    },
+    {
+     "tone_hz": -39944.4580078125,
+     "level_dbfs": -70.75448589602219,
+     "floor_dbfs_hz": -132.4216917503213,
+     "peak_abs_fs": 0.0021724700927734375,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -116.60696257669878
+    }
+   ],
+   "chip_lo_mhz": 430.04924911499023
+  },
+  {
+   "kind": "inband",
+   "d_hz": 50000.0,
+   "b_hz": 50000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 50033.5693359375,
+     "level_dbfs": -74.74631048934022,
+     "floor_dbfs_hz": -131.06028759341848,
+     "peak_abs_fs": 0.0021142959594726562,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -119.44982304861392
+    },
+    {
+     "tone_hz": 50033.5693359375,
+     "level_dbfs": -74.73041844522301,
+     "floor_dbfs_hz": -131.0989253621592,
+     "peak_abs_fs": 0.002117156982421875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -119.8737583719018
+    },
+    {
+     "tone_hz": 50033.5693359375,
+     "level_dbfs": -74.72821247544758,
+     "floor_dbfs_hz": -131.10713844273667,
+     "peak_abs_fs": 0.0021152496337890625,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -122.25984134767631
+    }
+   ],
+   "chip_lo_mhz": 429.95924911499026
+  },
+  {
+   "kind": "inband",
+   "d_hz": -50000.0,
+   "b_hz": -50000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -49978.6376953125,
+     "level_dbfs": -74.71166725034,
+     "floor_dbfs_hz": -131.05333506302,
+     "peak_abs_fs": 0.0020780563354492188,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -119.84773706038673
+    },
+    {
+     "tone_hz": -49978.6376953125,
+     "level_dbfs": -74.72717609085954,
+     "floor_dbfs_hz": -131.17097231082283,
+     "peak_abs_fs": 0.0020933151245117188,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -120.04477611526153
+    },
+    {
+     "tone_hz": -49976.348876953125,
+     "level_dbfs": -74.71595854121114,
+     "floor_dbfs_hz": -131.0534754495723,
+     "peak_abs_fs": 0.00203704833984375,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -121.40653433420923
+    }
+   ],
+   "chip_lo_mhz": 430.0592491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": 60000.0,
+   "b_hz": 60000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 60033.416748046875,
+     "level_dbfs": -79.74231744654018,
+     "floor_dbfs_hz": -131.90317881670083,
+     "peak_abs_fs": 0.0020208358764648438,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -126.9899654257138
+    },
+    {
+     "tone_hz": 60033.416748046875,
+     "level_dbfs": -79.7468485686717,
+     "floor_dbfs_hz": -131.91321488484743,
+     "peak_abs_fs": 0.0020341873168945312,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -124.63760367853986
+    },
+    {
+     "tone_hz": 60033.416748046875,
+     "level_dbfs": -79.7608462498705,
+     "floor_dbfs_hz": -131.8768120274596,
+     "peak_abs_fs": 0.0020093917846679688,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -126.29590539382995
+    }
+   ],
+   "chip_lo_mhz": 429.9492491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": -60000.0,
+   "b_hz": -60000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -59973.907470703125,
+     "level_dbfs": -79.7185874058379,
+     "floor_dbfs_hz": -131.89240909983099,
+     "peak_abs_fs": 0.0019769668579101562,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -124.05319761455519
+    },
+    {
+     "tone_hz": -59973.907470703125,
+     "level_dbfs": -79.72335659817571,
+     "floor_dbfs_hz": -131.92102078083116,
+     "peak_abs_fs": 0.0019731521606445312,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -125.86673639682841
+    },
+    {
+     "tone_hz": -59973.907470703125,
+     "level_dbfs": -79.71632597605546,
+     "floor_dbfs_hz": -131.87259421855765,
+     "peak_abs_fs": 0.0019540786743164062,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -125.63764820520198
+    }
+   ],
+   "chip_lo_mhz": 430.0692491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": 70000.0,
+   "b_hz": 70000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 70030.97534179688,
+     "level_dbfs": -85.93115204454759,
+     "floor_dbfs_hz": -132.94908600831835,
+     "peak_abs_fs": 0.0019359588623046875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -131.76101596082623
+    },
+    {
+     "tone_hz": 70030.97534179688,
+     "level_dbfs": -85.94200109283817,
+     "floor_dbfs_hz": -132.98474859492651,
+     "peak_abs_fs": 0.001926422119140625,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -130.42615452409163
+    },
+    {
+     "tone_hz": 70030.97534179688,
+     "level_dbfs": -85.93629727611555,
+     "floor_dbfs_hz": -132.9213348428796,
+     "peak_abs_fs": 0.0019521713256835938,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -129.18132842850403
+    }
+   ],
+   "chip_lo_mhz": 429.9392491149902
+  },
+  {
+   "kind": "inband",
+   "d_hz": -70000.0,
+   "b_hz": -70000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -69971.46606445312,
+     "level_dbfs": -85.89735213107689,
+     "floor_dbfs_hz": -132.84553928760434,
+     "peak_abs_fs": 0.0019273757934570312,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -106.69241146867861
+    },
+    {
+     "tone_hz": -69971.46606445312,
+     "level_dbfs": -85.88090079299108,
+     "floor_dbfs_hz": -132.79599452657348,
+     "peak_abs_fs": 0.0019321441650390625,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -106.54455317061867
+    },
+    {
+     "tone_hz": -69971.46606445312,
+     "level_dbfs": -85.88748415900689,
+     "floor_dbfs_hz": -132.9523747282952,
+     "peak_abs_fs": 0.0019655227661132812,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -106.8516321167289
+    }
+   ],
+   "chip_lo_mhz": 430.07924911499026
+  },
+  {
+   "kind": "transition",
+   "d_hz": 80000.0,
+   "b_hz": -70000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -69971.46606445312,
+     "level_dbfs": -93.53968248836452,
+     "floor_dbfs_hz": -132.9609103886991,
+     "peak_abs_fs": 0.0018939971923828125,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -99.10579284171561
+    },
+    {
+     "tone_hz": -69969.17724609375,
+     "level_dbfs": -93.54322550543955,
+     "floor_dbfs_hz": -133.03127113985423,
+     "peak_abs_fs": 0.00194549560546875,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -99.09439581924609
+    },
+    {
+     "tone_hz": -69971.46606445312,
+     "level_dbfs": -93.53144301960548,
+     "floor_dbfs_hz": -132.97728566880863,
+     "peak_abs_fs": 0.0019378662109375,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -99.08654376518322
+    }
+   ],
+   "chip_lo_mhz": 429.9292491149902
+  },
+  {
+   "kind": "transition",
+   "d_hz": -80000.0,
+   "b_hz": 70000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 70033.26416015625,
+     "level_dbfs": -93.45023030119762,
+     "floor_dbfs_hz": -132.99786056002463,
+     "peak_abs_fs": 0.0018892288208007812,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -130.51377659263318
+    },
+    {
+     "tone_hz": 70033.26416015625,
+     "level_dbfs": -93.44888471618661,
+     "floor_dbfs_hz": -132.94196685320853,
+     "peak_abs_fs": 0.0019207000732421875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -129.17132907812987
+    },
+    {
+     "tone_hz": 70033.26416015625,
+     "level_dbfs": -93.40180656843955,
+     "floor_dbfs_hz": -132.8899090365731,
+     "peak_abs_fs": 0.0019483566284179688,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -131.81365413605636
+    }
+   ],
+   "chip_lo_mhz": 430.08924911499025
+  },
+  {
+   "kind": "transition",
+   "d_hz": 90000.0,
+   "b_hz": -60000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -59971.61865234375,
+     "level_dbfs": -102.9329546488265,
+     "floor_dbfs_hz": -131.80848726354785,
+     "peak_abs_fs": 0.001903533935546875,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -125.65508587231754
+    },
+    {
+     "tone_hz": -59971.61865234375,
+     "level_dbfs": -102.63460259312426,
+     "floor_dbfs_hz": -131.901441062841,
+     "peak_abs_fs": 0.0019321441650390625,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -126.21741112868926
+    },
+    {
+     "tone_hz": -59971.61865234375,
+     "level_dbfs": -102.81807184927722,
+     "floor_dbfs_hz": -131.85120310353943,
+     "peak_abs_fs": 0.0019655227661132812,
+     "phase": -1,
+     "detected": true,
+     "other_sign_dbfs": -125.17569266820878
+    }
+   ],
+   "chip_lo_mhz": 429.91924911499024
+  },
+  {
+   "kind": "transition",
+   "d_hz": -90000.0,
+   "b_hz": 60000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 60035.70556640625,
+     "level_dbfs": -102.95221595630474,
+     "floor_dbfs_hz": -131.8648082592394,
+     "peak_abs_fs": 0.0019378662109375,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -125.56952429823896
+    },
+    {
+     "tone_hz": 60035.70556640625,
+     "level_dbfs": -102.42292320947897,
+     "floor_dbfs_hz": -131.85208839932164,
+     "peak_abs_fs": 0.0019083023071289062,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -125.24216263211213
+    },
+    {
+     "tone_hz": 60035.70556640625,
+     "level_dbfs": -102.70134120184713,
+     "floor_dbfs_hz": -131.949897134607,
+     "peak_abs_fs": 0.0018987655639648438,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -124.30801019194197
+    }
+   ],
+   "chip_lo_mhz": 430.09924911499024
+  },
+  {
+   "kind": "transition",
+   "d_hz": 100000.0,
+   "b_hz": -50000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -49974.06005859375,
+     "level_dbfs": -116.79017167710867,
+     "floor_dbfs_hz": -131.12830133626295,
+     "peak_abs_fs": 0.0019388198852539062,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -118.77019132317086
+    },
+    {
+     "tone_hz": -49971.771240234375,
+     "level_dbfs": -113.7586455535787,
+     "floor_dbfs_hz": -131.09729251520903,
+     "peak_abs_fs": 0.00189971923828125,
+     "phase": -1,
+     "detected": false,
+     "other_sign_dbfs": -120.46142922994639
+    },
+    {
+     "tone_hz": -49971.771240234375,
+     "level_dbfs": -113.8272963911456,
+     "floor_dbfs_hz": -131.15305683043468,
+     "peak_abs_fs": 0.001953125,
+     "phase": -1,
+     "detected": false,
+     "other_sign_dbfs": -121.25985332489948
+    }
+   ],
+   "chip_lo_mhz": 429.90924911499025
+  },
+  {
+   "kind": "transition",
+   "d_hz": -100000.0,
+   "b_hz": 50000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 50040.435791015625,
+     "level_dbfs": -113.47787822045441,
+     "floor_dbfs_hz": -131.00420466129955,
+     "peak_abs_fs": 0.0019292831420898438,
+     "phase": 1,
+     "detected": false,
+     "other_sign_dbfs": -120.54337167430819
+    },
+    {
+     "tone_hz": 50040.435791015625,
+     "level_dbfs": -112.89616356040091,
+     "floor_dbfs_hz": -131.05128721885728,
+     "peak_abs_fs": 0.0019330978393554688,
+     "phase": 1,
+     "detected": false,
+     "other_sign_dbfs": -119.6037078302625
+    },
+    {
+     "tone_hz": 50040.435791015625,
+     "level_dbfs": -113.85663306531436,
+     "floor_dbfs_hz": -130.984430029686,
+     "peak_abs_fs": 0.0019283294677734375,
+     "phase": 1,
+     "detected": false,
+     "other_sign_dbfs": -121.21661342396408
+    }
+   ],
+   "chip_lo_mhz": 430.10924911499023
+  },
+  {
+   "kind": "transition",
+   "d_hz": 115000.0,
+   "b_hz": -35000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 34435.272216796875,
+     "level_dbfs": -114.38671453518623,
+     "floor_dbfs_hz": -133.23973402912938,
+     "peak_abs_fs": 0.0018930435180664062,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -113.05555359704621
+    },
+    {
+     "tone_hz": 33354.949951171875,
+     "level_dbfs": -115.61538194122305,
+     "floor_dbfs_hz": -133.21781195045756,
+     "peak_abs_fs": 0.0019359588623046875,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -113.13521132354417
+    },
+    {
+     "tone_hz": -32528.6865234375,
+     "level_dbfs": -113.5477711166605,
+     "floor_dbfs_hz": -133.20738041020596,
+     "peak_abs_fs": 0.0019121170043945312,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -113.86961069010091
+    }
+   ],
+   "chip_lo_mhz": 429.89424911499026
+  },
+  {
+   "kind": "transition",
+   "d_hz": -115000.0,
+   "b_hz": 35000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 35511.016845703125,
+     "level_dbfs": -114.42616332959689,
+     "floor_dbfs_hz": -133.21525182904108,
+     "peak_abs_fs": 0.0019598007202148438,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -115.6144590537964
+    },
+    {
+     "tone_hz": 36268.61572265625,
+     "level_dbfs": -114.04441453206182,
+     "floor_dbfs_hz": -133.2474534967304,
+     "peak_abs_fs": 0.0019130706787109375,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -115.289230438109
+    },
+    {
+     "tone_hz": -33403.01513671875,
+     "level_dbfs": -116.40482391334133,
+     "floor_dbfs_hz": -133.23802034515106,
+     "peak_abs_fs": 0.0019102096557617188,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -114.63540905732687
+    }
+   ],
+   "chip_lo_mhz": 430.1242491149902
+  },
+  {
+   "kind": "transition",
+   "d_hz": 130000.0,
+   "b_hz": -20000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 20745.849609375,
+     "level_dbfs": -109.94569418610806,
+     "floor_dbfs_hz": -134.2558898289514,
+     "peak_abs_fs": 0.0019054412841796875,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -100.5655862763797
+    },
+    {
+     "tone_hz": 20745.849609375,
+     "level_dbfs": -110.78989067140813,
+     "floor_dbfs_hz": -134.28636751934218,
+     "peak_abs_fs": 0.0019140243530273438,
+     "phase": 1,
+     "detected": false,
+     "other_sign_dbfs": -101.05101867273021
+    },
+    {
+     "tone_hz": 20745.849609375,
+     "level_dbfs": -109.1244312298855,
+     "floor_dbfs_hz": -134.35282036725278,
+     "peak_abs_fs": 0.0019216537475585938,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -100.63768715981584
+    }
+   ],
+   "chip_lo_mhz": 429.8792491149902
+  },
+  {
+   "kind": "transition",
+   "d_hz": -130000.0,
+   "b_hz": 20000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 17774.96337890625,
+     "level_dbfs": -108.98168516493116,
+     "floor_dbfs_hz": -134.24177806737356,
+     "peak_abs_fs": 0.001934051513671875,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.56865427834985
+    },
+    {
+     "tone_hz": -17637.63427734375,
+     "level_dbfs": -109.43388600419709,
+     "floor_dbfs_hz": -134.37740310893713,
+     "peak_abs_fs": 0.0019130706787109375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -108.5904933706064
+    },
+    {
+     "tone_hz": -17578.125,
+     "level_dbfs": -110.87573472390889,
+     "floor_dbfs_hz": -134.36761373602505,
+     "peak_abs_fs": 0.0019168853759765625,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -109.02579821819701
+    }
+   ],
+   "chip_lo_mhz": 430.1392491149902
+  },
+  {
+   "kind": "transition",
+   "d_hz": 140000.0,
+   "b_hz": -10000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": -7193.756103515625,
+     "level_dbfs": -109.42276268891995,
+     "floor_dbfs_hz": -134.2022976830613,
+     "peak_abs_fs": 0.001934051513671875,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -111.89891269349567
+    },
+    {
+     "tone_hz": -9223.93798828125,
+     "level_dbfs": -110.78288623791812,
+     "floor_dbfs_hz": -134.195374918585,
+     "peak_abs_fs": 0.0019321441650390625,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.03222733314239
+    },
+    {
+     "tone_hz": 7724.761962890625,
+     "level_dbfs": -110.33649908656591,
+     "floor_dbfs_hz": -134.25241844804768,
+     "peak_abs_fs": 0.0019197463989257812,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.9353280854258
+    }
+   ],
+   "chip_lo_mhz": 429.8692491149902
+  },
+  {
+   "kind": "transition",
+   "d_hz": -140000.0,
+   "b_hz": 10000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 10558.319091796875,
+     "level_dbfs": -109.98425412219126,
+     "floor_dbfs_hz": -134.18986450251364,
+     "peak_abs_fs": 0.001911163330078125,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.48584248698516
+    },
+    {
+     "tone_hz": -7777.40478515625,
+     "level_dbfs": -111.12131936359974,
+     "floor_dbfs_hz": -134.20721606598661,
+     "peak_abs_fs": 0.0019207000732421875,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -109.20292777504754
+    },
+    {
+     "tone_hz": 7594.29931640625,
+     "level_dbfs": -110.5280279881496,
+     "floor_dbfs_hz": -134.18937232321238,
+     "peak_abs_fs": 0.0018949508666992188,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.48685513834435
+    }
+   ],
+   "chip_lo_mhz": 430.14924911499025
+  },
+  {
+   "kind": "alias",
+   "d_hz": 120000.0,
+   "b_hz": -30000.0,
+   "k": 1,
+   "reads": [
+    {
+     "tone_hz": 29880.523681640625,
+     "level_dbfs": -112.42714932346432,
+     "floor_dbfs_hz": -133.79847922961315,
+     "peak_abs_fs": 0.00191497802734375,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -112.4053623916347
+    },
+    {
+     "tone_hz": 30438.995361328125,
+     "level_dbfs": -113.84179402308868,
+     "floor_dbfs_hz": -133.86028088795263,
+     "peak_abs_fs": 0.0019025802612304688,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -110.76939965851332
+    },
+    {
+     "tone_hz": -30059.051513671875,
+     "level_dbfs": -112.30799625625824,
+     "floor_dbfs_hz": -133.8123536279718,
+     "peak_abs_fs": 0.0019350051879882812,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -114.08673871614177
+    }
+   ],
+   "chip_lo_mhz": 429.8892491149902
+  },
+  {
+   "kind": "alias",
+   "d_hz": 133000.0,
+   "b_hz": -17000.0,
+   "k": 1,
+   "reads": [
+    {
+     "tone_hz": -17882.537841796875,
+     "level_dbfs": -109.24023831232512,
+     "floor_dbfs_hz": -134.43149098571658,
+     "peak_abs_fs": 0.001911163330078125,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -107.91225090126717
+    },
+    {
+     "tone_hz": -17438.507080078125,
+     "level_dbfs": -108.49452738648884,
+     "floor_dbfs_hz": -134.2967782846957,
+     "peak_abs_fs": 0.0019044876098632812,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.7594183664994
+    },
+    {
+     "tone_hz": -17774.96337890625,
+     "level_dbfs": -107.25656481714809,
+     "floor_dbfs_hz": -134.41776534110846,
+     "peak_abs_fs": 0.0019292831420898438,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.03765817390591
+    }
+   ],
+   "chip_lo_mhz": 429.87624911499023
+  },
+  {
+   "kind": "alias",
+   "d_hz": 155000.0,
+   "b_hz": 5000.0,
+   "k": 1,
+   "reads": [
+    {
+     "tone_hz": -6408.69140625,
+     "level_dbfs": -110.95180292471818,
+     "floor_dbfs_hz": -133.6058464334712,
+     "peak_abs_fs": 0.001895904541015625,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -109.81229152079386
+    },
+    {
+     "tone_hz": 2066.802978515625,
+     "level_dbfs": -108.81774730493007,
+     "floor_dbfs_hz": -133.5574208503671,
+     "peak_abs_fs": 0.00191497802734375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.70167606655062
+    },
+    {
+     "tone_hz": -4145.050048828125,
+     "level_dbfs": -108.92421545851292,
+     "floor_dbfs_hz": -133.5700820714059,
+     "peak_abs_fs": 0.0018978118896484375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.65714808850171
+    }
+   ],
+   "chip_lo_mhz": 429.85424911499024
+  },
+  {
+   "kind": "alias",
+   "d_hz": 167000.0,
+   "b_hz": 17000.0,
+   "k": 1,
+   "reads": [
+    {
+     "tone_hz": -17768.096923828125,
+     "level_dbfs": -110.5450481294628,
+     "floor_dbfs_hz": -134.47124720465823,
+     "peak_abs_fs": 0.001926422119140625,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.95110404167984
+    },
+    {
+     "tone_hz": -17761.23046875,
+     "level_dbfs": -108.93252560502945,
+     "floor_dbfs_hz": -134.40832459500865,
+     "peak_abs_fs": 0.0019378662109375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -108.24056617917955
+    },
+    {
+     "tone_hz": -17873.382568359375,
+     "level_dbfs": -110.46772883533151,
+     "floor_dbfs_hz": -134.4533678396189,
+     "peak_abs_fs": 0.0019273757934570312,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.96240252661804
+    }
+   ],
+   "chip_lo_mhz": 429.84224911499024
+  },
+  {
+   "kind": "alias",
+   "d_hz": 180000.0,
+   "b_hz": 30000.0,
+   "k": 1,
+   "reads": [
+    {
+     "tone_hz": -30823.516845703125,
+     "level_dbfs": -113.05557218309646,
+     "floor_dbfs_hz": -133.8768028956881,
+     "peak_abs_fs": 0.0019292831420898438,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.89326795865267
+    },
+    {
+     "tone_hz": 31020.355224609375,
+     "level_dbfs": -111.1718736814017,
+     "floor_dbfs_hz": -133.69226138055504,
+     "peak_abs_fs": 0.0019788742065429688,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -112.15715229685694
+    },
+    {
+     "tone_hz": 30908.203125,
+     "level_dbfs": -112.44906681866289,
+     "floor_dbfs_hz": -133.70911214612553,
+     "peak_abs_fs": 0.001903533935546875,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -112.81049107156073
+    }
+   ],
+   "chip_lo_mhz": 429.82924911499026
+  },
+  {
+   "kind": "alias",
+   "d_hz": -180000.0,
+   "b_hz": -30000.0,
+   "k": -1,
+   "reads": [
+    {
+     "tone_hz": -30743.408203125,
+     "level_dbfs": -111.2569302170784,
+     "floor_dbfs_hz": -133.78110460149165,
+     "peak_abs_fs": 0.0019521713256835938,
+     "phase": -1,
+     "detected": false,
+     "other_sign_dbfs": -112.2946761172652
+    },
+    {
+     "tone_hz": 30445.86181640625,
+     "level_dbfs": -113.06338274233877,
+     "floor_dbfs_hz": -133.71834639822296,
+     "peak_abs_fs": 0.0019550323486328125,
+     "phase": 1,
+     "detected": false,
+     "other_sign_dbfs": -113.01808008256413
+    },
+    {
+     "tone_hz": 28781.890869140625,
+     "level_dbfs": -113.30275211063795,
+     "floor_dbfs_hz": -133.7069045555198,
+     "peak_abs_fs": 0.0019407272338867188,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.16346966095377
+    }
+   ],
+   "chip_lo_mhz": 430.1892491149902
+  },
+  {
+   "kind": "alias",
+   "d_hz": -167000.0,
+   "b_hz": -17000.0,
+   "k": -1,
+   "reads": [
+    {
+     "tone_hz": -18017.578125,
+     "level_dbfs": -110.10341240847762,
+     "floor_dbfs_hz": -134.50205413801896,
+     "peak_abs_fs": 0.0019311904907226562,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.43866218328583
+    },
+    {
+     "tone_hz": 17875.67138671875,
+     "level_dbfs": -108.6239740011473,
+     "floor_dbfs_hz": -134.3185478181933,
+     "peak_abs_fs": 0.0019216537475585938,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.28580112906452
+    },
+    {
+     "tone_hz": -18086.24267578125,
+     "level_dbfs": -109.713252718729,
+     "floor_dbfs_hz": -134.40139402136418,
+     "peak_abs_fs": 0.0019159317016601562,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.27415676287973
+    }
+   ],
+   "chip_lo_mhz": 430.17624911499024
+  },
+  {
+   "kind": "alias",
+   "d_hz": -145000.0,
+   "b_hz": 5000.0,
+   "k": -1,
+   "reads": [
+    {
+     "tone_hz": -5651.092529296875,
+     "level_dbfs": -109.48122167820792,
+     "floor_dbfs_hz": -133.50055853985086,
+     "peak_abs_fs": 0.0019092559814453125,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.75866755669783
+    },
+    {
+     "tone_hz": 4273.223876953125,
+     "level_dbfs": -109.44854150394194,
+     "floor_dbfs_hz": -133.51048270421953,
+     "peak_abs_fs": 0.0019378662109375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.91214634483912
+    },
+    {
+     "tone_hz": 4806.5185546875,
+     "level_dbfs": -109.11581824087342,
+     "floor_dbfs_hz": -133.51110636934283,
+     "peak_abs_fs": 0.0019216537475585938,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.79619266687493
+    }
+   ],
+   "chip_lo_mhz": 430.15424911499025
+  },
+  {
+   "kind": "alias",
+   "d_hz": -133000.0,
+   "b_hz": 17000.0,
+   "k": -1,
+   "reads": [
+    {
+     "tone_hz": 17974.090576171875,
+     "level_dbfs": -108.11654544226515,
+     "floor_dbfs_hz": -134.39867228358517,
+     "peak_abs_fs": 0.001949310302734375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.57924830629338
+    },
+    {
+     "tone_hz": -18003.84521484375,
+     "level_dbfs": -110.3245889034497,
+     "floor_dbfs_hz": -134.3928493159051,
+     "peak_abs_fs": 0.0019245147705078125,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -108.39617461359246
+    },
+    {
+     "tone_hz": 18150.32958984375,
+     "level_dbfs": -109.34413399474454,
+     "floor_dbfs_hz": -134.34855731155054,
+     "peak_abs_fs": 0.001934051513671875,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -107.76876094243039
+    }
+   ],
+   "chip_lo_mhz": 430.14224911499025
+  },
+  {
+   "kind": "alias",
+   "d_hz": -120000.0,
+   "b_hz": 30000.0,
+   "k": -1,
+   "reads": [
+    {
+     "tone_hz": 31354.522705078125,
+     "level_dbfs": -110.069977532015,
+     "floor_dbfs_hz": -133.7153290907988,
+     "peak_abs_fs": 0.0019254684448242188,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -112.9113781584885
+    },
+    {
+     "tone_hz": -30846.405029296875,
+     "level_dbfs": -113.18562162478854,
+     "floor_dbfs_hz": -133.7638937132318,
+     "peak_abs_fs": 0.0019598007202148438,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -112.36672471351037
+    },
+    {
+     "tone_hz": -30644.989013671875,
+     "level_dbfs": -111.29361579812141,
+     "floor_dbfs_hz": -133.76683487221007,
+     "peak_abs_fs": 0.0019092559814453125,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.49285999491195
+    }
+   ],
+   "chip_lo_mhz": 430.1292491149902
+  },
+  {
+   "kind": "alias",
+   "d_hz": 270000.0,
+   "b_hz": -30000.0,
+   "k": 2,
+   "reads": [
+    {
+     "tone_hz": 30546.56982421875,
+     "level_dbfs": -111.47379162235839,
+     "floor_dbfs_hz": -133.8496654221776,
+     "peak_abs_fs": 0.0019121170043945312,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -110.43202167462312
+    },
+    {
+     "tone_hz": 30738.83056640625,
+     "level_dbfs": -112.58782208076049,
+     "floor_dbfs_hz": -133.72282438456088,
+     "peak_abs_fs": 0.0019121170043945312,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.45220193246143
+    },
+    {
+     "tone_hz": 30322.265625,
+     "level_dbfs": -112.62885276813334,
+     "floor_dbfs_hz": -133.80751074306954,
+     "peak_abs_fs": 0.0019083023071289062,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -110.22307572351848
+    }
+   ],
+   "chip_lo_mhz": 429.73924911499023
+  },
+  {
+   "kind": "alias",
+   "d_hz": 283000.0,
+   "b_hz": -17000.0,
+   "k": 2,
+   "reads": [
+    {
+     "tone_hz": -17859.649658203125,
+     "level_dbfs": -109.15983526421056,
+     "floor_dbfs_hz": -134.42218372824075,
+     "peak_abs_fs": 0.0018825531005859375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.11068638313799
+    },
+    {
+     "tone_hz": 17209.625244140625,
+     "level_dbfs": -109.51213153738689,
+     "floor_dbfs_hz": -134.38565560804565,
+     "peak_abs_fs": 0.0019006729125976562,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.69573402774395
+    },
+    {
+     "tone_hz": 18104.55322265625,
+     "level_dbfs": -111.1541376693104,
+     "floor_dbfs_hz": -134.3451841803109,
+     "peak_abs_fs": 0.0019102096557617188,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -110.20837101030706
+    }
+   ],
+   "chip_lo_mhz": 429.72624911499025
+  },
+  {
+   "kind": "alias",
+   "d_hz": 305000.0,
+   "b_hz": 5000.0,
+   "k": 2,
+   "reads": [
+    {
+     "tone_hz": -3971.099853515625,
+     "level_dbfs": -110.97134994360823,
+     "floor_dbfs_hz": -133.5312850671074,
+     "peak_abs_fs": 0.0019550323486328125,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -108.71243689894071
+    },
+    {
+     "tone_hz": 2398.681640625,
+     "level_dbfs": -109.55506493780229,
+     "floor_dbfs_hz": -133.54340667748073,
+     "peak_abs_fs": 0.0019207000732421875,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.80278776646794
+    },
+    {
+     "tone_hz": 4552.459716796875,
+     "level_dbfs": -110.26227314758472,
+     "floor_dbfs_hz": -133.5783755816849,
+     "peak_abs_fs": 0.0019311904907226562,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -110.03771666950627
+    }
+   ],
+   "chip_lo_mhz": 429.70424911499026
+  },
+  {
+   "kind": "alias",
+   "d_hz": 317000.0,
+   "b_hz": 17000.0,
+   "k": 2,
+   "reads": [
+    {
+     "tone_hz": -17612.457275390625,
+     "level_dbfs": -111.5402224662192,
+     "floor_dbfs_hz": -134.29632828380116,
+     "peak_abs_fs": 0.0019283294677734375,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -109.10325424721913
+    },
+    {
+     "tone_hz": 17825.3173828125,
+     "level_dbfs": -107.94409730327123,
+     "floor_dbfs_hz": -134.39245199163238,
+     "peak_abs_fs": 0.0019502639770507812,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -109.22160388921397
+    },
+    {
+     "tone_hz": -17951.202392578125,
+     "level_dbfs": -108.83675166098345,
+     "floor_dbfs_hz": -134.43082304184074,
+     "peak_abs_fs": 0.0020055770874023438,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -106.36584721815265
+    }
+   ],
+   "chip_lo_mhz": 429.69224911499026
+  },
+  {
+   "kind": "alias",
+   "d_hz": 330000.0,
+   "b_hz": 30000.0,
+   "k": 2,
+   "reads": [
+    {
+     "tone_hz": -30532.8369140625,
+     "level_dbfs": -113.14700046578312,
+     "floor_dbfs_hz": -133.72653095356978,
+     "peak_abs_fs": 0.0019330978393554688,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -113.83122029203236
+    },
+    {
+     "tone_hz": -30743.408203125,
+     "level_dbfs": -111.70448230889355,
+     "floor_dbfs_hz": -133.8172233759006,
+     "peak_abs_fs": 0.001956939697265625,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.37576740757437
+    },
+    {
+     "tone_hz": -30709.075927734375,
+     "level_dbfs": -112.56513856530185,
+     "floor_dbfs_hz": -133.86620026355467,
+     "peak_abs_fs": 0.0019464492797851562,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -113.58939052393204
+    }
+   ],
+   "chip_lo_mhz": 429.6792491149902
+  },
+  {
+   "kind": "alias",
+   "d_hz": -330000.0,
+   "b_hz": -30000.0,
+   "k": -2,
+   "reads": [
+    {
+     "tone_hz": 30496.2158203125,
+     "level_dbfs": -112.62968393932792,
+     "floor_dbfs_hz": -133.79968185054958,
+     "peak_abs_fs": 0.0019378662109375,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -110.02898193127905
+    },
+    {
+     "tone_hz": -29756.927490234375,
+     "level_dbfs": -112.83438516897165,
+     "floor_dbfs_hz": -133.71113642349613,
+     "peak_abs_fs": 0.00189971923828125,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -114.13813799714666
+    },
+    {
+     "tone_hz": 30338.287353515625,
+     "level_dbfs": -112.98391456996036,
+     "floor_dbfs_hz": -133.77193255909,
+     "peak_abs_fs": 0.0019292831420898438,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.35637463012472
+    }
+   ],
+   "chip_lo_mhz": 430.33924911499025
+  },
+  {
+   "kind": "alias",
+   "d_hz": -317000.0,
+   "b_hz": -17000.0,
+   "k": -2,
+   "reads": [
+    {
+     "tone_hz": 18157.196044921875,
+     "level_dbfs": -109.88526673024369,
+     "floor_dbfs_hz": -134.3524271342287,
+     "peak_abs_fs": 0.0019254684448242188,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -106.62189090230501
+    },
+    {
+     "tone_hz": -18088.531494140625,
+     "level_dbfs": -107.62798141021037,
+     "floor_dbfs_hz": -134.40453281278903,
+     "peak_abs_fs": 0.001926422119140625,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.02748522922205
+    },
+    {
+     "tone_hz": -18555.450439453125,
+     "level_dbfs": -108.29421006505241,
+     "floor_dbfs_hz": -134.35561882499397,
+     "peak_abs_fs": 0.00189971923828125,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -108.68099228239984
+    }
+   ],
+   "chip_lo_mhz": 430.3262491149902
+  },
+  {
+   "kind": "alias",
+   "d_hz": -295000.0,
+   "b_hz": 5000.0,
+   "k": -2,
+   "reads": [
+    {
+     "tone_hz": -2677.91748046875,
+     "level_dbfs": -110.59996888257443,
+     "floor_dbfs_hz": -133.43784854424567,
+     "peak_abs_fs": 0.0019922256469726562,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -110.59470807142333
+    },
+    {
+     "tone_hz": 2803.802490234375,
+     "level_dbfs": -110.04361864617286,
+     "floor_dbfs_hz": -133.4168585539014,
+     "peak_abs_fs": 0.0018978118896484375,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -108.65572215895634
+    },
+    {
+     "tone_hz": 7198.333740234375,
+     "level_dbfs": -109.75852017345284,
+     "floor_dbfs_hz": -133.49491442655685,
+     "peak_abs_fs": 0.0019254684448242188,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -111.15051899491601
+    }
+   ],
+   "chip_lo_mhz": 430.3042491149902
+  },
+  {
+   "kind": "alias",
+   "d_hz": -283000.0,
+   "b_hz": 17000.0,
+   "k": -2,
+   "reads": [
+    {
+     "tone_hz": -18292.236328125,
+     "level_dbfs": -111.98302908632557,
+     "floor_dbfs_hz": -134.38697710677698,
+     "peak_abs_fs": 0.0019025802612304688,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -108.84299650853328
+    },
+    {
+     "tone_hz": -18164.0625,
+     "level_dbfs": -110.4479506507248,
+     "floor_dbfs_hz": -134.4341945628067,
+     "peak_abs_fs": 0.0018892288208007812,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -110.2832082794369
+    },
+    {
+     "tone_hz": -18177.79541015625,
+     "level_dbfs": -109.48963826955057,
+     "floor_dbfs_hz": -134.38285112364207,
+     "peak_abs_fs": 0.0019435882568359375,
+     "phase": 0,
+     "detected": true,
+     "other_sign_dbfs": -108.2213585118003
+    }
+   ],
+   "chip_lo_mhz": 430.2922491149902
+  },
+  {
+   "kind": "alias",
+   "d_hz": -270000.0,
+   "b_hz": 30000.0,
+   "k": -2,
+   "reads": [
+    {
+     "tone_hz": -30271.91162109375,
+     "level_dbfs": -114.55970398288885,
+     "floor_dbfs_hz": -133.70406145085119,
+     "peak_abs_fs": 0.0018835067749023438,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -113.1952384204368
+    },
+    {
+     "tone_hz": -30006.40869140625,
+     "level_dbfs": -110.82119442176301,
+     "floor_dbfs_hz": -133.7848880608659,
+     "peak_abs_fs": 0.0019235610961914062,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -111.03237295345416
+    },
+    {
+     "tone_hz": -30514.5263671875,
+     "level_dbfs": -112.20838418069796,
+     "floor_dbfs_hz": -133.76498496185846,
+     "peak_abs_fs": 0.0019016265869140625,
+     "phase": 0,
+     "detected": false,
+     "other_sign_dbfs": -112.62664271025079
+    }
+   ],
+   "chip_lo_mhz": 430.27924911499025
+  },
+  {
+   "kind": "centre",
+   "d_hz": 10000.0,
+   "b_hz": 10000.0,
+   "k": 0,
+   "reads": [
+    {
+     "tone_hz": 10054.779052734375,
+     "level_dbfs": -64.49253125892872,
+     "floor_dbfs_hz": -134.07145262671423,
+     "peak_abs_fs": 0.0025424957275390625,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -104.00036419705616
+    },
+    {
+     "tone_hz": 10054.779052734375,
+     "level_dbfs": -64.4935241261625,
+     "floor_dbfs_hz": -134.16406092847825,
+     "peak_abs_fs": 0.0026369094848632812,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -105.3517491578461
+    },
+    {
+     "tone_hz": 10054.779052734375,
+     "level_dbfs": -64.49508877807298,
+     "floor_dbfs_hz": -134.1476879300335,
+     "peak_abs_fs": 0.0025625228881835938,
+     "phase": 1,
+     "detected": true,
+     "other_sign_dbfs": -106.168075969373
+    }
+   ],
+   "chip_lo_mhz": 429.9992491149902
+  }
+ ],
+ "freq_corr_hz": -750.885009765625,
+ "analysis": {
+  "reference_dbfs": -64.32567418376318,
+  "inband": [
+   {
+    "b_hz": -70000,
+    "level_dbfs": -85.88857902769162,
+    "std_db": 0.00828013793852112,
+    "n": 3,
+    "droop_db": -21.562904843928436
+   },
+   {
+    "b_hz": -60000,
+    "level_dbfs": -79.7194233266897,
+    "std_db": 0.0035890785171545413,
+    "n": 3,
+    "droop_db": -15.39374914292651
+   },
+   {
+    "b_hz": -50000,
+    "level_dbfs": -74.7182672941369,
+    "std_db": 0.008008045243335404,
+    "n": 3,
+    "droop_db": -10.39259311037371
+   },
+   {
+    "b_hz": -40000,
+    "level_dbfs": -70.76330509487764,
+    "std_db": 0.013005790938294022,
+    "n": 3,
+    "droop_db": -6.437630911114454
+   },
+   {
+    "b_hz": -35000,
+    "level_dbfs": -69.16145280208787,
+    "std_db": 0.0061300928367223435,
+    "n": 3,
+    "droop_db": -4.835778618324682
+   },
+   {
+    "b_hz": -30000,
+    "level_dbfs": -67.75591107915095,
+    "std_db": 0.00849459469994047,
+    "n": 3,
+    "droop_db": -3.4302368953877647
+   },
+   {
+    "b_hz": -25000,
+    "level_dbfs": -66.61891115976886,
+    "std_db": 0.009698589308713758,
+    "n": 3,
+    "droop_db": -2.293236976005673
+   },
+   {
+    "b_hz": -20000,
+    "level_dbfs": -65.69033169168326,
+    "std_db": 0.0025280477956421926,
+    "n": 3,
+    "droop_db": -1.3646575079200716
+   },
+   {
+    "b_hz": -17000,
+    "level_dbfs": -65.20986842098921,
+    "std_db": 0.01580319853405405,
+    "n": 3,
+    "droop_db": -0.8841942372260263
+   },
+   {
+    "b_hz": -14000,
+    "level_dbfs": -64.83715825699467,
+    "std_db": 0.004020271821361978,
+    "n": 3,
+    "droop_db": -0.511484073231486
+   },
+   {
+    "b_hz": -10000,
+    "level_dbfs": -64.42706739734308,
+    "std_db": 0.008714230383031641,
+    "n": 3,
+    "droop_db": -0.10139321357989672
+   },
+   {
+    "b_hz": -5000,
+    "level_dbfs": -64.10333033721089,
+    "std_db": 0.011248843509763158,
+    "n": 3,
+    "droop_db": 0.22234384655229178
+   },
+   {
+    "b_hz": 5000,
+    "level_dbfs": -64.10152850367253,
+    "std_db": 0.00422250899110751,
+    "n": 3,
+    "droop_db": 0.2241456800906576
+   },
+   {
+    "b_hz": 10000,
+    "level_dbfs": -64.44070628811751,
+    "std_db": 0.0493074031419689,
+    "n": 9,
+    "droop_db": -0.1150321043543272
+   },
+   {
+    "b_hz": 14000,
+    "level_dbfs": -64.83233094771686,
+    "std_db": 0.017306262485005042,
+    "n": 3,
+    "droop_db": -0.5066567639536714
+   },
+   {
+    "b_hz": 17000,
+    "level_dbfs": -65.20425794514317,
+    "std_db": 0.009413013632819968,
+    "n": 3,
+    "droop_db": -0.8785837613799856
+   },
+   {
+    "b_hz": 20000,
+    "level_dbfs": -65.7029437386047,
+    "std_db": 0.006709725242159522,
+    "n": 3,
+    "droop_db": -1.3772695548415186
+   },
+   {
+    "b_hz": 25000,
+    "level_dbfs": -66.63296356434587,
+    "std_db": 0.013647222765298768,
+    "n": 3,
+    "droop_db": -2.307289380582688
+   },
+   {
+    "b_hz": 30000,
+    "level_dbfs": -67.77969767137586,
+    "std_db": 0.015807700334440063,
+    "n": 3,
+    "droop_db": -3.454023487612673
+   },
+   {
+    "b_hz": 35000,
+    "level_dbfs": -69.1895125414477,
+    "std_db": 0.01519931794870475,
+    "n": 3,
+    "droop_db": -4.863838357684514
+   },
+   {
+    "b_hz": 40000,
+    "level_dbfs": -70.79482262212952,
+    "std_db": 0.013917941128362485,
+    "n": 3,
+    "droop_db": -6.469148438366332
+   },
+   {
+    "b_hz": 50000,
+    "level_dbfs": -74.7349804700036,
+    "std_db": 0.00987388369835307,
+    "n": 3,
+    "droop_db": -10.409306286240422
+   },
+   {
+    "b_hz": 60000,
+    "level_dbfs": -79.7500040883608,
+    "std_db": 0.009659043254616837,
+    "n": 3,
+    "droop_db": -15.424329904597613
+   },
+   {
+    "b_hz": 70000,
+    "level_dbfs": -85.93648347116711,
+    "std_db": 0.005426920273115735,
+    "n": 3,
+    "droop_db": -21.610809287403924
+   }
+  ],
+  "rows": [
+   {
+    "kind": "transition",
+    "d_hz": 80000.0,
+    "b_hz": -70000.0,
+    "k": 0,
+    "level_dbfs": -93.53811700446984,
+    "std_db": 0.006045229356765684,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -132.98982239912064,
+    "inband_dbfs": -85.88857902769162,
+    "rejection_db": 7.64953797677822,
+    "bound": "measured"
+   },
+   {
+    "kind": "transition",
+    "d_hz": -80000.0,
+    "b_hz": 70000.0,
+    "k": 0,
+    "level_dbfs": -93.43364052860794,
+    "std_db": 0.0275772263789659,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -132.94324548326875,
+    "inband_dbfs": -85.93648347116711,
+    "rejection_db": 7.49715705744083,
+    "bound": "measured"
+   },
+   {
+    "kind": "transition",
+    "d_hz": 90000.0,
+    "b_hz": -60000.0,
+    "k": 0,
+    "level_dbfs": -102.79520969707598,
+    "std_db": 0.15048420444648672,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -131.85371047664276,
+    "inband_dbfs": -79.7194233266897,
+    "rejection_db": 23.075786370386282,
+    "bound": "measured"
+   },
+   {
+    "kind": "transition",
+    "d_hz": -90000.0,
+    "b_hz": 60000.0,
+    "k": 0,
+    "level_dbfs": -102.69216012254361,
+    "std_db": 0.26476578729789924,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -131.88893126438936,
+    "inband_dbfs": -79.7500040883608,
+    "rejection_db": 22.942156034182815,
+    "bound": "measured"
+   },
+   {
+    "kind": "transition",
+    "d_hz": 100000.0,
+    "b_hz": -50000.0,
+    "k": 0,
+    "level_dbfs": -114.79203787394432,
+    "std_db": 1.7307750448529358,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -131.12621689396892,
+    "inband_dbfs": -74.7182672941369,
+    "rejection_db": 32.90794959983202,
+    "bound": "at least"
+   },
+   {
+    "kind": "transition",
+    "d_hz": -100000.0,
+    "b_hz": 50000.0,
+    "k": 0,
+    "level_dbfs": -113.41022494872323,
+    "std_db": 0.4837955573887811,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -131.01330730328095,
+    "inband_dbfs": -74.7349804700036,
+    "rejection_db": 32.77832683327735,
+    "bound": "at least"
+   },
+   {
+    "kind": "transition",
+    "d_hz": 115000.0,
+    "b_hz": -35000.0,
+    "k": 0,
+    "level_dbfs": -114.51662253102326,
+    "std_db": 1.0399089844783784,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.22164212993096,
+    "inband_dbfs": -69.16145280208787,
+    "rejection_db": 40.56018932784309,
+    "bound": "at least"
+   },
+   {
+    "kind": "transition",
+    "d_hz": -115000.0,
+    "b_hz": 35000.0,
+    "k": 0,
+    "level_dbfs": -114.95846725833336,
+    "std_db": 1.2670413238009568,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.23357522364086,
+    "inband_dbfs": -69.1895125414477,
+    "rejection_db": 40.54406268219316,
+    "bound": "at least"
+   },
+   {
+    "kind": "transition",
+    "d_hz": 130000.0,
+    "b_hz": -20000.0,
+    "k": 0,
+    "level_dbfs": -109.95333869580055,
+    "std_db": 0.8327560367451835,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -134.29835923851545,
+    "inband_dbfs": -65.69033169168326,
+    "rejection_db": 43.43409953820225,
+    "bound": "at least"
+   },
+   {
+    "kind": "transition",
+    "d_hz": -130000.0,
+    "b_hz": 20000.0,
+    "k": 0,
+    "level_dbfs": -109.76376863101238,
+    "std_db": 0.989177862455407,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -134.32893163744527,
+    "inband_dbfs": -65.7029437386047,
+    "rejection_db": 43.27874142632646,
+    "bound": "at least"
+   },
+   {
+    "kind": "transition",
+    "d_hz": 140000.0,
+    "b_hz": -10000.0,
+    "k": 0,
+    "level_dbfs": -110.18071600446801,
+    "std_db": 0.6933147147117189,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -134.21669701656467,
+    "inband_dbfs": -64.42706739734308,
+    "rejection_db": 44.995695291576865,
+    "bound": "at least"
+   },
+   {
+    "kind": "transition",
+    "d_hz": -140000.0,
+    "b_hz": 10000.0,
+    "k": 0,
+    "level_dbfs": -110.54453382464688,
+    "std_db": 0.5687122935049728,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -134.19548429723753,
+    "inband_dbfs": -64.44070628811751,
+    "rejection_db": 45.54354783407375,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 120000.0,
+    "b_hz": -30000.0,
+    "k": 1,
+    "level_dbfs": -112.85897986760374,
+    "std_db": 0.8532245375763229,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.82370458184585,
+    "inband_dbfs": -67.75591107915095,
+    "rejection_db": 42.5677935026949,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 133000.0,
+    "b_hz": -17000.0,
+    "k": 1,
+    "level_dbfs": -108.33044350532067,
+    "std_db": 1.0019644574092275,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -134.38201153717358,
+    "inband_dbfs": -65.20986842098921,
+    "rejection_db": 43.12057508433146,
+    "bound": "measured"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 155000.0,
+    "b_hz": 5000.0,
+    "k": 1,
+    "level_dbfs": -109.5645885627204,
+    "std_db": 1.2025417379582055,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -133.57778311841471,
+    "inband_dbfs": -64.10152850367253,
+    "rejection_db": 44.71621880125754,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 167000.0,
+    "b_hz": 17000.0,
+    "k": 1,
+    "level_dbfs": -109.98176752327458,
+    "std_db": 0.9094921772963678,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -134.44431321309526,
+    "inband_dbfs": -65.20425794514317,
+    "rejection_db": 44.777509578131415,
+    "bound": "measured"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 180000.0,
+    "b_hz": 30000.0,
+    "k": 1,
+    "level_dbfs": -112.22550422772035,
+    "std_db": 0.9615431271521149,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.75939214078957,
+    "inband_dbfs": -67.77969767137586,
+    "rejection_db": 42.479694469413715,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -180000.0,
+    "b_hz": -30000.0,
+    "k": -1,
+    "level_dbfs": -112.54102169001838,
+    "std_db": 1.1184778079058377,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.73545185174478,
+    "inband_dbfs": -67.75591107915095,
+    "rejection_db": 42.479540772593836,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -167000.0,
+    "b_hz": -17000.0,
+    "k": -1,
+    "level_dbfs": -109.48021304278465,
+    "std_db": 0.766756231271847,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -134.40733199252549,
+    "inband_dbfs": -65.20986842098921,
+    "rejection_db": 44.270344621795445,
+    "bound": "measured"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -145000.0,
+    "b_hz": 5000.0,
+    "k": -1,
+    "level_dbfs": -109.34852714100776,
+    "std_db": 0.20219315665673013,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -133.5073825378044,
+    "inband_dbfs": -64.10152850367253,
+    "rejection_db": 45.24699863733524,
+    "bound": "measured"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -133000.0,
+    "b_hz": 17000.0,
+    "k": -1,
+    "level_dbfs": -109.26175611348646,
+    "std_db": 1.1063243503197349,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -134.38002630368024,
+    "inband_dbfs": -65.20425794514317,
+    "rejection_db": 44.05749816834329,
+    "bound": "measured"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -120000.0,
+    "b_hz": 30000.0,
+    "k": -1,
+    "level_dbfs": -111.516404984975,
+    "std_db": 1.5697247512041133,
+    "n": 3,
+    "detected_reads": 1,
+    "floor_dbfs_hz": -133.7486858920802,
+    "inband_dbfs": -67.77969767137586,
+    "rejection_db": 42.290279860639146,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 270000.0,
+    "b_hz": -30000.0,
+    "k": 2,
+    "level_dbfs": -112.23015549041742,
+    "std_db": 0.6553515125529734,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.79333351660267,
+    "inband_dbfs": -67.75591107915095,
+    "rejection_db": 42.537422437451724,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 283000.0,
+    "b_hz": -17000.0,
+    "k": 2,
+    "level_dbfs": -109.94203482363595,
+    "std_db": 1.0643886261101068,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -134.3843411721991,
+    "inband_dbfs": -65.20986842098921,
+    "rejection_db": 43.94996684322135,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 305000.0,
+    "b_hz": 5000.0,
+    "k": 2,
+    "level_dbfs": -110.26289600966508,
+    "std_db": 0.7081427083473821,
+    "n": 3,
+    "detected_reads": 1,
+    "floor_dbfs_hz": -133.551022442091,
+    "inband_dbfs": -64.10152850367253,
+    "rejection_db": 45.45353643412976,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 317000.0,
+    "b_hz": 17000.0,
+    "k": 2,
+    "level_dbfs": -109.44035714349131,
+    "std_db": 1.8725073379781556,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -134.37320110575808,
+    "inband_dbfs": -65.20425794514317,
+    "rejection_db": 42.739839358128066,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": 330000.0,
+    "b_hz": 30000.0,
+    "k": 2,
+    "level_dbfs": -112.47220711332618,
+    "std_db": 0.7257353851878493,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.80331819767503,
+    "inband_dbfs": -67.77969767137586,
+    "rejection_db": 42.52362052629917,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -330000.0,
+    "b_hz": -30000.0,
+    "k": -2,
+    "level_dbfs": -112.81599455941996,
+    "std_db": 0.17782996319328814,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.76091694437858,
+    "inband_dbfs": -67.75591107915095,
+    "rejection_db": 42.50500586522763,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -317000.0,
+    "b_hz": -17000.0,
+    "k": -2,
+    "level_dbfs": -108.60248606850216,
+    "std_db": 1.159788698313917,
+    "n": 3,
+    "detected_reads": 3,
+    "floor_dbfs_hz": -134.37085959067056,
+    "inband_dbfs": -65.20986842098921,
+    "rejection_db": 43.39261764751295,
+    "bound": "measured"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -295000.0,
+    "b_hz": 5000.0,
+    "k": -2,
+    "level_dbfs": -110.13403590073337,
+    "std_db": 0.4279491120008251,
+    "n": 3,
+    "detected_reads": 1,
+    "floor_dbfs_hz": -133.44987384156798,
+    "inband_dbfs": -64.10152850367253,
+    "rejection_db": 45.65699166978031,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -283000.0,
+    "b_hz": 17000.0,
+    "k": -2,
+    "level_dbfs": -110.64020600220033,
+    "std_db": 1.2577642988345272,
+    "n": 3,
+    "detected_reads": 2,
+    "floor_dbfs_hz": -134.40134093107525,
+    "inband_dbfs": -65.20425794514317,
+    "rejection_db": 44.2853803244074,
+    "bound": "at least"
+   },
+   {
+    "kind": "alias",
+    "d_hz": -270000.0,
+    "b_hz": 30000.0,
+    "k": -2,
+    "level_dbfs": -112.52976086178329,
+    "std_db": 1.8898612814215714,
+    "n": 3,
+    "detected_reads": 0,
+    "floor_dbfs_hz": -133.75131149119184,
+    "inband_dbfs": -67.77969767137586,
+    "rejection_db": 42.471613819815985,
+    "bound": "at least"
+   }
+  ],
+  "drift": {
+   "levels_dbfs": [
+    -64.39433800883329,
+    -64.49371472105473
+   ],
+   "max_minus_min_db": 0.09937671222144218
+  },
+  "edge_17k": {
+   "plus": {
+    "droop_db": -0.8785837613799856,
+    "std_db": 0.009413013632819968
+   },
+   "minus": {
+    "droop_db": -0.8841942372260263,
+    "std_db": 0.01580319853405405
+   }
+  },
+  "alias_into_channel_min_rejection_db": 42.739839358128066,
+  "alias_into_channel_bound": "at least",
+  "worst_row": {
+   "d_hz": -80000.0,
+   "b_hz": 70000.0,
+   "rejection_db": 7.49715705744083,
+   "bound": "measured"
+  }
+ },
+ "channel_meaning": "droop at +-17 kHz against the centre: {'plus': -0.88, 'minus': -0.88} dB; the 34 kHz channel's edge sees this much slope, an equalizer with 15 T/2 taps absorbs a smooth droop; alias into the channel: at least 42.7 dB down (at least)",
+ "end": {
+  "rc": 0,
+  "summary": [
+   "PASS  mode_tx_off: MODE 1: tx_enable 0, driver_enable 0",
+   "PASS  txfe1_zero: TXFE1 bits 6-0 = 0",
+   "SUMMARY group3_end: OK (2 pass, 0 fail) -> /home/klaus/work/hat0084_group3_end_summary.json"
+  ]
+ },
+ "stop": null,
+ "end_ok": true,
+ "stop_time": "2026-12-09T22:20:44.417463+00:00"
+}

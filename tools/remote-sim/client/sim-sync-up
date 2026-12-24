@@ -1,0 +1,65 @@
+#!/bin/bash
+# Copy the whole repo folder to the container, including files ignored by git.
+# Skips only .git and Python/pytest caches. Never overwrites newer remote files.
+# Deletes on the box only files that an earlier sync sent from here and that git (the working tree) no longer has (task 0096 F1):
+# the manifest /work/modern-packet-radio/.sync-manifest lists what was sent (tracked + untracked-not-ignored); results, logs, build
+# directories and files made on the box are never in it. Logic and protected patterns: tools/sync_manifest.py.
+# Usage: sim-sync-up [--check] [REPO_DIR]      default: current directory
+#   --check   send nothing; list the files on the box in the source trees (cpp/src cpp/tools cpp/tests cpp/generated cpp/test_framework
+#             tests tnc modem sim apps tools docs) that the working tree does not have; exit 1 if there are any.
+# First run (no manifest): the stale files found by the check, of source suffixes only, are removed and listed.
+# Test without the box: SIM_BOX_HOST=local SIM_BOX_ROOT=/scratch/dir (the "box" is a local directory).
+set -euo pipefail
+CHECK=0
+[ "${1:-}" = "--check" ] && { CHECK=1; shift; }
+REPO=${1:-.}
+[ -f "$REPO/CLAUDE.md" ] && [ -d "$REPO/modem" ] || { echo "not the modern-packet-radio repo: $REPO" >&2; exit 1; }
+HERE=$(dirname "$(readlink -f "$0")")
+PY="$HERE/../../sync_manifest.py"
+HOST=${SIM_BOX_HOST:-sim-box}
+ROOT=${SIM_BOX_ROOT:-/work/modern-packet-radio}
+if [ "$HOST" = local ]; then
+    rexec() { bash -c "$1"; }
+    DEST="$ROOT/"
+else
+    rexec() { ssh "$HOST" "$1"; }
+    DEST="$HOST:$ROOT/"
+fi
+TREES="cpp/src cpp/tools cpp/tests cpp/generated cpp/test_framework tests tnc modem sim apps tools docs"
+TMP=$(mktemp -d "${TMPDIR:-/tmp}/simsync.XXXXXX"); trap 'rm -rf "$TMP"' EXIT
+list_extra() {   # box files in the source trees that the working tree does not have (NUL separated on stdout)
+    rexec "cd $(printf '%q' "$ROOT") 2>/dev/null && for t in $TREES; do [ -d \$t ] && find \$t -type f -print0; done; true" | python3 "$PY" extra "$REPO"
+}
+if [ $CHECK -eq 1 ]; then
+    list_extra > "$TMP/extra"
+    if [ -s "$TMP/extra" ]; then
+        echo "files on the box that git / the working tree does not have:" >&2
+        tr '\0' '\n' < "$TMP/extra" >&2
+        exit 1
+    fi
+    echo "box source trees match the working tree"
+    exit 0
+fi
+python3 "$PY" manifest "$REPO" > "$TMP/new"
+rsync -az --update --partial --stats \
+    --exclude '.git/' --exclude '__pycache__/' --exclude '.pytest_cache/' --exclude '.venv/' \
+    "$REPO"/ "$DEST" | grep -E 'Number of regular files transferred|Total transferred file size'
+if rexec "cat $(printf '%q' "$ROOT")/.sync-manifest" > "$TMP/old" 2>/dev/null; then
+    python3 "$PY" stale "$TMP/old" "$TMP/new" > "$TMP/del"
+else    # first run: no manifest, the stale files are those the check finds (source suffixes only)
+    echo "sim-sync-up: no manifest on the box yet: removing stale source files found by the check" >&2
+    list_extra | python3 -c '
+import sys
+sys.path.insert(0, sys.argv[1])
+import sync_manifest as m
+for p in sys.stdin.read().split("\0"):
+    if p and p.endswith(m.SOURCE_SUFFIXES):
+        sys.stdout.write(p + "\0")' "$HERE/../.." > "$TMP/del"
+fi
+if [ -s "$TMP/del" ]; then
+    echo "sim-sync-up: deleting on the box (no longer in the working tree):" >&2
+    tr '\0' '\n' < "$TMP/del" | sed 's/^/  /' >&2
+    # paths were validated by sync_manifest (relative, inside the repo, not protected); removed relative to the root
+    < "$TMP/del" rexec "cd $(printf '%q' "$ROOT") && xargs -0 rm -f --"
+fi
+< "$TMP/new" rexec "cat > $(printf '%q' "$ROOT")/.sync-manifest"

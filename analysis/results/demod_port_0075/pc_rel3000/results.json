@@ -1,0 +1,179 @@
+{
+ "params": {
+  "cases": 3000,
+  "chunk": 20,
+  "seed": 75077,
+  "jobs": 2,
+  "binary": "demod_port_check_cc0b660cd643"
+ },
+ "wall_seconds": 199.9,
+ "cases_per_second": 15.007,
+ "cpu_seconds_python": 349.8,
+ "cpu_seconds_cpp": 48.6,
+ "totals": {
+  "cases": 3000,
+  "bad_cases": 0,
+  "errors": 0,
+  "groups": 3090,
+  "skipped_python_error": 0,
+  "busy_groups": 0
+ },
+ "counts": {
+  "found": 3090,
+  "header_ok": 2919,
+  "header_failed": 171,
+  "header_only": 504,
+  "payload_decoded": 2415,
+  "truncated": 0,
+  "codewords": 3959,
+  "codewords_ok": 3075,
+  "user_bytes_compared": 802769,
+  "clock_searched": 971,
+  "no_python_burst": 0,
+  "too_long": 0,
+  "cw_both_fail": 884,
+  "tie_skipped_groups": 0,
+  "rounds_gt1": 187,
+  "hdr_taps": [
+   0,
+   1319,
+   0,
+   850,
+   0,
+   709,
+   0,
+   0,
+   0,
+   212
+  ],
+  "pay_taps": [
+   0,
+   569,
+   0,
+   972,
+   0,
+   463,
+   0,
+   0,
+   0,
+   411
+  ]
+ },
+ "fails": {
+  "stage_ran": 0,
+  "found": 0,
+  "refine_start": 0,
+  "refine_start_f": 0,
+  "refine_cfo": 0,
+  "hdr_ok": 0,
+  "hdr_fields": 0,
+  "hdr_taps": 0,
+  "hdr_sinr": 0,
+  "hdr_z": 0,
+  "pay_status": 0,
+  "pay_ncw": 0,
+  "clock_argmin": 0,
+  "sfo": 0,
+  "pay_taps": 0,
+  "pay_half": 0,
+  "pay_sinr": 0,
+  "pay_nv": 0,
+  "pay_z": 0,
+  "cw_ok": 0,
+  "user_bytes": 0,
+  "payload_ok": 0,
+  "sinr_pay": 0,
+  "cpp_error": 0
+ },
+ "fail_total": 0,
+ "ties": {
+  "refine_start": [
+   0,
+   0.0,
+   0
+  ],
+  "tap_select": [
+   0,
+   0.0,
+   0
+  ],
+  "static_local": [
+   0,
+   0.0,
+   0
+  ],
+  "clock_grid_argmin": [
+   0,
+   0.0,
+   0
+  ],
+  "half_window": [
+   0,
+   0.0,
+   0
+  ],
+  "decode_quant_edge": [
+   0,
+   0.0,
+   0
+  ]
+ },
+ "max_errors": {
+  "hdr_sinr_db": 2.42204e-05,
+  "pay_z_rel_rms": 1.28811e-05,
+  "pay_sinr_pilot_db": 0.000228776,
+  "hdr_z_rel_rms": 3.7219e-06,
+  "sfo_ppm": 0.00809082,
+  "pay_sinr_train_db": 8.60024e-05,
+  "hdr_sinr_train_db": 1.72879e-05,
+  "clock_cost_rel": 0.000452309,
+  "cfo_hz": 2.41825e-06,
+  "pay_sinr_db": 0.000173748,
+  "pay_nv_rel": 4.36165e-05,
+  "start_f": 7.08616e-05
+ },
+ "coverage": {
+  "kinds": {
+   "data": 2145,
+   "ack": 418,
+   "noise": 139,
+   "two": 298
+  },
+  "modes": {
+   "9": 232,
+   "7": 229,
+   "4": 232,
+   "5": 220,
+   "1": 213,
+   "3": 239,
+   "2": 232,
+   "0": 256,
+   "10": 238,
+   "8": 246,
+   "6": 178
+  },
+  "rates": {
+   "0": 1493,
+   "1": 655,
+   "2": 367
+  },
+  "scenarios": {
+   "STRESS": 423,
+   "clean": 1642,
+   "ALPINE": 935
+  },
+  "samples": 124305522,
+  "groups": 3090,
+  "found": 3090,
+  "hdr_ok": 2919,
+  "pay_stage": 2415,
+  "pay_ok": 1869,
+  "python_errors": 0,
+  "low_snr": 251,
+  "n_user_gt_2048": 92,
+  "cfo_abs_gt5k": 141
+ },
+ "checker_failures": [],
+ "first_mismatches": [],
+ "pass": true
+}

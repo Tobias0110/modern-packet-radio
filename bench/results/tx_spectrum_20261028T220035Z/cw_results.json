@@ -1,0 +1,86 @@
+{
+ "tx_cmd": [
+  "/usr/bin/python3",
+  "-m",
+  "sounder.tx",
+  "--transmit",
+  "--conducted",
+  "--path",
+  "fsu",
+  "--mode",
+  "cw",
+  "--cw-offset",
+  "10000",
+  "--gain",
+  "52",
+  "--rms-dbfs",
+  "-12",
+  "--duration",
+  "900",
+  "--yes"
+ ],
+ "att20": {
+  "carrier_dbm": -5.405321076421567,
+  "w34": {
+   "40": {
+    "lower_dbc_34k": -56.267307221668986,
+    "upper_dbc_34k": -56.281722796878476,
+    "lower_dbc_hz": -101.58209639209154
+   },
+   "60": {
+    "lower_dbc_34k": -55.5578337519119,
+    "upper_dbc_34k": -55.76135540059111,
+    "lower_dbc_hz": -100.87262292233446
+   },
+   "80": {
+    "lower_dbc_34k": -59.78174877957172,
+    "upper_dbc_34k": -61.05654455893704,
+    "lower_dbc_hz": -105.09653794999429
+   },
+   "120": {
+    "lower_dbc_34k": -64.75604589066607,
+    "upper_dbc_34k": -65.60668293951677,
+    "lower_dbc_hz": -110.07083506108863
+   }
+  },
+  "overload": {
+   "rf": false,
+   "if": false,
+   "trace": false,
+   "input_protection": false,
+   "raw": 0
+  }
+ },
+ "att10": {
+  "carrier_dbm": -5.382630445606472,
+  "w34": {
+   "40": {
+    "lower_dbc_34k": -56.405080131492966,
+    "upper_dbc_34k": -55.98010635198129,
+    "lower_dbc_hz": -101.71986930191552
+   },
+   "60": {
+    "lower_dbc_34k": -55.30839095986756,
+    "upper_dbc_34k": -55.53439713459298,
+    "lower_dbc_hz": -100.62318013029011
+   },
+   "80": {
+    "lower_dbc_34k": -59.77445666453193,
+    "upper_dbc_34k": -61.091197222978145,
+    "lower_dbc_hz": -105.08924583495448
+   },
+   "120": {
+    "lower_dbc_34k": -64.83932491080692,
+    "upper_dbc_34k": -65.63930909369476,
+    "lower_dbc_hz": -110.15411408122948
+   }
+  },
+  "overload": {
+   "rf": false,
+   "if": false,
+   "trace": false,
+   "input_protection": false,
+   "raw": 0
+  }
+ }
+}

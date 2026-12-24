@@ -1,0 +1,61 @@
+// I2S0 for the SX1255 (mode B2): NOT APPLIED YET, SX1255 ABSENT.
+// apply.sh compiles and installs it only with --with-i2s (when the owner wires I2S0 on J2).
+// Facts from docs/hardware/sx1255-interface.md section 4a (driver sun4i-i2s.c v6.18, H3 quirks):
+//   I2S0 pins PA18 LRCK (J2-15), PA19 BCLK (J2-17), PA20 SDOUT (J2-19), PA21 SDIN (J2-21); group "i2s0-pins".
+//   SoC is the slave (the codec side is bitclock-master and frame-master = BC_FC on the SoC).
+//   24-bit slots need dai-tdm-slot-width = <24>; mclk-fs must be set although no MCLK is wired
+//   (hw_params checks mclk_freq / rate against 128..768 and fails if mclk_freq is 0).
+//   PA18/PA19 are shared with TWI1: do not enable the i2c1 overlay together with this one.
+// Open (to be checked when it is applied, task 0062 item 2d / D2):
+//   - the codec is a dummy DAI. Mainline has no device-tree dummy codec for both directions;
+//     linux,spdif-dir (capture, 8-192 kHz, S16/S20_3/S24) is used here because RX is the critical path.
+//     Full duplex (TX to the SX1255) needs a codec DAI with playback and capture (for example a small
+//     "sx1255" dummy codec driver); that is a decision for the port, not for this overlay.
+//   - S24_LE in 32-bit words in memory (DMA width 16 or 32 only).
+// Load: /boot/overlay-user/sx1255-i2s0.dtbo plus "user_overlays=sx1255-i2s0" in /boot/armbianEnv.txt.
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "allwinner,sun8i-h3";
+
+	fragment@0 {
+		target = <&i2s0>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&i2s0_pins>;
+			status = "okay";
+		};
+	};
+
+	fragment@1 {
+		target-path = "/";
+		__overlay__ {
+			sx1255_codec: sx1255-codec {
+				#sound-dai-cells = <0>;
+				compatible = "linux,spdif-dir";
+				status = "okay";
+			};
+
+			sound_sx1255 {
+				compatible = "simple-audio-card";
+				simple-audio-card,name = "sx1255";
+				simple-audio-card,format = "i2s";
+				simple-audio-card,mclk-fs = <128>;
+				simple-audio-card,bitclock-master = <&sx1255_dai>;
+				simple-audio-card,frame-master = <&sx1255_dai>;
+				status = "okay";
+
+				simple-audio-card,cpu {
+					sound-dai = <&i2s0>;
+					dai-tdm-slot-num = <2>;
+					dai-tdm-slot-width = <24>;
+				};
+
+				sx1255_dai: simple-audio-card,codec {
+					sound-dai = <&sx1255_codec>;
+				};
+			};
+		};
+	};
+};

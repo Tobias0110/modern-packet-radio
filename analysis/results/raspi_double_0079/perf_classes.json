@@ -1,0 +1,5975 @@
+{
+ "cells": {
+  "b512_r0_m0": {
+   "cycles": {
+    "samples": 63119,
+    "unknown": 64,
+    "classes": {
+     "fp_double": 12597,
+     "fp_single": 164,
+     "neon": 1542,
+     "ld_st": 37923,
+     "other": 10829
+    },
+    "sub": {
+     "ld_st:neon": 13099,
+     "ld_st:fp_s": 12578,
+     "fp_double:fcmpe": 4984,
+     "other:branch": 3381,
+     "ld_st:fp_d": 7912,
+     "ld_st:int": 4334,
+     "fp_double:fmul": 2218,
+     "other:int": 7448,
+     "fp_double:fmadd": 2067,
+     "fp_double:fabs": 648,
+     "fp_double:fmov": 981,
+     "fp_double:fcvt": 424,
+     "fp_double:fadd": 479,
+     "neon:double": 574,
+     "fp_double:fcmp": 253,
+     "fp_single:fcmpe": 91,
+     "neon:other": 968,
+     "fp_double:fnmsub": 190,
+     "fp_double:fsub": 96,
+     "fp_double:fmsub": 121,
+     "fp_single:fabs": 22,
+     "fp_double:fdiv": 26,
+     "fp_single:fmov": 23,
+     "fp_double:fmaxnm": 16,
+     "fp_double:fneg": 20,
+     "fp_double:ucvtf": 35,
+     "fp_double:frintm": 13,
+     "fp_single:fmul": 22,
+     "fp_double:scvtf": 17,
+     "fp_single:fadd": 6,
+     "fp_double:fsqrt": 6,
+     "fp_double:fcsel": 2,
+     "fp_double:fcvtzs": 1
+    },
+    "functions": {
+     "modem::Refiner::refine": {
+      "ld_st": 8047,
+      "other": 57,
+      "fp_double": 44,
+      "neon": 5,
+      "fp_single": 0
+     },
+     "modem::lagrange_at": {
+      "ld_st": 6090,
+      "fp_double": 1635,
+      "other": 262,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_regressors": {
+      "fp_double": 4442,
+      "other": 1037,
+      "ld_st": 985,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::train_core": {
+      "other": 3024,
+      "ld_st": 2193,
+      "fp_double": 677,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf4_ps": {
+      "ld_st": 4646,
+      "neon": 175,
+      "fp_single": 11,
+      "other": 51,
+      "fp_double": 0
+     },
+     "__divdc3": {
+      "other": 3063,
+      "fp_double": 732,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PilotTracker::local_fit": {
+      "ld_st": 1931,
+      "fp_double": 750,
+      "other": 42,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sincos": {
+      "fp_double": 918,
+      "ld_st": 1371,
+      "other": 413,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::global_fit": {
+      "fp_double": 1484,
+      "other": 511,
+      "ld_st": 127,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_apply": {
+      "ld_st": 1504,
+      "fp_double": 256,
+      "other": 69,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::estimate_ramp": {
+      "fp_double": 659,
+      "ld_st": 750,
+      "other": 397,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "pffft_transform_internal": {
+      "ld_st": 1289,
+      "other": 127,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::matched_filter": {
+      "ld_st": 1082,
+      "fp_double": 213,
+      "other": 111,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_acs_neon": {
+      "ld_st": 707,
+      "neon": 261,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::MatchedFilter::run": {
+      "ld_st": 915,
+      "neon": 7,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "pffft_cplx_finalize": {
+      "ld_st": 542,
+      "neon": 372,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::track_normalise": {
+      "neon": 478,
+      "ld_st": 46,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "__atan2": {
+      "ld_st": 480,
+      "other": 17,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_cplx_preprocess": {
+      "ld_st": 316,
+      "neon": 180,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::interleaver_permutation": {
+      "ld_st": 486,
+      "neon": 3,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::expand_all": {
+      "ld_st": 370,
+      "fp_double": 26,
+      "other": 51,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "main": {
+      "ld_st": 117,
+      "other": 160,
+      "fp_double": 116,
+      "fp_single": 6,
+      "neon": 0
+     },
+     "__ieee754_atan2": {
+      "other": 207,
+      "fp_double": 115,
+      "ld_st": 58,
+      "neon": 2,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::expand_pilots": {
+      "ld_st": 335,
+      "fp_double": 38,
+      "other": 6,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__hypot": {
+      "other": 152,
+      "fp_double": 183,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PilotTracker::advance": {
+      "ld_st": 306,
+      "other": 19,
+      "fp_double": 7,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_new_setup": {
+      "ld_st": 278,
+      "fp_single": 11,
+      "fp_double": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::soft_demap": {
+      "ld_st": 194,
+      "other": 42,
+      "fp_single": 22,
+      "fp_double": 1,
+      "neon": 0
+     },
+     "modem::cholesky_solve": {
+      "ld_st": 143,
+      "other": 97,
+      "fp_double": 12,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memcpy_generic": {
+      "ld_st": 228,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::sinr_of": {
+      "ld_st": 191,
+      "fp_double": 27,
+      "other": 9,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memset_zva64": {
+      "other": 214,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::cost": {
+      "ld_st": 186,
+      "other": 10,
+      "neon": 11,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::Fft::inverse const": {
+      "ld_st": 196,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sincosf": {
+      "ld_st": 125,
+      "fp_double": 25,
+      "other": 34,
+      "fp_single": 5,
+      "neon": 0
+     },
+     "modem::quantise_with_scale": {
+      "fp_double": 146,
+      "ld_st": 12,
+      "other": 10,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::shape_add_range": {
+      "ld_st": 122,
+      "fp_single": 18,
+      "other": 9,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "modem::puncture_bits": {
+      "ld_st": 113,
+      "other": 36,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf2_ps": {
+      "ld_st": 145,
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::depuncture_soft": {
+      "ld_st": 114,
+      "other": 18,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::adaptive_scale": {
+      "fp_single": 91,
+      "ld_st": 21,
+      "fp_double": 17,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::track_adaptive": {
+      "ld_st": 97,
+      "neon": 18,
+      "other": 4,
+      "fp_double": 1,
+      "fp_single": 0
+     },
+     "modem::is_pilot_position": {
+      "other": 119,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::qam_map": {
+      "ld_st": 86,
+      "other": 23,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PayloadDecoder::decode_payload": {
+      "other": 35,
+      "ld_st": 59,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_factor": {
+      "ld_st": 48,
+      "fp_double": 21,
+      "other": 13,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::insert_pilots": {
+      "ld_st": 46,
+      "other": 34,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::conv_encode": {
+      "other": 37,
+      "ld_st": 40,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::deinterleave_soft": {
+      "ld_st": 70,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::payload_stage": {
+      "other": 19,
+      "ld_st": 49,
+      "fp_double": 3,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__fmod": {
+      "other": 68,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Scrambler::scramble_bits const": {
+      "ld_st": 52,
+      "other": 10,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_traceback": {
+      "ld_st": 43,
+      "other": 11,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::interleave_bits": {
+      "ld_st": 53,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::cholesky_inverse": {
+      "ld_st": 37,
+      "other": 16,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scrambler_byte const": {
+      "ld_st": 47,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Fft::create": {
+      "ld_st": 18,
+      "neon": 28,
+      "fp_double": 2,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::Demodulator::equalise_rows": {
+      "ld_st": 26,
+      "other": 18,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     ".plt": {
+      "ld_st": 43,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::unpack_bits": {
+      "ld_st": 31,
+      "other": 8,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "cfftf1_ps": {
+      "other": 13,
+      "ld_st": 22,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::rrc_taps": {
+      "other": 17,
+      "fp_double": 16,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::descramble": {
+      "other": 14,
+      "ld_st": 17,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::create": {
+      "ld_st": 29,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__cos": {
+      "fp_double": 10,
+      "ld_st": 6,
+      "other": 6,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::advance": {
+      "ld_st": 20,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::crc32_zlib": {
+      "ld_st": 19,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sin": {
+      "ld_st": 13,
+      "fp_double": 3,
+      "other": 3,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::header_stage": {
+      "other": 4,
+      "ld_st": 10,
+      "fp_double": 4,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_at_pilots": {
+      "ld_st": 14,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::header_track": {
+      "fp_double": 7,
+      "ld_st": 6,
+      "other": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_global": {
+      "fp_double": 6,
+      "other": 3,
+      "ld_st": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::HeaderDecoder::decode": {
+      "ld_st": 7,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::String": {
+      "ld_st": 6,
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::puncture_pattern": {
+      "ld_st": 9,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::CodewordEncoder::encode_codeword": {
+      "ld_st": 7,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::render_block": {
+      "ld_st": 8,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::pilot_values": {
+      "ld_st": 5,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::begin": {
+      "ld_st": 4,
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::demodulate": {
+      "other": 3,
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::crc32_append": {
+      "ld_st": 7,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__ieee754_log": {
+      "ld_st": 5,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PayloadDecoder::decode_codeword": {
+      "ld_st": 5,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::frame_payload": {
+      "other": 5,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_train_select": {
+      "ld_st": 5,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::sinr_payload": {
+      "other": 3,
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "classify_object_over_fdes": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::n_symbols": {
+      "other": 3,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::coded_bits": {
+      "other": 3,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode": {
+      "other": 3,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::fft_transform_pffft": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::PayloadDecodeResult>::check_value const": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_layout": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::payload_track": {
+      "ld_st": 3,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::reset": {
+      "ld_st": 3,
+      "neon": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::clock_grid_pick": {
+      "other": 3,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "_int_malloc": {
+      "other": 3,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode_codeword": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::check_output const": {
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Fft::forward const": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__free": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::eq_press": {
+      "other": 2,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::header_pack": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::crc16_ccitt": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_segment_symbols": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::sinr_header": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::String::~String": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_mid_memalign.isra.0": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "_int_free_create_chunk": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::payload_length": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::permutation_for": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::::rrc_value": {
+      "ld_st": 1,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::corner_amplitude": {
+      "ld_st": 1,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::check_window": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::header_unpack": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__mpn_divrem": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "do_lookup_x": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__printf_fp_buffer_1.isra.0": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__printf_buffer_flush_to_file": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__tunable_get_val": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__tunables_init": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__brk": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__clock_gettime": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__memcmpeq": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "unlink_chunk.isra.0": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__printf_buffer": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "____strtol_l_internal": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "read_encoded_value_with_base": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "version_lock_lock_exclusive": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__ieee754_log10": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "operator new": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Scrambler::scramble_bytes const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::user_length": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::HeaderBlockDecoder::decode": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::HeaderBlockDecoder::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::encode_header_block": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ViterbiDecoder::ViterbiDecoder": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::quantise_codeword": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::FftBank::create": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::frank": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::PilotTracker": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Refiner::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::Parts::~Parts": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ClockGrid::create": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::header_defaults": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::BurstResult>::check_value const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::BurstBuilder::~BurstBuilder": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     }
+    }
+   },
+   "instructions": {
+    "samples": 60490,
+    "unknown": 14,
+    "classes": {
+     "fp_double": 11145,
+     "fp_single": 152,
+     "neon": 930,
+     "ld_st": 38024,
+     "other": 10225
+    },
+    "sub": {
+     "ld_st:fp_s": 13119,
+     "ld_st:neon": 10085,
+     "ld_st:fp_d": 10681,
+     "other:branch": 2346,
+     "fp_double:fmul": 3204,
+     "ld_st:int": 4139,
+     "fp_double:fcmpe": 2428,
+     "fp_double:fmadd": 2613,
+     "other:int": 7879,
+     "fp_double:fcvt": 647,
+     "fp_double:fadd": 573,
+     "fp_double:fmov": 568,
+     "fp_double:fabs": 200,
+     "fp_double:fcmp": 298,
+     "neon:other": 764,
+     "fp_double:fnmsub": 326,
+     "fp_single:fcmpe": 86,
+     "neon:double": 166,
+     "fp_double:fmsub": 137,
+     "fp_double:fsub": 77,
+     "fp_single:fmov": 27,
+     "fp_double:frintm": 13,
+     "fp_single:fabs": 12,
+     "fp_double:ucvtf": 21,
+     "fp_single:fmul": 16,
+     "fp_double:fneg": 15,
+     "fp_double:fdiv": 9,
+     "fp_single:scvtf": 6,
+     "fp_double:fcsel": 5,
+     "fp_single:fadd": 5,
+     "fp_double:scvtf": 7,
+     "fp_double:fsqrt": 4
+    },
+    "functions": {
+     "modem::lagrange_at": {
+      "ld_st": 6526,
+      "fp_double": 2537,
+      "other": 265,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Refiner::refine": {
+      "ld_st": 8690,
+      "other": 111,
+      "fp_double": 71,
+      "neon": 6,
+      "fp_single": 0
+     },
+     "modem::::train_core": {
+      "other": 4351,
+      "ld_st": 2568,
+      "fp_double": 902,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf4_ps": {
+      "ld_st": 3447,
+      "neon": 133,
+      "other": 51,
+      "fp_single": 8,
+      "fp_double": 0
+     },
+     "modem::PilotTracker::local_fit": {
+      "ld_st": 1874,
+      "fp_double": 939,
+      "other": 55,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__divdc3": {
+      "other": 1913,
+      "fp_double": 626,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PilotTracker::global_fit": {
+      "fp_double": 2013,
+      "other": 351,
+      "ld_st": 104,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::estimate_ramp": {
+      "fp_double": 1058,
+      "ld_st": 1023,
+      "other": 321,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "__sincos": {
+      "ld_st": 1440,
+      "fp_double": 382,
+      "other": 511,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "modem::eq_apply": {
+      "ld_st": 1793,
+      "fp_double": 317,
+      "other": 89,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_regressors": {
+      "fp_double": 1410,
+      "other": 434,
+      "ld_st": 71,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::matched_filter": {
+      "ld_st": 1364,
+      "other": 258,
+      "fp_double": 284,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_transform_internal": {
+      "ld_st": 1309,
+      "other": 108,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_acs_neon": {
+      "ld_st": 692,
+      "neon": 260,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::expand_all": {
+      "ld_st": 870,
+      "other": 57,
+      "fp_double": 12,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::MatchedFilter::run": {
+      "ld_st": 754,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_cplx_finalize": {
+      "neon": 304,
+      "ld_st": 332,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "__atan2": {
+      "ld_st": 598,
+      "other": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::expand_pilots": {
+      "ld_st": 523,
+      "fp_double": 21,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::interleaver_permutation": {
+      "ld_st": 328,
+      "neon": 8,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "main": {
+      "ld_st": 85,
+      "other": 124,
+      "fp_double": 105,
+      "fp_single": 5,
+      "neon": 0
+     },
+     "__ieee754_atan2": {
+      "other": 186,
+      "ld_st": 84,
+      "fp_double": 47,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "modem::soft_demap": {
+      "ld_st": 249,
+      "other": 48,
+      "fp_single": 14,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "pffft_cplx_preprocess": {
+      "ld_st": 187,
+      "neon": 116,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::advance": {
+      "ld_st": 240,
+      "other": 32,
+      "fp_double": 20,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::sinr_of": {
+      "ld_st": 249,
+      "fp_double": 14,
+      "other": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_new_setup": {
+      "ld_st": 246,
+      "fp_single": 12,
+      "fp_double": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__hypot": {
+      "other": 150,
+      "fp_double": 93,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::shape_add_range": {
+      "ld_st": 204,
+      "fp_single": 24,
+      "other": 11,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "__sincosf": {
+      "ld_st": 171,
+      "fp_double": 36,
+      "other": 22,
+      "fp_single": 3,
+      "neon": 0
+     },
+     "modem::Fft::inverse const": {
+      "ld_st": 196,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::quantise_with_scale": {
+      "fp_double": 164,
+      "ld_st": 26,
+      "other": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::qam_map": {
+      "ld_st": 154,
+      "other": 37,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_solve": {
+      "ld_st": 104,
+      "other": 76,
+      "fp_double": 10,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::puncture_bits": {
+      "ld_st": 160,
+      "other": 18,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::depuncture_soft": {
+      "ld_st": 151,
+      "other": 25,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::adaptive_scale": {
+      "fp_single": 86,
+      "fp_double": 38,
+      "ld_st": 38,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::conv_encode": {
+      "ld_st": 88,
+      "other": 54,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PayloadDecoder::decode_payload": {
+      "other": 64,
+      "ld_st": 68,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::is_pilot_position": {
+      "other": 118,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Demodulator::equalise_rows": {
+      "ld_st": 86,
+      "other": 25,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::insert_pilots": {
+      "other": 53,
+      "ld_st": 51,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scramble_bits const": {
+      "ld_st": 74,
+      "other": 28,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf2_ps": {
+      "ld_st": 97,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ClockGrid::cost": {
+      "ld_st": 74,
+      "other": 20,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::interleave_bits": {
+      "ld_st": 80,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Interleaver::deinterleave_soft": {
+      "ld_st": 73,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__memset_zva64": {
+      "other": 66,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::track_normalise": {
+      "neon": 67,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "ld_st": 0
+     },
+     "__memcpy_generic": {
+      "ld_st": 55,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_traceback": {
+      "ld_st": 45,
+      "other": 12,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::unpack_bits": {
+      "ld_st": 32,
+      "other": 25,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scrambler_byte const": {
+      "ld_st": 55,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_factor": {
+      "fp_double": 16,
+      "other": 9,
+      "ld_st": 31,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::payload_stage": {
+      "other": 17,
+      "ld_st": 32,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Fft::create": {
+      "ld_st": 19,
+      "neon": 22,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::descramble": {
+      "other": 25,
+      "ld_st": 16,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_adaptive": {
+      "ld_st": 27,
+      "neon": 10,
+      "other": 3,
+      "fp_double": 1,
+      "fp_single": 0
+     },
+     "modem::cholesky_inverse": {
+      "ld_st": 25,
+      "other": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::create": {
+      "ld_st": 13,
+      "other": 11,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::rrc_taps": {
+      "other": 12,
+      "fp_double": 11,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "cfftf1_ps": {
+      "other": 11,
+      "ld_st": 11,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__cos": {
+      "other": 8,
+      "fp_double": 4,
+      "ld_st": 8,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::header_stage": {
+      "other": 3,
+      "ld_st": 7,
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_at_pilots": {
+      "ld_st": 11,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::pilot_values": {
+      "ld_st": 10,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__sin": {
+      "ld_st": 6,
+      "other": 3,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_train_select": {
+      "ld_st": 8,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::payload_track": {
+      "ld_st": 8,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::crc32_zlib": {
+      "ld_st": 7,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     ".plt": {
+      "ld_st": 6,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::header_track": {
+      "fp_double": 5,
+      "other": 2,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::HeaderDecoder::decode": {
+      "ld_st": 5,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::pack_bits": {
+      "ld_st": 5,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__fmod": {
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PilotTracker::track_global": {
+      "fp_double": 6,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::crc32_append": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "classify_object_over_fdes": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "read_encoded_value_with_base": {
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::render_block": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Fft::forward const": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::::rrc_value": {
+      "other": 2,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::String": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::frank": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_mid_memalign.isra.0": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::payload_layout": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::puncture_pattern": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::reset": {
+      "ld_st": 1,
+      "neon": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::eq_press": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::demodulate": {
+      "ld_st": 1,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::begin": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::fft_transform_pffft": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "hack_digit": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_int_malloc": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_int_free_merge_chunk": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Scrambler::scramble_bytes const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::frame_payload": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::encode_header_block": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ViterbiDecoder::decode": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::coded_bits": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::FftBank::~FftBank": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PayloadDecoder::decode_codeword": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::::check_window": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ClockGrid::advance": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::clock_grid_pick": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::header_pack": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     }
+    }
+   }
+  },
+  "b7936_r0_m0": {
+   "cycles": {
+    "samples": 830535,
+    "unknown": 117,
+    "classes": {
+     "fp_double": 157954,
+     "fp_single": 1862,
+     "neon": 21994,
+     "ld_st": 512860,
+     "other": 135748
+    },
+    "sub": {
+     "ld_st:fp_s": 199459,
+     "fp_double:fcmpe": 72261,
+     "other:branch": 50274,
+     "ld_st:int": 61489,
+     "ld_st:neon": 175796,
+     "other:int": 85474,
+     "fp_double:fmadd": 31298,
+     "ld_st:fp_d": 76116,
+     "fp_double:fmul": 15080,
+     "fp_double:fmov": 12214,
+     "fp_double:fabs": 5390,
+     "fp_double:fcvt": 6484,
+     "fp_double:fadd": 4705,
+     "neon:double": 8904,
+     "fp_double:fmsub": 2932,
+     "neon:other": 13090,
+     "fp_single:fcmpe": 1057,
+     "fp_double:fcmp": 1811,
+     "fp_double:fsub": 1810,
+     "fp_double:fnmsub": 2096,
+     "fp_double:fneg": 627,
+     "fp_single:fmov": 315,
+     "fp_single:fabs": 269,
+     "fp_double:fdiv": 391,
+     "fp_double:fcsel": 180,
+     "fp_double:scvtf": 178,
+     "fp_single:fmul": 158,
+     "fp_double:ucvtf": 374,
+     "fp_double:frintm": 99,
+     "fp_single:fadd": 56,
+     "fp_double:fmaxnm": 13,
+     "fp_single:fsub": 4,
+     "fp_double:fsqrt": 10,
+     "fp_single:scvtf": 3,
+     "fp_double:fnmul": 1
+    },
+    "functions": {
+     "modem::lagrange_at": {
+      "ld_st": 120213,
+      "fp_double": 25401,
+      "other": 4240,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf4_ps": {
+      "ld_st": 104777,
+      "neon": 2714,
+      "fp_single": 146,
+      "other": 552,
+      "fp_double": 0
+     },
+     "modem::eq_regressors": {
+      "fp_double": 63422,
+      "other": 15182,
+      "ld_st": 14140,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::train_core": {
+      "other": 32922,
+      "ld_st": 22563,
+      "fp_double": 7901,
+      "neon": 6,
+      "fp_single": 0
+     },
+     "__divdc3": {
+      "other": 47187,
+      "fp_double": 11397,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__sincos": {
+      "fp_double": 11194,
+      "ld_st": 24644,
+      "other": 5911,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::local_fit": {
+      "ld_st": 29372,
+      "fp_double": 11266,
+      "other": 736,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::estimate_ramp": {
+      "fp_double": 10754,
+      "ld_st": 17361,
+      "other": 7602,
+      "neon": 5,
+      "fp_single": 0
+     },
+     "pffft_transform_internal": {
+      "ld_st": 26852,
+      "other": 1696,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_apply": {
+      "ld_st": 21252,
+      "fp_double": 4029,
+      "other": 899,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_cplx_finalize": {
+      "ld_st": 16838,
+      "neon": 5111,
+      "other": 10,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::Demodulator::matched_filter": {
+      "ld_st": 12162,
+      "fp_double": 2622,
+      "other": 1362,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_acs_neon": {
+      "ld_st": 10312,
+      "neon": 3898,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::MatchedFilter::run": {
+      "ld_st": 11204,
+      "neon": 128,
+      "other": 31,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "__ieee754_atan2": {
+      "ld_st": 3075,
+      "other": 3741,
+      "fp_double": 2400,
+      "neon": 56,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::expand_all": {
+      "ld_st": 7747,
+      "other": 869,
+      "fp_double": 245,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Refiner::refine": {
+      "ld_st": 8116,
+      "other": 50,
+      "fp_double": 58,
+      "neon": 5,
+      "fp_single": 0
+     },
+     "modem::track_normalise": {
+      "neon": 7181,
+      "ld_st": 650,
+      "other": 5,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "__atan2": {
+      "ld_st": 6802,
+      "other": 231,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::interleaver_permutation": {
+      "ld_st": 6367,
+      "neon": 165,
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "pffft_cplx_preprocess": {
+      "ld_st": 4044,
+      "neon": 2079,
+      "other": 8,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::expand_pilots": {
+      "ld_st": 5116,
+      "fp_double": 600,
+      "other": 103,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::advance": {
+      "ld_st": 5040,
+      "other": 289,
+      "fp_double": 157,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "main": {
+      "ld_st": 1329,
+      "fp_double": 1258,
+      "other": 1565,
+      "fp_single": 56,
+      "neon": 0
+     },
+     "__memcpy_generic": {
+      "ld_st": 4190,
+      "other": 12,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::soft_demap": {
+      "ld_st": 3048,
+      "other": 527,
+      "fp_single": 280,
+      "fp_double": 3,
+      "neon": 0
+     },
+     "modem::::sinr_of": {
+      "ld_st": 2916,
+      "other": 171,
+      "fp_double": 335,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::cost": {
+      "ld_st": 2394,
+      "neon": 287,
+      "other": 121,
+      "fp_double": 4,
+      "fp_single": 0
+     },
+     "modem::quantise_with_scale": {
+      "fp_double": 2160,
+      "ld_st": 283,
+      "other": 116,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::global_fit": {
+      "fp_double": 1500,
+      "other": 503,
+      "ld_st": 117,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::puncture_bits": {
+      "ld_st": 1619,
+      "other": 468,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::depuncture_soft": {
+      "ld_st": 1659,
+      "other": 290,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Fft::inverse const": {
+      "ld_st": 1900,
+      "other": 19,
+      "neon": 8,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::is_pilot_position": {
+      "other": 1923,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::shape_add_range": {
+      "ld_st": 1479,
+      "fp_single": 308,
+      "other": 83,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_adaptive": {
+      "ld_st": 1542,
+      "neon": 308,
+      "other": 9,
+      "fp_double": 1,
+      "fp_single": 0
+     },
+     "modem::adaptive_scale": {
+      "fp_single": 1057,
+      "ld_st": 277,
+      "fp_double": 250,
+      "other": 2,
+      "neon": 0
+     },
+     "modem::qam_map": {
+      "ld_st": 1250,
+      "other": 290,
+      "fp_double": 3,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::payload_stage": {
+      "ld_st": 1290,
+      "other": 131,
+      "neon": 8,
+      "fp_double": 8,
+      "fp_single": 0
+     },
+     "modem::PayloadDecoder::decode_payload": {
+      "other": 643,
+      "ld_st": 645,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::conv_encode": {
+      "ld_st": 726,
+      "other": 548,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__hypot": {
+      "fp_double": 900,
+      "other": 345,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__fmod": {
+      "other": 1244,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::insert_pilots": {
+      "other": 487,
+      "ld_st": 530,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scramble_bits const": {
+      "ld_st": 589,
+      "other": 412,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::deinterleave_soft": {
+      "ld_st": 892,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Scrambler::scrambler_byte const": {
+      "ld_st": 748,
+      "other": 39,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memset_zva64": {
+      "other": 734,
+      "ld_st": 12,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::equalise_rows": {
+      "ld_st": 435,
+      "other": 244,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::interleave_bits": {
+      "ld_st": 628,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::viterbi_traceback": {
+      "ld_st": 434,
+      "other": 174,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::unpack_bits": {
+      "ld_st": 339,
+      "other": 184,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "cfftf1_ps": {
+      "ld_st": 310,
+      "other": 159,
+      "fp_single": 1,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "modem::descramble": {
+      "other": 233,
+      "ld_st": 208,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_at_pilots": {
+      "ld_st": 416,
+      "fp_double": 9,
+      "other": 8,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_new_setup": {
+      "ld_st": 284,
+      "fp_single": 7,
+      "fp_double": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::cholesky_solve": {
+      "ld_st": 166,
+      "other": 101,
+      "fp_double": 7,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf2_ps": {
+      "ld_st": 190,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sincosf": {
+      "ld_st": 114,
+      "other": 34,
+      "fp_double": 27,
+      "fp_single": 7,
+      "neon": 0
+     },
+     "modem::PilotTracker::payload_track": {
+      "ld_st": 151,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::crc32_append": {
+      "ld_st": 143,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::crc32_zlib": {
+      "ld_st": 122,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::pilot_values": {
+      "ld_st": 82,
+      "other": 35,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     ".plt": {
+      "ld_st": 96,
+      "other": 10,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::render_block": {
+      "ld_st": 95,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::cholesky_inverse": {
+      "ld_st": 39,
+      "other": 32,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_factor": {
+      "ld_st": 37,
+      "other": 17,
+      "fp_double": 10,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_train_select": {
+      "ld_st": 35,
+      "other": 23,
+      "neon": 2,
+      "fp_double": 1,
+      "fp_single": 0
+     },
+     "modem::Fft::create": {
+      "ld_st": 16,
+      "neon": 24,
+      "other": 3,
+      "fp_double": 1,
+      "fp_single": 0
+     },
+     "modem::ClockGrid::begin": {
+      "ld_st": 27,
+      "other": 17,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::advance": {
+      "ld_st": 39,
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::rrc_taps": {
+      "other": 29,
+      "fp_double": 5,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::fft_transform_pffft": {
+      "ld_st": 31,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Scrambler::create": {
+      "ld_st": 24,
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::String": {
+      "ld_st": 20,
+      "other": 10,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Fft::forward const": {
+      "ld_st": 19,
+      "other": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__cos": {
+      "ld_st": 10,
+      "fp_double": 4,
+      "other": 7,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::header_track": {
+      "fp_double": 9,
+      "ld_st": 10,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__sin": {
+      "other": 6,
+      "ld_st": 10,
+      "fp_double": 3,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::fft_transform": {
+      "ld_st": 17,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_segment_symbols": {
+      "ld_st": 17,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::FftBank::forward const": {
+      "other": 16,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PayloadDecoder::decode_codeword": {
+      "ld_st": 14,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memcmpeq": {
+      "ld_st": 16,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::puncture_pattern": {
+      "ld_st": 15,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::header_stage": {
+      "ld_st": 9,
+      "other": 5,
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::~String": {
+      "ld_st": 8,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::payload_layout": {
+      "ld_st": 9,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::sinr_payload": {
+      "ld_st": 10,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__ieee754_log": {
+      "ld_st": 9,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::demodulate": {
+      "ld_st": 5,
+      "other": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scramble_bytes const": {
+      "ld_st": 9,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ClockGrid::finish": {
+      "ld_st": 7,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::HeaderDecoder::decode": {
+      "ld_st": 6,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::reset": {
+      "neon": 7,
+      "fp_double": 0,
+      "fp_single": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::Interleaver::permutation_for": {
+      "ld_st": 7,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::CodewordEncoder::encode_codeword": {
+      "ld_st": 6,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_transform_ordered": {
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::header_unpack": {
+      "ld_st": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::n_symbols": {
+      "ld_st": 5,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::pack_bits": {
+      "ld_st": 4,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_press": {
+      "other": 5,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::quantise_codeword": {
+      "other": 3,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_global": {
+      "fp_double": 4,
+      "other": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::frame_payload": {
+      "ld_st": 3,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::frank": {
+      "ld_st": 4,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::crc16_ccitt": {
+      "ld_st": 3,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::corner_amplitude": {
+      "other": 3,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::sinr_header": {
+      "ld_st": 3,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "_int_memalign": {
+      "ld_st": 3,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::pilot_block_length": {
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "classify_object_over_fdes": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode_codeword": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::clock_grid_pick": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "_int_malloc": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "_int_free_create_chunk": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::coded_bits": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PilotTracker::create": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::header_replaces": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem_test::fill_user_gen": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::BurstResult>::check_value const": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__clock_gettime": {
+      "ld_st": 1,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "read_encoded_value_with_base": {
+      "ld_st": 1,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "operator new": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::check_output const": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::~ClockGrid": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ack_bitmap": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__aarch64_cas8_acq_rel": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "do_lookup_x": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__printf_fp_buffer_1.isra.0": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__printf_buffer_flush_to_file": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__tunables_init": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__strlen_asimd": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__memmove_generic": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__free": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_mid_memalign.isra.0": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__libc_malloc": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "_int_free_chunk": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "_int_free_merge_chunk": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_int_free_maybe_consolidate.part.0": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "sysmalloc_mmap.isra.0": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "unlink_chunk.isra.0": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__printf_buffer": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "____strtol_l_internal": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__run_exit_handlers": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__ieee754_log10": {
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::TxFrameEncoder::encode_payload": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Scrambler::Scrambler": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::HeaderBlockDecoder::decode": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::viterbi_tables": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::FftBank::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "decompose": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::::rrc_value": {
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::header_segment_symbols": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::MatchedFilter::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::MatchedFilter::MatchedFilter": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::::check_window": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::PayloadDecodeResult>::check_value const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::PayloadTrack>::check_value const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::EqSelection>::check_value const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::header_defaults": {
+      "neon": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::Fft::~Fft": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::~Demodulator": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     }
+    }
+   },
+   "instructions": {
+    "samples": 689148,
+    "unknown": 15,
+    "classes": {
+     "fp_double": 133067,
+     "fp_single": 1858,
+     "neon": 11704,
+     "ld_st": 420384,
+     "other": 122120
+    },
+    "sub": {
+     "ld_st:fp_s": 175713,
+     "other:branch": 33353,
+     "ld_st:int": 65416,
+     "fp_double:fcmpe": 35333,
+     "fp_double:fmadd": 37357,
+     "ld_st:fp_d": 87501,
+     "other:int": 88767,
+     "fp_double:fcvt": 9337,
+     "ld_st:neon": 91754,
+     "fp_double:fmul": 20884,
+     "fp_double:fabs": 4333,
+     "fp_double:fadd": 5297,
+     "fp_double:fmov": 6908,
+     "fp_double:fcmp": 2912,
+     "fp_double:fmsub": 3861,
+     "fp_single:fcmpe": 1146,
+     "neon:other": 9642,
+     "fp_double:fnmsub": 3470,
+     "fp_double:fsub": 1816,
+     "neon:double": 2062,
+     "fp_single:fmov": 368,
+     "fp_double:fcsel": 353,
+     "fp_double:fneg": 632,
+     "fp_single:fabs": 156,
+     "fp_double:fdiv": 249,
+     "fp_single:fmul": 117,
+     "fp_double:frintm": 94,
+     "fp_double:ucvtf": 207,
+     "fp_single:fadd": 65,
+     "fp_double:scvtf": 15,
+     "fp_single:scvtf": 6,
+     "fp_double:fmaxnm": 2,
+     "fp_double:fsqrt": 7
+    },
+    "functions": {
+     "modem::lagrange_at": {
+      "ld_st": 98455,
+      "fp_double": 36229,
+      "other": 3197,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::train_core": {
+      "other": 47748,
+      "ld_st": 26651,
+      "fp_double": 10148,
+      "neon": 5,
+      "fp_single": 0
+     },
+     "passf4_ps": {
+      "ld_st": 56140,
+      "neon": 1779,
+      "other": 610,
+      "fp_single": 99,
+      "fp_double": 0
+     },
+     "modem::PilotTracker::local_fit": {
+      "ld_st": 28594,
+      "fp_double": 13999,
+      "other": 970,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sincos": {
+      "fp_double": 10625,
+      "ld_st": 26433,
+      "other": 5458,
+      "neon": 2,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::estimate_ramp": {
+      "fp_double": 16747,
+      "ld_st": 17789,
+      "other": 6999,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__divdc3": {
+      "other": 28431,
+      "fp_double": 9961,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::eq_apply": {
+      "ld_st": 26557,
+      "fp_double": 4549,
+      "other": 1255,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_regressors": {
+      "fp_double": 18086,
+      "other": 6738,
+      "ld_st": 1117,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::matched_filter": {
+      "ld_st": 15680,
+      "other": 3138,
+      "fp_double": 3599,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_transform_internal": {
+      "ld_st": 16806,
+      "other": 1719,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_acs_neon": {
+      "ld_st": 10178,
+      "neon": 3858,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::expand_all": {
+      "ld_st": 10377,
+      "other": 862,
+      "fp_double": 40,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::MatchedFilter::run": {
+      "ld_st": 8979,
+      "neon": 63,
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::Refiner::refine": {
+      "ld_st": 8708,
+      "other": 97,
+      "fp_double": 62,
+      "neon": 9,
+      "fp_single": 0
+     },
+     "pffft_cplx_finalize": {
+      "ld_st": 5488,
+      "neon": 3299,
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "__ieee754_atan2": {
+      "ld_st": 4427,
+      "fp_double": 1623,
+      "other": 2180,
+      "neon": 71,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::expand_pilots": {
+      "ld_st": 6294,
+      "fp_double": 179,
+      "other": 20,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__atan2": {
+      "ld_st": 6043,
+      "other": 160,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::interleaver_permutation": {
+      "ld_st": 4911,
+      "neon": 96,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::soft_demap": {
+      "ld_st": 3558,
+      "other": 858,
+      "fp_single": 173,
+      "fp_double": 1,
+      "neon": 0
+     },
+     "modem::PilotTracker::advance": {
+      "ld_st": 3739,
+      "fp_double": 336,
+      "other": 321,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::sinr_of": {
+      "ld_st": 3600,
+      "fp_double": 218,
+      "other": 20,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "main": {
+      "ld_st": 1038,
+      "other": 1398,
+      "fp_double": 1080,
+      "fp_single": 65,
+      "neon": 0
+     },
+     "pffft_cplx_preprocess": {
+      "ld_st": 2223,
+      "neon": 1249,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::shape_add_range": {
+      "ld_st": 2469,
+      "fp_single": 366,
+      "other": 166,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "modem::quantise_with_scale": {
+      "fp_double": 2552,
+      "ld_st": 268,
+      "other": 59,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::qam_map": {
+      "ld_st": 2369,
+      "other": 485,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::depuncture_soft": {
+      "ld_st": 2344,
+      "other": 264,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::puncture_bits": {
+      "ld_st": 2322,
+      "other": 253,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::global_fit": {
+      "fp_double": 2003,
+      "other": 359,
+      "ld_st": 85,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::adaptive_scale": {
+      "fp_single": 1145,
+      "ld_st": 643,
+      "fp_double": 547,
+      "other": 2,
+      "neon": 0
+     },
+     "modem::Fft::inverse const": {
+      "ld_st": 2253,
+      "other": 20,
+      "neon": 7,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::conv_encode": {
+      "ld_st": 1335,
+      "other": 783,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PayloadDecoder::decode_payload": {
+      "other": 1167,
+      "ld_st": 862,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::is_pilot_position": {
+      "other": 1998,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Scrambler::scramble_bits const": {
+      "ld_st": 1044,
+      "other": 478,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::insert_pilots": {
+      "other": 923,
+      "ld_st": 575,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::cost": {
+      "ld_st": 1294,
+      "other": 146,
+      "neon": 1,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::Demodulator::equalise_rows": {
+      "ld_st": 937,
+      "other": 453,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::interleave_bits": {
+      "ld_st": 1104,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Interleaver::deinterleave_soft": {
+      "ld_st": 1080,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::track_normalise": {
+      "neon": 958,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "ld_st": 0
+     },
+     "modem::unpack_bits": {
+      "ld_st": 583,
+      "other": 337,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_traceback": {
+      "ld_st": 578,
+      "other": 321,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scrambler_byte const": {
+      "ld_st": 818,
+      "other": 61,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memcpy_generic": {
+      "ld_st": 777,
+      "other": 16,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_adaptive": {
+      "neon": 282,
+      "ld_st": 431,
+      "fp_double": 3,
+      "other": 2,
+      "fp_single": 0
+     },
+     "modem::descramble": {
+      "other": 414,
+      "ld_st": 264,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__hypot": {
+      "other": 209,
+      "fp_double": 404,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Demodulator::payload_stage": {
+      "ld_st": 447,
+      "other": 134,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__fmod": {
+      "other": 386,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "pffft_new_setup": {
+      "ld_st": 258,
+      "fp_single": 8,
+      "other": 1,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_at_pilots": {
+      "ld_st": 234,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "cfftf1_ps": {
+      "ld_st": 119,
+      "other": 114,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sincosf": {
+      "ld_st": 185,
+      "fp_double": 21,
+      "other": 16,
+      "fp_single": 2,
+      "neon": 0
+     },
+     "modem::cholesky_solve": {
+      "other": 84,
+      "ld_st": 88,
+      "fp_double": 8,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memset_zva64": {
+      "other": 154,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::pilot_values": {
+      "ld_st": 119,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf2_ps": {
+      "ld_st": 99,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::payload_track": {
+      "ld_st": 97,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::crc32_append": {
+      "ld_st": 80,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::crc32_zlib": {
+      "ld_st": 79,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ClockGrid::begin": {
+      "ld_st": 36,
+      "other": 26,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_factor": {
+      "other": 13,
+      "fp_double": 11,
+      "ld_st": 28,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Fft::create": {
+      "ld_st": 25,
+      "neon": 25,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::cholesky_inverse": {
+      "ld_st": 20,
+      "other": 11,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::fft_transform_pffft": {
+      "ld_st": 30,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::render_block": {
+      "ld_st": 28,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::rrc_taps": {
+      "other": 10,
+      "fp_double": 16,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Scrambler::create": {
+      "ld_st": 15,
+      "other": 9,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::advance": {
+      "ld_st": 20,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Fft::forward const": {
+      "ld_st": 14,
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__cos": {
+      "ld_st": 8,
+      "other": 7,
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::String": {
+      "ld_st": 12,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     ".plt": {
+      "ld_st": 14,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Scrambler::scramble_bytes const": {
+      "ld_st": 14,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::header_stage": {
+      "ld_st": 9,
+      "other": 3,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sin": {
+      "ld_st": 8,
+      "other": 2,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::header_track": {
+      "fp_double": 7,
+      "other": 1,
+      "ld_st": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::~String": {
+      "ld_st": 8,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::puncture_pattern": {
+      "ld_st": 8,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::track_global": {
+      "fp_double": 7,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::coded_bits": {
+      "other": 5,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::payload_segment_symbols": {
+      "ld_st": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::fft_transform": {
+      "other": 4,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_train_select": {
+      "ld_st": 3,
+      "other": 2,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::frame_payload": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_layout": {
+      "ld_st": 4,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "classify_object_over_fdes": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__memcmpeq": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PayloadDecoder::decode_codeword": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::demodulate": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::frank": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::pack_bits": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "read_encoded_value_with_base": {
+      "ld_st": 1,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::rrc_value": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::sinr_payload": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::permutation_for": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_int_malloc": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::n_symbols": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::CodewordEncoder::encode_codeword": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::HeaderDecoder::decode": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::::check_window": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "_int_free_chunk": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_int_free_create_chunk": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "get_cie_encoding": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::FftBank::forward const": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "pffft_transform_ordered": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::header_replaces": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Demodulator::sinr_header": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Fft::~Fft": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem_test::fill_user_gen": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     }
+    }
+   }
+  },
+  "b7936_r0_m10": {
+   "cycles": {
+    "samples": 186313,
+    "unknown": 103,
+    "classes": {
+     "fp_double": 33921,
+     "fp_single": 1729,
+     "neon": 7371,
+     "ld_st": 112201,
+     "other": 30988
+    },
+    "sub": {
+     "ld_st:fp_s": 40900,
+     "fp_double:fcmpe": 14890,
+     "other:branch": 10020,
+     "ld_st:neon": 33061,
+     "ld_st:int": 20134,
+     "other:int": 20968,
+     "ld_st:fp_d": 18106,
+     "fp_double:fmadd": 6089,
+     "fp_double:fabs": 1684,
+     "fp_double:fmul": 3970,
+     "fp_double:fmov": 2567,
+     "fp_double:fcvt": 1579,
+     "fp_single:fcmpe": 1404,
+     "fp_double:fadd": 1051,
+     "neon:other": 5612,
+     "neon:double": 1759,
+     "fp_double:fsub": 451,
+     "fp_double:fcmp": 481,
+     "fp_double:fmsub": 343,
+     "fp_double:fnmsub": 517,
+     "fp_single:fcsel": 101,
+     "fp_single:fmov": 73,
+     "fp_single:fabs": 59,
+     "fp_double:fdiv": 76,
+     "fp_single:fdiv": 37,
+     "fp_double:fneg": 48,
+     "fp_double:scvtf": 38,
+     "fp_double:frintm": 27,
+     "fp_double:ucvtf": 79,
+     "fp_double:fmaxnm": 21,
+     "fp_single:fsub": 18,
+     "fp_single:fadd": 12,
+     "fp_single:scvtf": 8,
+     "fp_single:fmul": 17,
+     "fp_double:fsqrt": 8,
+     "fp_double:fcsel": 2
+    },
+    "functions": {
+     "modem::lagrange_at": {
+      "ld_st": 22826,
+      "fp_double": 5068,
+      "other": 755,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_regressors": {
+      "fp_double": 13084,
+      "other": 2958,
+      "ld_st": 2870,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::train_core": {
+      "other": 7424,
+      "ld_st": 5075,
+      "fp_double": 1760,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "modem::viterbi_acs_neon": {
+      "ld_st": 10211,
+      "neon": 3995,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "__divdc3": {
+      "other": 9403,
+      "fp_double": 2257,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "passf4_ps": {
+      "ld_st": 10276,
+      "neon": 443,
+      "other": 97,
+      "fp_single": 6,
+      "fp_double": 0
+     },
+     "__sincos": {
+      "ld_st": 4855,
+      "fp_double": 2494,
+      "other": 1265,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Refiner::refine": {
+      "ld_st": 8096,
+      "other": 57,
+      "fp_double": 57,
+      "neon": 7,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::local_fit": {
+      "ld_st": 5797,
+      "fp_double": 2245,
+      "other": 156,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_apply": {
+      "ld_st": 4231,
+      "fp_double": 831,
+      "other": 180,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::estimate_ramp": {
+      "fp_double": 1302,
+      "ld_st": 2427,
+      "other": 1102,
+      "neon": 5,
+      "fp_single": 0
+     },
+     "modem::interleaver_permutation": {
+      "ld_st": 3954,
+      "neon": 63,
+      "other": 8,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::soft_demap": {
+      "ld_st": 2542,
+      "fp_single": 971,
+      "other": 187,
+      "neon": 16,
+      "fp_double": 4
+     },
+     "pffft_transform_internal": {
+      "ld_st": 3346,
+      "other": 337,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::matched_filter": {
+      "ld_st": 2428,
+      "fp_double": 533,
+      "other": 276,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::MatchedFilter::run": {
+      "ld_st": 2800,
+      "neon": 35,
+      "other": 7,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::global_fit": {
+      "fp_double": 1494,
+      "other": 513,
+      "ld_st": 118,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::quantise_with_scale": {
+      "fp_double": 1420,
+      "ld_st": 545,
+      "other": 22,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_cplx_finalize": {
+      "ld_st": 1045,
+      "neon": 757,
+      "other": 10,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::puncture_bits": {
+      "ld_st": 1156,
+      "other": 491,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::track_normalise": {
+      "neon": 1441,
+      "ld_st": 127,
+      "fp_double": 1,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::depuncture_soft": {
+      "ld_st": 1267,
+      "other": 283,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__ieee754_atan2": {
+      "ld_st": 431,
+      "other": 654,
+      "fp_double": 383,
+      "neon": 8,
+      "fp_single": 0
+     },
+     "__atan2": {
+      "ld_st": 1411,
+      "other": 48,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_cplx_preprocess": {
+      "ld_st": 868,
+      "neon": 452,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::conv_encode": {
+      "other": 580,
+      "ld_st": 701,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::expand_pilots": {
+      "ld_st": 1074,
+      "fp_double": 116,
+      "other": 23,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::advance": {
+      "ld_st": 1008,
+      "other": 60,
+      "fp_double": 25,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scramble_bits const": {
+      "ld_st": 593,
+      "other": 411,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::adaptive_scale": {
+      "fp_single": 648,
+      "ld_st": 166,
+      "fp_double": 156,
+      "other": 1,
+      "neon": 0
+     },
+     "main": {
+      "ld_st": 280,
+      "fp_double": 290,
+      "other": 369,
+      "fp_single": 12,
+      "neon": 0
+     },
+     "passf2_ps": {
+      "ld_st": 946,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memcpy_generic": {
+      "ld_st": 837,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scrambler_byte const": {
+      "ld_st": 767,
+      "other": 69,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memset_zva64": {
+      "other": 729,
+      "ld_st": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::qam_map": {
+      "ld_st": 482,
+      "other": 238,
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::sinr_of": {
+      "ld_st": 588,
+      "other": 31,
+      "fp_double": 53,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_traceback": {
+      "ld_st": 440,
+      "other": 193,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::cost": {
+      "ld_st": 551,
+      "neon": 51,
+      "other": 21,
+      "fp_double": 5,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::expand_all": {
+      "ld_st": 471,
+      "other": 58,
+      "fp_double": 23,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::unpack_bits": {
+      "ld_st": 340,
+      "other": 186,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::deinterleave_soft": {
+      "ld_st": 523,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Fft::inverse const": {
+      "ld_st": 470,
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__hypot": {
+      "other": 192,
+      "fp_double": 228,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::descramble": {
+      "other": 222,
+      "ld_st": 195,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_adaptive": {
+      "ld_st": 347,
+      "neon": 65,
+      "fp_double": 2,
+      "other": 3,
+      "fp_single": 0
+     },
+     "modem::shape_add_range": {
+      "ld_st": 317,
+      "fp_single": 68,
+      "other": 18,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::interleave_bits": {
+      "ld_st": 358,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::is_pilot_position": {
+      "other": 351,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "pffft_new_setup": {
+      "ld_st": 278,
+      "fp_single": 18,
+      "fp_double": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__fmod": {
+      "other": 282,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Demodulator::payload_stage": {
+      "ld_st": 220,
+      "other": 50,
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_solve": {
+      "ld_st": 142,
+      "other": 103,
+      "fp_double": 11,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PayloadDecoder::decode_payload": {
+      "other": 100,
+      "ld_st": 155,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::insert_pilots": {
+      "ld_st": 122,
+      "other": 100,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::equalise_rows": {
+      "ld_st": 113,
+      "other": 75,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sincosf": {
+      "ld_st": 121,
+      "fp_double": 22,
+      "other": 31,
+      "fp_single": 5,
+      "neon": 0
+     },
+     "modem::crc32_append": {
+      "ld_st": 136,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "cfftf1_ps": {
+      "ld_st": 83,
+      "other": 44,
+      "fp_single": 1,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "modem::crc32_zlib": {
+      "ld_st": 115,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::track_at_pilots": {
+      "ld_st": 64,
+      "other": 5,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_factor": {
+      "other": 18,
+      "ld_st": 35,
+      "fp_double": 17,
+      "fp_single": 0,
+      "neon": 0
+     },
+     ".plt": {
+      "ld_st": 54,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_inverse": {
+      "ld_st": 35,
+      "other": 13,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Fft::create": {
+      "ld_st": 17,
+      "neon": 26,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::rrc_taps": {
+      "other": 27,
+      "fp_double": 15,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::eq_train_select": {
+      "ld_st": 19,
+      "other": 14,
+      "neon": 1,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::Scrambler::create": {
+      "ld_st": 19,
+      "other": 10,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memcmpeq": {
+      "ld_st": 22,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::render_block": {
+      "ld_st": 20,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::begin": {
+      "ld_st": 9,
+      "other": 11,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__cos": {
+      "ld_st": 7,
+      "other": 7,
+      "fp_double": 6,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PayloadDecoder::decode_codeword": {
+      "ld_st": 15,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::fft_transform_pffft": {
+      "ld_st": 17,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::pilot_values": {
+      "ld_st": 12,
+      "other": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::payload_track": {
+      "ld_st": 16,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_layout": {
+      "other": 6,
+      "ld_st": 9,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::puncture_pattern": {
+      "ld_st": 14,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::header_stage": {
+      "ld_st": 7,
+      "other": 6,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::String": {
+      "ld_st": 8,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::sinr_payload": {
+      "ld_st": 7,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::~String": {
+      "ld_st": 7,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::frame_payload": {
+      "ld_st": 7,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scramble_bytes const": {
+      "ld_st": 9,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::demodulate": {
+      "ld_st": 8,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::permutation_for": {
+      "ld_st": 8,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_int_malloc": {
+      "ld_st": 5,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sin": {
+      "ld_st": 5,
+      "fp_double": 2,
+      "other": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::reset": {
+      "neon": 5,
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::pack_bits": {
+      "ld_st": 5,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::n_symbols": {
+      "other": 3,
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::fft_transform": {
+      "ld_st": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_segment_symbols": {
+      "ld_st": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Fft::forward const": {
+      "ld_st": 5,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::FftBank::forward const": {
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__ieee754_log10": {
+      "fp_double": 3,
+      "other": 3,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::PilotTracker::header_track": {
+      "fp_double": 4,
+      "other": 2,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ClockGrid::advance": {
+      "ld_st": 5,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::crc16_ccitt": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::HeaderDecoder::decode": {
+      "ld_st": 3,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode": {
+      "ld_st": 4,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::coded_bits": {
+      "ld_st": 4,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::CodewordEncoder::encode_codeword": {
+      "other": 2,
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::frank": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "classify_object_over_fdes": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::::rrc_value": {
+      "other": 3,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "_int_memalign": {
+      "other": 3,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "_int_free_create_chunk": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode_codeword": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::corner_amplitude": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ClockGrid::finish": {
+      "fp_double": 2,
+      "ld_st": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ack_bitmap": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "unlink_chunk.isra.0": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "read_encoded_value_with_base": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__ieee754_log": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::track_global": {
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::EqSelection>::check_value const": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::sinr_header": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::header_defaults": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem_test::fill_user_gen": {
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "_mid_memalign.isra.0": {
+      "ld_st": 1,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::check_output const": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::PilotTracker": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__aarch64_ldadd4_relax": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "strrchr": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__mmap64": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__clock_gettime": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__strchrnul": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__calloc": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__free": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__libc_malloc": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "sysmalloc": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "sysmalloc_mmap.isra.0": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_IO_new_file_sync": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_IO_new_file_overflow": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__printf_buffer": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "::buffer_size_in_bytes": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "int std::__popcount<unsigned long>": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_length": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ViterbiDecoder::create": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::FftBank::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "decompose": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PayloadDecoder::create": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::HeaderDecoder::create": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::::check_window": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ErrorOr<modem::PayloadTrack>::check_value const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::create": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ClockGrid::ClockGrid": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::clock_grid_pick": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::header_pack": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Fft::~Fft": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ErrorOr<modem::BurstResult>::check_value const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<int>::check_value const": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::BurstBuilder::~BurstBuilder": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     }
+    }
+   },
+   "instructions": {
+    "samples": 173611,
+    "unknown": 14,
+    "classes": {
+     "fp_double": 27524,
+     "fp_single": 1619,
+     "neon": 5496,
+     "ld_st": 109597,
+     "other": 29361
+    },
+    "sub": {
+     "ld_st:fp_s": 37809,
+     "other:branch": 6785,
+     "ld_st:int": 22887,
+     "ld_st:fp_d": 22717,
+     "ld_st:neon": 26184,
+     "fp_double:fcmpe": 6578,
+     "fp_double:fmadd": 7434,
+     "other:int": 22576,
+     "fp_double:fmul": 5871,
+     "fp_double:fcvt": 2185,
+     "fp_double:fadd": 1301,
+     "neon:other": 5009,
+     "fp_single:fcmpe": 1251,
+     "fp_double:fmov": 1409,
+     "fp_double:fabs": 518,
+     "fp_double:fcmp": 613,
+     "fp_double:fmsub": 396,
+     "fp_double:fnmsub": 693,
+     "fp_single:fcsel": 206,
+     "neon:double": 487,
+     "fp_double:fsub": 343,
+     "fp_single:fmov": 80,
+     "fp_double:fdiv": 42,
+     "fp_single:fabs": 29,
+     "fp_double:fneg": 45,
+     "fp_single:fmul": 25,
+     "fp_double:ucvtf": 50,
+     "fp_double:frintm": 18,
+     "fp_single:fadd": 18,
+     "fp_double:fcsel": 10,
+     "fp_single:fsub": 5,
+     "fp_single:scvtf": 4,
+     "fp_double:fsqrt": 10,
+     "fp_double:scvtf": 6,
+     "fp_double:fmaxnm": 2,
+     "fp_single:fdiv": 1
+    },
+    "functions": {
+     "modem::lagrange_at": {
+      "ld_st": 19882,
+      "fp_double": 7319,
+      "other": 677,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::train_core": {
+      "other": 10748,
+      "ld_st": 5918,
+      "fp_double": 2244,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "modem::viterbi_acs_neon": {
+      "ld_st": 10219,
+      "neon": 3830,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::Refiner::refine": {
+      "ld_st": 8695,
+      "other": 106,
+      "fp_double": 61,
+      "neon": 11,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::local_fit": {
+      "ld_st": 5739,
+      "fp_double": 2789,
+      "other": 206,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "passf4_ps": {
+      "ld_st": 7925,
+      "neon": 291,
+      "other": 111,
+      "fp_single": 23,
+      "fp_double": 0
+     },
+     "__divdc3": {
+      "other": 5753,
+      "fp_double": 1959,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__sincos": {
+      "ld_st": 4134,
+      "fp_double": 1140,
+      "other": 1455,
+      "neon": 1,
+      "fp_single": 0
+     },
+     "modem::eq_apply": {
+      "ld_st": 5330,
+      "fp_double": 963,
+      "other": 257,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::estimate_ramp": {
+      "fp_double": 2089,
+      "ld_st": 3207,
+      "other": 1010,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_regressors": {
+      "fp_double": 3837,
+      "other": 1339,
+      "ld_st": 245,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::matched_filter": {
+      "ld_st": 3426,
+      "other": 672,
+      "fp_double": 780,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_transform_internal": {
+      "ld_st": 3068,
+      "other": 249,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::soft_demap": {
+      "ld_st": 2349,
+      "fp_single": 795,
+      "other": 148,
+      "fp_double": 3,
+      "neon": 2
+     },
+     "modem::interleaver_permutation": {
+      "ld_st": 2968,
+      "neon": 63,
+      "other": 7,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::PilotTracker::expand_all": {
+      "ld_st": 2707,
+      "other": 159,
+      "fp_double": 31,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::global_fit": {
+      "fp_double": 1999,
+      "other": 350,
+      "ld_st": 91,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::depuncture_soft": {
+      "ld_st": 1988,
+      "other": 359,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::puncture_bits": {
+      "ld_st": 1721,
+      "other": 422,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::conv_encode": {
+      "ld_st": 1299,
+      "other": 819,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::MatchedFilter::run": {
+      "ld_st": 1962,
+      "other": 10,
+      "neon": 3,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::quantise_with_scale": {
+      "fp_double": 1148,
+      "ld_st": 514,
+      "other": 35,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__atan2": {
+      "ld_st": 1588,
+      "other": 20,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::expand_pilots": {
+      "ld_st": 1522,
+      "fp_double": 57,
+      "other": 1,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scramble_bits const": {
+      "ld_st": 1066,
+      "other": 456,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_cplx_finalize": {
+      "neon": 717,
+      "ld_st": 709,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::adaptive_scale": {
+      "fp_single": 697,
+      "ld_st": 392,
+      "fp_double": 308,
+      "other": 3,
+      "neon": 0
+     },
+     "modem::qam_map": {
+      "ld_st": 859,
+      "other": 492,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__ieee754_atan2": {
+      "ld_st": 493,
+      "fp_double": 247,
+      "other": 481,
+      "neon": 12,
+      "fp_single": 0
+     },
+     "modem::unpack_bits": {
+      "ld_st": 569,
+      "other": 354,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::viterbi_traceback": {
+      "ld_st": 572,
+      "other": 305,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scrambler_byte const": {
+      "ld_st": 812,
+      "other": 64,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::advance": {
+      "ld_st": 771,
+      "fp_double": 51,
+      "other": 51,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "main": {
+      "ld_st": 232,
+      "fp_double": 242,
+      "other": 301,
+      "fp_single": 18,
+      "neon": 0
+     },
+     "modem::::sinr_of": {
+      "ld_st": 731,
+      "fp_double": 44,
+      "other": 2,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "pffft_cplx_preprocess": {
+      "ld_st": 471,
+      "neon": 297,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::descramble": {
+      "other": 396,
+      "ld_st": 284,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::interleave_bits": {
+      "ld_st": 660,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Interleaver::deinterleave_soft": {
+      "ld_st": 647,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::shape_add_range": {
+      "ld_st": 524,
+      "fp_single": 79,
+      "other": 36,
+      "fp_double": 0,
+      "neon": 0
+     },
+     "passf2_ps": {
+      "ld_st": 597,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Fft::inverse const": {
+      "ld_st": 490,
+      "other": 9,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PayloadDecoder::decode_payload": {
+      "other": 217,
+      "ld_st": 213,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::is_pilot_position": {
+      "other": 365,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::ClockGrid::cost": {
+      "ld_st": 265,
+      "other": 50,
+      "neon": 1,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "modem::insert_pilots": {
+      "other": 178,
+      "ld_st": 128,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::equalise_rows": {
+      "ld_st": 209,
+      "other": 74,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__hypot": {
+      "other": 145,
+      "fp_double": 132,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "pffft_new_setup": {
+      "ld_st": 264,
+      "fp_single": 6,
+      "fp_double": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__sincosf": {
+      "ld_st": 176,
+      "fp_double": 33,
+      "other": 12,
+      "fp_single": 1,
+      "neon": 0
+     },
+     "modem::track_normalise": {
+      "neon": 196,
+      "fp_double": 0,
+      "fp_single": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::cholesky_solve": {
+      "ld_st": 111,
+      "other": 75,
+      "fp_double": 7,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__memset_zva64": {
+      "other": 164,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__memcpy_generic": {
+      "ld_st": 159,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Demodulator::payload_stage": {
+      "other": 71,
+      "ld_st": 83,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_adaptive": {
+      "neon": 45,
+      "ld_st": 97,
+      "fp_double": 0,
+      "fp_single": 0,
+      "other": 0
+     },
+     "modem::crc32_append": {
+      "ld_st": 81,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::crc32_zlib": {
+      "ld_st": 80,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "cfftf1_ps": {
+      "other": 30,
+      "ld_st": 31,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::track_at_pilots": {
+      "ld_st": 47,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_factor": {
+      "ld_st": 22,
+      "other": 14,
+      "fp_double": 9,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Fft::create": {
+      "ld_st": 12,
+      "neon": 26,
+      "other": 2,
+      "fp_double": 0,
+      "fp_single": 0
+     },
+     "__fmod": {
+      "other": 38,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::rrc_taps": {
+      "other": 11,
+      "fp_double": 16,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::Scrambler::create": {
+      "ld_st": 18,
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::cholesky_inverse": {
+      "ld_st": 21,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::pilot_values": {
+      "ld_st": 21,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::payload_track": {
+      "ld_st": 21,
+      "fp_double": 1,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ClockGrid::begin": {
+      "ld_st": 10,
+      "other": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__cos": {
+      "ld_st": 5,
+      "fp_double": 6,
+      "other": 5,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Scrambler::scramble_bytes const": {
+      "ld_st": 14,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::header_stage": {
+      "ld_st": 12,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__sin": {
+      "ld_st": 6,
+      "other": 3,
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::String::~String": {
+      "ld_st": 6,
+      "other": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::eq_train_select": {
+      "other": 2,
+      "ld_st": 7,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::PilotTracker::header_track": {
+      "fp_double": 5,
+      "ld_st": 3,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::String::String": {
+      "ld_st": 6,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::puncture_pattern": {
+      "ld_st": 7,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::coded_bits": {
+      "ld_st": 6,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "classify_object_over_fdes": {
+      "ld_st": 5,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::render_block": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     ".plt": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::frame_payload": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_layout": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::pack_bits": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::HeaderDecoder::decode": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::demodulate": {
+      "ld_st": 5,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ClockGrid::advance": {
+      "ld_st": 4,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::ViterbiDecoder::decode": {
+      "ld_st": 3,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::fft_transform_pffft": {
+      "ld_st": 4,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "__memcmpeq": {
+      "ld_st": 3,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::fft_transform": {
+      "ld_st": 2,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::Interleaver::permutation_for": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::frank": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::payload_segment_symbols": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PilotTracker::track_global": {
+      "fp_double": 2,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0,
+      "other": 0
+     },
+     "modem::n_symbols": {
+      "ld_st": 1,
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::HeaderBlockDecoder::decode": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::CodewordEncoder::encode_codeword": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "modem::::rrc_value": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::PayloadDecoder::decode_codeword": {
+      "ld_st": 2,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Demodulator::sinr_payload": {
+      "other": 1,
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0
+     },
+     "__printf_buffer_write": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_mid_memalign.isra.0": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "_int_malloc": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "_int_free_create_chunk": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "get_cie_encoding": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "read_encoded_value_with_base": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "__ieee754_log": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::encode_header_block": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem::quantise_codeword": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::FftBank::forward const": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "pffft_aligned_free": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::eq_press": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::header_unpack": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::Fft::forward const": {
+      "other": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "ld_st": 0
+     },
+     "modem_test::fill_user_gen": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     },
+     "modem::ErrorOr<modem::BurstResult>::check_value const": {
+      "ld_st": 1,
+      "fp_double": 0,
+      "fp_single": 0,
+      "neon": 0,
+      "other": 0
+     }
+    }
+   }
+  }
+ },
+ "per_decode_events": {
+  "b7936_r0_m0": {
+   "instructions:u": 485267296.7,
+   "cycles:u": 376392516.075,
+   "r70:u": 64141625.525,
+   "r71:u": 26125547.225,
+   "r73:u": 122823741.35,
+   "r74:u": 43246944.2,
+   "r75:u": 193290120.425,
+   "r78:u": 50035293.65,
+   "r7a:u": 2968336.975
+  },
+  "b7936_r0_m10": {
+   "instructions:u": 121935564.95,
+   "cycles:u": 84939201.75,
+   "r70:u": 17403268.9,
+   "r71:u": 6011331.125,
+   "r73:u": 31605693.175,
+   "r74:u": 15094223.8,
+   "r75:u": 41642582.5,
+   "r78:u": 13326782.6,
+   "r7a:u": 615311.225
+  },
+  "b512_r0_m0": {
+   "instructions:u": 42161220.675,
+   "cycles:u": 28674279.8,
+   "r70:u": 6924684.925,
+   "r71:u": 2000630.025,
+   "r73:u": 10447977.75,
+   "r74:u": 3997093.525,
+   "r75:u": 14897936.35,
+   "r78:u": 5014514.675,
+   "r7a:u": 211028.825
+  }
+ }
+}

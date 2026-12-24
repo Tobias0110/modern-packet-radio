@@ -1,0 +1,900 @@
+{
+ "what": "task 0052 item 5: probe fallback of the ARDOP session, emulator, virtual clock",
+ "variants": {
+  "legacy": 0,
+  "N3": 3,
+  "N4": 4
+ },
+ "link_lost_s": 20.0,
+ "seeds": {
+  "dead": 12,
+  "recover": 60,
+  "goodput": 48,
+  "loss": 80
+ },
+ "dead": [
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "t_to_disc_s": 6.089098056537103,
+   "air_s": 6.28837738515901,
+   "full_burst_air_s": 6.28837738515901,
+   "probe_air_s": 0.0,
+   "occupied_s": 6.987387985865726,
+   "exchanges": 3.0,
+   "probes": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "t_to_disc_s": 26.09826472320377,
+   "air_s": 5.009028945818616,
+   "full_burst_air_s": 4.192251590106014,
+   "probe_air_s": 0.8167773557126031,
+   "occupied_s": 6.693450323910494,
+   "exchanges": 22.916666666666668,
+   "probes": 20.916666666666668
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "t_to_disc_s": 28.426560718492343,
+   "air_s": 7.101900647820979,
+   "full_burst_air_s": 6.288377385159023,
+   "probe_air_s": 0.8135232626619553,
+   "occupied_s": 9.01447131919907,
+   "exchanges": 23.833333333333332,
+   "probes": 20.833333333333332
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "t_to_disc_s": 9.825516401649,
+   "air_s": 10.152971024734983,
+   "full_burst_air_s": 10.152971024734983,
+   "probe_air_s": 0.0,
+   "occupied_s": 10.851981625441697,
+   "exchanges": 3.0,
+   "probes": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "t_to_disc_s": 29.835516401649,
+   "air_s": 7.588678798586585,
+   "full_burst_air_s": 6.7686473498233335,
+   "probe_air_s": 0.8200314487632511,
+   "occupied_s": 9.277954416961137,
+   "exchanges": 23.0,
+   "probes": 21.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "t_to_disc_s": 33.45117694346289,
+   "air_s": 10.966494287396948,
+   "full_burst_air_s": 10.152971024734994,
+   "probe_air_s": 0.8135232626619553,
+   "occupied_s": 12.879064958775023,
+   "exchanges": 23.833333333333332,
+   "probes": 20.833333333333332
+  }
+ ],
+ "recover": [
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "outage_s": 1,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.230075895170789,
+   "stall_max_s": 2.036679505300353,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "outage_s": 5,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.0079191931684315,
+   "stall_max_s": 1.95656042402827,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "outage_s": 15,
+   "runs": 60,
+   "completed": 0,
+   "disconnected": 60,
+   "stall_mean_s": null,
+   "stall_max_s": null,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "outage_s": 1,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.230075895170789,
+   "stall_max_s": 2.036679505300353,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "outage_s": 5,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.0866157479387495,
+   "stall_max_s": 2.8077102473498154,
+   "probes_mean": 0.4
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "outage_s": 15,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.5453385217903446,
+   "stall_max_s": 2.4463660777385243,
+   "probes_mean": 10.316666666666666
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "outage_s": 1,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.230075895170789,
+   "stall_max_s": 2.036679505300353,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "outage_s": 5,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.0079191931684315,
+   "stall_max_s": 1.95656042402827,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "outage_s": 15,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.2069474028268599,
+   "stall_max_s": 1.9920148409894018,
+   "probes_mean": 7.666666666666667
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "outage_s": 1,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.5038191755005883,
+   "stall_max_s": 3.04411625441696,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "outage_s": 5,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 2.251828716136631,
+   "stall_max_s": 4.3481731448763234,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "outage_s": 15,
+   "runs": 60,
+   "completed": 0,
+   "disconnected": 60,
+   "stall_mean_s": null,
+   "stall_max_s": null,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "outage_s": 1,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.5038191755005883,
+   "stall_max_s": 3.04411625441696,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "outage_s": 5,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 2.2529830683156655,
+   "stall_max_s": 4.306477031802119,
+   "probes_mean": 0.05
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "outage_s": 15,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.5943621083627855,
+   "stall_max_s": 2.920752650176688,
+   "probes_mean": 6.883333333333334
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "outage_s": 1,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.5038191755005883,
+   "stall_max_s": 3.04411625441696,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "outage_s": 5,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 2.251828716136631,
+   "stall_max_s": 4.3481731448763234,
+   "probes_mean": 0.0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "outage_s": 15,
+   "runs": 60,
+   "completed": 60,
+   "disconnected": 0,
+   "stall_mean_s": 1.807375471142527,
+   "stall_max_s": 2.7827826855123803,
+   "probes_mean": 3.4833333333333334
+  }
+ ],
+ "goodput": [
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "runs": 48,
+   "failed": 0,
+   "kbps_protocol": 87.27611203815572,
+   "kbps_conservative": 83.04527273181243,
+   "exchanges": 133.22916666666666,
+   "probes": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "runs": 48,
+   "failed": 0,
+   "kbps_protocol": 87.27611203815572,
+   "kbps_conservative": 83.04527273181243,
+   "exchanges": 133.22916666666666,
+   "probes": 0
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "runs": 48,
+   "failed": 0,
+   "kbps_protocol": 87.27611203815572,
+   "kbps_conservative": 83.04527273181243,
+   "exchanges": 133.22916666666666,
+   "probes": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "runs": 48,
+   "failed": 0,
+   "kbps_protocol": 58.51185581389044,
+   "kbps_conservative": 56.58003002046578,
+   "exchanges": 133.1875,
+   "probes": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "runs": 48,
+   "failed": 0,
+   "kbps_protocol": 58.51185581389044,
+   "kbps_conservative": 56.58003002046578,
+   "exchanges": 133.1875,
+   "probes": 0
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "runs": 48,
+   "failed": 0,
+   "kbps_protocol": 58.51185581389044,
+   "kbps_conservative": 56.58003002046578,
+   "exchanges": 133.1875,
+   "probes": 0
+  }
+ ],
+ "goodput_identical_runs_vs_legacy": {
+  "64-QAM 5/6 N3": 48,
+  "64-QAM 5/6 N4": 48,
+  "16-QAM 3/4 N3": 48,
+  "16-QAM 3/4 N4": 48
+ },
+ "loss": [
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "scenario": "none",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 87.34103690519157
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "scenario": "5",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 82.41670342650482
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "scenario": "10",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "scenario": "15",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "scenario": "25",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "scenario": "40",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "legacy",
+   "scenario": "random",
+   "runs": 80,
+   "lost": 42,
+   "loss_pct": 52.5,
+   "ci95_pct": [
+    41.69545118032875,
+    63.07545013834838
+   ],
+   "kbps_protocol_ok": 80.40462252762332
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "scenario": "none",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 87.34103690519157
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "scenario": "5",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 82.41095374560777
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "scenario": "10",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 78.22410701112759
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "scenario": "15",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 74.89836842860127
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "scenario": "25",
+   "runs": 80,
+   "lost": 10,
+   "loss_pct": 12.5,
+   "ci95_pct": [
+    6.933483036777514,
+    21.502997183065624
+   ],
+   "kbps_protocol_ok": 68.67829139643786
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "scenario": "40",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N3",
+   "scenario": "random",
+   "runs": 80,
+   "lost": 4,
+   "loss_pct": 5.0,
+   "ci95_pct": [
+    1.9613237127295573,
+    12.1624525510822
+   ],
+   "kbps_protocol_ok": 73.92116990203881
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "scenario": "none",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 87.34103690519157
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "scenario": "5",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 82.41670342650482
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "scenario": "10",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 78.5863122207154
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "scenario": "15",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 75.00280200865159
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "scenario": "25",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 68.83935319222368
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "scenario": "40",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "64-QAM 5/6",
+   "variant": "N4",
+   "scenario": "random",
+   "runs": 80,
+   "lost": 3,
+   "loss_pct": 3.75,
+   "ci95_pct": [
+    1.2834336300788756,
+    10.454891974394322
+   ],
+   "kbps_protocol_ok": 73.68438772764877
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "scenario": "none",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 58.520241800464234
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "scenario": "5",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 56.02512476332455
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "scenario": "10",
+   "runs": 80,
+   "lost": 8,
+   "loss_pct": 10.0,
+   "ci95_pct": [
+    5.1546999177685535,
+    18.510878983397458
+   ],
+   "kbps_protocol_ok": 54.437575298443434
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "scenario": "15",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "scenario": "25",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "scenario": "40",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "legacy",
+   "scenario": "random",
+   "runs": 80,
+   "lost": 31,
+   "loss_pct": 38.75,
+   "ci95_pct": [
+    28.82439968827771,
+    49.70654437767523
+   ],
+   "kbps_protocol_ok": 51.45759460651336
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "scenario": "none",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 58.520241800464234
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "scenario": "5",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 56.01700177694943
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "scenario": "10",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 54.340675198932544
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "scenario": "15",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 52.68358597623617
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "scenario": "25",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 49.44711000746097
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "scenario": "40",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N3",
+   "scenario": "random",
+   "runs": 80,
+   "lost": 3,
+   "loss_pct": 3.75,
+   "ci95_pct": [
+    1.2834336300788756,
+    10.454891974394322
+   ],
+   "kbps_protocol_ok": 49.229406121655046
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "scenario": "none",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 58.520241800464234
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "scenario": "5",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 56.02512476332455
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "scenario": "10",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 54.36983840132596
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "scenario": "15",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 52.574152424787044
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "scenario": "25",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 49.51466640806389
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "scenario": "40",
+   "runs": 80,
+   "lost": 80,
+   "loss_pct": 100.0,
+   "ci95_pct": [
+    95.4180263735425,
+    100.0
+   ],
+   "kbps_protocol_ok": null
+  },
+  {
+   "mode": "16-QAM 3/4",
+   "variant": "N4",
+   "scenario": "random",
+   "runs": 80,
+   "lost": 0,
+   "loss_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    4.5819736264575095
+   ],
+   "kbps_protocol_ok": 48.956916704754896
+  }
+ ],
+ "seconds": 163.5860607624054
+}

@@ -1,0 +1,801 @@
+{
+ "start": "2026-11-05T22:41:55.351Z",
+ "rx_gain": 40.0,
+ "chain_db": 88.0,
+ "pa_gain_db": 38.9,
+ "gap_ms": 300.0,
+ "bursts_per_mode": 8,
+ "software": {
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "soapysdr_api": "0.8.0",
+  "soapysdr_lib": "0.8.1-7build1",
+  "git": "7702177-dirty"
+ },
+ "steps": [
+  {
+   "tx_gain": 30,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 10.364434354053401,
+   "peak_out_dbm_pred": 17.6644343540534,
+   "on_s": 31.845238208770752,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -41.5 dBFS, peak -27.8 dBFS, overflows 0",
+    "channel at -50 kHz: median -75.5 dBFS, max -34.5 dBFS; noise in 34 kHz -75.7 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g30_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 36.07104080547518
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.70991202862315
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.843535804648525
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.45091772535514
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.135133259089315
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.89028191597531
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.55159248811119
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.48339094028376
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.25546901740111
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 32,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 12.702320827548498,
+   "peak_out_dbm_pred": 20.0023208275485,
+   "on_s": 32.07887625694275,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -39.6 dBFS, peak -25.9 dBFS, overflows 0",
+    "channel at -50 kHz: median -75.3 dBFS, max -32.7 dBFS; noise in 34 kHz -75.8 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g32_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 36.63870231830494
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.527213790688
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.538546608778475
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.144943286390934
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.73023035362931
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.18287462299928
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.08016413807678
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.052810116266954
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.39307277936108
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 34,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 14.381992375306353,
+   "peak_out_dbm_pred": 21.681992375306354,
+   "on_s": 32.07898712158203,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -37.7 dBFS, peak -24.0 dBFS, overflows 0",
+    "channel at -50 kHz: median -75.3 dBFS, max -30.7 dBFS; noise in 34 kHz -75.8 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g34_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.05151663853221
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.66159503789139
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.78893806216277
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.18813949426489
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.126987503084926
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.293981384363235
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.456991718861815
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.138362206973476
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.97791785977338
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 36,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 16.762674147698142,
+   "peak_out_dbm_pred": 24.062674147698143,
+   "on_s": 32.07717299461365,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -35.7 dBFS, peak -22.0 dBFS, overflows 0",
+    "channel at -50 kHz: median -74.5 dBFS, max -28.7 dBFS; noise in 34 kHz -75.8 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g36_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.50227234790394
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 37.025385421166376
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.878831319049354
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.484056367614954
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.32678587075418
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.445249656227105
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.16454330071421
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.24818578677203
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.91702910875486
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 38,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 18.16385991190411,
+   "peak_out_dbm_pred": 25.463859911904112,
+   "on_s": 32.079323053359985,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -33.6 dBFS, peak -19.9 dBFS, overflows 0",
+    "channel at -50 kHz: median -72.7 dBFS, max -26.6 dBFS; noise in 34 kHz -75.7 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g38_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.75399193820773
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.978291729958066
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.978332389443665
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.326102607789835
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.32569313011754
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.52824945766157
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.534864626077535
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.36107155859837
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.14761126208724
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 40,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 20.111151448504415,
+   "peak_out_dbm_pred": 27.411151448504416,
+   "on_s": 32.07906889915466,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -31.8 dBFS, peak -18.2 dBFS, overflows 0",
+    "channel at -50 kHz: median -73.0 dBFS, max -24.8 dBFS; noise in 34 kHz -75.6 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g40_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.401925932270345
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 37.12849056681364
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 37.17887945188946
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.759337773872716
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.48456053354519
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.699783811097134
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.44948300866212
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.379947127635376
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.178992846095
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 42,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 21.899381087549862,
+   "peak_out_dbm_pred": 29.199381087549863,
+   "on_s": 32.07786750793457,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -29.7 dBFS, peak -16.3 dBFS, overflows 0",
+    "channel at -50 kHz: median -71.8 dBFS, max -22.8 dBFS; noise in 34 kHz -75.5 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g42_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.632912735657584
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.94501681305208
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 37.118485905919
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.489145173140784
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.26790335493154
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.54654824311321
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.47993536611783
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.34344510471334
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.96428561264166
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -12.0,
+   "mean_out_dbm_pred": 24.51482602345064,
+   "peak_out_dbm_pred": 31.814826023450642,
+   "on_s": 32.07785892486572,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -27.7 dBFS, peak -14.4 dBFS, overflows 0",
+    "channel at -50 kHz: median -70.2 dBFS, max -20.8 dBFS; noise in 34 kHz -75.0 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r12.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.530448575375665
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 37.018323600786545
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.85308421152259
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.70003975644322
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.760440873470415
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.24348605417772
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.31312176421987
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.06251545018216
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.62455455677569
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -11.0,
+   "mean_out_dbm_pred": 25.51482602345064,
+   "peak_out_dbm_pred": 32.81482602345064,
+   "on_s": 32.0748975276947,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -26.8 dBFS, peak -13.6 dBFS, overflows 0",
+    "channel at -50 kHz: median -69.0 dBFS, max -19.9 dBFS; noise in 34 kHz -74.9 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r11.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.33110891462574
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.865233579392395
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.79714337299549
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.482816447239045
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.644633126779866
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.87465835814885
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.91458439769549
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.94251449142217
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.086727372919405
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -10.0,
+   "mean_out_dbm_pred": 26.51482602345064,
+   "peak_out_dbm_pred": 33.81482602345064,
+   "on_s": 32.08420133590698,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -25.8 dBFS, peak -12.9 dBFS, overflows 0",
+    "channel at -50 kHz: median -69.9 dBFS, max -18.8 dBFS; noise in 34 kHz -74.7 dBFS; DC -69.3 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r10.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 37.30877558521706
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.74777680422495
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.748682867732
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.40761667153755
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 35.04617587823061
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.49835410112584
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.316650871630586
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 34.10411580122725
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 33.31397403273233
+    }
+   },
+   "bursts": 68
+  },
+  {
+   "tx_gain": 44,
+   "rms_dbfs": -9.0,
+   "mean_out_dbm_pred": 27.51482602345064,
+   "peak_out_dbm_pred": 34.81482602345064,
+   "on_s": 32.081785440444946,
+   "loopback_rc": 0,
+   "loopback_tail": [
+    "RX 26.0 s, RMS -24.9 dBFS, peak -12.2 dBFS, overflows 0",
+    "channel at -50 kHz: median -70.5 dBFS, max -17.9 dBFS; noise in 34 kHz -74.4 dBFS; DC -69.4 dBFS",
+    "wrote /home/tobias/modern-packet-radio/recordings/pa_eni406l_20261105/pa_g44_r9.cf32 and .sigmf-meta"
+   ],
+   "stderr_tail": [],
+   "per_mode": {
+    "QPSK 1/2": {
+     "n": 4,
+     "hdr": 4,
+     "pay": 4,
+     "sinr": 36.617442214639524
+    },
+    "QPSK 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.27179491009949
+    },
+    "QPSK 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.31016217489419
+    },
+    "QPSK 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 36.00520889299426
+    },
+    "16-QAM 1/2": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 33.84723664220989
+    },
+    "16-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 33.44020273229617
+    },
+    "16-QAM 3/4": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 33.2992643233669
+    },
+    "16-QAM 5/6": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 32.93962006762922
+    },
+    "64-QAM 2/3": {
+     "n": 8,
+     "hdr": 8,
+     "pay": 8,
+     "sinr": 31.987824546345667
+    }
+   },
+   "bursts": 68
+  }
+ ],
+ "stop": "2026-11-05T22:55:18.453Z",
+ "note_per_mode": "per_mode recomputed from bursts.csv (mode_name) after the run; the run's own split used a wrong column"
+}

@@ -1,0 +1,24 @@
+{
+ "fs": 226400.0,
+ "taps": 125,
+ "pass_hz": 17000.0,
+ "stop_hz": 25000.0,
+ "att_db": 70.0,
+ "window": "kaiser",
+ "passband_ripple_db": 0.005521831255337761,
+ "stopband_db": 69.48449869528514,
+ "gain_db_at": {
+  "17000": -0.0011961621945514843,
+  "20000": -2.5973356822631013,
+  "21000": -6.0380989761689055,
+  "22500": -15.976439957053561,
+  "25000": -82.998799629771,
+  "30000": -100.3671194002453
+ },
+ "cw_amplitude_in": 99.99995779337722,
+ "cw_amplitude_out": 0.006872132907941399,
+ "alignment": "same (centred, output[n] = sum_k h[k] x[n + 62 - k])",
+ "input": "complex64 interleaved I/Q, 20000 samples",
+ "seed": 20261027,
+ "shaping": "plain RRC (F.PLAIN)"
+}
